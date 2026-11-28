@@ -1,0 +1,134 @@
+{
+ "id": 32956,
+ "slug": "costa-citara",
+ "name": "Costa Citara",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Ischia",
+  "Forio"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001583142-570-428.jpg",
+ "city": "Forio",
+ "intro": [
+  "Hotel Costa Citara to kameralny obiekt położony na malowniczej wyspie Ischia, w miejscowości Forio, w pobliżu słynnej Zatoki Citara. Hotel oferuje spokojny wypoczynek w otoczeniu natury, z łatwym dostępem do plaży oraz atrakcji turystycznych. Jest to idealne miejsce dla par, osób szukających relaksu oraz rodzin z dziećmi.",
+  "Obiekt składa się z dwóch przylegających do siebie części, zapewniając komfortowy pobyt w odnowionych wnętrzach. Goście docenią lokalną kuchnię, baseny termalne oraz bliskość Ogrodów Posejdona, co czyni go doskonałą bazą wypadową do odkrywania uroków wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel Costa Citara znajduje się w Forio di Ischia, około 800 metrów od piaszczystej plaży Citara, do której hotel oferuje płatny bus wahadłowy. Do centrum Forio jest około 1.8-2.5 km, a przystanek autobusowy znajduje się bezpośrednio przy hotelu, ułatwiając komunikację. W pobliżu znajdują się również Ogrody Posejdona."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje pokoje jedno-, dwu-, trzy- i czteroosobowe, w tym pokoje typu Standard oraz z widokiem na morze. Wyposażenie obejmuje klimatyzację (sezonowo), prywatną łazienkę z suszarką do włosów, telewizor, bezpłatne Wi-Fi, minibar/mini-lodówkę oraz sejf. Niektóre pokoje posiadają balkon lub taras, a w części z nich prysznice są kompaktowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny: odkryty z hydromasażem, podgrzewany do 32°C, oraz nowo wybudowany kryty basen geotermalny wellness z prysznicem szyjnym i hydromasażem. Hotel posiada także spa, solarium i jacuzzi. Możliwe jest wypożyczenie rowerów."
+  },
+  {
+   "title": "Restauracje i bary",
+   "text": "W hotelowej restauracji serwowane są tradycyjne dania kuchni włoskiej, przygotowywane z lokalnych produktów, często pochodzących z hotelowego ogrodu. Śniadania podawane są w formie bufetu. Na terenie obiektu znajduje się również bar/lounge, kawiarnia i snack bar."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja z przystankiem autobusowym",
+  "Bliskość plaży Citara i Ogrodów Posejdona",
+  "Przyjazny personel i dobre jedzenie",
+  "Czystość i spokojna atmosfera",
+  "Podgrzewane baseny z hydromasażem"
+ ],
+ "cons": [
+  "Kompaktowe kabiny prysznicowe w niektórych pokojach",
+  "Brak windy",
+  "Ruchliwa droga przy hotelu bez chodników",
+  "Położenie nieco poza ścisłym centrum",
+  "Płatny bus na plażę"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża Citara znajduje się około 800 metrów od hotelu, co stanowi 10-15 minut spacerem. Hotel oferuje płatny bus wahadłowy."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i ile trwa transfer?",
+   "a": "Najbliższe lotnisko to Międzynarodowy Port Lotniczy w Neapolu (NAP), oddalony o około 40 km. Całkowity czas transferu, wliczając przeprawę promową, wynosi około 150 minut."
+  },
+  {
+   "q": "Czy hotel oferuje udogodnienia dla dzieci?",
+   "a": "Tak, basen odkryty jest odpowiedni zarówno dla dorosłych, jak i dla dzieci. Hotel oferuje również pokoje rodzinne."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach i w miejscach publicznych."
+  },
+  {
+   "q": "Czy hotel posiada basen podgrzewany?",
+   "a": "Tak, basen odkryty jest podgrzewany do stałej temperatury 32°C, a także jest nowo wybudowany, geotermalny basen wellness."
+  },
+  {
+   "q": "Czy hotel jest tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest przeznaczony wyłącznie dla dorosłych; oferuje pokoje rodzinne i udogodnienia dla dzieci."
+  }
+ ],
+ "address": "SP270, 164, 80075, Forio, Włochy",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Neapol (NAP)",
+ "amenities": [
+  "Spa",
+  "Solarium",
+  "Jacuzzi",
+  "Wypożyczalnia rowerów",
+  "Bezpłatny parking"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Forio di Ischia",
+ "bars": 3,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 1.8,
+ "goodFor": [
+  "Pary",
+  "Osoby zwiedzające",
+  "Rodziny"
+ ],
+ "gym": null,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój jednoosobowy",
+  "Pokój dwuosobowy (z widokiem na basen lub ograniczonym widokiem na morze)",
+  "Pokój trzyosobowy",
+  "Pokój czteroosobowy",
+  "Pokój Standard",
+  "Pokój z widokiem na morze"
+ ],
+ "rooms": 32,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.7219136,
+  "lon": 13.86549,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.co.uk",
+  "tui.co.uk",
+  "ischiahotels.net",
+  "ischiaislandhotels.com",
+  "booking.com",
+  "ischiareview.com",
+  "costacitara.com",
+  "hotelcitara.it"
+ ],
+ "updated": "2026-11-28"
+}
