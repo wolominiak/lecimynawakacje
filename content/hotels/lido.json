@@ -1,0 +1,137 @@
+{
+ "id": "x:portugalia:lido",
+ "slug": "lido",
+ "name": "Lido",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Wybrzeże Lizbońskie",
+  "Wybrzeże"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/lisabon/pobrezi/lido/1baf46e7298a56dee0cefc2280664f36_exterior3.jpg",
+ "city": "Estoril",
+ "intro": [
+  "Hotel Lido w Estoril to trzygwiazdkowy obiekt położony w spokojnej dzielnicy mieszkalnej, blisko piaszczystej plaży Tamariz. Hotel oferuje komfortowe zakwaterowanie w odnowionych pokojach i jest dogodnie usytuowany niedaleko centrum miejscowości.",
+  "Obiekt jest polecany zarówno dla par szukających spokojnego miejsca na wypoczynek, jak i dla rodzin z dziećmi, dzięki dostępności basenu dla najmłodszych. Stanowi dobrą bazę wypadową do zwiedzania Wybrzeża Lizbońskiego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel Lido znajduje się w Estoril, w spokojnej dzielnicy mieszkalnej. Plaża Tamariz jest oddalona o około 5 minut jazdy samochodem lub 10-15 minut spacerem. Centrum Estoril jest w zasięgu 320-480 metrów od hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje 78 pokojami, które zostały niedawno odnowione. Dostępne są różne typy zakwaterowania, w tym pokoje dwuosobowe, trzyosobowe, typu Superior i apartamenty Deluxe. Wszystkie pokoje wyposażone są w klimatyzację, bezpłatne Wi-Fi, telewizor oraz prywatną łazienkę z suszarką do włosów. Niektóre pokoje posiadają balkony, a część oferuje widok na wybrzeże."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się dwa baseny: odkryty basen w ogrodzie oraz basen przeznaczony dla dzieci. W pobliżu hotelu dostępne są również możliwości uprawiania sportów wodnych, takich jak windsurfing i surfing/bodyboarding."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W hotelu serwowane są śniadania w formie bufetu. Goście mogą korzystać z kawiarni oraz baru przy basenie. Dostępne są również opcje jedzenia halal."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel Lido jest odpowiedni dla osób szukających spokojnego miejsca na wypoczynek, zarówno dla par, jak i dla rodzin z dziećmi. Jego lokalizacja sprzyja zarówno relaksowi, jak i zwiedzaniu okolicy."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja w spokojnej okolicy",
+  "Czystość i wygodne łóżka",
+  "Przyjazny i pomocny personel",
+  "Basen dla dorosłych i dzieci",
+  "Bezpłatne Wi-Fi w pokojach i miejscach publicznych"
+ ],
+ "cons": [
+  "Ograniczone wygłuszenie między pokojami",
+  "Klimatyzacja bywa przedmiotem skarg",
+  "Niektóre udogodnienia mogą być przestarzałe",
+  "Śniadanie oceniane jako podstawowe lub monotonne",
+  "Małe łazienki w niektórych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Plaża Tamariz znajduje się około 5 minut jazdy samochodem lub 10-15 minut spacerem od hotelu."
+  },
+  {
+   "q": "Czy hotel posiada baseny?",
+   "a": "Tak, hotel posiada dwa baseny: odkryty basen w ogrodzie oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne we wszystkich pokojach i w miejscach publicznych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom i posiada basen dla dzieci."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Lotnisko Tires (Aeródromo de Tires), oddalone o około 9.8 km (14 minut samochodem)."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie all inclusive?",
+   "a": "Brak informacji o ofercie all inclusive. Hotel serwuje śniadania w formie bufetu."
+  }
+ ],
+ "address": "Rua do Alentejo, 12, 2765-188, Estoril, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 9.8,
+ "airportName": "Lotnisko Tires",
+ "amenities": [
+  "Kawiarnia",
+  "Bar przy basenie",
+  "Opcje jedzenia halal"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "spokojna dzielnica mieszkalna",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "piaszczysta",
+ "centerKm": 0.4,
+ "goodFor": [
+  "zwiedzający",
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "pokój trzyosobowy",
+  "pokój dwuosobowy typu Superior (niektóre z widokiem na basen)",
+  "apartament Deluxe",
+  "pokój jednoosobowy typu Superior",
+  "pokój typu Quad",
+  "standardowy pokój dwuosobowy",
+  "standardowy pokój jednoosobowy"
+ ],
+ "rooms": 78,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7091902,
+  "lon": -9.4012139,
+  "src": "osm"
+ },
+ "sources": [
+  "visitcascais.com",
+  "trivago.com",
+  "visitlisboa.com",
+  "expedia.com",
+  "booking.com",
+  "trip.com",
+  "hotelscombined.com",
+  "lastminute.com"
+ ],
+ "updated": "2026-11-29"
+}

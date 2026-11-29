@@ -1,0 +1,139 @@
+{
+ "id": "x:portugalia:turim santa maria",
+ "slug": "turim-santa-maria",
+ "name": "Turim Santa Maria",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/funchal/turim-santa-maria/6224/707aa62a0a3b90f06a7ba-244.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Turim Santa Maria to czterogwiazdkowy hotel w Funchal na Maderze, otwarty w 2019 roku po gruntownej renowacji dawnego Hotelu Santa Maria. Położony jest w historycznym centrum miasta, w dzielnicy Sé, co czyni go idealną bazą wypadową do zwiedzania lokalnych atrakcji.",
+  "Hotel jest polecany przede wszystkim parom, osobom nastawionym na zwiedzanie miasta oraz aktywnym turystom, którzy cenią sobie dogodną lokalizację i komfortowe warunki. Oferuje nowoczesne pokoje i udogodnienia, w tym basen na dachu z panoramicznym widokiem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel Turim Santa Maria znajduje się w samym sercu Funchal, w dzielnicy Sé, zaledwie kilka minut spacerem od Starego Miasta i ulicy Santa Maria. Do ścisłego centrum miasta jest około 0.9 km, co pozwala na piesze dotarcie do większości atrakcji. Najbliższe lotnisko, Madera - Cristiano Ronaldo (FNC), oddalone jest o około 19 km."
+  },
+  {
+   "title": "Plaża",
+   "text": "Obiekt jest położony około 800 metrów od kamienistej plaży Praia do Almirante Reis. W pobliżu, w Zona Velha, znajduje się również kąpielisko Barreirinha. Hotel nie posiada prywatnej plaży, a ręczniki dostępne są przy basenie na dachu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje 92 dźwiękoszczelne pokoje typu Superior, Deluxe i Executive, a także pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, biurko, czajnik, minibar, sejf, telewizor z płaskim ekranem oraz prywatną łazienkę z prysznicem i suszarką do włosów. Niektóre pokoje posiadają balkon i widok na morze."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu hotelu znajduje się sezonowy odkryty basen ze słodką wodą, z którego roztacza się panoramiczny widok na miasto i port. Hotel nie oferuje aquaparku ani zjeżdżalni. Dostępne jest wypożyczanie rowerów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu znajdują się cztery przestrzenie gastronomiczne i barowe, w tym dwie na dachu (bar przy basenie i sky bar) oraz bar w lobby. Restauracja à la carte serwuje dania kuchni portugalskiej. W cenę pobytu wliczone jest bezpłatne śniadanie w formie bufetu lub kontynentalne. Hotel nie oferuje opcji all inclusive."
+  }
+ ],
+ "pros": [
+  "Centralna lokalizacja, blisko atrakcji Funchal",
+  "Nowoczesne, czyste i przestronne pokoje",
+  "Basen na dachu z panoramicznym widokiem",
+  "Pomocna i profesjonalna obsługa",
+  "Smaczne i różnorodne śniadania"
+ ],
+ "cons": [
+  "Niewielki basen na dachu, może brakować leżaków",
+  "Niektóre pokoje mogą być głośne lub mieć widok na parking",
+  "Ograniczone i płatne miejsca parkingowe",
+  "Brak siłowni i spa",
+  "Brak opcji all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel Turim Santa Maria znajduje się około 800 metrów od kamienistej plaży Praia do Almirante Reis."
+  },
+  {
+   "q": "Czy hotel oferuje transfer lotniskowy?",
+   "a": "Tak, hotel oferuje płatny transfer lotniskowy z i na lotnisko Madera - Cristiano Ronaldo (FNC), oddalone o około 19 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen?",
+   "a": "Tak, na dachu hotelu znajduje się odkryty basen ze słodką wodą, który jest basenem sezonowym."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje dzieci i jest przyjazny rodzinom, choć nie oferuje mini klubu ani animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym hotelu."
+  },
+  {
+   "q": "Czy hotel posiada parking?",
+   "a": "Tak, hotel posiada parking, ale jego dostępność jest ograniczona i jest on płatny."
+  }
+ ],
+ "address": "Rua João de Deus, 24, 9050-027 Funchal, Portugalia (Madera)",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Madera - Cristiano Ronaldo (FNC)",
+ "amenities": [
+  "Klimatyzacja",
+  "Minibar",
+  "Sejf",
+  "Telewizor z płaskim ekranem",
+  "Prywatna łazienka",
+  "Suszarka do włosów",
+  "Bezpłatne kosmetyki",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Sé (Se)",
+ "bars": 4,
+ "beachDistanceM": 800,
+ "beachType": "kamienista",
+ "centerKm": 0.9,
+ "goodFor": [
+  "Pary",
+  "Osoby zwiedzające miasto",
+  "Aktywni turyści"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Executive",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 92,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 32.6512219,
+  "lon": -16.9034849,
+  "src": "osm"
+ },
+ "sources": [
+  "turimhotels.com",
+  "hotels-funchal.com",
+  "gomadera.pl",
+  "booking.com",
+  "funchalehotel.com",
+  "hotelfunchal.net",
+  "turim-hotels.com",
+  "trivago.pl"
+ ],
+ "updated": "2026-11-29"
+}
