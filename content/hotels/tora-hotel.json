@@ -1,0 +1,140 @@
+{
+ "id": "x:hiszpania:tora hotel",
+ "slug": "tora-hotel",
+ "name": "Tora Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Paguera"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/paguera/tora-hotel/3617/501ab6ec8e468499be60fa5500f9d00b_12-244.jpg",
+ "city": "Paguera",
+ "intro": [
+  "Hotel Tora to trzygwiazdkowy obiekt położony w spokojnej okolicy miejscowości Paguera na Majorce, zaledwie 100-150 metrów od piaszczystej plaży Platja de Palmira. Odnowiony w 2018 roku, oferuje komfortowe zakwaterowanie w 81 pokojach, rozmieszczonych w budynku głównym i przyległym. Jest to dobry wybór dla osób szukających zarówno relaksu, jak i aktywnego wypoczynku, blisko centrum i atrakcji.",
+  "Hotel Tora jest polecany dla par, rodzin oraz grup rowerzystów, ceniących sobie dobrą lokalizację i miłą obsługę. Dzięki bliskości plaży, centrum miejscowości oraz dostępnym udogodnieniom, takim jak basen i wieczorne animacje, hotel zapewnia przyjemny pobyt. Jest to także baza wypadowa do pieszych i rowerowych wycieczek po okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel Tora znajduje się w miejscowości Paguera na Majorce, na wzgórzu, niedaleko promenady. Od piaszczystej, publicznej plaży Platja de Palmira dzieli go zaledwie 100-150 metrów. Centrum Paguery jest oddalone o około 200 metrów, co zapewnia łatwy dostęp do lokalnych atrakcji. Leżaki i parasole na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje 81 pokojami, które zostały odnowione w 2018 roku. Wśród dostępnych typów znajdują się pokoje jednoosobowe, dwuosobowe oraz pokoje z widokiem na basen lub morze. Każdy pokój wyposażony jest w klimatyzację, ogrzewanie, telewizor z płaskim ekranem, suszarkę do włosów oraz bezpłatne Wi-Fi. Większość pokoi posiada balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu Tora znajduje się restauracja serwująca dania kuchni regionalnej i międzynarodowej, w tym śniadania w formie bufetu. Goście mogą wybrać opcję zakwaterowania ze śniadaniem lub dwoma posiłkami (half-board). Na terenie obiektu dostępne są również bar przy basenie (sezonowy), bar w lobby, snack bar oraz kawiarnia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel oferuje jeden sezonowy odkryty basen z tarasem słonecznym, leżakami i parasolami. Dostępne są również jacuzzi i solarium. Wieczorami organizowane są pokazy animacyjne i taneczne. Aktywni goście mogą skorzystać z kortów tenisowych (100 m od hotelu), bilarda, tenisa stołowego, a także wybrać się na piesze lub rowerowe wycieczki (hotel oferuje przechowalnię i wypożyczalnię rowerów)."
+  },
+  {
+   "title": "Udogodnienia i usługi",
+   "text": "Hotel Tora zapewnia bezpłatne Wi-Fi w pokojach i na terenie całego obiektu. Dostępne są usługi takie jak przechowalnia rowerów i wypożyczalnia rowerów. Mimo że hotel nie posiada spa ani siłowni, oferuje jacuzzi i solarium, a także łatwy dostęp do zewnętrznych atrakcji sportowych."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja, blisko plaży i centrum",
+  "Czystość i miła obsługa",
+  "Dobre i różnorodne śniadania",
+  "Bezpłatne Wi-Fi w całym obiekcie",
+  "Udogodnienia dla rowerzystów"
+ ],
+ "cons": [
+  "Strome podejście do wejścia",
+  "Dodatkowe opłaty za sejf i minibar",
+  "Ograniczona liczba miejsc parkingowych",
+  "Brak aquaparku i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony około 100-150 metrów od piaszczystej plaży Platja de Palmira."
+  },
+  {
+   "q": "Czy hotel jest daleko od lotniska?",
+   "a": "Najbliższe lotnisko, Palma de Mallorca Son Sant Joan (PMI), jest oddalone o około 33 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany dla rodzin, ale nie posiada specjalnych udogodnień dla dzieci, takich jak mini klub czy strefa dla dzieci przy basenie."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach i na terenie całego obiektu."
+  },
+  {
+   "q": "Czy plaża jest prywatna?",
+   "a": "Nie, plaża jest publiczna."
+  }
+ ],
+ "address": "Carrer de Galatzó, 3, 07160 Paguera, Mallorca, Spain",
+ "adultsOnly": false,
+ "airportKm": 33,
+ "airportName": "Palma de Mallorca Son Sant Joan (PMI)",
+ "amenities": [
+  "Jacuzzi",
+  "Solarium",
+  "Przechowalnia rowerów",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": true,
+ "aquapark": null,
+ "area": "Paguera",
+ "bars": 3,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "rodziny",
+  "pary",
+  "grupy rowerzystów",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokój jednoosobowy",
+  "pokój dwuosobowy",
+  "pokój standardowy",
+  "pokój z widokiem na basen",
+  "pokój z widokiem na morze",
+  "pokój superior z widokiem na basen",
+  "pokój duży",
+  "pokój trzyosobowy",
+  "pokój gościnny"
+ ],
+ "rooms": 81,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5385698,
+  "lon": 2.4460546,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels-of-mallorca.com",
+  "hoteltora.com",
+  "tui.com",
+  "loveholidays.com",
+  "dertour.de",
+  "easyjet.com",
+  "wakacje.pl",
+  "fischer.cz"
+ ],
+ "updated": "2026-11-29"
+}

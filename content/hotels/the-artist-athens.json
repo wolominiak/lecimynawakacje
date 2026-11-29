@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:the artist athens",
+ "slug": "the-artist-athens",
+ "name": "The Artist Athens",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Ateny i okolice",
+  "Ateny"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/ateny/ateny/the-artist-athens/15d5_hotel_exterior_2.JPG",
+ "city": "Ateny",
+ "intro": [
+  "The Artist Athens to butikowy hotel położony w samym sercu Aten, w tętniącej życiem dzielnicy Psyrri. Obiekt, otwarty w 2018 roku w przebudowanym budynku przemysłowym, łączy nowoczesną estetykę z artystycznym charakterem, oferując komfortowe zakwaterowanie w stylowym otoczeniu.",
+  "Hotel jest idealnym wyborem dla młodych par, osób podróżujących służbowo oraz singli, którzy cenią sobie centralną lokalizację i łatwy dostęp do atrakcji miasta. Jego położenie sprawia, że jest doskonałą bazą wypadową do zwiedzania Aten."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel The Artist Athens znajduje się w centrum Aten, w popularnej dzielnicy Psyrri, przy ulicach Melanthiou 4 i Kalamida 7. Jest to idealna lokalizacja do zwiedzania miasta, z łatwym dostępem do głównych atrakcji. Najbliższe lotnisko, Międzynarodowy Port Lotniczy Ateny (ATH), oddalone jest o około 33-34.4 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje od 15 do 18 pokoi i apartamentów, w tym Classic Double Room, Superior Double Room, Junior Suite oraz Honeymoon Suite z widokiem na Akropol. Wszystkie pokoje są klimatyzowane i wyposażone w minibar, sejf, telewizor z płaskim ekranem oraz bezpłatne Wi-Fi. Każdy pokój posiada prywatną łazienkę z prysznicem, bezpłatnymi kosmetykami i kapciami."
+  },
+  {
+   "title": "Restauracje i bary",
+   "text": "Na parterze hotelu znajduje się bar-restauracja, dostępna zarówno dla gości, jak i osób z zewnątrz. Dodatkowo, hotel dysponuje barem i restauracją na dachu, z której roztacza się widok na Akropol. Serwowane są tam dania kuchni greckiej i międzynarodowej oraz koktajle. Śniadania są dostępne i wysoko oceniane przez gości."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "Na środkowym piętrze hotelu znajduje się strefa masażu z sauną, idealna do relaksu. Dla osób dbających o formę dostępna jest przestrzeń do treningów personalnych. W całym obiekcie goście mogą korzystać z bezpłatnego Wi-Fi. Na pierwszym piętrze znajduje się również wewnętrzny dziedziniec, dostępny wyłącznie dla gości hotelowych."
+  }
+ ],
+ "pros": [
+  "Doskonała centralna lokalizacja w dzielnicy Psyrri",
+  "Przyjazny i pomocny personel",
+  "Smaczne i urozmaicone śniadania",
+  "Czystość w całym obiekcie",
+  "Bar i restauracja na dachu z widokiem na Akropol"
+ ],
+ "cons": [
+  "Pokoje mogą być uznane za małe przez niektórych gości",
+  "Potencjalny hałas z tętniącej życiem okolicy w weekendy",
+  "Dodatkowe opłaty za niektóre napoje do śniadania"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel The Artist Athens znajduje się w centrum miasta, nie przy plaży."
+  },
+  {
+   "q": "Jak daleko jest hotel od lotniska?",
+   "a": "Hotel oddalony jest od Międzynarodowego Portu Lotniczego Ateny (ATH) o około 33-34.4 km."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie all inclusive?",
+   "a": "Brak informacji o pakiecie all inclusive. Hotel oferuje śniadania, a także posiada bar i restaurację."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Brak informacji o basenach, zjeżdżalniach czy aquaparku w hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Brak informacji o udogodnieniach dla dzieci, takich jak mini klub czy strefa dla dzieci. Hotel jest polecany dla młodych par, osób podróżujących służbowo i samotnie."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Melanthiou 4 & Kalamida 7, 105 54 Ateny, Grecja",
+ "adultsOnly": null,
+ "airportKm": 33,
+ "airportName": "Międzynarodowy Port Lotniczy Ateny im. Elefteriosa Wenizelosa - ATH",
+ "amenities": [
+  "Strefa masażu z sauną",
+  "Przestrzeń do treningów personalnych",
+  "Wewnętrzny dziedziniec"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Psyrri",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "Młode pary",
+  "Osoby podróżujące służbowo",
+  "Podróżujący samotnie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 2018,
+ "pools": null,
+ "privateBeach": null,
+ "renovated": 2018,
+ "restaurants": 2,
+ "roomTypes": [
+  "Classic Double Room (pokój dwuosobowy klasyczny z widokiem na miasto)",
+  "Superior Double Room (pokój dwuosobowy superior z widokiem na miasto/urbanistycznym)",
+  "Junior Suite (apartament typu junior suite z widokiem na park, widokiem urbanistycznym, widokiem na Akropol)",
+  "Honeymoon Suite (apartament dla nowożeńców z widokiem na Akropol)"
+ ],
+ "rooms": 15,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.979391,
+  "lon": 23.7261671,
+  "src": "osm"
+ },
+ "sources": [
+  "reserving.com",
+  "athensurbanhotels.com",
+  "reserve-online.net",
+  "theartistathens.com",
+  "coral.ge",
+  "athenshotels24.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-11-29"
+}
