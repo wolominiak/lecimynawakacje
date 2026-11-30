@@ -1,0 +1,133 @@
+{
+ "id": "x:hiszpania:h10 art gallery",
+ "slug": "h10-art-gallery",
+ "name": "H10 Art Gallery",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/h10-art-gallery/bcd6793422718ffb82e81.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "H10 Art Gallery to czterogwiazdkowy hotel położony w sercu Barcelony, w eleganckiej dzielnicy Eixample. Otwarty w 2014 roku, łączy nowoczesny design z motywem sztuki, oferując gościom komfortowe zakwaterowanie w stylowym otoczeniu. Jest to idealne miejsce dla osób ceniących sobie spokój i ciszę, a jednocześnie pragnących mieć łatwy dostęp do miejskich atrakcji.",
+  "Hotel jest szczególnie polecany parom oraz turystom zainteresowanym kulturą i sztuką, którzy chcą zwiedzać Barcelonę, w tym dzieła Gaudiego i inne zabytki dzielnicy Eixample. Dzięki centralnej lokalizacji i dobremu połączeniu z transportem publicznym, stanowi doskonałą bazę wypadową do odkrywania uroków miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel H10 Art Gallery znajduje się w Barcelonie, w dzielnicy Eixample, przy ulicy Enric Granados. Jest oddalony o około 1.1 km od centrum miasta i około 1 km od najbliższej plaży. Najbliższe lotnisko, Barcelona-El Prat (BCN), znajduje się w odległości około 14 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje 90 pokoi, w tym Classic Atrium, Superior Atrium, Superior Granados, Deluxe Terrace, Grand Deluxe Terrace oraz Junior Suite. Wszystkie pokoje są dźwiękoszczelne i wyposażone w klimatyzację, telewizor LCD, prywatną łazienkę z prysznicem deszczowym, ekspres do kawy Nespresso, czajnik elektryczny oraz bezpłatny minibar i Wi-Fi."
+  },
+  {
+   "title": "Restauracje i bary",
+   "text": "W hotelu znajduje się restauracja Modern Art Restaurant, serwująca śniadania w formie bufetu z daniami à la carte. Do dyspozycji gości są również trzy bary: L'Olivera Terrace przy lobby, Inspire Terrasse na 7. piętrze z basenem oraz Bar Pop Art w lobby, oferujące napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na 7. piętrze hotelu znajduje się odkryty basen typu \"plunge pool\" z tarasem. Goście mogą również korzystać z centrum fitness oraz solarium. Bezpłatne Wi-Fi jest dostępne w całym hotelu."
+  }
+ ],
+ "pros": [
+  "Doskonała centralna lokalizacja",
+  "Bliskość głównych atrakcji i transportu publicznego",
+  "Pomocna i przyjazna obsługa",
+  "Dobre i urozmaicone śniadania",
+  "Czyste i komfortowe pokoje",
+  "Basen na dachu z tarasem"
+ ],
+ "cons": [
+  "Niektóre standardowe pokoje mogą być małe",
+  "Pokoje Classic Atrium wychodzą na wewnętrzne atrium",
+  "Możliwy hałas uliczny w pokojach z widokiem na zewnątrz",
+  "Prosta fasada zewnętrzna nie oddaje charakteru wnętrza"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel H10 Art Gallery od plaży?",
+   "a": "Najbliższa plaża znajduje się około 1 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest hotel od lotniska?",
+   "a": "Hotel jest oddalony o około 14 km od lotniska Barcelona-El Prat (BCN)."
+  },
+  {
+   "q": "Czy hotel posiada basen?",
+   "a": "Tak, hotel posiada jeden odkryty basen typu \"plunge pool\" na tarasie na 7. piętrze."
+  },
+  {
+   "q": "Czy hotel oferuje udogodnienia dla dzieci?",
+   "a": "Hotel nie jest przeznaczony wyłącznie dla dorosłych i oferuje pokoje rodzinne, jednak brak informacji o mini klubie, strefie dla dzieci czy animacjach."
+  },
+  {
+   "q": "Czy w hotelu jest dostępna siłownia?",
+   "a": "Tak, w hotelu dostępne jest centrum fitness."
+  },
+  {
+   "q": "Czy hotel oferuje Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym hotelu i w pokojach."
+  }
+ ],
+ "address": "Enric Granados, 62-64, 08008 Barcelona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Barcelona-El Prat (BCN)",
+ "amenities": [
+  "Solarium",
+  "Centrum fitness",
+  "Bezpłatne Wi-Fi"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Eixample",
+ "bars": 3,
+ "beachDistanceM": 1000,
+ "beachType": "",
+ "centerKm": 1.1,
+ "goodFor": [
+  "Osoby szukające spokoju i ciszy",
+  "Pary",
+  "Osoby zainteresowane kulturą i sztuką",
+  "Zwiedzający dzielnicę Eixample i dzieła Gaudiego"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 2014,
+ "pools": 1,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic Atrium Room",
+  "Superior Atrium Room (z rozkładaną sofą)",
+  "Superior Room Granados (z widokiem na ulicę)",
+  "Deluxe Terrace Room (z tarasem)",
+  "Grand Deluxe Terrace Room",
+  "Junior Suite (z częścią wypoczynkową i wanną z hydromasażem)"
+ ],
+ "rooms": 90,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3920504,
+  "lon": 2.1570335,
+  "src": "osm"
+ },
+ "sources": [
+  "h10hotels.com",
+  "kimkim.com",
+  "trivago.ca",
+  "onthebeach.co.uk",
+  "aircanada.com",
+  "rome2rio.com",
+  "booking.com",
+  "vivehotels.com"
+ ],
+ "updated": "2026-11-30"
+}
