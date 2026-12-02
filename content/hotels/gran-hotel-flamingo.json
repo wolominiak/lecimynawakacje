@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:gran hotel flamingo",
+ "slug": "gran-hotel-flamingo",
+ "name": "Gran Hotel Flamingo",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/gran-hotel-flamingo-pl/2669/57a18deda5aec0fd4d5600aa126686db_3-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Gran Hotel Flamingo to czterogwiazdkowy obiekt położony w hiszpańskim Lloret de Mar na Costa Brava. Hotel znajduje się przy głównej alei w ścisłym centrum miasta, co zapewnia łatwy dostęp do miejskich rozrywki.",
+  "Jest to obiekt typu Adults Only, przeznaczony wyłącznie dla osób dorosłych powyżej 18 roku życia. Hotel polecany jest przede wszystkim dla par oraz grup znajomych szukających aktywnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest w ścisłym centrum Lloret de Mar, przy głównej alei. Szeroka, piaszczysta plaża miejska Lloret Beach znajduje się około 150 metrów od budynku. Plaża nie jest prywatna, a leżaki i parasole są tam płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W siedmiopiętrowym budynku głównym znajduje się około 244 pokoi, w tym m.in. pokoje standardowe i superior. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę, podłogi wyłożone parkietem, balkon oraz bezpłatne Wi-Fi. Pokoje superior oferują dostęp do strefy dachowej Avana Rooftop."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działają restauracje serwujące posiłki w formie bufetu oraz dania à la carte. Do dyspozycji gości są również bary, w tym bar przy basenie oraz lobby bar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenów zewnętrznych, w tym ze strefy na dachu Club Avana z basenami przeznaczonej dla wyższych kategorii pokoi. Hotel oferuje także nowoczesną siłownię oraz darmowe zajęcia z jogi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i centrum",
+  "Czystość i pomocna obsługa",
+  "Smaczne śniadania",
+  "Atrakcyjny taras na dachu z basenem dla wybranych pokoi"
+ ],
+ "cons": [
+  "Hałas dochodzący z głównej ulicy i klubów nocnych",
+  "Brak własnego parkingu na terenie hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża miejska Lloret Beach znajduje się około 150 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliżej jest do lotniska w Gironie (około 30 km). Lotnisko w Barcelonie oddalone jest o około 74 km."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla dzieci?",
+   "a": "Nie, Gran Hotel Flamingo to obiekt wyłącznie dla dorosłych (Adults Only, 18+)."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Brak informacji o zjeżdżalniach czy aquaparku na terenie hotelu."
+  }
+ ],
+ "address": "Avinguda Just Marlès 25, 17310 Lloret de Mar",
+ "adultsOnly": true,
+ "airportKm": 30,
+ "airportName": "Girona (GRO)",
+ "amenities": [
+  "Klimatyzacja",
+  "Bezpłatne Wi-Fi",
+  "Baseny zewnętrzne",
+  "Taras na dachu",
+  "Siłownia",
+  "Zajęcia z jogi",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokój standardowy z klimatyzacją, telewizorem, łazienką, parkietem, balkonem i Wi-Fi",
+  "Pokój superior z dostępem do strefy dachowej Avana Rooftop"
+ ],
+ "rooms": 244,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.699268,
+  "lon": 2.843729,
+  "src": "web"
+ },
+ "sources": [
+  "granhotelflamingo.com",
+  "trivago.com",
+  "hotelsoflloretdemar.com",
+  "hotels.com",
+  "expedia.com",
+  "agoda.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-02"
+}

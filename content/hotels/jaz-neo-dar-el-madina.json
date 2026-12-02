@@ -1,0 +1,129 @@
+{
+ "id": "x:egipt:jaz neo dar el madina",
+ "slug": "jaz-neo-dar-el-madina",
+ "name": "Jaz Neo Dar El Madina",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Marsa Alam"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-marsa-alam/marsa-alam/jaz-neo-dar-el-madina/dec3b7_pool-201911511.jpg",
+ "city": "Marsa Alam",
+ "intro": [
+  "Jaz Neo Dar El Madina to czterogwiazdkowy hotel położony w Egipcie, w regionie Marsa Alam, na terenie kompleksu Madinat Coraya. Obiekty składają się z niskiej zabudowy rozmieszczonej wokół basenów i oferują nowoczesne, jasne wnętrza.",
+  "Hotel jest polecany rodzinom z dziećmi, parom oraz miłośnikom nurkowania i snorkellingu, którzy doceniają bliskość pięknej rafy koralowej oraz sąsiedztwo parku wodnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w zatoce Coraya, około 6-10 km od międzynarodowego lotniska w Marsa Alam. Piaszczysta plaża oddalona jest od obiektu o około 350 metrów, co umożliwia kilkuminutowy spacer. Na miejscu dostępna jest prywatna plaża z bezpłatnymi leżakami, parasolami, ręcznikami oraz barem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 140 pokoi w kategoriach standardowych i rodzinnych. Pomieszczenia są jasne i nowoczesne, a w ich wyposażeniu znajduje się klimatyzacja, telewizja satelitarna, sejf, minibar, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu z pokazami kulinarnymi oraz z restauracji à la carte oferujących m.in. kuchnię włoską, azjatycką i bliskowschodnią. Formuła All Inclusive obejmuje dania główne, przekąski oraz wybrane napoje dostępne w barach przy basenie i na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny, który jest podgrzewany w sezonie zimowym. Dodatkowo goście mają zapewniony dostęp do pobliskiego parku wodnego Aqua Coraya ze zjeżdżalniami. Dla aktywnych przygotowano siłownię, kort tenisowy, boisko do siatkówki plażowej oraz programy animacyjne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzielony brodzik oraz mini klub przeznaczony dla dzieci w wieku od 4 do 12 lat. Dużą atrakcją dla rodzin jest także możliwość korzystania ze zjeżdżalni w pobliskim aquaparku."
+  }
+ ],
+ "pros": [
+  "Bliskość międzynarodowego lotniska w Marsa Alam",
+  "Bezpłatny dostęp do pobliskiego parku wodnego Aqua Coraya",
+  "Świetne warunki do snorkellingu i nurkowania przy rafie koralowej",
+  "Czystość i miła obsługa"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca krótkiego spaceru",
+  "Powtarzalność posiłków w restauracji głównej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 350 metrów od hotelu, co oznacza kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Marsa Alam wynosi około 6-10 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Tak, goście mają dostęp do pobliskiego parku wodnego Aqua Coraya z licznymi zjeżdżalniami."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik, mini klub dla dzieci w wieku 4-12 lat oraz dostęp do aquaparku."
+  },
+  {
+   "q": "Czy plaża jest prywatna?",
+   "a": "Tak, plaża jest hotelowa i wyposażona w bezpłatne leżaki, parasole oraz bar."
+  }
+ ],
+ "address": "Madinat Coraya, KM 67 Al Quseir - Marsa Alam Road, Egypt",
+ "adultsOnly": false,
+ "airportKm": 8,
+ "airportName": "Marsa Alam International Airport",
+ "amenities": [
+  "basen zewnętrzny",
+  "podgrzewany basen",
+  "dostęp do aquaparku",
+  "centrum spa",
+  "siłownia",
+  "kort tenisowy",
+  "mini klub",
+  "restauracje à la carte",
+  "bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Madinat Coraya",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "miłośnicy nurkowania i snorkellingu"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne"
+ ],
+ "rooms": 140,
+ "spa": true,
+ "wifi": null,
+ "geo": {
+  "lat": 25.5987627,
+  "lon": 34.6092045,
+  "src": "osm"
+ },
+ "sources": [
+  "jazhotels.com",
+  "hotelplanner.com",
+  "mapy.com",
+  "mapcarta.com",
+  "youtube.com",
+  "thomascook.com",
+  "expedia.com",
+  "google.com"
+ ],
+ "updated": "2026-12-02"
+}

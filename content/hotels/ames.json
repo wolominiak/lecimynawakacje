@@ -1,0 +1,126 @@
+{
+ "id": 267368,
+ "slug": "ames",
+ "name": "Ames",
+ "country": "albania",
+ "place": [
+  "Albania",
+  "Riwiera Albańska",
+  "Vlora"
+ ],
+ "stars": 4.5,
+ "photo": "/no-index/hotel/ames-obiekt-1794182482-570-428.jpg",
+ "city": "Vlora",
+ "intro": [
+  "Hotel Ames położony jest w mieście Vlora w Albanii, niedaleko popularnej promenady Lungomare. Ten kameralny, butikowy obiekt oferuje 23 pokoje i zapewnia spokojną atmosferę na nadmorski wypoczynek.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób szukających kameralnego standardu w miejskiej okolicy. Bliskość plaży oraz udogodnienia takie jak basen na dachu sprawiają, że to dobra baza wypadowa na Riwierę Albańską."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy ulicy Rruga Dhimitër Konomi w dzielnicy niedaleko promenady Lungomare. Odległość do publicznej, piaszczystej plaży miejskiej Vlore Beach wynosi około 150-300 metrów. Plaża jest ogólnodostępna i nie należy do hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 23 klimatyzowanych pokoi, w tym pokoje dwuosobowe z widokiem na morze lub góry, pokoje trzyosobowe oraz suity. Wyposażenie obejmuje telewizor satelitarny, minibar, sejf, czajnik elektryczny oraz łazienkę z prysznicem lub wanną, suszarką do włosów i kapciami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt dysponuje tradycyjnym basenem zewnętrznym oraz basenem typu infinity na dachu z widokiem. Dla gości przygotowano także strefę spa i odnowy biologicznej, w której znajduje się sauna oraz łaźnia turecka."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja, w której serwowane są śniadania w formie bufetu lub kontynentalne. Do dyspozycji gości jest również bar oraz bar zlokalizowany na dachu budynku."
+  }
+ ],
+ "pros": [
+  "basen na dachu z pięknym widokiem",
+  "kameralny i butikowy charakter",
+  "bliskość plaży oraz promenady Lungomare",
+  "pomocny personel i wysoka czystość",
+  "darmowe Wi-Fi w całym obiekcie"
+ ],
+ "cons": [
+  "mniejsza przestrzeń wokół hotelu ze względu na miejski charakter",
+  "plaża jest ogólnodostępna, a nie prywatna",
+  "odległość od lotniska w Tiranie wynosi ponad 150 km"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-300 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym portem lotniczym jest międzynarodowy port lotniczy Tirana im. Matki Teresy, oddalony o około 150-153 km."
+  },
+  {
+   "q": "Czy hotel posiada basen?",
+   "a": "Tak, obiekt dysponuje basenem zewnętrznym oraz basenem typu infinity na dachu."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem wyłącznie dla dorosłych."
+  }
+ ],
+ "address": "Rruga Dhimitër Konomi, 9402 Vlorë, Albania",
+ "adultsOnly": false,
+ "airportKm": 151,
+ "airportName": "Port lotniczy Tirana im. Matki Teresy",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen infinity na dachu",
+  "spa",
+  "sauna",
+  "łaźnia turecka",
+  "bar na dachu",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Lungomare",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku w butikowym standardzie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe z widokiem na morze lub góry",
+  "pokoje trzyosobowe",
+  "suity"
+ ],
+ "rooms": 23,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4395305,
+  "lon": 19.4971169,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "cleartrip.com",
+  "hotelames.al",
+  "expedia.com",
+  "hotels-albania.net",
+  "greencoast-albania.com",
+  "venuereport.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-02"
+}

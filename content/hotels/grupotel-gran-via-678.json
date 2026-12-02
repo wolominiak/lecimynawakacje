@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:grupotel gran via 678",
+ "slug": "grupotel-gran-via-678",
+ "name": "Grupotel Gran Via 678",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/grupotel-gran-via-678/1066ae8cd6472912b0722.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "Grupotel Gran Via 678 to czterogwiazdkowy hotel miejski położony w ścisłym centrum Barcelony, w dzielnicy Eixample, niedaleko Placu Katalońskiego i alei Passeig de Gràcia. Obiekt mieści się w jednym budynku i oferuje blisko sto pokoi o różnym standardzie.",
+  "Hotel ma charakter typowo miejski, idealny dla par oraz osób podróżujących w celach turystycznych lub biznesowych. Bliskość atrakcji, sklepów oraz stacji metra sprawia, że jest to dobra baza wypadowa do zwiedzania miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Barcelony przy ulicy Gran Via de les Corts Catalanes, co ułatwia szybki dostęp do najważniejszych punktów miasta. Odległość od najbliższego lotniska w Barcelonie wynosi około 15-20 km, a dojazd zajmuje zazwyczaj 25-30 minut samochodem. Najbliższa publiczna, piaszczysta plaża miejska, taka jak Barceloneta, oddalona jest o około 2,5-3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Double w wersjach Standard, Economy i Premium, a także pokoje Superior z tarasem. Każdy pokój jest wyposażony w klimatyzację, telewizor z płaskim ekranem, sejf, minibar oraz łazienkę z prysznicem i suszarką do włosów. Ze względu na miejski charakter obiektu, pokoje mogą charakteryzować się mniejszymi rozmiarami."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni śródziemnomorskiej i międzynarodowej oraz bar lub salon społecznościowy. Hotel nie prowadzi sprzedaży w formule All Inclusive, a dostępne opcje wyżywienia obejmują śniadania lub wyżywienie częściowe. W okolicy znajduje się również wiele lokalnych restauracji."
+  },
+  {
+   "title": "Basen i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu o małych wymiarach, który znajduje się na dachu budynku. Basen nie jest podgrzewany i w obiekcie nie ma krytego basenu ani aquaparku. Hotel nie posiada również pełnego centrum SPA, siłowni, mini klubu dla dzieci ani programu animacyjnego."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja w Barcelonie",
+  "Basen na dachu z widokiem",
+  "Czystość i pomocny personel",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Mniejsze rozmiary pokoi",
+  "Potencjalny hałas z ulicy i stacji metra",
+  "Spora odległość do plaży",
+  "Brak formuły All Inclusive oraz siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Najbliższa publiczna plaża miejska znajduje się w odległości około 2,5-3 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska w Barcelonie wynosi około 15-20 km, a transfer trwa 25-30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Znajduje się tu tylko jeden mały zewnętrzny basen na dachu."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada infrastruktury dziecięcej, takiej jak mini klub czy strefa dla dzieci, dlatego jest polecany głównie dorosłym."
+  }
+ ],
+ "address": "Gran Via de les Corts Catalanes, 678, 08010 Barcelona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Aeropuerto de Barcelona-El Prat",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Winda",
+  "Recepcja 24h"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Eixample",
+ "bars": 1,
+ "beachDistanceM": 2750,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "zakupy",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Standard",
+  "Double Economy",
+  "Double Premium",
+  "Superior z tarasem"
+ ],
+ "rooms": 99,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3924648,
+  "lon": 2.1727542,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels.com",
+  "grupotel.com",
+  "trip.com",
+  "travelweekly.com",
+  "hrs.com",
+  "oyster.com",
+  "meetselect.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-02"
+}

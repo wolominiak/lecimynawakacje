@@ -1,0 +1,124 @@
+{
+ "id": "x:cypr:senator hotel apartments",
+ "slug": "senator-hotel-apartments",
+ "name": "Senator Hotel Apartments",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Limassol i Larnaka",
+  "Ayia Napa"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/kypr/jizni-kypr/ayia-napa/senator-hotel-apartments/d1ca95fd6c3e59494d89a8b43dad0577_1.jpg",
+ "city": "Ajia Napa",
+ "intro": [
+  "Senator Hotel Apartments to obiekt o charakterze apartamentowym położony w miejscowości Ajia Napa na Cyprze. Hotel działa w formule przeznaczonej wyłącznie dla dorosłych, od lat 18.",
+  "Obiekt jest zlokalizowany blisko centrum miasta i jego życia nocnego, co czyni go dobrym wyborem dla par oraz grup znajomych szukających rozrywki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 500 metrów od centrum Ajia Napy i placu miejskiego, co pozwala na dotarcie tam w ciągu 8-10 minut spacerem. Odległość do publicznej, piaszczystej plaży wynosi około 1,2-1,5 km, co zajmuje pieszo około 15-20 minut. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne. Odległość od międzynarodowego lotniska w Larnace wynosi około 45 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 57-65 pokoi, w tym pokoje typu studio oraz apartamenty z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizor satelitarny, sejf, bezpłatne Wi-Fi oraz balkon lub taras. Dodatkowo goście mają do dyspozycji aneks kuchenny zawierający lodówkę, kuchenkę mikrofalową, czajnik, toster oraz podstawowe naczynia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna Georgia oraz bar przy basenie. W zależności od oferty biura podróży można wybrać pobyt bez wyżywienia, ze śniadaniami, obiadokolacjami lub w formule All Inclusive, której dokładny zakres zależy od aktualnych warunków."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny zewnętrzne. Obiekt nie posiada basenów krytych, podgrzewanych ani aquaparku. W strefie rekreacyjnej znajduje się sauna, jacuzzi, stół do bilarda oraz wypożyczalnia rowerów i samochodów."
+  }
+ ],
+ "pros": [
+  "Bliskość centrum miasta i klubów",
+  "Bezpłatne Wi-Fi w pokojach i na terenie obiektu",
+  "Aneks kuchenny w pokojach",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dłuższego spaceru",
+  "Brak prywatnej plaży hotelowej",
+  "Starsza infrastruktura typowa dla obiektów 3*"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 1,2-1,5 km, co oznacza spacer trwający 15-20 minut."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Larnace wynosi około 45 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla rodzin z dziećmi?",
+   "a": "Nie, hotel funkcjonuje wyłącznie jako obiekt dla dorosłych, od 18 lat."
+  }
+ ],
+ "address": "Gianni Ritsou 21 (Yianni Ritsou Street 21), 5330 / 5340 Ajia Napa",
+ "adultsOnly": true,
+ "airportKm": 45,
+ "airportName": "Larnaka",
+ "amenities": [
+  "Wi-Fi",
+  "Sauna",
+  "Jacuzzi",
+  "Bilard",
+  "Wypożyczalnia rowerów",
+  "Wypożyczalnia samochodów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ajia Napa",
+ "bars": 1,
+ "beachDistanceM": 1350,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "osoby szukające rozrywki"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1989,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym",
+  "Apartament z jedną sypialnią i aneksem kuchennym"
+ ],
+ "rooms": 61,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 34.9885,
+  "lon": 33.9925,
+  "src": "web"
+ },
+ "sources": [
+  "yandex.com",
+  "trip.com",
+  "google.ie",
+  "senatorhotelapts.com",
+  "expedia.co.uk",
+  "ayianapabeachhotels.com",
+  "viamichelin.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-02"
+}

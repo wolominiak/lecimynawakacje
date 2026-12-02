@@ -1,0 +1,131 @@
+{
+ "id": 25262,
+ "slug": "alcudia-beach",
+ "name": "Alcudia Beach",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Majorka",
+  "Alcudia"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/alcudia-beach-basen-1243334003-570-428.jpg",
+ "city": "Port d’Alcúdia",
+ "intro": [
+  "Hotel Alcudia Beach to 3-gwiazdkowy aparthotel położony w miejscowości Port d’Alcúdia na Majórce w Hiszpanii. Obiekt usytuowany jest w dzielnicy turystycznej, niedaleko zatoki Alcúdia, w otoczeniu ogrodu.",
+  "Kompleks oferuje zakwaterowanie w pokojach typu studio oraz apartamentach z aneksami kuchennymi. Jest to obiekt nastawiony na rodzinny wypoczynek oraz pobyty par szukających budżetowego zakwaterowania blisko plaży i lokalnej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 300-350 metrów od szerokiej, piaszczystej plaży z łagodnym wejściem do wody, do której można dojść w około 5 minut spacerem. Plaża jest publiczna, a leżaki i parasole są na niej płatne. Odległość do centrum Port d’Alcúdia wynosi około 500 metrów, co zapewnia łatwy dostęp do sklepów i restauracji."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się studia oraz apartamenty z jedną sypialnią i salonem, zlokalizowane w wielopiętrowym budynku aparthotelu. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z lodówką, płytą grzewczą i czajnikiem, telewizor z satelitarnymi kanałami, łazienkę z prysznicem, sejf oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu z daniami kuchni lokalnej i międzynarodowej, a także bar przy basenie oraz bar lounge. Opcja All Inclusive obejmuje śniadania, obiady, kolacje w formie bufetu, przekąski oraz wybrane napoje bezalkoholowe i lokalne napoje alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen ze słodką wodą oraz wydzieloną częścią dla dzieci. Hotel nie posiada basenu krytego ani podgrzewanego. Dla gości przygotowano strefę gier, bilard oraz możliwość wypożyczenia rowerów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych wydzieloną część w basenie odkrytym, plac zabaw oraz miniklub działający w sezonie."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko szerokiej, piaszczystej plaży",
+  "Bliskość centrum kurortu i sklepów",
+  "Przestronne pokoje z aneksami kuchennymi",
+  "Miła obsługa i utrzymany w czystości obiekt"
+ ],
+ "cons": [
+  "Skromniejsze lub monotonne posiłki",
+  "Brak luksusowych udogodnień i 3-gwiazdkowy standard",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel oddalony jest od plaży o około 300-350 metrów, co zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do portu lotniczego Palma de Mallorca wynosi około 60-61 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest odkryty basen ze słodką wodą i częścią dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przystosowany dla rodzin z dziećmi i oferuje plac zabaw, miniklub w sezonie oraz brodzik."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w wyznaczonych strefach ogólnodostępnych hotelu."
+  }
+ ],
+ "address": "Avenida Nicolás Riera Marsá 6, 07400 Puerto de Alcudia, Baleary, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Restauracja",
+  "Bary",
+  "Plac zabaw",
+  "Miniklub",
+  "Sala gier",
+  "Wypożyczalnia rowerów",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Port d’Alcúdia",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1984,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2001,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia",
+  "Apartamenty z jedną sypialnią i salonem"
+ ],
+ "rooms": 156,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.8358486,
+  "lon": 3.1170265,
+  "src": "osm"
+ },
+ "sources": [
+  "aparthotelalcudiabeach.com",
+  "agoda.com",
+  "majorca-mallorca.co.uk",
+  "hrs.com",
+  "travelweekly.com",
+  "orbitz.com",
+  "kayak.co.uk",
+  "hotels.com"
+ ],
+ "updated": "2026-12-02"
+}

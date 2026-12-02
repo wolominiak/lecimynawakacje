@@ -1,0 +1,127 @@
+{
+ "id": "x:grecja:marianna",
+ "slug": "marianna",
+ "name": "Marianna",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Perissa"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/perissa/marianna-pl/6545/0dfa85ba5298dd089918476e7d586c69_1-244.jpg",
+ "city": "Perissa",
+ "intro": [
+  "Hotel Marianna to kameralny i tradycyjny obiekt zlokalizowany w miejscowości Perissa na malowniczej wyspie Santorini w Grecji. Obiekt oferuje tradycyjną, niską zabudowę rozłożoną na 3 kondygnacjach i dysponuje łącznie od 27 do 36 pokoi.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób, które poszukują spokojnego i niedrogiego wypoczynku w pobliżu charakterystycznej czarnej plaży wulkanicznej oraz lokalnych tawern i sklepów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Perissa na Santorini, niedaleko słynnej czarnej plaży wulkanicznej. Odległość do publicznej, piaszczystej plaży wynosi około 300 do 450 metrów. Najbliższe lotnisko w Santorini oddalone jest o około 13 do 15 kilometrów, co zajmuje około 14 do 20 minut jazdy samochodem. Do centrum stolicy wyspy, Firy, jest stąd około 10 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe typu Double lub Twin oraz pokoje trzyosobowe. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, suszarką do włosów i zestawem kosmetyków, a także telewizor, lodówkę, sejf, telefon i balkon lub taras. W pokojach dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt nie posiada oferty all inclusive i serwuje codzienne śniadania w formie bufetu w dedykowanej sali śniadaniowej. Na terenie obiektu działa również bar przy basenie, w którym można zamówić napoje. W najbliższej okolicy hotelu znajduje się wiele lokalnych tawern i sklepów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 sezonowy basen zewnętrzny, przy którym można odpocząć. Hotel nie dysponuje basenami krytymi, podgrzewanymi, zjeżdżalniami ani aquaparkiem. Obiekt nie zapewnia również animacji ani dedykowanego mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Bliskość czarnej plaży wulkanicznej i lokalnych tawern",
+  "Miła i pomocna obsługa",
+  "Czystość i smaczne śniadania",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Kameralna, tradycyjna atmosfera"
+ ],
+ "cons": [
+  "Skromne wyposażenie pokoi",
+  "Czasami zgłaszane drobne problemy z instalacją wodno-kanalizacyjną",
+  "Brak oferty all inclusive i bogatego zaplecza sportowego",
+  "Brak basenów podgrzewanych, zjeżdżalni oraz animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od publicznej plaży z czarnym piaskem wulkanicznym wynosi około 300 do 450 metrów."
+  },
+  {
+   "q": "Jak daleko jest na lotnisko?",
+   "a": "Port lotniczy Santorini oddalony jest o około 13-15 km, a dojazd zajmuje około 14-20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Do dyspozycji gości jest 1 sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych miejscach hotelu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel jest nastawiony na spokojny wypoczynek i nie posiada dedykowanego mini klubu, animacji ani placu zabaw."
+  }
+ ],
+ "address": "Perissa 847 03, Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Port lotniczy Santorini",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Wi-Fi",
+  "Bar przy basenie",
+  "Sala śniadaniowa",
+  "Sejf w pokoju",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Perissa",
+ "bars": 1,
+ "beachDistanceM": 375,
+ "beachType": "piaszczysta (czarny piasek wulkaniczny)",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "budżetowe podróže"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe (Single) z klimatyzacją, lodówką i łazienką",
+  "Pokoje dwuosobowe (Double/Twin) z klimatyzacją, sejfem i balkonem lub tarasem",
+  "Pokoje trzyosobowe (Triple) z telewizorem, łazienką i zestawem kosmetyków"
+ ],
+ "rooms": 31,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.1482335,
+  "lon": 24.1482565,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "hotels.com",
+  "reserve-online.net",
+  "greeka.com",
+  "hotelsofsantorini.com",
+  "visit.guide",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-02"
+}

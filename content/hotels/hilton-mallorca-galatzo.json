@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:hilton mallorca galatzo",
+ "slug": "hilton-mallorca-galatzo",
+ "name": "Hilton Mallorca Galatzo",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Santa Ponsa"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/santa-ponsa/hilton-mallorca-galatzo-pl/8442/49febb2bfc1f698fbba7a-244.jpg",
+ "city": "Calvià",
+ "intro": [
+  "Hilton Mallorca Galatzo to pięciogwiazdkowy hotel położony na malowniczym wzgórzu w miejscowości Calvià na Majorce, w pobliżu Santa Ponsa i Peguera. Kompleks otoczony jest rozległymi ogrodami o powierzchni kilkunastu hektarów i oferuje spokojny wypoczynek z pięknymi widokami.",
+  "Obiekt jest odpowiedni zarówno dla par szukających relaksu w eleganckim otoczeniu, jak i dla rodzin z dziećmi ceniących przestrzeń oraz wysoki standard po gruntownym remoncie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na wzgórzu w rejonie Costa de la Calma, około 30 km od lotniska w Palma de Mallorca. Obiekt nie leży bezpośrednio przy plaży, a odległość do najbliższych publicznych, piaszczystych plaż wynosi około 2 km. Ze względu na położenie na wzniesieniu, teren hotelu wymaga pokonywania podejść."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano łącznie 208 nowoczesnych pokoi i suit w kilku budynkach. W ofercie znajdują się pokoje standardowe, superior oraz suity, z których część posiada widok na morze i balkon. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, nowoczesną łazienkę oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna La Cocina serwująca posiłki w formie bufetu. Goście mogą również korzystać z barów zlokalizowanych przy basenie oraz wewnątrz budynku, takich jak Paradis Pool Bar i Alma Bar. Oferta gastronomiczna zbiera pozytywne opinie za smak i jakość serwowanych dań."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel dysponuje kilkoma odkrytymi basenami zewnętrznymi, w tym basenem rodzinnym oraz strefą relaksacyjną tylko dla dorosłych. W strefie spa znajduje się kryty basen, sauna oraz gabinety zabiegowe. Dla aktywnych przygotowano korty tenisowe, korty do padla oraz w pełni wyposażoną siłownię."
+  }
+ ],
+ "pros": [
+  "Piękne widoki z położonego na wzgórzu terenu",
+  "Wysoki standard i nowoczesny design po gruntownym remoncie",
+  "Smaczne posiłki w restauracji głównej",
+  "Zadbana, rozległa strefa ogrodowa z kilkoma basenami"
+ ],
+ "cons": [
+  "Duża odległość od plaży (ok. 2 km)",
+  "Położenie na wzniesieniu wymagające pokonywania podejść",
+  "Brak bezpośredniego dostępu do morza"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Najbliższe piaszczyste plaże, takie jak Platja de la Romana lub plaża w Santa Ponsa, znajdują się w odległości około 2 km od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Hotel oddalony jest o około 30 km od lotniska w Palma de Mallorca, a dojazd samochodem zajmuje 20-30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości są baseny zewnętrzne oraz kryty basen w spa."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi ceniących przestrzeń i oferuje m.in. basen rodzinny."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Carretera Palma-Andratx, Km 20, 07160 Calvià, Majorka",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "spa",
+  "korty tenisowe",
+  "korty do padla",
+  "basen kryty",
+  "baseny zewnętrzne"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Costa de la Calma",
+ "bars": 2,
+ "beachDistanceM": 2000,
+ "beachType": "piaszczysta",
+ "centerKm": 21.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje superior",
+  "suity z widokiem na morze i balkonem"
+ ],
+ "rooms": 208,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5283499,
+  "lon": 2.4724797,
+  "src": "osm"
+ },
+ "sources": [
+  "hilton.com",
+  "travelweekly.com",
+  "mapcarta.com",
+  "sembo.com",
+  "mirror.co.uk",
+  "headforpoints.com",
+  "youtube.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-02"
+}

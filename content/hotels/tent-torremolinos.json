@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:tent torremolinos",
+ "slug": "tent-torremolinos",
+ "name": "Tent Torremolinos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Torremolinos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/torremolinos/tent-torremolinos/b9afc62e303e19d75a635.jpg",
+ "city": "Torremolinos",
+ "intro": [
+  "Tent Torremolinos to obiekt o charakterze miejskim i wypoczynkowym, zlokalizowany w hiszpańskim regionie Costa del Sol, w ścisłym centrum Torremolinos. Hotel znajduje się w dogodnym punkcie kilkaset metrów od stacji kolejowej oraz około 6-8 km od lotniska w Maladze.",
+  "Obiekt jest polecany głównie dla par, osób młodych oraz turystów nastawionych na zwiedzanie i aktywne spędzanie czasu. Hotel nie jest obiektem tylko dla dorosłych i gości również rodziny z dziećmi, choć oferuje skromniejszą infrastrukturę typowo kurortową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum Torremolinos, niedaleko stacji kolejowej. Do publicznej, piaszczystej plaży Bajondillo trzeba dojść pieszo ze wzniesienia w około 10-15 minut, co daje dystans około 700-900 metrów. Na plaży leżaki i parasole są płatne, a hotel nie posiada własnej strefy ani standardowych ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, w wersjach dwuosobowych i trzyosobowych. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizor z funkcją Chromecast oraz telefon. Większość pokoi posiada balkon, a dodatkowo można skorzystać z płatnego sejfu oraz czajnika dostępnego na życzenie lub za depozytem."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna oraz bar przy basenie i na dachu. Popularna formuła opiera się między innymi na noclegach z wydłużonym śniadaniem w formie nielimitowanego brunche, serwowanego aż do godzin popołudniowych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 1 odkrytego basenu zewnętrznego. Obiekt nie dysponuje basenami krytymi, podgrzewanymi ani zjeżdżalniami czy aquaparkiem. Dla aktywnych przygotowano siłownię oraz strefę gier z bilardem, a także skromne animacje."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum blisko stacji kolejowej",
+  "Smaczne i bardzo elastyczne posiłki z długimi brunchami",
+  "Czystość i miła obsługa",
+  "Dostęp do siłowni oraz baru na dachu"
+ ],
+ "cons": [
+  "Konieczność dojścia na plażę pieszo ze wzniesienia",
+  "Brak własnej strefy hotelowej na plaży i brak darmowych ręczników plażowych",
+  "Skromniejsza infrastruktura kurortowa bez dużego terenu zielonego",
+  "Brak rozbudowanego zaplecza dla dzieci i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża Bajondillo oddalona jest o około 700-900 metrów, co stanowi spacer trwający około 10-15 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska w Maladze wynosi około 6-8 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, dostępny jest 1 odkryty basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel gości rodziny z dziećmi i nie jest obiektem tylko dla dorosłych, jednak nie posiada dedykowanego mini klubu ani rozbudowanego zaplecza dziecięcego."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "Calle Hoyo 28, 29620 Torremolinos, Málaga",
+ "adultsOnly": false,
+ "airportKm": 7,
+ "airportName": "Malaga",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen odkryty",
+  "Bar na dachu",
+  "Restauracja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "dzielnica centralna",
+ "bars": 2,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby młode",
+  "zwiedzanie",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe",
+  "pokoje standardowe trzyosobowe"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.6281618,
+  "lon": -4.4989382,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "google.com.ng",
+  "bookstaygo.com",
+  "google.com.gh",
+  "yandex.com",
+  "trip.com",
+  "torremolinoshotels.info",
+  "tui.com"
+ ],
+ "updated": "2026-12-02"
+}

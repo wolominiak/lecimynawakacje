@@ -1,0 +1,133 @@
+{
+ "id": "x:grecja:eri beach resort",
+ "slug": "eri-beach-resort",
+ "name": "Eri Beach Resort",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Hersonissos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/hersonissos/eri-beach-resort/e691fab8ede2dee7ecbdf86328b07d3c_4.jpg",
+ "city": "Hersonissos",
+ "intro": [
+  "Eri Beach Resort to rozległy, trzygwiazdkowy kompleks hotelowy położony w miejscowości Hersonissos na Kretze w Grecji. Hotel dysponuje około 740 pokojami i oferuje zabudowę o charakterze klubowym, zapewniając bezpośrednie sąsiedztwo morza oraz bliskość centrum miasta.",
+  "Obiekt jest polecany głównie dla rodzin z dziećmi oraz par poszukujących budżetowego wypoczynku. Dzięki licznym atrakcjom wodnym i infrastrukturze rekreacyjnej stanowi dobre miejsce na urlop w przystępnej cenie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy brzegu morza w Hersonissos. Odległość do najbliższego międzynarodowego lotniska w Heraklionie wynosi około 25-28 km. Do centrum miejscowości Hersonissos jest zaledwie około 1 km, co ułatwia korzystanie z lokalnych rozrywek. Plaża przy obiekcie jest piaszczysto-kamienista, o charakterze technicznym lub wydzielonym."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 740 pokoi, w tym pokoje dwuosobowe z widokiem na ogród lub morze, pokoje czteroosobowe oraz rodzinne z osobnymi sypialniami. Standardowe wyposażenie obejmuje klimatyzację sterowaną indywidualnie (w części terminów płatną dodatkowo), telewizor satelitarny, lodówkę lub minilodówkę, telefon, łazienkę z suszarką do włosów oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz kilka barów, w tym bar w lobby i bary przy basenach, takie jak Tropical Bar. Formuła All Inclusive obejmuje podstawowe posiłki bufetowe oraz lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie resortu znajdują się baseny odkryte, w tym jeden ze słodką wodą oraz baseny ze słoną wodą, a także zjeżdżalnie wodne tworzące mini aquapark. Miłośnicy aktywnego wypoczynku mogą skorzystać z siłowni, kortów tenisowych, tenisa stołowego oraz boiska do siatkówki plażowej i koszykówki. Bezpłatne Wi-Fi jest dostępne w rejonie recepcji i lobby."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych gościach przygotowano wydzielone brodziki, plac zabaw oraz mini klub. Na terenie hotelu prowadzony jest również program animacyjny w języku angielskim i niemieckim, który umila pobyt rodzinom z dziećmi."
+  }
+ ],
+ "pros": [
+  "Bezpośrednie sąsiedztwo morza i plaży",
+  "Atrakcyjne zjeżdżalnie wodne i duża przestrzeń",
+  "Bliskość rozrywek w centrum Hersonissos",
+  "Oferta odpowiednia dla rodzin z dziećmi i par"
+ ],
+ "cons": [
+  "Starsze wyposażenie pokoi i infrastruktura wymagająca odnowienia",
+  "Dodatkowe opłaty za klimatyzację lub sejf w niektórych pokojach",
+  "Brak jednoznacznego potwierdzenia darmowych leżaków na samej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy brzegu morza."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od najbliższego międzynarodowego lotniska w Heraklionie wynosi około 25-28 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Tak, na terenie obiektu znajdują się zjeżdżalnie wodne tworzące mini aquapark."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje m.in. brodziki, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w rejonie recepcji i lobby."
+  }
+ ],
+ "address": "Limin Hersonissou 700 14, Heraklion",
+ "adultsOnly": false,
+ "airportKm": 26.5,
+ "airportName": "Heraklion",
+ "amenities": [
+  "baseny odkryte",
+  "zjeżdżalnie wodne",
+  "restauracja główna",
+  "bary",
+  "siłownia",
+  "korty tenisowe",
+  "tenis stołowy",
+  "plac zabaw",
+  "mini klub",
+  "Wi-Fi w lobby"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Limin Hersonissou",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1980,
+ "pools": 3,
+ "privateBeach": null,
+ "renovated": 2000,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje 2-osobowe z widokiem na ogród lub morze",
+  "pokoje czteroosobowe",
+  "pokoje rodzinne z osobnymi sypialniami"
+ ],
+ "rooms": 740,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 35.30951,
+  "lon": 25.40343,
+  "src": "web"
+ },
+ "sources": [
+  "mapcarta.com",
+  "reserve-online.net",
+  "hotel-crete.net",
+  "onthebeach.ie",
+  "millennium.gr",
+  "easemytrip.com",
+  "dnatatravel.com",
+  "eribeach.gr"
+ ],
+ "updated": "2026-12-02"
+}

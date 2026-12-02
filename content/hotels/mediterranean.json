@@ -1,0 +1,127 @@
+{
+ "id": 6363,
+ "slug": "mediterranean",
+ "name": "Mediterranean",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Rodos"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/mediterranean-basen-825659431-570-428.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Hotel Mediterranean to obiekt o standardzie pięciu gwiazdek, położony w miejscowości Rodos na greckiej wyspie Rodos. Obiekt znajduje się w północnej części miasta, naprzeciwko akwarium i kasyna, bezpośrednio przy popularnej plaży Elli. Jest to typowy hotel miejski o zwartej zabudowie, usytuowany w pieszej odległości od średniowiecznego Starego Miasta.",
+  "Obiekt dysponuje 234-241 pokojami w jednym budynku głównym. Ze względu na swoją lokalizację i charakter, hotel polecany jest przede wszystkim dla par oraz osób poszukujących miejskiego wypoczynku, który można łatwo połączyć ze zwiedzaniem i korzystaniem z życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy ulicy Kos, w samym centrum miasta Rodos, zaledwie 5 do 15 minut spacerem od Starego Miasta. Do międzynarodowego lotniska jest około 15 do 18 kilometrów, a transfer trwa zazwyczaj 20 do 30 minut. Szeroka, piaszczysto-żwirowa plaża Elli znajduje się tuż obok, w odległości 50 do 100 metrów, po przejściu przez ulicę. Plaża jest publiczna, a leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe w wariancie standardowym oraz z widokiem na miasto lub morze, a także przestronne suity. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, bezpłatne Wi-Fi, sejf oraz minibar lub lodówkę. Standardem jest także zestaw do przygotowywania kawy i herbaty, łazienka z prysznicem lub wanną oraz balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna Thalassa, która serwuje dania kuchni greckiej oraz międzynarodowej. Do dyspozycji gości są również kawiarnia przy basenie oraz bar w salonie. W ofercie domenia dominują zazwyczaj opcje ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się jeden zewnętrzny basen ze świeżą wodą. Obiekt nie posiada zjeżdżalni, basenu krytego ani podgrzewanego. Z racji miejskiego charakteru, hotel nie oferuje animacji ani rozrywek na miejscu, a z zaplecza spa i siłowni można korzystać w partnerskim obiekcie Rodos Palace."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna, centralna lokalizacja w mieście",
+  "Bliskość plaży Elli",
+  "Krótki dystans do Starego Miasta",
+  "Nowoczesny wygląd po remoncie z 2023 roku",
+  "Smaczne i obfite posiłki"
+ ],
+ "cons": [
+  "Brak rozległego terenu rekreacyjnego",
+  "Głośniejsza okolica ze względu na położenie przy drodze i w centrum",
+  "Ograniczona infrastruktura resortowa bez animacji na miejscu",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Elli znajduje się około 50 do 100 metrów od hotelu, po przejściu przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z międzynarodowego lotniska na Rodos wynosi około 15 do 18 kilometrów, a dojazd zajmuje 20 do 30 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada na miejscu infrastruktury dziecięcej, mini klubu ani strefy dla najmłodszych, ale odsyła w tym zakresie do partnerskiego obiektu Rodos Palace."
+  }
+ ],
+ "address": "Kos Street 35-37, 85100 Rodos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Rodos Diagoras",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "restauracja",
+  "bary",
+  "klimatyzacja",
+  "winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rodos Town",
+ "bars": 2,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "wypoczynek miejski"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1964,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe standardowe",
+  "pokoje z widokiem na miasto lub morze",
+  "suity (Open Plan Suite, Grande Suite)"
+ ],
+ "rooms": 237,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4175589,
+  "lon": 28.1549286,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "mediterranean.gr",
+  "travelocity.com",
+  "booking.com",
+  "travelweekly.com",
+  "fibula.rs",
+  "expedia.com",
+  "google.ca"
+ ],
+ "updated": "2026-12-02"
+}

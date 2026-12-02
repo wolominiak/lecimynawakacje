@@ -1,0 +1,132 @@
+{
+ "id": 32559,
+ "slug": "green-garden-resort",
+ "name": "Green Garden Resort",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Riwiera Turecka",
+  "Alanya"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/green-garden-resort-basen-zjezdzalnia-1487641188-570-428.jpg",
+ "city": "Alanya",
+ "intro": [
+  "Green Garden Resort to rozległy, zielony hotel o charakterze apartamentowo-williowym położony w Alanyi w dzielnicy Obagöl. Obiekt zajmuje teren o powierzchni około 28 000 metrów kwadratowych i oferuje zakwaterowanie w ponad 120 pokojach.",
+  "Hotel jest nastawiony głównie na rodziny z dziećmi oraz pary, które szukają wypoczynku w formule all inclusive blisko miejskiej infrastruktury i morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 150-250 metrów od lokalnej, piaszczystej plaży nad Morzem Śródziemnym, na którą można dojść przejściem podziemnym. Ścisłe centrum Alanyi oddalone jest o około 3-5 kilometrów. Odległość od lotniska w Gazipaşie wynosi około 38-40 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, rodzinne oraz apartamenty i wille, z których część posiada aneks kuchenny oraz prywatny basen. Standardowe wyposażenie obejmuje klimatyzację, balkon, łazienkę z prysznicem i suszarką, telewizor LCD, sejf oraz lodówkę lub minibar."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z formuły All Inclusive, która obejmuje posiłki w restauracji głównej serwujące dania w formie bufetu. Na terenie obiektu działa także kilka restauracji a la carte oraz kilka barów, w tym bary przy basenie i na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny, kryty basen oraz park wodny ze zjeżdżalniami. Zaplecze sportowo-rekreacyjne obejmuje centrum SPA, saunę, łaźnię turecką, siłownię oraz kort tenisowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik, plac zabaw oraz mini klub. W ciągu dnia i wieczorami organizowane są animacje dla dzieci i dorosłych."
+  }
+ ],
+ "pros": [
+  "Duża ilość zieleni na terenie resortu",
+  "Smaczne i urozmaicone jedzenie",
+  "Bliskość plaży i promenady prowadzącej do centrum",
+  "Bogate zaplecze dla dzieci i zjeżdżalnie"
+ ],
+ "cons": [
+  "Tłumy w szczycie sezonu",
+  "Miejscami starszy standard niektórych elementów infrastruktury",
+  "Dodatkowe opłaty za korzystanie z wybranych obiektów sportowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-250 metrów od hotelu, a dojście do niej prowadzi przez ulicę i przejście podziemne."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest lotnisko w Gazipaşie oddalone o około 38-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, hotel dysponuje zjeżdżalniami wodnymi i aquaparkiem oraz basenami odkrytymi i krytym."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Obagöl Mahallesi, 4. Sokak No:3, Alanya",
+ "adultsOnly": false,
+ "airportKm": 39,
+ "airportName": "Gazipaşa-Alanya",
+ "amenities": [
+  "basen odkryty",
+  "basen kryty",
+  "aquapark",
+  "SPA",
+  "sauna",
+  "łaźnia turecka",
+  "siłownia",
+  "kort tenisowy",
+  "WiFi",
+  "mini klub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Obagöl",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne",
+  "apartamenty i wille z aneksem kuchennym i prywatnym basenem"
+ ],
+ "rooms": 129,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0639087,
+  "lon": -16.7199532,
+  "src": "osm"
+ },
+ "sources": [
+  "myhotels.sa",
+  "kompastour.com",
+  "maptons.com",
+  "booking.com",
+  "google.com.ng",
+  "greengardenhotels.com",
+  "hotelsguidealanya.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-02"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:paraiso del sol",
+ "slug": "paraiso-del-sol",
+ "name": "Paraiso Del Sol",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/paraiso-del-sol-pl/1491/143116b746aeace530bf0b1d012f0e30_1-244.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel Paraiso Del Sol zlokalizowany jest w miejscowości Costa Adeje na Teneryfie w Hiszpanii. Obiekty składają się z niskiej, dwupiętrowej zabudowy i oferują około 149 pokoi, stanowiąc budżetowe rozwiązanie dla osób szukających zakwaterowania blisko plaży.",
+  "Obiekt jest polecany głównie dla par oraz mniej wymagających turystów, którym zależy na bliskości centrum turystycznego i rozrywkowego. Hotel nie jest przeznaczony wyłącznie dla dorosłych i zapewnia podstawowe warunki pobytu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 300-400 metrów od publicznej, piaszczystej plaży Playa de Troya. Plaza nie jest własnością hotelu, a korzystanie z leżaków i ręczników wiąże się z dodatkowymi opłatami. Odległość od lotniska Tenerife Sur wynosi około 16-20 km, a w pobliżu obiektu znajduje się centrum turystyczne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu studio oraz apartamenty posiadające jedną lub dwie sypialnie. Każdy z nich wyposażony jest w aneks kuchenny z lodówką, czajnikiem i kuchenką mikrofalową, a także łazienkę, telewizor satelitarny oraz balkon, taras lub ogródek. Standard pokoi jest oceniany jako starszy, a w przeszłości pojawiały się skargi na czystość."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen zewnętrzny oraz brodzik przeznaczony dla dzieci. Na terenie obiektu nie ma aquaparku ani krytego basenu, a program animacyjny jest dość skromny. Hotel nie posiada również profesjonalnego spa ani rozbudowanej siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca posiłki w formie bufetu oraz bar przy basenie. Oferty pobytu mogą obejmować opcję bez wyżywienia z możliwością gotowania, śniadania lub ograniczone pakiety."
+  }
+ ],
+ "pros": [
+  "świetna i centralna lokalizacja",
+  "przestrzenne apartamenty",
+  "pomocna obsługa",
+  "bliskość plaży i życia nocnego"
+ ],
+ "cons": [
+  "przestarzałe wyposażenie",
+  "starszy standard",
+  "skargi na czystość",
+  "płatne Wi-Fi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaża Playa de Troya oddalona jest o około 300-400 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Odległość z lotniska Tenerife Sur wynosi około 16-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku."
+  },
+  {
+   "q": "Czy dostępne jest Wi-Fi?",
+   "a": "Tak, ale jest ono dodatkowo płatne i dostępne w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only."
+  }
+ ],
+ "address": "Avenida V Centenario 7, 38660 Arona",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "basen zewnętrzny",
+  "restauracja",
+  "bar przy basenie",
+  "płatne Wi-Fi",
+  "aneks kuchenny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Adeje / Playa de las Américas",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "mniej wymagający turyści",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2010,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym i łazienką",
+  "Apartament z 1 sypialnią, aneksem kuchennym i balkonem lub tarasem",
+  "Apartament z 2 sypialniami, aneksem kuchennym i łazienką"
+ ],
+ "rooms": 149,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 9.615711,
+  "lon": -84.626156,
+  "src": "osm"
+ },
+ "sources": [
+  "paraisodelsoltenerife.com",
+  "agoda.com",
+  "oyster.com",
+  "google.com.ng",
+  "booking.com",
+  "travelweekly.com",
+  "guestreservations.com",
+  "parquedelsol.net"
+ ],
+ "updated": "2026-12-02"
+}

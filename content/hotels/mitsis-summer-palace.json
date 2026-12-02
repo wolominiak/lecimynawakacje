@@ -1,0 +1,135 @@
+{
+ "id": 10983,
+ "slug": "mitsis-summer-palace",
+ "name": "Mitsis Summer Palace",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kos",
+  "Kardamena"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/mitsis-summer-palace-basen-teren-hotelu-1772333036-570-428.jpg",
+ "city": "Kardamena",
+ "intro": [
+  "Mitsis Summer Palace to pięciogwiazdkowy hotel położony na greckiej wyspie Kos, w miejscowości Kardamena. Obiekt usytuowany jest na wzniesieniu zbocza, oferując panoramiczne widoki na zatokę Kardamena oraz sąsiednią wyspę Nisyros. Kompleks składa się z budynku głównego oraz bungalowów rozlokowanych tarasowo.",
+  "Hotel dedykowany jest zarówno dla par poszukujących spokojnego wypoczynku z ładnymi widokami, jak i dla rodzin z dziećmi. Dzięki rozbudowanej infrastrukturze oraz formule all inclusive goście mają zapewniony komfortowy pobyt w pobliżu plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 4 do 5 kilometrów od centrum miejscowości Kardamena oraz około 12 do 13 kilometrów od międzynarodowego lotniska na Kos. Obiekt znajduje się bezpośrednio przy prywatnej, piaszczysto-żwirowej plaży wyróżnionej Błękitną Flagą. Na plażę można zejść windą lub ścieżką, a na miejscu dostępne są bezpłatne leżaki, parasole oraz ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się od 244 do 252 pokoi, w tym jednostki typu twin lub double z widokiem na morze albo ląd, suity oraz opcje z prywatnym lub współdzielonym basenem. Każdy pokój wyposażony jest w indywidualnie sterowaną klimatyzację, telewizor z płaskim ekranem, minibar, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras. Łazienki posiadają wannę lub prysznic."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Hotel działa w formule all inclusive przez całą dobę. Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu oraz restauracje á la carte oferujące potrawy kuchni greckiej i międzynarodowej. Na terenie obiektu działa także kilka barów, w tym bar przy basenie oraz bar na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z odkrytych basenów, w tym basenów typu infinity z widokiem na morze, oraz basenu krytego. Dodatkowo hotel zapewnia dostęp do aquaparku i zjeżdżalni wodnych zlokalizowanych w sąsiednim obiekcie sieci Mitsis. Zaplecze sportowe obejmuje siłownię, kort tenisowy, centrum spa z sauną oraz sporty wodne na plaży."
+  },
+  {
+   "title": "Dla dzieci i rozrywka",
+   "text": "Dla najmłodszych przygotowano mini klub oraz program animacyjny, który prowadzony jest również dla dorosłych. Obiekt organizuje codzienne animacje, a dodatkową atrakcją dla dzieci jest wstęp do aquaparku w sąsiednim hotelu."
+  }
+ ],
+ "pros": [
+  "Piekne panoramiczne widoki na morze i wyspe Nisyros",
+  "Prywatna piaszczysto-zwirowa plaza tuz przy hotelu",
+  "Bogata oferta all inclusive 24h z restauracjami a la carte",
+  "Baseny infinity oraz dostep do aquaparku w sasiadujacym hotelu"
+ ],
+ "cons": [
+  "Polozenie na stromym wzgorzu z duza iloscia schodow",
+  "Utrudnienia dla osób o ograniczonej mobilnosci",
+  "Czesciowo starszy standard niektórych elementów infrastruktury"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plazy?",
+   "a": "Hotel lezy bezposrednio przy plazy, zejscie na nia prowadzi winda lub sciezka."
+  },
+  {
+   "q": "Jaka jest odleglosc z lotniska do hotelu?",
+   "a": "Odleglosc z miedzynarodowego lotniska na Kos wynosi ok. 12-13 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, goscie maja dostep do aquaparku ze zjezdzalniami wodnymi w sasiadujacym hotelu sieci Mitsis."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, w hotelu jest dostep do sieci Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziecmi?",
+   "a": "Tak, hotel jest polecany rodzinom z dziecmi i oferuje mini klub, animacje oraz dostep do aquaparku."
+  }
+ ],
+ "address": "Kardamena, Kos 853 02, Grecja",
+ "adultsOnly": false,
+ "airportKm": 12.5,
+ "airportName": "Kardamena (KGS)",
+ "amenities": [
+  "basen infinity",
+  "basen kryty",
+  "aquapark w poblizu",
+  "spa",
+  "sauna",
+  "silownia",
+  "kort tenisowy",
+  "sporty wodne",
+  "mini klub",
+  "animacje",
+  "Wi-Fi",
+  "restauracje a la carte"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Kardamena",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-zwirowa",
+ "centerKm": 4.5,
+ "goodFor": [
+  "rodziny z dziecmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "twin/double z widokiem na morze lub lad",
+  "suity",
+  "pokoje z prywatnym basenem (plunge pool)",
+  "pokoje ze wspoldzielonym basenem"
+ ],
+ "rooms": 248,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.812791,
+  "lon": 27.1843205,
+  "src": "osm"
+ },
+ "sources": [
+  "gtp.gr",
+  "britishairways.com",
+  "youtube.com",
+  "agoda.com",
+  "mapcarta.com",
+  "oyster.com",
+  "kos-greece-hotels.com",
+  "travelmyth.com"
+ ],
+ "updated": "2026-12-02"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:dragos del norte",
+ "slug": "dragos-del-norte",
+ "name": "Dragos Del Norte",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/dragos-del-norte-pl/2759/cc32507e83a5f49ec15c52b65f469e57_10-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Dragos Del Norte to kameralny kompleks apartamentowy położony w hiszpańskim kurorcie Puerto de la Cruz na Teneryfie. Obiekt usytuowany jest w spokojnej dzielnicy Parque de las Flores i otoczony jest zielonymi ogrodami.",
+  "Obiekt jest polecany dla par, osób szukających spokojnego wypoczynku oraz turystów planujących aktywne zwiedzanie wyspy. Hotel nie jest przeznaczony wyłącznie dla dorosłych i nie posiada oferty All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1,5 kilometra od ścisłego centrum i starówki Puerto de la Cruz. Odległość do najbliższej publicznej plaży Playa Jard_n z ciemnym, wulkanicznym piaskiem wynosi od 800 metrów do 1,7 kilometra w zależności odbranej trasy. Na plaży leżaki i parasole są płatne. Najbliższe lotnisko Tenerife Norte oddalone jest o około 20-25 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji przestronne apartamenty z jedną lub dwiema sypialniami oraz częścią wypoczynkową. Każdy pokój posiada wyposażony aneks kuchenny z lodówką, kuchenką, mikrofalą oraz czajnikiem lub ekspresem do kawy. W wyposażeniu znajduje się także telewizor z satelitą, łazienka oraz balkon lub taras. Za korzystanie z sejfu pobierana jest dodatkowa opłata."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje głównie zakwaterowanie bez wyżywienia z możliwością przygotowywania posiłków we własnym zakresie lub ze śniadaniami. Na terenie kompleksu działa restauracja serwująca śniadania w formie bufetu oraz bar. Hotel nie dysponuje pełną ofertą gastronomiczną typu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zewnętrzny otoczony ogrodem. Na terenie obiektu działa również siłwnia i centrum fitness dla osób dbających o formę. Hotel nie posiada strefy spa, zjeżdżalni, aquaparku, animacji ani dedykowanego mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica i ładne ogrody",
+  "Przestronne apartamenty z aneksem kuchennym",
+  "Bezpłatne Wi-Fi na terenie obiektu",
+  "Dostępna siłwnia"
+ ],
+ "cons": [
+  "Pewna odległość od plaży i centrum miasta",
+  "Brak oferty All Inclusive",
+  "Brak basenów dla dzieci, zjeżdżalni i animacji",
+  "Płatny sejf w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży Playa Jard_n wynosi od 800 metrów do 1,7 kilometra."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko Tenerife Norte jest oddalone o około 20-25 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji gości jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani animacji, dlatego jest polecany głównie dla dorosłych i par."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Av. 8 de Marzo (lub San Antonio / Urb. Parque Las Flores), Puerto de la Cruz",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Tenerife Norte",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Siłwnia",
+  "Ogród",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Parque de las Flores",
+ "bars": 1,
+ "beachDistanceM": 1250,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament z 1 sypialnią",
+  "Apartament z 2 sypialniami"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4066961,
+  "lon": -16.551888,
+  "src": "osm"
+ },
+ "sources": [
+  "thomascook.com",
+  "myhotels.sa",
+  "booking.com",
+  "agoda.com",
+  "hoteles-losdragos.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-02"
+}

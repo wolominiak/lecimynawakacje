@@ -1,0 +1,126 @@
+{
+ "id": 70541,
+ "slug": "naxos-resort-beach",
+ "name": "Naxos Resort Beach",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Naksos"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/naxos-resort-beach-basen-budynek-glowny-obiekt-1617570196-570-428.jpg",
+ "city": "Naksos",
+ "intro": [
+  "Naxos Resort Beach to trzygwiazdkowy hotel położony w miejscowości Naksos na wyspie Naksos w Grecji. Obiekt wyróżnia się tradycyjną, cykladzką architekturą w białych kolorach z czerwonymi akcentami i otoczony jest zadbanym ogrodem.",
+  "Hotel znajduje się w dogodnej lokalizacji blisko plaży oraz centrum miasteczka, dzięki czemu jest chętnie wybierany przez pary, rodziny z dziećmi oraz osoby szukające spokojnego wypoczynku w zasięgu miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży zaledwie 20 do 50 metrów od szerokiej, piaszczystej plaży Saint George oznaczonej Błękitną Flagą. Dojście na plażę zajmuje około 1 minutę. Odległość od ścisłego centrum Naksos oraz portu wynosi od 350 do 800 metrów, co pozwala na dotarcie tam spacerem w 10 do 15 minut. Najbliższe lotnisko na Naksos oddalone jest o około 1,5 do 2,8 km. Leżaki i parasole na plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się od 88 do 139 pokoi rozmieszczonych w budynkach o cykladzkim charakterze. Goście mogą wybierać spośród pokoi standardowych, superior oraz suit, które oferują widok na morze, ogród lub basen. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem i suszarką do włosów, telewizor, minilodówkę, sejf, telefon oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje wyżywienie w formie śniadań lub śniadań i obiadokolacji, a w ofercie nie ma klasycznej formuły All Inclusive. Do dyspozycji gości jest restauracja główna serwująca m.in. śniadania w formie bufetu oraz kuchnię międzynarodową. Na terenie obiektu działa także bar przy basenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden główny basen odkryty ze słodką wodą, jacuzzi oraz wydzielona część lub mały basen przeznaczony dla dzieci. Hotel nie posiada aquaparku ani zjeżdżalni. Dla osób szukających relaksu przygotowano małą strefę spa z sauną, łaźnią parową i masażami oraz siłownię."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja tuż przy plaży",
+  "Bliskość portu i centrum miasteczka Naksos",
+  "Ładny basen i zadbany teren zielony",
+  "Miła obsługa i smaczne śniadania"
+ ],
+ "cons": [
+  "Część pokoi może sprawiać wrażenie przestarzałych lub mniejszych",
+  "Ograniczona liczba leżaków przy basenie w sezonie",
+  "Głośniej działająca klimatyzacja w niektórych pomieszczeniach",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Saint George znajduje się zaledwie 20-50 metrów od hotelu, co oznacza około 1 minutę spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy Naksos jest oddalony o około 1,5 do 2,8 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji jest jeden basen główny oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi, dla których przygotowano m.in. mały basen lub wydzieloną część basenową."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, choć w niektórych pokojach sygnał może być słabszy."
+  }
+ ],
+ "address": "Saint George Beach, Naxos 843 00",
+ "adultsOnly": false,
+ "airportKm": 2.15,
+ "airportName": "Port lotniczy Naksos",
+ "amenities": [
+  "Basen odkryty",
+  "Jacuzzi",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Restauracja",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Saint George Beach (Agios Georgios)",
+ "bars": 1,
+ "beachDistanceM": 35,
+ "beachType": "piaszczysta",
+ "centerKm": 0.575,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, łazienką, TV, minilodówką i balkonem lub tarasem",
+  "pokoje superior z widokiem",
+  "suity z widokiem na morze, ogród lub basen"
+ ],
+ "rooms": 113,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0987809,
+  "lon": 25.3765969,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "reserve-online.net",
+  "gtp.gr",
+  "google.gr",
+  "naxosresort.gr",
+  "hotels.com",
+  "oyster.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-02"
+}

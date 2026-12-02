@@ -1,0 +1,134 @@
+{
+ "id": "x:grecja:mythos palace resort and spa",
+ "slug": "mythos-palace-resort-spa",
+ "name": "Mythos Palace Resort & Spa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Kavros"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/kavros/mythos-palace-resort-a-spa/9725/27808194d2a5d9cdc743f1e212c9a0a4_1-244.jpeg",
+ "city": "Kavros",
+ "intro": [
+  "Mythos Palace Resort & Spa to pięciogwiazdkowy hotel położony w miejscowości Kavros i Georgioupolis w regionie Chania na Krecie. Obiekt usytuowany jest bezpośrednio przy piaszczystej plaży wyróżnionej Błękitną Flagą, w spokojnej i nieco odizolowanej okolicy Kournas Beach.",
+  "Kompleks składa się z budynku głównego oraz bocznych budynków typu bungalow. Hotel jest polecanym miejscem zarówno dla rodzin z dziećmi, jak i dla par poszukujących relaksu nad morzem w nowoczesnym standardzie po remoncie z 2018 roku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej plaży hotelowej oddalonej o zaledwie około 50 metrów. Plaża została wyróżniona Błękitną Flagą, a goście mogą korzystać na niej z bezpłatnych leżaków i parasoli. Odległość do międzynarodowego lotniska w Chanii wynosi około 51-52 km, do centrum miasteczka Georgioupolis są 4 km, natomiast do Rethymno jest od 18 do 24,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano od 206 do 276 pokoi ulokowanych w budynku głównym oraz budynkach bocznych. W ofercie znajdują się pokoje dwuosobowe, w tym opcje z widokiem na morze lub prywatnym basenem typu swim-up/plunge pool, a także suity. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, minibar, sejf, telewizor satelitarny, zestaw do parzenia kawy i herbaty, balkon lub taras oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie resortu działają łącznie 3 restauracje, w tym restauracja główna oraz restauracje tematyczne, a także bary, takie jak bar przy basenie oraz bar na plaży. Formuła All Inclusive obejmuje codzienne śniadania, obiady i kolacje, a także serwowane w ciągu dnia przekąski oraz wybrane napoje bezalkoholowe i lokalne alkohole."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu ze słodką wodą oraz basenu krytego. Centrum SPA oferuje saunę, łaźnię turecką, masaże oraz różnorodne zabiegi pielęgnacyjne. Dla miłośników aktywnego wypoczynku przygotowano siłownię, salę fitness oraz kort tenisowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest dobrze przygotowany na przyjęcie rodzin z najmłodszymi gośćmi. Na terenie kompleksu znajduje się wydzielony basen dla dzieci, mini klub oraz organizowany jest urozmaicony program animacyjny."
+  }
+ ],
+ "pros": [
+  "Piaszczysta, wyróżniona Błękitną Flagą plaża tuż przy hotelu",
+  "Smaczne posiłki i formuła All Inclusive",
+  "Nowoczesny standard po remoncie w 2018 roku",
+  "Bogate zaplecze sportowe i relaksacyjne ze SPA"
+ ],
+ "cons": [
+  "Uboga i nieco odizolowana okolica",
+  "Konieczność korzystania z transportu lub taksówek poza hotelem",
+  "Ręczniki plażowe wymagają wymiany w SPA"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, w odległości około 50 metrów od morza."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Chanii wynosi około 51-52 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Fakty nie wspomina o aquaparku, hotel oferuje basen zewnętrzny, basen kryty oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich mini klub, basen oraz program animacyjny."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego kompleksu oraz w pokojach."
+  }
+ ],
+ "address": "Kavros Apokoronou, Georgioupolis, 73007 Chania - Kreta",
+ "adultsOnly": false,
+ "airportKm": 51.5,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi",
+  "Centrum SPA",
+  "Siłownia",
+  "Kort tenisowy",
+  "Basen kryty",
+  "Basen zewnętrzny",
+  "Basen dla dzieci",
+  "Restauracje tematyczne",
+  "Bary",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kournas Beach",
+ "bars": null,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "szukający relaksu nad morzem"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2018,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "pokoje z widokiem na morze",
+  "pokoje z prywatnym basenem (swim-up/plunge pool)",
+  "suity"
+ ],
+ "rooms": 241,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.35314,
+  "lon": 24.29073,
+  "src": "web"
+ },
+ "sources": [
+  "mythos-palace.gr",
+  "reserve-online.net",
+  "xo.gr",
+  "mapcarta.com",
+  "thomascook.com",
+  "travelweekly.com",
+  "travelocity.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-02"
+}

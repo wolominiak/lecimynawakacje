@@ -1,0 +1,129 @@
+{
+ "id": "x:bulgaria:hvd clubhotel miramar",
+ "slug": "hvd-clubhotel-miramar",
+ "name": "Hvd Clubhotel Miramar",
+ "country": "bulgaria",
+ "place": [
+  "bulgaria",
+  "Złote Piaski i Obzor",
+  "Obzor"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/bulharsko/oblast-varna/obzor/hvd-clubhotel-miramar-pl/6868/5e97835383c64c02aa2d4-244.jpg",
+ "city": "Obzor",
+ "intro": [
+  "Hvd Clubhotel Miramar to czterogwiazdkowy obiekt położony w bułgarskiej miejscowości Obzor, bezpośrednio przy szerokiej piaszczystej plaży nad Morzem Czarnym. Kompleks znajduje się w odległości około 1,5 do 2 kilometrów od centrum miasta.",
+  "Hotel oferuje nowoczesną zabudowę resortową i jest silnie profilowany pod kątem rodzin z dziećmi oraz par. Dzięki rozbudowanej infrastrukturze rekreacyjnej i formule 24/7 Ultra All Inclusive stanowi popularne miejsce wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej, piaszczystej plaży z wydzieloną strefą hotelową. Na plaży goście mogą bezpłatnie korzystać z leżaków, parasoli oraz baru plażowego. Odległość do centrum Obzoru wynosi około 1,5-2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 500 pokoi w nowoczesnych budynkach resortowych. Wśród typów zakwaterowania znajdują się pokoje standardowe dwuosobowe, typu superior, junior suites oraz apartamenty suites. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, suszarkę do włosów, sejf, telewizor, balkon oraz bezpłatnie uzupełniany codziennie minibar."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Obiekty działa w formule 24/7 Ultra All Inclusive, która obejmuje posiłki w restauracji głównej w formie bufetu, wybór w restauracjach á la carte oraz napoje w barach, w tym w barze przy plaży i barach przekąskowych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się kilka dużych odkrytych basenów zewnętrznych, basen kryty podgrzewany oraz basen dla dzieci ze zjeżdżalniami wodnymi. Goście mogą korzystać z centrum SPA ze strefą relaksu i saunami, siłowni, kortu tenisowego, siatkówki plażowej, a także z dziennych i wieczornych programów animacyjnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowany basen ze zjeżdżalniami wodnymi, miniklub oraz plac zabaw. Na miejscu organizowane są również animacje skierowane do dzieci."
+  }
+ ],
+ "pros": [
+  "Bezpłatny dostęp do szerokiej piaszczystej plaży",
+  "Bogata oferta formuły 24/7 Ultra All Inclusive",
+  "Duży wybór atrakcji i basenów dla dzieci",
+  "Codziennie bezpłatnie uzupełniany minibar"
+ ],
+ "cons": [
+  "Poranne rezerwowanie leżaków przy basenach",
+  "Możliwość wystąpienia tłoku w szczycie sezonu",
+  "Odległość od centrum Obzoru wymagająca dojazdu lub dłuższego spaceru"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Odległość do lotniska w Burgas wynosi około 60-65 km, podobnie jak do lotniska w Warnie."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "W hotelu jest basen dla dzieci ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest silnie profilowany rodzinnie i oferuje miniklub, plac zabaw, basen ze zjeżdżalniami oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Obzor 8250, Bułgaria",
+ "adultsOnly": false,
+ "airportKm": 62.5,
+ "airportName": "Lotnisko Burgas",
+ "amenities": [
+  "Wi-Fi",
+  "Centrum SPA",
+  "Siłownia",
+  "Kort tenisowy",
+  "Basen kryty podgrzewany",
+  "Minibar w pokoju"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Obzor",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe",
+  "pokoje typu superior",
+  "junior suites",
+  "apartamenty suites"
+ ],
+ "rooms": 500,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.8306111,
+  "lon": 27.8804081,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "clubhotelmiramar.com",
+  "hvdhotels.com",
+  "mapy.com",
+  "momondo.com",
+  "trivago.com",
+  "skyscanner.gg",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-02"
+}

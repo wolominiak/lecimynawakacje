@@ -1,0 +1,116 @@
+{
+ "id": "x:grecja:poseidon beach",
+ "slug": "poseidon-beach",
+ "name": "Poseidon Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Laganas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/laganas/poseidon-beach/2d05_poseidon_beach_1-png.jpg",
+ "city": "Laganas",
+ "intro": [
+  "Hotel Poseidon Beach położony jest w miejscowości Laganas na wyspie Zakintos w Grecji, bezpośrednio przy piaszczystej zatoce. Obiekt usytuowany jest w turystycznej dzielnicy, około 500-800 metrów od centrum kurortu oraz 4-7 km od międzynarodowego lotniska.",
+  "Kompleks składa się z około 5 trzzykondygnacyjnych budynków otoczonych ogrodami i dysponuje 249 pokojami. Obiekt jest chętnie wybierany przez pary oraz rodziny z dziećmi, które szukają wypoczynku blisko plaży i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy zatoce Laganas, a odległość do piaszczystej plaży wynosi około 50-100 metrów. Plaża jest publiczna z wydzieloną strefą hotelową, a wejście do morza jest łagodne. Leżaki i parasole na plaży są dodatkowo płatne, natomiast przy basenie można z nich korzystać bezpłatnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 249 pokoi typu Double z możliwością dostawki oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów. Standardowe wyposażenie obejmuje także telewizor satelitarny, lodówkę, czajnik elektryczny oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, restauracja lub snack bar przy basenie oraz bar przy plaży. Formuła All Inclusive obejmuje śniadania, obiady, kolacje, przekąski oraz wybrane lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na gości czeka jeden duży basen odkryty ze słodką wodą oraz wbudowanym jacuzzi i hydromasażem. Dla najmłodszych przygotowano wydzielony brodzik oraz plac zabaw. Wśród dostępnych aktywności znajduje się tenis stołowy i bilard, a na plaży można skorzystać ze sportów wodnych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy piaszczystej plaży",
+  "Niewielka odległość od centrum Laganas",
+  "Smaczne posiłki w formule All Inclusive",
+  "Zadbany teren z basenem i ogrodami"
+ ],
+ "cons": [
+  "Leżaki przy basenie szybko się zapełniają",
+  "Dodatkowe opłaty za sejf i klimatyzację poza sezonem",
+  "Możliwy hałas w sezonie z uwagi na bliskość centrum rozrywkowego"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się około 50-100 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Zakintos wynosi około 4-7 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast duży odkryty basen z jacuzzi i brodzikiem."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi oraz par, oferując m.in. brodzik, plac zabaw oraz pokoje rodzinne."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Wi-Fi jest dostępne w pokojach oraz na terenie obiektu, jednak w części ofert może być dodatkowo płatne."
+  }
+ ],
+ "address": "Laganas 291 92, Grecja",
+ "adultsOnly": false,
+ "airportKm": 5.5,
+ "airportName": "Port lotniczy Zakintos",
+ "amenities": [
+  "basen odkryty",
+  "jacuzzi",
+  "restauracja bufetowa",
+  "bary",
+  "plac zabaw",
+  "Wi-Fi",
+  "tenis stołowy",
+  "bilard"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Laganas",
+ "bars": 2,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysta",
+ "centerKm": 0.65,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje typu Double z możliwością dostawki",
+  "Pokoje rodzinne (Family Rooms)"
+ ],
+ "rooms": 249,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7277097,
+  "lon": 20.8707787,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-02"
+}

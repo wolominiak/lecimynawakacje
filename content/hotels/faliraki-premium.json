@@ -1,0 +1,111 @@
+{
+ "id": "x:grecja:faliraki premium",
+ "slug": "faliraki-premium",
+ "name": "Faliraki Premium",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Faliraki"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/faliraki/faliraki-premium-pl/4272/cad1_dji_0032-400x340-244.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Hotel Faliraki Premium to kameralny obiekt o standardzie 3 gwiazdek, położony w miejscowości Faliraki na wyspie Rodos w Grecji. Hotel znajduje się przy ulicy Ermou, w pobliżu lokalnego centrum rozrywkowego oraz kilka minut spacerem od morza.",
+  "Obiekt oferuje zakwaterowanie w pokojach przeznaczonych dla osób dorosłych i jest polecany dla par oraz turystów poszukujących wypoczynku blisko plaży i nocnego życia. Dzięki niewielkiej liczbie pokoi panuje tu spokojna i kameralna atmosfera."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Faliraki przy ulicy Ermou, w bliskiej odległości od ścisłego centrum miejscowości i lokalnych rozrywek. Do publicznej, piaszczystej plaży Faliraki można dojść w około 5 minut spacerem (odległość wynosi około 300-400 metrów). Na plaży leżaki i parasole są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się łącznie 28 pokoi, z których część przeznaczona jest wyłącznie dla osób dorosłych. Każde pomieszczenie posiada klimatyzację, prywatną łazienkę z prysznicem i suszarką, telewizor z kanałami satelitarnymi, lodówkę oraz sejf. Standardem jest także izolacja akustyczna oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni greckiej, włoskiej, amerykańskiej i międzynarodowej. Goście mogą również korzystać z baru oraz baru na plaży. W ofercie wyżywienia zazwyczaj znajdują się śniadania w formie bufetu."
+  },
+  {
+   "title": "Profil gości i udogodnienia",
+   "text": "Hotel jest polecany przede wszystkim dla par oraz osób szukających wypoczynku blisko plaży i życia nocnego. Do dyspozycji gości jest bezpłatne Wi-Fi, które działa zarówno w pokojach, jak i w miejscach ogólnodostępnych. Obiekt wyróżnia się miłą obsługą i dogodną lokalizacją."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko plaży i centrum",
+  "Kameralny charakter obiektu",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Pokoje przeznaczone dla osób dorosłych"
+ ],
+ "cons": [
+  "Skromniejsze zaplecze hotelowe wynikające z 3 gwiazdek",
+  "Płatne leżaki i parasole na plaży",
+  "Ograniczona liczba pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Faliraki znajduje się w odległości około 300-400 metrów od hotelu, co zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowy Port Lotniczy Rodos (RHO) jest oddalony o około 15-16 km."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Hotel oferuje pokoje przeznaczone dla osób dorosłych (adults-only)."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w ogólnodostępnych miejscach na terenie hotelu."
+  },
+  {
+   "q": "Jaki jest rodzaj plaży w pobliżu hotelu?",
+   "a": "Plaża w Faliraki jest piaszczysta i publiczna, a leżaki oraz parasole są tam płatne dodatkowo."
+  }
+ ],
+ "address": "ul. Ermou, Faliraki, Rodos, Grecja",
+ "adultsOnly": true,
+ "airportKm": 16,
+ "airportName": "Międzynarodowy Port Lotniczy Rodos",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Klimatyzacja",
+  "Sejf",
+  "Lodówka",
+  "Balkon lub taras"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "ul. Ermou",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku blisko życia nocnego"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, prywatną łazienką (prysznic, suszarka), TV sat, lodówką, sejfem, izolacją akustyczną oraz balkonem lub tarasem"
+ ],
+ "rooms": 28,
+ "spa": null,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "agoda.com",
+  "google.gr"
+ ],
+ "updated": "2026-12-02"
+}

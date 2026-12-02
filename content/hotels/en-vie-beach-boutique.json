@@ -1,0 +1,126 @@
+{
+ "id": 44018,
+ "slug": "en-vie-beach-boutique",
+ "name": "En Vie Beach Boutique",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Riwiera Turecka",
+  "Alanya"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/en-vie-beach-boutique-obiekt-plaza-1433045095-570-428.jpg",
+ "city": "Alanya",
+ "intro": [
+  "Hotel En Vie Beach Boutique to kameralny obiekt położony w tureckiej Alanyi, w dzielnicy Güllerpınarı. Znajduje się w pierwszej linii brzegowej, tuż przy plaży i blisko miejskiej promenady oraz ścisłego centrum miasta.",
+  "Obiekt ma charakter dorosły (Adults Only) i oferuje wypoczynek w miejskim, rozrywkowym stylu. Został odnowiony w 2023 roku i jest polecany przede wszystkim dla par oraz osób szukających nocnego życia i bliskości atrakcji kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 50 metrów od piaszczysto-żwirowej plaży, od której dzieli go ulica oraz promenada. Dla gości przygotowano wydzieloną część na plaży publicznej z bezpłatnymi leżakami i parasolami, przy czym ręczniki plażowe są płatne. Obiekt jest oddalony o około 500 metrów od ścisłego centrum Alanyi i placu Atatürka. Odległość od lotniska w Gazipaşie wynosi około 45 km, a od portu lotniczego w Antalyi około 125 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 50 pokoi zlokalizowanych w budynku głównym oraz aneksie. W ofercie znajdują się pokoje standardowe oraz typu deluxe lub suite z widokiem na ląd, boczny lub pełny widok na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, sejf, łazienkę z prysznicem i suszarką do włosów oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, restauracja à la carte oraz bar lub salon na plaży. W ofertach biur podróży standardowo dostępne jest wyżywienie typu BB, czyli śniadania, lub HB, obejmujące śniadania i obiadokolacje. Obiekt nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji 1 odkryty basen, natomiast hotel nie oferuje basenów krytych, podgrzewanych ani zjeżdżalni. Na miejscu dostępne jest jacuzzi oraz skromna strefa relaksu, jednak brak jest klasycznej siłowni. Animacje organizowane są w formie muzyki na żywo oraz imprez w stylu beach clubu, a na plaży można skorzystać z oferty sportów wodnych firm zewnętrznych."
+  }
+ ],
+ "pros": [
+  "Świetna, centralna lokalizacja tuż przy plaży",
+  "Bliskość atrakcji i ścisłego centrum Alanyi",
+  "Kameralna atmosfera i żywy styl beach clubu",
+  "Odnowione wnętrza w 2023 roku"
+ ],
+ "cons": [
+  "Bardzo mały teren hotelowy o powierzchni około 1000 m2",
+  "Brak udogodnień i infrastruktury dla dzieci",
+  "Ubogi wybór zaplecza sportowego i rekreacyjnego",
+  "Brak formuły All Inclusive w standardowej ofercie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 50 metrów od hotelu i jest oddzielona ulicą oraz promenadą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only) i nie posiada infrastruktury ani udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępna sieć Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od lotniska w Gazipaşie wynosi około 45 km, a od lotniska w Antalyi około 125 km."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni, do dyspozycji jest 1 basen odkryty."
+  }
+ ],
+ "address": "Güller Pınarı Mah., Ahmet Tokuş Bulvarı No:22, 07460 Alanya/Antalya",
+ "adultsOnly": true,
+ "airportKm": 45,
+ "airportName": "Gazipaşa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Jacuzzi",
+  "Restauracja à la carte",
+  "Bar na plaży",
+  "Muzyka na żywo"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Güllerpınarı",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "dorośli",
+  "pory",
+  "znajomi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1970,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje typu deluxe",
+  "suite"
+ ],
+ "rooms": 50,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.5435,
+  "lon": 32.0075,
+  "src": "web"
+ },
+ "sources": [
+  "kompastour.com",
+  "travelplanet.pl",
+  "coraltravel.pl",
+  "wakacje.pl",
+  "a-hotel.com",
+  "kayak.pl",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-02"
+}

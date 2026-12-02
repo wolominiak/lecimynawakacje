@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:casa del sol",
+ "slug": "casa-del-sol",
+ "name": "Casa Del Sol",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/casa-del-sol-pl/5611/0ba992c0d980fd3474c7f33cc301f720_1-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Casa Del Sol położony jest w Hiszpanii na Teneryfie, w miejscowości Puerto de la Cruz. Obiekt znajduje się w spokojnej dzielnicy mieszkaniowej San Fernando, w pobliżu Parku Taoro, ok. 1 km od ścisłego centrum.",
+  "Ten kameralny obiekt o charakterze apartamentowym polecany jest przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku i bazy wypadowej do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel usytuowany jest na stromym wzgórzu w spokojnej dzielnicy San Fernando. Do ścisłego centrum Puerto de la Cruz można dojść spacerem w około 15 minut. Odległość od najbliższych publicznych plaż wynosi około 1-1,5 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt oferuje około 42 pokoje typu studio dla jednego, dwóch lub trzech gości. W każdym pokoju znajduje się prywatna łazienka z prysznicem, balkon lub taras, telewizor, sejf oraz aneks kuchenny wyposażony w lodówkę i podstawowe przybory."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny usytuowany na dachu i tarasie słonecznym, z którego roztacza się widok na ocean oraz wulkan Teide. Na terenie obiektu można korzystać z pokoju gier oraz tenisa stołowego. Hotel nie posiada aquaparku, zjeżdżalni ani animacji."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna serwująca posiłki w formie bufetu oraz bar przy basenie. Dodatkowym udogodnieniem są aneksy kuchenne dostępne bezpośrednio w pokojach."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica",
+  "Ładne widoki z tarasu na dachu",
+  "Aneks kuchenny w pokojach",
+  "Pomocny personel"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu",
+  "Starszy wystrój wnętrz",
+  "Odległość od plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od publicznej plaży wynosi około 1 do 1,5 km."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Lotnisko Tenerife Norte oddalone jest o około 21-25 km, a lotnisko Tenerife Sur o około 60-85 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji, ale jest nastawiony na spokojny wypoczynek."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest Wi-Fi."
+  }
+ ],
+ "address": "C/ Finlandia 4, Urb. San Fernando, 38400 Puerto de la Cruz",
+ "adultsOnly": false,
+ "airportKm": 23,
+ "airportName": "Tenerife Norte",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Taras słoneczny",
+  "Bar przy basenie",
+  "Pokój gier",
+  "Tenis stołowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "San Fernando",
+ "bars": 1,
+ "beachDistanceM": 1250,
+ "beachType": "piaszczysta/wulkaniczna",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "aktywnie zwiedzający"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studio jednoosobowe z aneksem kuchennym",
+  "studio dwuosobowe z aneksem kuchennym",
+  "studio trzyosobowe z aneksem kuchennym"
+ ],
+ "rooms": 42,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.409599,
+  "lon": -16.5443813,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelcasadelsol.com",
+  "trivago.com",
+  "travelmaniac.org",
+  "hotelspuertodelacruz.com",
+  "booking.com",
+  "hotelsinpuertodelacruz.com",
+  "trip.com",
+  "h-rez.com"
+ ],
+ "updated": "2026-12-02"
+}

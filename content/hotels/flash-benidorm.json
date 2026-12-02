@@ -1,0 +1,126 @@
+{
+ "id": 28280,
+ "slug": "flash-benidorm",
+ "name": "Flash Benidorm",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/flash-benidorm-budynek-glowny-1114900583-570-428.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Flash Benidorm to czterogwiazdkowy hotel zlokalizowany na Costa Blanca w Hiszpanii, w dzielnicy Rincon de Loix i centrum Levante w Benidormie. Obiekt mieści się w jednym czternastopiętrowym budynku i przeznaczony jest wyłącznie dla osób dorosłych.",
+  "Hotel dedykowany jest przede wszystkim parom oraz dorosłym podróżnym, którzy szukają wypoczynku blisko plaży oraz lokalnych rozrywek. Obiekt oferuje kameralną atmosferę i zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 300 metrów od publicznej, piaszczystej plaży Levante. Odległość do ścisłego centrum Benidormu wynosi około 1-1,5 km. Najbliższe lotnisko w Alicante oddalone jest o około 60 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 192 pokoi standardowych dwuosobowych, z których część oferuje widok na morze. Każdy pokój wyposażony jest w klimatyzację, balkon, łóżka typu king-size lub pojedyncze, telewizor satelitarny, minibar, sejf oraz łazienkę z wanną lub prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna serwująca bufety oraz kolacje tematyczne. Goście mogą również korzystać z kawiarni, baru przy basenie oraz baru w salonie. Dostępne opcje wyżywienia obejmują śniadania, półpensję oraz All Inclusive w zależności od oferty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zewnętrzny, przy którym dostępne są ręczniki. W hotelu znajduje się centrum SPA z sauną i masażami oraz siłownia. Wieczorami organizowane są animacje, takie jak muzyka na żywo i występy."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko plaży Levante i centrum",
+  "Hotel tylko dla dorosłych zapewniający spokojny wypoczynek",
+  "Bogate zaplecze relaksacyjne ze SPA i siłownią",
+  "Miła obsługa i wieczorne animacje"
+ ],
+ "cons": [
+  "Duże tłumy w szczycie sezonu",
+  "Długie oczekiwanie na windę w wysokim budynku",
+  "Brak terenów zielonych wokół obiektu",
+  "Plaža jest publiczna, a leżaki i parasole są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel oddalony jest o około 300 metrów od piaszczystej plaży Levante."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Alicante wynosi około 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden odkryty basen zewnętrzny i nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only) i nie posiada infrastruktury dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "Avenida Derramador 2, 03503 Benidorm (Alicante)",
+ "adultsOnly": true,
+ "airportKm": 60,
+ "airportName": "Port lotniczy Alicante - ALC",
+ "amenities": [
+  "Basen odkryty",
+  "SPA",
+  "Sauna",
+  "Masaże",
+  "Siłownia",
+  "Wi-Fi",
+  "Ręczniki plażowe"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Rincon de Loix / centrum Levante",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 1.25,
+ "goodFor": [
+  "dorośli",
+  "pory",
+  "znajomi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 1994,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standardowe pokoje dwuosobowe",
+  "Pokoje dwuosobowe z widokiem na morze"
+ ],
+ "rooms": 192,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5370651,
+  "lon": -0.1097297,
+  "src": "osm"
+ },
+ "sources": [
+  "flashotel.com",
+  "visitbenidorm.es",
+  "comunitatvalenciana.com",
+  "booking.com",
+  "oyster.com",
+  "travelocity.com",
+  "amimagazine.global",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-02"
+}

@@ -1,0 +1,126 @@
+{
+ "id": 263604,
+ "slug": "perianth",
+ "name": "Perianth",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Attyka",
+  "Ateny"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001640762-570-428.jpg",
+ "city": "Ateny",
+ "intro": [
+  "Hotel Perianth położony jest w samym centrum Aten, w tętniącej życiem i rozrywkowej dzielnicy Psyri przy placu Agias Irinis. Obiekt mieści się w historycznym budynku z fasadą art déco z 1930 roku, który został odnowiony w 2018 roku.",
+  "Ten kameralny, pięciogwiazdkowy hotel miejski o wysokim standardzie oferuje 47 pokoi. Jest dedykowany głównie dorosłym, parom oraz osobom szukającym miejskiego wypoczynku i zwiedzania."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w historycznym centrum Aten w dzielnicy Psyri, tuż przy placu Agias Irinis. Odległość od międzynarodowego lotniska im. Elefteriosa Venizelosa wynosi około 35-40 km. Obiekt leży w ścisłym centrum śródlądowym, co oznacza brak plaży w bezpośredniej bliskości - do najbliższych plaż w regionie Attyki jest kilkanaście kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 47 pokoi rozmieszczonych na 6 kondygnacjach w jednym głównym budynku. W ofercie znajdują się pokoje typu Classic, Superior oraz ekskluzywne apartamenty, takie jak Penthouse Suite. Wyposażenie obejmuje klimatyzację, telewizję satelitarną, bezpłatne Wi-Fi, ekspres do kawy lub herbaty, marmurowe elementy wykończenia oraz dzieła sztuki współczesnej. Z wyższych pięter roztacza się widok na Akropol."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz lounge bar, w których serwowane są śniadania, brunche oraz dania kuchni greckiej inspirowane lokalnymi produktami. Dostępny jest również dodatkowy bar. Hotel nie oferuje formuły all inclusive, a opcje wyżywienia obejmują najczęściej śniadania lub pobyt bez wyżywienia."
+  },
+  {
+   "title": "Rekreacja i wellness",
+   "text": "Jako hotel miejski, obiekt nie posiada basenów, aquaparku ani infrastruktury typowo kurortowej. Goście mogą jednak korzystać z całodobowej siłowni oraz strefy odnowy biologicznej Wellness i Spa, która oferuje masaże, zabiegi shiatsu, jogę oraz współpracuje z lokalnym Zen Center."
+  }
+ ],
+ "pros": [
+  "Fantastyczna, centralna lokalizacja ułatwiająca piesze zwiedzanie Aten",
+  "Stylowe wnętrza z dziełami sztuki współczesnej i widoki na Akropol z wyższych pięter",
+  "Pomocna obsługa oraz kameralna atmosfera",
+  "Dostęp do siłowni oraz strefy wellness i spa"
+ ],
+ "cons": [
+  "Brak basenu oraz plaży w pobliżu obiektu",
+  "Hałas związany z położeniem w tętniącej życiem, rozrywkowej dzielnicy miasta",
+  "Brak formuły all inclusive oraz udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel znajduje się w ścisłym centrum śródlądowym Aten i nie ma plaży w bezpośredniej bliskości. Do najbliższych plaż w regionie Attyki jest kilkanaście kilometrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z Międzynarodowego Lotniska w Atenach im. Elefteriosa Venizelosa wynosi około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, ze względu na miejski charakter obiektu hotel nie dysponuje basenami ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada infrastruktury dziecięcej, mini klubu, animacji ani stref dla najmłodszych. Ze względu na swój charakter dedykowany jest głównie dorosłym i parom."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Limpona Street 2, 10560 Ateny",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Międzynarodowe Lotnisko w Atenach im. Elefteriosa Venizelosa",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Siłownia",
+  "Spa",
+  "Winda",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Psyri",
+ "bars": 2,
+ "beachDistanceM": 12000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "wypoczynek miejski"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1930,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Superior",
+  "Penthouse Suite"
+ ],
+ "rooms": 47,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.9774713,
+  "lon": 23.7284206,
+  "src": "osm"
+ },
+ "sources": [
+  "perianthhotel.com",
+  "gtp.gr",
+  "kayak.com",
+  "marriott.com",
+  "travelweekly.com",
+  "trip.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-02"
+}
