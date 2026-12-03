@@ -1,0 +1,130 @@
+{
+ "id": "x:egipt:sheraton miramar resort el gouna",
+ "slug": "sheraton-miramar-resort-el-gouna",
+ "name": "Sheraton Miramar Resort El Gouna",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Hurghada",
+  "El Gouna"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-hurghada/el-gouna/sheraton-miramar-resort-el-gouna/f6126681fa3f986d3598d.jpg",
+ "city": "El Gouna",
+ "intro": [
+  "Sheraton Miramar Resort El Gouna to pięciogwiazdkowy hotel usytuowany w Egipcie, w kurorcie El Gouna na północ od Hurghady. Obiekt leży na dziewięciu prywatnych wyspach, które są połączone ze sobą lagunami i mostami.",
+  "Hotel charakteryzuje się niską zabudową w stylu nubijskim. Jest on polecany dla par, rodzin z dziećmi oraz osób, które szukają spokoju i malowniczych widoków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się na dziewięciu prywatnych wyspach połączonych mostami i lagunami w El Gounas. Odległość od międzynarodowego lotniska w Hurghadzie wynosi około 22 do 40 kilometrów. Do dyspozycji gości jest kilka prywatnych, piaszczystych plaż z bezpłatnymi leżakami, parasolami i ręcznikami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 339 pokojami mieszczącymi się w niskich budynkach i bungalowach liczących maksymalnie trzy piętra. Do wyboru są pokoje typu Classic, Deluxe oraz Suity. Standardowe wyposażenie obejmuje klimatyzację, balkon lub taras, łazienkę z suszarką, telewizor, sejf oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie ośrodka działa kilka restauracji, w tym główne oraz á la carte, a także bary przy basenie i na plaży. Dostępne formy wyżywienia to śniadania, HB obejmujące śniadania i obiadokolacje oraz All Inclusive zawierające posiłki i wyznaczone napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z kilku odkrytych basenów, z których część jest podgrzewana zimą. Hotel oferuje centrum SPA, saunę, jacuzzi, siłownię oraz centrum nurkowe i sportów wodnych. W ofercie brakuje jednak aquaparku ze zjeżdżalniami."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodziki oraz mini klub. Na terenie obiektu organizowany jest także program codziennych animacji i muzyka na żywo."
+  }
+ ],
+ "pros": [
+  "Unikalna architektura z lagunami",
+  "Spokojna i kameralna atmosfera",
+  "Prywatne piaszczyste plaże",
+  "Bogate zaplecze sportowe i SPA"
+ ],
+ "cons": [
+  "Starsza infrastruktura wymagająca modernizacji",
+  "Rozległy teren wymagający częstych spacerów",
+  "Brak aquaparku ze zjeżdżalniami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Obiekt dysponuje kilkoma prywatnymi, piaszczystymi plażami ulokowanymi bezpośrednio na terenie wysp."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Hotel znajduje się około 22-40 km od międzynarodowego lotniska w Hurghadzie, a dojazd zajmuje od 20 do 40 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i oferuje brodziki, mini klub oraz codzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu zapewniono dostęp do internetu Wi-Fi."
+  }
+ ],
+ "address": "Red Sea, El Gouna 84513, Egipt",
+ "adultsOnly": false,
+ "airportKm": 31,
+ "airportName": "Hurghada International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Centrum SPA",
+  "Sauna",
+  "Jacuzzi",
+  "Siłownia",
+  "Centrum nurkowe",
+  "Sporty wodne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "El Gouna",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1997,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2002,
+ "restaurants": 3,
+ "roomTypes": [
+  "Classic - pokój z klimatyzacją, balkonem lub tarasem, łazienką i wyposażeniem standardowym",
+  "Deluxe - wyższy standard pokoju z widokiem na ogród, basen lub lagunę",
+  "Suity - przestronniejsze apartamenty, w tym ekskluzywna suita królewska Palace"
+ ],
+ "rooms": 339,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.4047786,
+  "lon": 33.6780205,
+  "src": "osm"
+ },
+ "sources": [
+  "wikimapia.org",
+  "travelweekly.com",
+  "youtube.com",
+  "mapcarta.com",
+  "elgouna.com",
+  "trip.com",
+  "amimagazine.global",
+  "marriott.com"
+ ],
+ "updated": "2026-12-03"
+}

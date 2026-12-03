@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:vell mari hotel and resort",
+ "slug": "vell-mari-hotel-resort",
+ "name": "Vell Mari Hotel & Resort",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Can Picafort"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/can-picafort/vell-mari-hotel-a-resort-pl/4605/6cc938cc8823afb6bf923dc05955eccd_1-244.jpg",
+ "city": "Can Picafort",
+ "intro": [
+  "Vell Mari Hotel & Resort to czterogwiazdkowy obiekt położony w miejscowości Can Picafort na Majorce, w spokojnej dzielnicy Son Bauló. Hotel ma charakter wioski wakacyjnej otoczonej terenami zielonymi, co sprzyja relaksowi z dala od miejskiego zgiełku.",
+  "Obiekt jest polecany głównie dla rodzin z dziećmi oraz osób poszukujących spokojnego wypoczynku w zielonym otoczeniu. Oferuje rozbudowaną infrastrukturę rekreacyjną oraz formułę All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Son Bauló, około 100 m od centrum turystycznego Can Picafort. Do publicznej, piaszczystej plaży Son Bauló jest około 700 m, co zajmuje pieszo 7-10 minut, a w sezonie dostępny jest także bus hotelowy. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 211 pokojami rozmieszczonymi w budynku głównym oraz budynkach pomocniczych. W ofercie znajdują się studia oraz apartamenty, w tym rodzinne z osobną sypialnią. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką do włosów, telewizor, płatny sejf, balkon lub taras oraz aneks kuchenny z lodówką i kuchenką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, bar przy basenie oraz bar lub snack bar. Formuła All Inclusive obejmuje śniadania, obiady i kolacje w formie bufetu, przekąski w wyznaczonych godzinach oraz lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji duży basen zewnętrzny w stylu laguny oraz kryty basen podgrzewany znajdujący się w strefie spa. Dla aktywnych przygotowano siłownię, kort tenisowy oraz możliwość wypożyczenia rowerów. W strefie spa można skorzystać z sauny, jacuzzi oraz masaży."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt zapewnia liczne udogodnienia dla najmłodszych gości, w tym dedykowaną strefę basenową dla dzieci oraz plac zabaw. Na terenie hotelu działa mini klub. Organizowane są również dzienne i wieczorne animacje z programem rozrywkowym."
+  }
+ ],
+ "pros": [
+  "miła obsługa",
+  "smaczne posiłki w formie bufetu",
+  "czysty teren otoczony zielenią",
+  "duży basen zewnętrzny w stylu laguny"
+ ],
+ "cons": [
+  "odległość od plaży wynosząca około 700 metrów",
+  "konieczność odnowienia niektórych elementów wystroju pokoi",
+  "leżaki i parasole na plaży płatne dodatkowo",
+  "płatny sejf w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży Son Bauló wynosi około 700 metrów. Spacerem zajmuje to 7-10 minut, a w sezonie kursuje również bus hotelowy."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do portu lotniczego Palma de Mallorca wynosi około 65 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi. Oferuje strefę dla dzieci, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest Wi-Fi."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen podgrzewany?",
+   "a": "Tak, w strefie spa dostępny jest kryty basen podgrzewany."
+  }
+ ],
+ "address": "Ctra. Artà-Alcúdia, 127, 07458 Can Picafort, Majorka, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "strefa spa",
+  "kort tenisowy",
+  "wypożyczalnia rowerów",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Son Bauló",
+ "bars": 2,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 0.1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studia z klimatyzacją, łazienką, aneksem kuchennym i balkonem lub tarasem",
+  "apartamenty rodzinne z osobną sypialnią, klimatyzacją i aneksem kuchennym"
+ ],
+ "rooms": 211,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.757109,
+  "lon": 3.157959,
+  "src": "web"
+ },
+ "sources": [
+  "capricehotels.com",
+  "google.es",
+  "admiral.travel",
+  "thomascook.com",
+  "travelyalla.com",
+  "guestreservations.com",
+  "kayak.com",
+  "onthebeach.ie"
+ ],
+ "updated": "2026-12-03"
+}

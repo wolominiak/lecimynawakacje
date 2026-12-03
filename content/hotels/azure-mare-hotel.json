@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:azure mare hotel",
+ "slug": "azure-mare-hotel",
+ "name": "Azure Mare Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Hersonissos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/hersonissos/azure-mare-hotel-pl/3084/d1245be68fb79ea1e17de342e9ac1baf_1-244.jpg",
+ "city": "Hersonissos",
+ "intro": [
+  "Azure Mare Hotel położony jest w ścisłym centrum miejscowości Hersonissos na Kretie, bezpośrednio przy nadmorskiej promenadzie i głównej plaży miejskiej. Ten kameralny obiekt o zwartej miejskiej zabudowie oferuje 61 pokoi i ma charakter przytulnego, miejskiego hotelu nastawionego na aktywny wypoczynek.",
+  "Z uwagi na swoją lokalizację w tętniącym życiem centrum oraz profil skupiony na dorosłych gościach, hotel jest chętnie wybierany przez pary oraz osoby szukające bliskości lokalnych barów, restauracji, sklepów i nocnego życia. Obiekt nie dysponuje rozbudowanym zapleczem rekreacyjnym dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Grecji na Kretie, w miejscowości Hersonissos, pod adresem 28is Oktovriou 6. Od najbliższego lotniska w Heraklionie dzieli go odległość około 24 do 25 kilometrów, co oznacza około 25 do 30 minut jazdy samochodem. Zaledwie 50 do 100 metrów od obiektu znajduje się publiczna, piaszczysto-żwirowa plaża miejska, do której można dojść w około 2 minuty. Leżaki i parasole na plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje łącznie 61 pokojami jedno-, dwu- i trzyosobowymi z balkonem lub tarasem, z których część oferuje widok na morze lub miasto. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem i kanałami satelitarnymi, małą lodówkę, sejf oraz łazienkę z prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca m.in. śniadania w formie bufetu, a także bar główny oraz bar przekąskowy. Oferta wyżywienia obejmuje najczęściej śniadania lub pakiety z posiłkami częściowymi, bez szerokiej formuły All Inclusive znanej z dużych kurortów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji sezonowy, odkryty basen zewnętrzny. Hotel nie posiada podgrzewanych ani krytych basenów, aquaparku, zjeżdżalni, siłowni czy profesjonalnego centrum SPA."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w ścisłym centrum Hersonissos",
+  "Bliskość plaży miejskiej (około 50 do 100 metrów)",
+  "Kameralna atmosfera i pomocna obsługa",
+  "Darmowe Wi-Fi w miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Hałas z pobliskich klubów nocnych i ulicy w sezonie",
+  "Brak parkingu na terenie obiektu",
+  "Skromne zaplecze rekreacyjne bez siłowni czy SPA",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel jest oddalony o około 50 do 100 metrów od plaży miejskiej, co zajmuje około 2 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od Międzynarodowego Portu Lotniczego w Heraklionie wynosi około 24-25 km, a transfer trwa około 25-30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Obiekt przyjmuje gości dorosłych i nie posiada mini klubów, placów zabaw ani specjalnych udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pomieszczeniach ogólnodostępnych hotelu."
+  }
+ ],
+ "address": "28is Oktovriou 6 / 28th October Street 7, 700 14 Hersonissos, Grecja",
+ "adultsOnly": true,
+ "airportKm": 24.5,
+ "airportName": "Międzynarodowy Port Lotniczy im. Nikosa Kazantzakisa w Heraklionie",
+ "amenities": [
+  "Bezpłatne Wi-Fi w miejscach ogólnodostępnych",
+  "Basen odkryty",
+  "Restauracja",
+  "Bar",
+  "Bar przekąskowy",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Limenas Hersonissou",
+ "bars": 2,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "osoby szukające życia nocnego"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe z klimatyzacją, lodówką i łazienką",
+  "Pokoje dwuosobowe z klimatyzacją, lodówką i łazienką",
+  "Pokoje trzyosobowe z klimatyzacją, lodówką i łazienką"
+ ],
+ "rooms": 61,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3134,
+  "lon": 25.3908,
+  "src": "web"
+ },
+ "sources": [
+  "azuremare.gr",
+  "hotels.com",
+  "reserve-online.net",
+  "hersonissoshotels.net",
+  "planetofhotels.com",
+  "booking.com",
+  "expedia.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-03"
+}

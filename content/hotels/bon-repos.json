@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:bon repos",
+ "slug": "bon-repos",
+ "name": "Bon Repos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Calella"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/calella/bon-repos/8729/bcc5c1df1bdaebb1457a6ed81c6ca216_bonrepos_3222-244.jpg",
+ "city": "Calella",
+ "intro": [
+  "Hotel Bon Repos znajduje się w miejscowości Calella na Costa Brava w Hiszpanii. Obiekt o charakterze miejskim i retro posiada około 210 pokoi rozmieszczonych w dogodnej okolicy.",
+  "Obiekt jest polecany głównie dla par oraz rodzin z dziećmi, które szukają budżetowego wypoczynku w pobliżu plaży oraz centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest zlokalizowany około 250-350 metrów od piaszczystej, miejskiej plaży, do której można dojść w około 4 minuty spacerem. Do ścisłego centrum oraz starego miasta jest zaledwie 250-400 metrów. Najbliższe lotnisko w Gironie oddalone jest o około 41-44 km, a port lotniczy w Barcelonie leży w odległości około 70 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji około 210 zewnętrznych pokoi z balkonami lub tarasami, z których roztacza się widok na basen lub okolicę. Każdy pokój wyposażony jest w łazienkę, telewizor z płaskim ekranem, klimatyzację oraz ogrzewanie. W pomieszczeniach można bezpłatnie korzystać z sieci Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja bufetowa serwująca główne posiłki oraz kilka barów, w tym bar przy basenie. Dostępna formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane napoje i przekąski. Wybór potraw w restauracji bywa jednak oceniany jako skromniejszy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są baseny zewnętrzne, w tym basen ze słoną wodą oraz basen ze zjeżdżalnią i małym aquaparkiem wodnym. Dla gości organizowany jest program animacyjny, a na miejscu działa także darmowe Wi-Fi w ogólnodostępnych strefach."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano osobiście brodzik dla dzieci oraz plac zabaw. Na terenie obiektu funkcjonuje również mini klub dla dzieci, co ułatwia spędzanie czasu rodzinom z dziećmi."
+  }
+ ],
+ "pros": [
+  "Bliskie sąsiedztwo plaży (250-350 metrów)",
+  "Niedaleko do ścisłego centrum i starego miasta",
+  "Basen ze zjeżdżalnią i małym aquaparkiem",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Plaża jest miejska i niehotelowa",
+  "Leżaki i parasole na plaży są płatne",
+  "Skromniejszy wybór potraw w bufecie",
+  "Starszy standard niektórych elementów obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od piaszczystej plaży wynosi około 250-350 metrów, co zajmuje około 4 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Girona oddalona o ok. 41-44 km, a lotnisko Barcelona-El Prat znajduje się ok. 70 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Na terenie obiektu znajduje się basen ze zjeżdżalnią oraz małym aquaparkiem wodnym."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik, plac zabaw, mini klub oraz program animacyjny."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych miejscach."
+  }
+ ],
+ "address": "Av. de Vallderoure, 17-23, 08370 Calella, Barcelona",
+ "adultsOnly": false,
+ "airportKm": 41,
+ "airportName": "Girona (GRO)",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Basen zewnętrzny",
+  "Basen ze słoną wodą",
+  "Zjeżdżalnie / aquapark",
+  "Plac zabaw",
+  "Mini klub",
+  "Animacje",
+  "Restauracja bufetowa",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Costa Brava",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje zewnętrzne z balkonem lub tarasem, łazienką, klimatyzacją, ogrzewaniem i telewizorem z płaskim ekranem"
+ ],
+ "rooms": 210,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6134786,
+  "lon": 2.650227,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "thomascook.com",
+  "google.co.uk",
+  "hotels.com",
+  "calella-hotels.com",
+  "cataloniatophotels.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

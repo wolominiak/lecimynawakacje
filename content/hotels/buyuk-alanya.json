@@ -1,0 +1,132 @@
+{
+ "id": 7748,
+ "slug": "buyuk-alanya",
+ "name": "Buyuk Alanya",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Riwiera Turecka",
+  "Alanya"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/buyuk-alanya-plaza-1611706018-570-428.jpg",
+ "city": "Alanya",
+ "intro": [
+  "Hotel Buyuk Alanya to kameralny obiekt o charakterze miejskim, położony w ścisłym centrum Alanyii w Turcji, w dzielnicy Gullerpinari. Znajduje się bezpośrednio przy ulicy nadmorskiej, w odległości kilkudziesięciu metrów od piaszczysto-żwirowej plaży miejskiej Keykubat.",
+  "Obiekt dysponuje 68 pokojami i nie posiada rozbudowanej infrastruktury kurortowej, co czyni go odpowiednim wyborem dla par oraz osób planujących zwiedzanie i korzystanie z miejskich atrakcji. Hotel nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje gości z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum Alanyii, zaledwie 5 minut spacerem od głównych placów i pomnika Atatürka. Plaża miejska Keykubat oddalona jest o około 25-50 metrów i jest oddzielona od budynku ulicą nadmorską. Plaża jest publiczna, a leżaki i parasole są płatne. Najbliższe lotnisko w Gazipaşa znajduje się około 35 km od hotelu, a port lotniczy w Antalyi jest oddalony o około 120-125 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 68 jednostek mieszkalnych, w tym pokoje standardowe oraz z widokiem na morze. Pokoje mają powierzchnię od około 16 m2 i są wyposażone w klimatyzację, prywatny balkon, telewizor z kanałami satelitarnymi, minibar, sejf oraz łazienkę z prysznicem i suszarką do włosów. Przestrzenie są kompaktowe, co warto wziąć pod uwagę przy większej ilości bagażu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonują 2 restauracje oraz 2 bary. Wśród nich wyróżnia się włoska restauracja Nabucco usytuowana na dachu, z której roztacza się widok na zamek i morze. Oferta gastronomiczna opiera się głównie na śniadaniach podawanych w formie bufetu oraz opcji ze śniadaniami i obiadokolacjami. Hotel nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Rekreacja i spa",
+   "text": "Jako obiekt miejski, Buyuk Alanya nie posiada dużej strefy basenowej, aquaparku ani rozbudowanych animacji. Do dyspozycji gości jest natomiast centrum spa oferujące łaźnię turecką, saunę, jacuzzi i masaże, a także sala gier oraz podstawowa strefa fitness. Na terenie całego hotelu można bezpłatnie korzystać z sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w ścisłym centrum Alanyii",
+  "Bliskość plaży miejskiej Keykubat",
+  "Panoramowe widoki z restauracji na dachu",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Smaczne posiłki i miła obsługa"
+ ],
+ "cons": [
+  "Hałas związany z położeniem przy ruchliwej ulicy miejskiej",
+  "Kompaktowe rozmiary pokoi",
+  "Plaża publiczna z płatnymi leżakami i parasolami",
+  "Brak własnego parkingu hotelowego",
+  "Brak formuły All Inclusive oraz basenów i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 25-50 metrów od hotelu i jest oddzielona ulicą nadmorską."
+  },
+  {
+   "q": "Czy plaża jest prywatna?",
+   "a": "Nie, jest to plaża miejska i publiczna, a leżaki oraz parasole są płatne."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Gazipaşa oddalone jest o około 35 km, a port lotniczy w Antalyi o około 120-125 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub baseny?",
+   "a": "Nie, jako hotel miejski nie dysponuje on rozbudowaną strefą basenową ani aquaparkiem."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy obiekt oferuje formułę All Inclusive?",
+   "a": "Nie, wyżywienie ogranicza się głównie do śniadań lub opcji ze śniadaniami i obiadokolacjami."
+  }
+ ],
+ "address": "Gullenpınarı Mah. Eşref Kahvecioğlu Cd. No:2, 07400 Alanya/Antalya",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Gazipaşa",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Sauna",
+  "Jacuzzi",
+  "Hammam",
+  "Sala gier",
+  "Fitness"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Güllerpınarı",
+ "bars": 2,
+ "beachDistanceM": 40,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard Room",
+  "Sea View Room"
+ ],
+ "rooms": 68,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.5458,
+  "lon": 32.0033,
+  "src": "web"
+ },
+ "sources": [
+  "fibula-ks.com",
+  "almosafer.com",
+  "kayak.com",
+  "hotels.com",
+  "trivago.com",
+  "loveholidays.com",
+  "buyukhotel.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

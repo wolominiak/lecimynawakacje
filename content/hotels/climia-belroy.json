@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:climia belroy",
+ "slug": "climia-belroy",
+ "name": "Climia Belroy",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/climia-belroy/2551/eria-servicios-foto02-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Climia Belroy to czterogwiazdkowy hotel o charakterze miejskim, położony w hiszpańskim Benidormie na Costa Blanca. Obiekt znajduje się w ścisłym centrum miasta przy alei Avenida del Mediterráneo, w bezpośrednim sąsiedztwie plaży Levante.",
+  "Hotel oferuje ponad 200 pokoi oraz apartamentów i jest chętnie wybierany głównie przez pary oraz dorosłych podróżnych, którzy cenią bliskość miejskich atrakcji, plaży oraz życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Benidormu, niedaleko Starego Miasta. Odległość od publicznej, piaszczystej plaży Levante wynosi zaledwie 50-100 metrów, co pozwala na dotarcie do morza w ciągu 1-2 minut spacerem. Leżaki i parasole na plaży są płatne, natomiast ręczniki plażowe i basenowe udostępnia hotel."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 184 pokoje oraz 35 apartamentów. W ofercie znajdują się pokoje typu Classic, Deluxe oraz apartamenty z aneksem kuchennym. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, telewizor Smart TV, sejf, czajnik oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracja główna z bufetem, restauracja japońska Umai, bar z piwem rzemieślniczym L'Abadía, kawiarnia z tarasem Café París oraz bar koktajlowy Camarote Club. Dostępne opcje wyżywienia to śniadania, śniadania z obiadokolacją, pełne wyżywienie lub opcje bez wyżywienia w części apartamentowej."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dwóch basenów: odkrytego basenu zewnętrznego czynnego w sezonie letnim oraz krytego, podgrzewanego basenu z wodą morską dostępnego od września do połowy czerwca. Hotel dysponuje całodobową siłownią oraz sauną, nie posiada natomiast tradycyjnego centrum SPA ani aquaparku."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel nie jest dedykowany rodzinom z dziećmi, ponieważ nie posiada mini klubu, placu zabaw ani rozbudowanych animacji dla najmłodszych. Obiekt nastawiony jest głównie na obsługę klientów dorosłych i par."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja w Benidormie",
+  "Bliskie sąsiedztwo plaży Levante",
+  "Smaczne posiłki i szeroki wybór restauracji",
+  "Czyste wnętrza i miła obsługa"
+ ],
+ "cons": [
+  "Brak dużego terenu zielonego i ogrodu wokół hotelu",
+  "Brak balkonu w niektórych pokojach",
+  "Brak tradycyjnego centrum SPA oraz udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od piaszczystej plaży Levante wynosi około 50-100 metrów, co zajmuje około 1-2 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym lotniskiem jest port lotniczy w Alicante, oddalony o około 58-60 km. Podróż samochodem zajmuje około 45-50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla dzieci, takich jak mini klub czy animacje, i jest nastawiony głównie na klientów dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida del Mediterráneo 13, 03503 Benidorm",
+ "adultsOnly": false,
+ "airportKm": 59,
+ "airportName": "Port lotniczy w Alicante (ALC)",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty podgrzewany",
+  "siłownia 24h",
+  "sauna",
+  "Wi-Fi",
+  "restauracje",
+  "bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "centrum/Levante",
+ "bars": 3,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "osoby szukające życia nocnego"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1973,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 1997,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje Classic jedno- i dwuosobowe z klimatyzacją, łazienką i Wi-Fi",
+  "Pokoje Deluxe o wyższym standardzie",
+  "Apartamenty 1- i 2-pokojowe z aneksem kuchennym"
+ ],
+ "rooms": 219,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5395,
+  "lon": -0.1255,
+  "src": "web"
+ },
+ "sources": [
+  "climiahotels.com",
+  "onbenidorm.com",
+  "comunitatvalenciana.com",
+  "agoda.com",
+  "jump2spain.com",
+  "wego.qa",
+  "klook.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-03"
+}

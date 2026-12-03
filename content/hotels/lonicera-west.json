@@ -1,0 +1,128 @@
+{
+ "id": "x:turcja:lonicera west",
+ "slug": "lonicera-west",
+ "name": "Lonicera West",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Riwiera Turecka",
+  "Avsallar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/turecko/turecka-riviera/avsallar/lonicera-west/855_genel_alan__copy_-png.jpg",
+ "city": "Avsallar",
+ "intro": [
+  "Hotel Lonicera West położony jest w Turcji na Riwierze Tureckiej, w miejscowości Türkler i Avsallar przy zatoce Fuğla. Obiekt mieści się w nowoczesnym, 6-piętrowym budynku głównym otoczonym terenem o powierzchni około 13 000 metrów kwadratowych.",
+  "Obiekt działa w formule Ultra All Inclusive i jest dedykowany głównie dla rodzin z dziećmi oraz par szukających wypoczynku. Goście mają do dyspozycji nowoczesne zaplecze oraz bezpłatny dostęp do bogatej infrastruktury całego kompleksu Lonicera."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży w zatoce Fuğla. Odległość do morza wynosi 0 metrów. Na plaży goście mogą bezpłatnie korzystać z leżaków oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 222-230 pokoi, w tym pokoje standardowe, rodzinne oraz przystosowane dla osób z niepełnosprawnościami. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor satelitarny, łazienkę z prysznicem i suszarką, minibar, sejf, czajnik z zestawem do kawy i herbaty, bezpłatną wodę butelkowaną oraz prywatny balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Wyżywienie realizowane jest w formule Ultra All Inclusive, która obejmuje posiłki w formie bufetu w restauracji głównej, przekąski oraz wybrane napoje alkoholowe i bezalkoholowe lokalnego oraz importowanego pochodzenia. Na terenie obiektu dostępne są także restauracje a'la carte oraz bary."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenów zewnętrznych i krytych, a także z dużego aquaparku z licznymi zjeżdżalniami zlokalizowanego w części Lonicera World i Resort. Do dyspozycji jest również centrum SPA z sauną, łaźnią turecką i parową, siłownia, korty tenisowe oraz sporty wodne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany dla rodzin z dziećmi. Na terenie całego kompleksu funkcjonuje mini klub dla najmłodszych oraz organizowane są dzienne i wieczorne animacje."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej piaszczystej plaży",
+  "Możliwość korzystania z ogromnego zaplecza całego kompleksu Lonicera",
+  "Nowoczesny standard 6-piętrowego budynku",
+  "Formuła Ultra All Inclusive"
+ ],
+ "cons": [
+  "Możliwy tłok w strefach wspólnych dużego kompleksu w sezonie",
+  "Duża odległość od lotniska w Antalyi"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, odległość wynosi 0 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do lotniska w Antalyi wynosi około 98-105 km, a do lotniska Gazipaşa-Alanya około 63-65 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Tak, goście Lonicera West mogą bezpłatnie korzystać z największego aquaparku z licznymi zjeżdżalniami na terenie całego kompleksu Lonicera."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje mini klub oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Türkler Mah. Gölcük Cad. No: 27, 07407 Alanya / Antalya",
+ "adultsOnly": false,
+ "airportKm": 98,
+ "airportName": "Lotnisko Antalya (AYT)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Aquapark",
+  "Restauracja główna",
+  "Restauracje a'la carte",
+  "Bary",
+  "Centrum SPA",
+  "Sauna",
+  "Łaźnia turecka",
+  "Siłownia",
+  "Korty tenisowe",
+  "Sporty wodne",
+  "Mini klub",
+  "Animacje",
+  "Bezpłatne WiFi",
+  "Prywatna plaża"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Türkler / Avsallar, zatoka Fuğla",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 21,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2026,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, TV, minibarem, sejfem, czajnikiem i balkonem",
+  "Pokoje rodzinne z pełnym wyposażeniem",
+  "Pokoje przystosowane dla osób z niepełnosprawnościami"
+ ],
+ "rooms": 226,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.6059902,
+  "lon": 31.7753144,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-03"
+}

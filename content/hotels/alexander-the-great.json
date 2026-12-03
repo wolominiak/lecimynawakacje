@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:alexander the great",
+ "slug": "alexander-the-great",
+ "name": "Alexander The Great",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Laganas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/laganas/alexander-the-great-pl/2059/45e9beb214cd4fe4146_2-244.jpg",
+ "city": "Laganas",
+ "intro": [
+  "Hotel Alexander The Great to tradycyjny i wielokondygnacyjny obiekt zlokalizowany w miejscowości Laganas na greckiej wyspie Zakynthos. Hotel znajduje się w bliskim sąsiedztwie głównej strefy rozrywkowej oraz klubu Pure Beach Club, co sprawia, że jest położony w bardzo żywym otoczeniu.",
+  "Obiekt jest polecany głównie ludziom młodym, parom oraz grupom znajomych, którzy chcą połączyć bliskość plaży i centrum z bogatą ofertą rozrywkową kurortu. Oferuje zakwaterowanie w formule All Inclusive oraz rozbudowaną infrastrukturę basenową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w miejscowości Laganas, zaledwie kilka minut spacerem od centrum i głównego deptaka oraz w pobliżu głównej strefy rozrywkowej. Odległość od szerokiej, piaszczystej plaży z łagodnym wejściem do morza wynosi około 250-400 metrów. Plaża jest publiczna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się od 175 do 190 pokoi, w tym pokoje standardowe oraz studia i apartamenty odpowiednie dla 2, 3 lub 4 osób. Każdy pokój wyposażony jest w klimatyzację, telewizor, telefon, lodówkę, łazienkę z wanną lub prysznicem, balkon lub taras oraz płatny sejf."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, bar w lobby oraz bar przy basenie. Obiekt oferuje formułę All Inclusive, w ramach której posiłki serwowane są w formie bufetu, a goście mogą korzystać także z przekąsek oraz wybranych lokalnych napojów i alkoholi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 odkryte baseny zewnętrzne oraz strefa spa oferująca saunę, jacuzzi i masaže. Dla aktywnych przygotowano siłownię oraz salę fitness. W wybranym okresie organizowane są także animacje lub wieczory tematyczne, w tym noce greckie."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena pobytu",
+  "Bliskość plaży i centrum kurortu",
+  "Rozbudowana strefa z trzema basenami",
+  "Formuła All Inclusive w ofercie"
+ ],
+ "cons": [
+  "Głośniejsza okolica w sezonie letnim",
+  "Podstawowy standard wykończenia pokoi i budynków",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do szerokiej, piaszczystej plaży w Laganas wynosi około 250-400 metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska na Zakynthos wynosi około 6-8 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Hotel nie posiada aquaparku, ale oferuje 3 odkryte baseny zewnętrzne, w tym baseny dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych ogólnodostępnych strefach hotelu."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only i akceptuje rodziny z dziećmi."
+  }
+ ],
+ "address": "Laganas 290 92, Grecja",
+ "adultsOnly": false,
+ "airportKm": 7,
+ "airportName": "Lotnisko Zakynthos",
+ "amenities": [
+  "Baseny zewnętrzne",
+  "Strefa SPA",
+  "Siłownia",
+  "Wi-Fi",
+  "Restauracja",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Laganas",
+ "bars": 2,
+ "beachDistanceM": 325,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "ludzie młodzi",
+  "pary",
+  "grupy znajomych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe dwuosobowe, trzyosobowe i czteroosobowe",
+  "Studia i apartamenty"
+ ],
+ "rooms": 182,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 31.19488,
+  "lon": 29.8958819,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "oyster.com",
+  "sunshine.co.uk",
+  "webzakynthoshotels.com",
+  "kayak.com",
+  "thomascook.com",
+  "google.com",
+  "meetings-conventions.com"
+ ],
+ "updated": "2026-12-03"
+}

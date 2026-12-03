@@ -1,0 +1,129 @@
+{
+ "id": 16361,
+ "slug": "stanley-athens",
+ "name": "Stanley (Athens)",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Attyka",
+  "Ateny"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/stanley-athens-basen-1774709650-570-428.jpg",
+ "city": "Ateny",
+ "intro": [
+  "Hotel Stanley położony jest w ścisłym centrum Aten, w dzielnicy Metaxourgeio przy placu Karaiskaki. To wielokondygnacyjny obiekt miejski oferujący około 375-380 pokoi, który został gruntownie zmodernizowany w ostatnich latach.",
+  "Obiekt ma charakter typowo miejski i biznesowo-turystyczny. Ze względu na swoje położenie przy stacji metra oraz brak typowych udogodnień kurortowych, jest polecany przede wszystkim parom, turystom zwiedzającym miasto oraz osobom podróżującym służbowo."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się bezpośrednio przy stacji metra Metaxourgeio, co zapewnia szybki dojazd do najważniejszych punktów miasta, takich jak plac Syntagma czy Muzeum Akropolu. Odległość od międzynarodowego lotniska w Atenach wynosi około 35-40 km. Obiekt mieści się w ścisłym centrum, w związku z czym nie posiada własnej plaży ani dostępu do morza."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 375-380 pokoi w wersjach Standard, Superior, Executive, a także pokoje rodzinne oraz suity. Wszystkie pomieszczenia zostały odnowione i wyposażone w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, bezpłatne Wi-Fi oraz prywatną łazienkę z suszarką i kosmetykami. Pokoje posiadają również balkony."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel dysponuje kilkoma restauracjami i barami, w tym restauracją główną, restauracją Sweet Basil oraz barem na dachu Cloud 9. Goście mogą wybierać spośród ofert zawierających śniadania lub częściowe wyżywienie. Obiekt nie prowadzi klasycznej formuły All Inclusive znanej z nadmorskich kurortów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się duży, całoroczny i podgrzewany basen zewnętrzny będący częścią strefy Cloud 9, z którego roztacza się widok na miasto. Do dyspozycji gości jest także siłownia oraz sauna. Hotel nie posiada aquaparku, mini klubu dla dzieci ani animacji."
+  }
+ ],
+ "pros": [
+  "Rewelacyjne widoki na Akropol z tarasu na dachu",
+  "Świetna lokalizacja tu przy stacji metra",
+  "Smaczne śniadania i bardzo miła obsługa",
+  "Podgrzewany basen zewnętrzny na dachu"
+ ],
+ "cons": [
+  "Okolica stacji metra bywa specyficzna i zaniedbana po zmroku",
+  "Standardowe pokoje są stosunkowo nieduże",
+  "Brak plaży i udogodnień typowo kurortowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży w ścisłym centrum Aten i nie ma bezpośredniego dostępu do plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od lotniska im. Elefteriosa Wenizelosa wynosi około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, znajduje się tu natomiast całoroczny basen zewnętrzny na dachu."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu dostępne jest bezpłatne Wi-Fi o wysokiej prędkości."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, choć w ofercie są dostępne pokoje rodzinne."
+  }
+ ],
+ "address": "Odysseos 1, 104 37 Ateny, Grecja",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Lotnisko im. Elefteriosa Wenizelosa w Atenach",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Siłownia",
+  "Sauna",
+  "Restauracje",
+  "Bary",
+  "Sale konferencyjne",
+  "Executive lounge"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Metaxourgeio",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto",
+  "podróżujący służbowo"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Executive",
+  "Pokoje rodzinne",
+  "Suity"
+ ],
+ "rooms": 378,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.9859903,
+  "lon": 23.7209742,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "google.gr",
+  "reserve-online.net",
+  "thestanley.gr",
+  "gtp.gr",
+  "fantasytravelofgreece.com",
+  "hotels.com",
+  "hotelshow.gr"
+ ],
+ "updated": "2026-12-03"
+}

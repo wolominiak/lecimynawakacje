@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:rk beach",
+ "slug": "rk-beach",
+ "name": "Rk Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Kamari"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/kamari/rk-beach-pl/5725/2d490fbdde58f20799977674ee52c4f1__dsc8868-244.jpg",
+ "city": "Kamari",
+ "intro": [
+  "Hotel Rk Beach to kameralny obiekt w stylu cykladzkim zlokalizowany w miejscowości Kamari na greckiej wyspie Santorini. Położony jest bezpośrednio przy nadmorskiej promenadzie i czarnej, wulkanicznej plaży, oferując wypoczynek w samym centrum lokalnego życia.",
+  "Obiekt dysponuje 38 pokojami i polecany jest głównie dla par oraz osób szukających noclegu blisko licznych atrakcji, restauracji i sklepów. Hotel przyjmuje rodziny z dziećmi, choć najlepiej sprawdza się jako baza wypadowa dla dorosłych podróżnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Kamari, bezpośrednio przy nadmorskiej promenadzie oraz piaszczysto-żwirowej i kamienistej plaży o czarnym, wulkanicznym charakterze. Odległość od krajowego lotniska na Santorini wynosi od 3,5 do 5,5 kilometra. Obiekt leży w samym centrum kurortu, co zapewnia łatwy dostęp do lokalnych sklepów i tawern."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 38 pokoi w stylu cykladzkim, których ostatni większy remont odbył się na przełomie lat 2013 i 2014. W ofercie znajdują się pokoje standardowe dwuosobowe, typu superior oraz z widokiem na morze lub zewnętrzne jacuzzi. Każdy pokój posiada klimatyzację, telewizor LED, sejf, małą lodówkę, łazienkę z prysznicem i suszarką oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna będąca jednocześnie tawerną nad morzem, gdzie podawane są między innymi śniadania w formie bufetu. Goście mogą również korzystać z barów serwujących napoje. W ofertach biur podróży hotel najczęściej dostępny jest ze śniadaniami lub w opcji z dwoma posiłkami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden zewnętrzny basen ze słodką wodą oraz jacuzzi na świeżym powietrzu. Hotel nie posiada zjeżdżalni, aquaparku, krytego basenu ani klasycznej siłowni. Zabiegi spa i masaże można zorganizować na zapytanie lub w siostrzanym obiekcie."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany głównie dla par oraz osób szukających wypoczynku blisko centrum i nocnego życia Kamari. Hotel nie prowadzi animacji ani nie posiada mini klubu dla najmłodszych, dlatego nie jest to typowy obiekt nastawiony na rozrywkę dziecięcą. Na terenie całego obiektu można korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja tu przy plaży i promenadzie",
+  "Hotel w kameralnym stylu cykladzkim",
+  "Pomocna obsługa i dbałość o czystość",
+  "Bliskość centrum i życia nocnego Kamari"
+ ],
+ "cons": [
+  "Mały teren hotelowy",
+  "Brak rozbudowanej infrastruktury sportowej i animacji",
+  "Brak zjeżdżalni i aquaparku",
+  "Leżaki na plaży często dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy samej plaży i nadmorskiej promenadzie."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od krajowego lotniska na Santorini wynosi około 3,5 do 5,5 kilometra."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada mini klubu, animacji ani rozbudowanej infrastruktury dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, goście mogą korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "address": "Nymphon Street, Kamari, 84700 Santorini",
+ "adultsOnly": false,
+ "airportKm": 4.5,
+ "airportName": "Santorini JTR",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "jacuzzi",
+  "klimatyzacja",
+  "sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kamari",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe",
+  "pokoje typu superior",
+  "pokoje z widokiem na morze lub zewnętrzne jacuzzi"
+ ],
+ "rooms": 38,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3736993,
+  "lon": 25.4829167,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "google.gr",
+  "rkbeachhotel.com",
+  "wego.com",
+  "kamaribeach.gr",
+  "expedia.com",
+  "agoda.com",
+  "discovergreece.com"
+ ],
+ "updated": "2026-12-03"
+}

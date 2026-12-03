@@ -1,0 +1,132 @@
+{
+ "id": 18029,
+ "slug": "alegria-el-mar",
+ "name": "Alegria El Mar",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Costa Brava",
+  "Santa Susanna"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/alegria-el-mar-basen-1247198877-570-428.jpg",
+ "city": "Santa Susanna",
+ "intro": [
+  "Alegria El Mar to czterogwiazdkowy hotel położony w miejscowości Santa Susanna na hiszpańskim wybrzeżu Costa Brava. Obiekt znajduje się niedaleko plaży oraz stacji kolejowej, co ułatwia podróżowanie i zwiedzanie okolicy.",
+  "Hotel oferuje nowoczesne wnętrza po renowacji oraz zaplecze rekreacyjne z basenem i strefą spa. Jest to obiekt odpowiedni dla rodzin z dziećmi, par oraz osób szukających wypoczynku blisko morza i dobrej komunikacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Santa Susanna na Costa Brava, w odległości kilkudziesięciu do kilkuset metrów od publicznej, piaszczystej plaży. Droga nad morze zajmuje około 1-2 minut spacerem. W pobliżu znajduje się także stacja kolejowa, co ułatwia dojazd do Barcelony. Najbliższe lotnisko w Gironie oddalone jest o około 30-35 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe, trzyosobowe, rodzinne oraz suity. Wszystkie wnętrza są odnowione i nowocześnie urządzone. Wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, telewizor z płaskim ekranem, balkon lub taras, sejf oraz biurko."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, która serwuje dania kuchni śródziemnomorskiej i międzynarodowej w formie bufetu. Dostępny jest także bar typu lounge. W zależności od oferty biur podróży do wyboru są opcje ze śniadaniami, śniadaniami z obiadokolacjami lub all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt dysponuje zewnętrznym basenem z tarasem słonecznym. Dla gości przygotowano strefę spa i wellness z sauną, łaźnią parową, krytym basenem z hydromasażem oraz gabinetem zabiegowym, z której mogą korzystać osoby od 16. roku życia. Do dyspozycji jest także sala fitness."
+  },
+  {
+   "title": "Dla dzieci i rozrywka",
+   "text": "Hotel jest przystosowany do przyjmowania rodzin z dziećmi i oferuje dla najmłodszych plac oraz strefę zabaw. Goście mogą korzystać z animacji oraz muzyki na żywo organizowanej w godzinach wieczornych. Na terenie całego obiektu działa bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży i morza",
+  "Bliskość stacji kolejowej z dojazdem do Barcelony",
+  "Świeżo wyremontowane, nowoczesne wnętrza",
+  "Smaczne posiłki i miła obsługa"
+ ],
+ "cons": [
+  "Ograniczone miejsca parkingowe",
+  "Dodatkowe opłaty za leżaki i ręczniki plażowe",
+  "Dodatkowe opłaty za niektóre udogodnienia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości krótkiego spaceru, około 1-2 minut drogi od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Girona-Costa Brava, oddalony o około 30-35 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje dla nich strefę zabaw oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Fakty nie wspomniają o obecności aquaparku, hotel dysponuje natomiast basenem zewnętrznym oraz krytym basenem z hydromasażem w strefie spa."
+  }
+ ],
+ "address": "Avinguda del Mar 2",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Port lotniczy Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Strefa spa",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Plac zabaw",
+  "Winda"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "osoby szukające wypoczynku blisko plaży"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje trzyosobowe (Triple)",
+  "Pokoje rodzinne (Family Room)",
+  "Suity (Junior Suite, Suite)"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6308651,
+  "lon": 2.7151511,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "agoda.com",
+  "kayak.com",
+  "alegria-hotels.com",
+  "expedia.com",
+  "trip.com",
+  "hotelmercury-santasusanna.com"
+ ],
+ "updated": "2026-12-03"
+}

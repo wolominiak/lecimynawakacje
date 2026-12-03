@@ -1,0 +1,130 @@
+{
+ "id": "x:egipt:titanic royal resort",
+ "slug": "titanic-royal-resort",
+ "name": "Titanic Royal Resort",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Hurghada"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-hurghada/hurghada/titanic-royal-resort-pl/9655/1772c5106282287975722d46ae4b684b_dsc_4636-251.jpg",
+ "city": "Hurghada",
+ "intro": [
+  "Titanic Royal Resort to pięciogwiazdkowy hotel położony w południowej części Hurghady, przy drodze Sahl Hasheesh. Obiekt usytuowany jest bezpośrednio przy prywatnej, piaszczystej plaży i oferuje nowoczesne zaplecze rekreacyjne na terenie o powierzchni 50 000 m2.",
+  "Hotel został otwarty w 2019 roku i dysponuje 387 pokojami. Zgodnie z koncepcją obiektu, przyjmuje on wyłącznie rodziny z dziećmi oraz pary, stanowiąc odpowiednie miejsce na urlop dla osób szukających wypoczynku nad wodą."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Egipcie, około 17 km od centrum Hurghady oraz zaledwie 10 km od międzynarodowego lotniska. Obiekt leży bezpośrednio przy prywatnej, piaszczystej plaży o długości do 300 metrów z łagodnym wejściem do wody i miejscami występującą rafą koralową. Goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka odkrytych basenów o łącznej powierzchni do 8000 m2, w tym baseny podgrzewane zimą oraz baseny przy pokojach typu swim-up. Na terenie obiektu działa park wodny z 13 zjeżdżalniami, a goście mają również darmowy dostęp do aquaparku w sąsiednim hotelu Titanic Beach. Zaplecze sportowo-rekreacyjne obejmuje siłownię, centrum SPA oraz sporty wodne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje formułę All Inclusive oraz Ultra All Inclusive, w ramach której serwowane są śniadania, obiady, kolacje, przekąski i lody. Do dyspozycji gości jest restauracja główna oraz kilka restauracji a la carte, w tym włoska, mongolska, chińska i grecka. Napoje alkoholowe i bezalkoholowe oraz woda w minibarze są wliczone w cenę."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik, plac zabaw, miniklub dla dzieci w wieku 4-12 lat oraz minidyskotekę. Na terenie hotelu organizowane są również dzienne i wieczorne animacje dostosowane do potrzeb rodzin."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje 387 pokoi, w tym pokoje standardowe, rodzinne, suity junior oraz pokoje typu swim-up z bezpośrednim wyjściem do basenu. Wszystkie pomieszczenia wyposażone są w klimatyzację, telewizor LCD, sejf, czajnik, zestaw do kawy i herbaty, minibar, łazienkę z suszarką oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Nowoczesny wygląd i wysoki standard",
+  "Duży wybór basenów i 13 zjeżdżalnii wodnych",
+  "Bezpośredni dostęp do prywatnej plaży",
+  "Bliskość lotniska w Hurghadzie"
+ ],
+ "cons": [
+  "Ograniczenia w wieczornych animacjach dla dorosłych",
+  "Zmienna jakość niektórych restauracji a la carte",
+  "Miejscami występuje rafa koralowa utrudniająca kąpiel"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel jest usytuowany bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Hurghadzie wynosi około 10 km, a transfer trwa około 10 minut."
+  },
+  {
+   "q": "Czy na terenie hotelu jest aquapark?",
+   "a": "Tak, hotel posiada park wodny z 13 zjeżdżalniami, a goście mają także bezpłatny dostęp do aquaparku w sąsiednim hotelu Titanic Beach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje m.in. brodzik, miniklub, plac zabaw, minidyskotekę oraz animacje."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "Sahl Hashish Road, P.O. Box 45, Hurghada, Egipt",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Międzynarodowy Port Lotniczy Hurghada",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny",
+  "Aquapark",
+  "SPA",
+  "Siłownia",
+  "Restauracje a la carte",
+  "Plaża prywatna",
+  "Miniklub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Sahl Hasheesh",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 17,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2019,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje rodzinne",
+  "Pokoje typu swim-up z bezpośrednim wyjściem do basenu",
+  "Suity junior"
+ ],
+ "rooms": 387,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.1126,
+  "lon": 33.8266,
+  "src": "web"
+ },
+ "sources": [
+  "travelbrands.ro",
+  "1atravel.rs",
+  "trivago.com",
+  "guestreservations.com",
+  "mapy.com",
+  "mapcarta.com",
+  "kusadasi.ro",
+  "onesystem.online"
+ ],
+ "updated": "2026-12-03"
+}

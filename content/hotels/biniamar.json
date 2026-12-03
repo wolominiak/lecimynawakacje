@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:biniamar",
+ "slug": "biniamar",
+ "name": "Biniamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Cala Millor"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/cala-millor/biniamar-pl/6508/58_84601_biniamar_gal-244.jpg",
+ "city": "Cala Millor",
+ "intro": [
+  "Hotel Biniamar znajduje się w miejscowości Cala Millor na Majorce, położony w dzielnicy centralnej wyłączonej z ruchu samochodowego, bezpośrednio przy nadmorskiej promenadzie. Obiekt usytuowany jest w odległości około 55-60 kilometrów od lotniska w Palma de Mallorca.",
+  "Ten trzygwiazdkowy obiekt mieści się w jednym siedmio- lub ośmiokondygnacyjnym budynku głównym i oferuje 108 pokoi. Hotel polecany jest głównie dla par oraz osób poszukujących wypoczynku blisko plaży i miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum miejscowości Cala Millor, przy strefie wyłączonej z ruchu samochodowego i nadmorskiej promenadzie. Odległość do ogólnodostępnej piaszczystej plaży wynosi około 50 metrów. Na plaży leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 108 pokojami dwuosobowymi z możliwością dostawki, z widokiem na miasto, morze lub basen. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką, telewizor, telefon, płatny sejf, małą lodówkę oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny ze słodką wodą, jacuzzi oraz wydzielona część dla dzieci. Hotel nie posiada zjeżdżalni, aquaparku ani basenu krytego. W ofercie rekreacyjnej znajduje się dyskoteka, klub nocny oraz wieczorne animacje i muzyka na żywo."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania w formie bufetu kuchni lokalnej i międzynarodowej oraz kawiarnia-bar przy basenie. Warianty wyżywienia obejmują śniadania i obiadokolacje lub opcje zależne od oferty biura podróży."
+  }
+ ],
+ "pros": [
+  "doskonała lokalizacja w centrum i tuż przy plaży",
+  "miła obsługa",
+  "smaczne posiłki",
+  "bliskość miejskich atrakcji i promenady"
+ ],
+ "cons": [
+  "starszy wystrój wnętrz wymagający odświeżenia",
+  "brak rozbudowanej infrastruktury terenowej",
+  "brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 50 metrów od publicznej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z lotniska w Palma de Mallorca wynosi około 55-60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt oferuje dostęp do internetu Wi-Fi?",
+   "a": "Tak, hotel zapewnia dostęp do internetu Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu tylko dla dorosłych (adults only)."
+  }
+ ],
+ "address": "Calle Alosa 11, 07560 Cala Millor, Majorka, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 57.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "jacuzzi",
+  "restauracja",
+  "bar przy basenie",
+  "siłownia",
+  "winda",
+  "dyskoteka"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Cala Millor",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2004,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin) z dostawką, widokiem na miasto lub morze/basen, z klimatyzacją, balkonem i lodówką"
+ ],
+ "rooms": 108,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5976122,
+  "lon": 3.3831523,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "broadwaytravel.com",
+  "hotelbiniamar.com",
+  "quierohotel.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

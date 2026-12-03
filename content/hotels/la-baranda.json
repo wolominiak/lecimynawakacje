@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:la baranda",
+ "slug": "la-baranda",
+ "name": "La Baranda",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Torremolinos"
+ ],
+ "stars": 1,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/torremolinos/la-baranda/4968/56cb22ba876813af6ee58-244.jpg",
+ "city": "Torremolinos",
+ "intro": [
+  "La Baranda to skromny aparthotel o oficjalnej kategorii 1 gwiazdki, zlokalizowany w hiszpańskim Torremolinos, w dzielnicy Montemar i La Carihuela. Obiekt wyróżnia się andaluzyjską niską zabudową z wewnętrznymi patio oraz ogrodem, oferując spokojną atmosferę blisko nadmorskiej promenady.",
+  "Miejsce to jest polecane przede wszystkim dla par oraz osób szukających niedrogiego zakwaterowania z własnym wyżywieniem w pobliżu plaży i lokalnych sklepów. Hotel nie posiada animacji ani rozbudowanej infrastruktury rekreacyjnej dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w Torremolinos, w odległości około 1,5 kilometra od ścisłego centrum miasta. Do najbliższej piaszczystej plaży La Carihuela z kamienistym pasem przy brzegu jest około 300 do 400 metrów, co zajmuje około 5 minut spacerem. Plaża jest publiczna, a leżaki oraz parasole są tam płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu studio oraz apartamenty z jedną sypialnią. Każda jednostka mieszkalna wyposażona jest w aneks kuchenny z lodówką, łazienkę, telewizor z płaskim ekranem, klimatyzację oraz balkon lub taras w wybranych pokojach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen zewnętrzny oraz taras słoneczny otoczony ogrodem. Do dyspozycji gości oddano również salę fitness służącą do ćwiczeń. Hotel nie dysponuje aquaparkiem, zjeżdżalniami ani podgrzewanymi basenami."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Obiekt nie posiada restauracji ani barów gastronomicznych, a formuła All Inclusive nie występuje, ponieważ apartamenty posiadają własne aneksy kuchenne do samodzielnego przygotowywania posiłków. Goście mogą korzystać z bezpłatnego Wi-Fi w pokojach. Recepcja ma ograniczone godziny pracy."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży La Carihuela i sklepów",
+  "Spokojna atmosfera i andaluzyjski styl",
+  "Bezpłatne Wi-Fi w pokojach",
+  "Aneksy kuchenne w apartamentach"
+ ],
+ "cons": [
+  "Skromne wyposażenie pokoi",
+  "Brak windy w budynku",
+  "Brak restauracji i wyżywienia na miejscu",
+  "Ograniczone godziny pracy recepcji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Około 300-400 metrów, czyli około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczny w Maladze oddalony jest o około 10-12 km, a dojazd samochodem zajmuje 15-20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, dostępny jest jedynie odkryty basen zewnętrzny."
+  },
+  {
+   "q": "Czy dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, formuła All Inclusive nie występuje, a apartamenty posiadają własne aneksy kuchenne."
+  }
+ ],
+ "address": "Calle de la Ermita 18, 29620 Torremolinos, Málaga, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port lotniczy Málaga",
+ "amenities": [
+  "Odkryty basen",
+  "Siłownia",
+  "Ogród",
+  "Taras słoneczny",
+  "Bezpłatne Wi-Fi",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Montemar / La Carihuela",
+ "bars": 0,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta z kamienistym pasem przy brzegu",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające niedrogiego zakwaterowania"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studio z aneksem kuchennym, łazienką, klimatyzacją i telewizorem",
+  "Apartament z 1 sypialnią, aneksem kuchennym, łazienką i balkonem lub tarasem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": -34.7206535,
+  "lon": -58.2729714,
+  "src": "osm"
+ },
+ "sources": [
+  "labaranda-costadelsol.com",
+  "expedia.com",
+  "google.com",
+  "hotels-torremolinos.com",
+  "agoda.com",
+  "hotels.com",
+  "booking.com",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-03"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "x:grecja:bella vista hotel and studios",
+ "slug": "bella-vista-hotel-and-studios",
+ "name": "Bella Vista Hotel And Studios",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Benitses"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/benitses/bella-vista-hotel-and-studios/ff0e1152f505b015a0673.jpg",
+ "city": "Benitses",
+ "intro": [
+  "Bella Vista Hotel And Studios to kameralny dwugwiazdkowy obiekt położony w miejscowości Benitses na greckiej wyspie Korfu. Hotel znajduje się w spokojnej, nadmorskiej części w bocznej drodze odchodzącej od głównej trasy.",
+  "Obiekt ma charakter spokojnej bazy noclegowej i wypadowej do zwiedzania wyspy. Jest odpowiedni dla par oraz osób poszukujących wypoczynku w pobliżu urokliwej greckiej wioski."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o 50 do 150 metrów od publicznej plaży o charakterze żwirowo-kamienistym. Droga na plażę wymaga przejścia przez ulicę. Leżaki i parasole są płatne dodatkowo, a obiekt nie zapewnia hotelowych ręczników plażowych. Do centrum Benitses można dojść w kilka minut spacerem, a w pobliżu znajduje się także przystanek autobusowy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks składa się z tradycyjnego budynku głównego oraz budynku z apartamentami oddalonymi o 50 do 100 metrów. Goście mają do dyspozycji pokoje dwuosobowe Classic i Superior z widokiem na morze, studia oraz suity rodzinne o powierzchni od 18 do 22 mkw. Każdy pokój posiada klimatyzację, balkon lub patio, łazienkę z prysznicem, telewizor, sejf, małą lodówkę oraz zestaw do parzenia kawy i herbaty, a studia wyposażono dodatkowo w aneks kuchenny."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa Bella Café, czyli kawiarnia i bar serwujący śniadania w formie domowego, greckiego bufetu oraz napoje i przekąski. Hotel nie oferuje formuły All Inclusive, a dostępne opcje rezerwacji obejmują pobyty ze śniadaniem lub bez wyżywienia. W okolicy zlokalizowane są tradycyjne tawerny."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu zlokalizowanego około 50 metrów od obiektu, przy czym korzystanie z niego często wiąże się z zakupem napoju w barze przybasenowym. Obiekt nie posiada własnego basenu bezpośrednio na terenie, a także nie oferuje aquaparku, krytych basenów, siłowni, Spa, mini klubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Pomocny i miły personel",
+  "Czystość w pokojach",
+  "Smaczne domowe śniadania",
+  "Dobra lokalizacja blisko tawern i centrum"
+ ],
+ "cons": [
+  "Bliskość ruchliwej drogi głównej",
+  "Brak własnego basenu bezpośrednio na terenie hotelu",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 50-150 metrów od obiektu, a dojście do niej wymaga przejścia przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko im. Kapodistrias w Korfu jest oddalone o około 11-13 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pokojach."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi oraz zwierzęta domowe, jednak nie posiada mini klubu ani animacji."
+  }
+ ],
+ "address": "Benitses, Korfu 490 84",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Lotnisko im. Kapodistrias w Korfu",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Sejf",
+  "Lodówka",
+  "Zestaw do kawy i herbaty",
+  "Aneks kuchenny w studiach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Benitses",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe Classic",
+  "Pokoje dwuosobowe Superior z widokiem na morze",
+  "Studia z aneksem kuchennym",
+  "Suity rodzinne"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "bellavistahotel.gr",
+  "reserve-online.net",
+  "bellavistacorfu.com",
+  "loveholidays.com",
+  "onthebeach.ie",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

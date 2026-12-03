@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:nikiforos village",
+ "slug": "nikiforos-village",
+ "name": "Nikiforos Village",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Hanioti"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/hanioti/nikiforos-village/a06c3b30d51b93e4feb4a.jpg",
+ "city": "Hanioti",
+ "intro": [
+  "Nikiforosi Village to kameralny, trzygwiazdkowy hotel położony w miejscowości Hanioti na półwyspie Kassandra w regionie Chalkidiki w Grecji. Obiekt oferuje zaledwie 32 pokoje i znajduje się w cichej, zielonej okolicy otoczonej ogrodem, zaledwie kilkaset metrów od piaszczystej plaży.",
+  "Hotel jest polecany przede wszystkim dla par oraz rodzin poszukujących spokojnego wypoczynku w pobliżu lokalnych sklepów, barów i tawern. Dzięki swojej kameralnej atmosferze i bliskości centrum miasteczka stanowi dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Hanioti na półwyspie Kassandra, w odległości około 91 kilometrów od portu lotniczego w Salonikach. Do najbliższej piaszczystej plaży z domieszką żwiru jest około 200 metrów, co zajmuje około 3 minut spacerem. Plaża jest publiczna, a leżaki i parasole są na niej dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 32 pokoi zlokalizowanych w budynku z niską zabudową. W ofercie znajdują się pokoje dwuosobowe Standard i Deluxe, pokoje rodzinne oraz apartamenty. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką, telewizor, lodówkę, sejf oraz balkon lub taras, a wybrane opcje posiadają także aneks kuchenny lub czajnik elektryczny."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu znajduje się snack bar oraz bar przy basenie. W ofertach biur podróży standardowo dostępne jest wyżywienie w formie śniadań lub śniadań z dodatkowymi posiłkami kontynentalnymi. Hotel nie posiada klasycznej oferty All Inclusive, jednak w pobliżu znajduje się wiele lokalnych restauracji i tawern."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu ze słodką wodą, otoczonego ogrodem. Obiekt nie dysponuje krytym basenem, strefą SPA, siłownią, aquaparkiem ani zapleczem do animacji. Z dostępnych aktywności na miejscu oferowany jest wynajem rowerów."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i zadbany ogród",
+  "Bliskie sąsiedztwo plaży i centrum miasteczka",
+  "Bezpłatne Wi-Fi na terenie obiektu",
+  "Przyjazna i miła obsługa"
+ ],
+ "cons": [
+  "Skromne zaplecze rekreacyjne bez basenu dla dzieci i animacji",
+  "Brak formuły All Inclusive",
+  "Dodatkowe opłaty za leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 200 metrów, co zajmuje w przybliżeniu 3 minuty spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Saloniki (SKG) oddalony jest od hotelu o około 91 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel zapewnia spokojny wypoczynek, ale nie posiada specjalnego zaplecza dla najmłodszych, takiego jak mini klub, animacje czy brodzik."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Hanioti, 63085 Chalkidiki, Grecja",
+ "adultsOnly": false,
+ "airportKm": 91,
+ "airportName": "Saloniki",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Snack bar",
+  "Bar przy basenie",
+  "Bezpłatne Wi-Fi",
+  "Wynajem rowerów",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 0,
+ "roomTypes": [
+  "Standard Double/Twin",
+  "Deluxe Double",
+  "pokoje rodzinne",
+  "apartamenty"
+ ],
+ "rooms": 32,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9926,
+  "lon": 23.5796,
+  "src": "web"
+ },
+ "sources": [
+  "nikiforosvillage.gr",
+  "inspiredluxuryescapes.com",
+  "booking.com",
+  "planetofhotels.com",
+  "jet2holidays.com",
+  "discovergreece.com"
+ ],
+ "updated": "2026-12-03"
+}

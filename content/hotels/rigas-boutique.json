@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:rigas boutique",
+ "slug": "rigas-boutique",
+ "name": "Rigas Boutique",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Afitos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/afitos/rigas-boutique/3cc4f28794890d613ec4e.jpg",
+ "city": "Afitos",
+ "intro": [
+  "Rigas Boutique to kameralny, 4-gwiazdkowy hotel położony w miejscowości Afitos na półwyspie Kassandra w regionie Chalkidiki. Obiekt usytuowany jest na skraju klifu i oferuje widoki na Zatokę Toronaicką oraz Morze Egejskie.",
+  "Hotel ma charakter butikowy i oferuje kilkadziesiąt pokoi w malowniczym otoczeniu. Ze względu na swoją specyfikę i infrastrukturę obiekt jest polecany przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na skraju klifu w miejscowości Afitos, około 250 metrów od jej ścisłego centrum. Publiczna, piaszczysta plaża z kamienistymi odcinkami przy wejściu do wody jest oddalona o około 250 metrów, a droga na nią wymaga zejścia ze skarpy. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są m.in. pokoje typu Executive Double/Twin, Double bez widoku, Executive Junior Suite oraz Deluxe Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, sejf, łazienkę z prysznicem, zestaw kosmetyków oraz balkon lub taras, przy czym część z nich oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca m.in. owoce morza i dania kuchni śródziemnomorskiej oraz bar przy basenie. Standardowe oferty obejmują wyżywienie typu śniadania lub śniadania i obiadokolacje. Hotel nie oferuje formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu o nieregularnym kształcie, przy którym znajduje się taras słoneczny z widokiem na morze. Na terenie obiektu dostępna jest również strefa spa i wellness oferująca zabiegi relaksacyjne. Hotel nie posiada aquaparku, zjeżdżalni ani dedykowanych animacji."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki z klifu na zatokę",
+  "Kameralna i elegancka atmosfera",
+  "Bliskość urokliwego centrum Afitos",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Konieczność pokonywania podejść i schodów w drodze na plażę",
+  "Ograniczenia przestrzenne wynikające z butikowego charakteru",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 250 metrów od hotelu. Droga prowadzi pieszo i wymaga zejścia ze skarpy lub klifu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Salonikach (SKG) jest oddalone od hotelu o około 75-90 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanych animacji ani aquaparku, a ze względu na swój charakter i położenie na klifie jest preferowany głównie przez pary."
+  }
+ ],
+ "address": "Afitos, 63077 Chalkidiki",
+ "adultsOnly": false,
+ "airportKm": 82.5,
+ "airportName": "Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Restauracja",
+  "Bar przy basenie",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Półwysep Kassandra",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta z kamienistymi odcinkami",
+ "centerKm": 0.25,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Executive Double/Twin",
+  "Double bez widoku",
+  "Executive Junior Suite",
+  "Deluxe Suite"
+ ],
+ "rooms": 22,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 56.9746508,
+  "lon": 23.8051207,
+  "src": "osm"
+ },
+ "sources": [
+  "rigas-hotel.gr",
+  "booking.com",
+  "agoda.com",
+  "google.gr",
+  "trip.com",
+  "reserve-online.net",
+  "myboutiquehotel.com",
+  "boutique-hotel.gr"
+ ],
+ "updated": "2026-12-03"
+}

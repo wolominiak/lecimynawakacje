@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:madison boutique",
+ "slug": "madison-boutique",
+ "name": "Madison Boutique",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Faliraki"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/faliraki/madison-boutique/68b900b3cd0e67ac4a2c8a1062f48474_1.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Madison Boutique to kameralny obiekt o charakterze boutique, położony w miejscowości Faliraki na wyspie Rodos w Grecji. Hotel dysponuje niewielką liczbą pokoi otoczonych zadbanym ogrodem, co sprzyja spokojnemu i relaksującemu wypoczynkowi.",
+  "Obiektywnie jest to propozycja polecana głównie dla par oraz osób szukających kameralnej atmosfery, które cenią bliskość centrum miejscowości i lokalnych sklepów oraz restauracji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Faliraki na Rodos, blisko centrum miejscowości, co umożliwia łatwy dostęp do sklepów i restauracji podczas krótkiego spaceru. Do publicznej, piaszczystej plaży w Faliraki można dotrzeć w kilkanaście minut spacerem, pokonując dystans około 1-1,3 km. Na plaży leżaki oraz ręczniki plażowe są zazwyczaj dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 22-29 pokoi, w tym wersje typu Double Deluxe, Triple Deluxe, pokoje rodzinne oraz Junior Suite, z których wybrane posiadają prywatne jacuzzi. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, lodówkę, czajnik oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu do dyspozycji gości pozostaje restauracja oraz bar przekąskowy przy basenie. W zależności od wybranej oferty, dostępne są opcje ze śniadaniami lub z wyżywieniem własnym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 1 zewnętrznego basenu ze świeżą wodą oraz wydzielonego brodzika dla dzieci. W obiekcie dostępne są także usługi masażu na życzenie, a na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bardzo miła i pomocna obsługa",
+  "Czystość i nowoczesny wystrój pokoi",
+  "Kameralna atmosfera i zadbany ogród",
+  "Bliskość centrum miejscowości"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dłuższego spaceru",
+  "Ograniczona liczba miejsc parkingowych",
+  "Brak basenu krytego i podgrzewanego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na publiczną, piaszczystą plażę zajmuje pieszo około 10-15 minut (dystans ok. 1-1,3 km)."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Rodos jest oddalony o około 15-16 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, dostępny jest jeden basen zewnętrzny i brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i posiada dla nich wydzielony brodzik, choć nie jest to typowy obiekt resortowy."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Faliraki, 851 05",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Port lotniczy Rodos (RHO)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Masaże na życzenie",
+  "Parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Faliraki",
+ "bars": 1,
+ "beachDistanceM": 1150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Deluxe",
+  "Triple Deluxe",
+  "Family Room",
+  "Junior Suite"
+ ],
+ "rooms": 25,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": -34.0311755,
+  "lon": 23.0487463,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "google.gr",
+  "hotels.com",
+  "rhodesislandhotels.com",
+  "booking.com",
+  "trivago.ie",
+  "madisonboutique.gr",
+  "agoda.com"
+ ],
+ "updated": "2026-12-03"
+}

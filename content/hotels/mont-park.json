@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:mont park",
+ "slug": "mont-park",
+ "name": "Mont Park",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/mont-park-pl/5065/610dd8_imageconverter-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Mont Park znajduje się w Benidormie na Costa Blanca, dokładnie w dzielnicy Rincon de Loix przy wschodnim krańcu plaży Levante. Jest to kameralny obiekt w jednym siedmiokondygnacyjnym budynku, otwarty w 1975 roku i remontowany w latach 90.",
+  "Obiekt jest polecanym miejscem dla par, znajomych oraz mniejszych rodzin szukających budżetowego wypoczynku w pobliżu morza i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel lezy okolo 150 metrow od szerokiej, piaszczystej i publicznej plazy Levante. Do scislego centrum oraz starego miasta w Benidormie jest stamtad okolo 2 kilometrow. Nalezy pamietac, ze sam obiekt usytuowany jest na wzniesieniu, co wiaze sie ze stromym podejściem w drodze powrotnej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gosci oddano 147 pokoi w wariantach jednoosobowych, dwuosobowych oraz trzyosobowych. W pokojach znajdują się pojedyncze łóżka zestawione razem, astandardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę oraz balkon w większości pomieszczeń. W pokojach nie ma lodówek ani czajników, a sejf jest płatny."
+  },
+  {
+   "title": "Wyzywienie i bary",
+   "text": "Na terenie obiektu dziala restauracja urzadzona w stylu tradycyjnej hiszpanskiej tawerny, w ktorej posilki serwowane sa w formie bufetu. Goscie moga korzystac z baru glownego oraz baru przy basenie. W ofercie dostepne sa sniadania, obiadokolacje lub pelne wyzywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje sie jeden odkryty basen ze slodka woda. Obiekt nie posiada basenu krytego, podgrzewanego, zjeżdzalni ani aquaparku. Do dyspozycji gosci jest natomiast pokoj gier z bilardem, natomiast strefa spa oraz silownia nie są dostępne."
+  }
+ ],
+ "pros": [
+  "Bardzo blisko plazy Levante",
+  "Smaczne domowe posilki",
+  "Czystosc i pomocna obsluga",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Polozenie na wzniesieniu ze stromym podejsciem",
+  "Brak lozek malzenskich w pokojach",
+  "Brak lodowek w pokojach",
+  "Male i wolno dzialajace windy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plazy?",
+   "a": "Plaża Levante znajduje się około 150 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko w Alicante jest oddalone o okolo 60 do 65 kilometrow."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjezdzalnie?",
+   "a": "Nie, na terenie hotelu znajduje sie tylko jeden odkryty basen ze slodka woda, bez zjeżdzalni i aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada miniklubu, animacji ani specjalnego zaplecza dla najmlodszych, ale mniejsze rodziny moga korzystac z bliskosci plazy."
+  },
+  {
+   "q": "Czy w hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi dziala w ogólnodostępnych miejscach i w pokojach."
+  }
+ ],
+ "address": "Calle de Manila 5, 03503 Benidorm, Alicante, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 62.5,
+ "airportName": "Alicante",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "restauracja",
+  "bar",
+  "pokoj gier",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rincón de Loix",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "znajomi",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1975,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 1999,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe twin",
+  "pokoje trzyosobowe"
+ ],
+ "rooms": 147,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5333262,
+  "lon": -0.1060894,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "guestreservations.com",
+  "thomascook.com",
+  "reserving.com",
+  "comunitatvalenciana.com",
+  "thebenidormguide.com",
+  "trivago.co.uk",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

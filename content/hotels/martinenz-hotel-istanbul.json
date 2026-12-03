@@ -1,0 +1,128 @@
+{
+ "id": "x:turcja:martinenz hotel istanbul",
+ "slug": "martinenz-hotel-istanbul",
+ "name": "Martinenz Hotel Istanbul",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Stambuł"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/turecko/istanbul/istanbul/martinenz-hotel-istanbul/5003/5e54c7e60e9b96ed95983c4887f914d4_zdj_2___niebo-244.jpg",
+ "city": "Stambuł",
+ "intro": [
+  "Martinenz Hotel Istanbul to trzygwiazdkowy obiekt miejski położony w Turcji, w historycznej dzielnicy Laleli na terenie Stambułu. Hotel mieści się w tradycyjnym, adaptowanym budynku na historycznym półwyspie miasta, około 20 minut spacerem od wybrzeża.",
+  "Obiekt stanowi dogodną bazę wypadową dla turystów nastawionych na zwiedzanie zabytków, par oraz osób podróżujących służbowo. Charakteryzuje się typowym dla centrum miejskiego profilem i nie posiada typowo kurortowego zaplecza z plażą czy dużymi basenami."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel znajduje się w ścisłym centrum turystycznym Stambułu w dzielnicy Fatih/Laleli, pod adresem Mesih Paşa Mahallesi, Koska Caddesi Nr 6. Najbliższe międzynarodowe lotnisko Stambuł (IST) oddalone jest o około 40 do 45 kilometrów. W pobliżu, w odległości około 1,5 do 2 kilometrów, zlokalizowany jest Wielki Bazar oraz najważniejsze zabytki miasta."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje łącznie 95 pokojami, mieszczącymi się w budynku otwartym w 1990 roku i całkowicie odnowionym w 2009 roku. W ofercie znajdują się pokoje typu Single, Double/Twin, Triple oraz Suite. Standardowe wyposażenie obejmuje klimatyzację, telewizor LCD z kanałami satelitarnymi, minibar, sejf oraz łazienkę z prysznicem lub wanną i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna oraz bar na tarasie, znany jako Terrace Restaurant and Bar, z którego roztacza się widok na miasto oraz Morze Marmara. W ofercie zazwyczaj dostępne są śniadania lub wyżywienie typu Bed & Breakfast oraz Half Board. Hotel nie oferuje standardowej formuły All Inclusive."
+  },
+  {
+   "title": "Rekreacja i relaks",
+   "text": "W strefie relaksu goście mogą skorzystać z tradycyjnej łaźni tureckiej czyli hammamu, sauny oraz zamówić płatne masaże. Obiekt nie posiada dużego zewnętrznego zaplecza basenowego, aquaparku, animacji ani mini klubu dla dzieci. Dostępne jest bezpłatne WiFi w wyznaczonych miejscach ogólnodostępnych oraz w pokojach."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja w historycznej dzielnicy Laleli umożliwiająca piesze dotarcie do zabytków",
+  "Taras widokowy z panoramą Stambułu i Morza Marmara",
+  "Dostęp do tradycyjnego hammamu i sauny na miejscu",
+  "Bliskość Wielkiego Bazaru i głównych placów miasta"
+ ],
+ "cons": [
+  "Starszy standard miejskiego hotelu trzygwiazdkowego",
+  "Hałas wynikający z typowo miejskiego położenia",
+  "Brak plaży w pobliżu i zaplecza basenowego",
+  "Potencjalnie słabszy zasięg internetu w niektórych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel nie ma własnej plaży ani bezpośredniego dostępu do morza. Do wybrzeża Morza Marmara jest około 1,5 do 2 kilometrów."
+  },
+  {
+   "q": "Jak daleko jest na najbliższe lotnisko?",
+   "a": "Odległość od portu lotniczego Stambuł (IST) wynosi około 40 do 45 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, obiekt nie posiada aquaparku ani dużego zaplecza basenowego z uwagi na swój miejski charakter."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest obiektem tylko dla dorosłych, jednak nie posiada animacji ani mini klubu dla dzieci."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, na terenie hotelu i w pokojach dostępne jest bezpłatne WiFi w wyznaczonych miejscach."
+  }
+ ],
+ "address": "Mesih Paşa Mahallesi, Koska Caddesi Nr 6, Stambuł, Turcja",
+ "adultsOnly": false,
+ "airportKm": 42.5,
+ "airportName": "Port lotniczy Stambuł (IST)",
+ "amenities": [
+  "Restauracja",
+  "Bar na tarasie",
+  "Hammam",
+  "Sauna",
+  "Masaże",
+  "Sejf w pokoju",
+  "Minibar",
+  "Windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Laleli / Fatih",
+ "bars": 1,
+ "beachDistanceM": 1750,
+ "beachType": "brak plaży",
+ "centerKm": 1.5,
+ "goodFor": [
+  "zwiedzanie",
+  "pary",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 1,
+ "roomTypes": [
+  "Single",
+  "Double/Twin",
+  "Triple",
+  "Suite"
+ ],
+ "rooms": 95,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.0091917,
+  "lon": 28.9573802,
+  "src": "osm"
+ },
+ "sources": [
+  "otelmartinenz.com",
+  "yandex.com",
+  "omodoo.com",
+  "istanbul-turkeyhotels.com",
+  "expedia.com",
+  "booking.com",
+  "agoda.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-03"
+}

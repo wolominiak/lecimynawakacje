@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:manaus",
+ "slug": "manaus",
+ "name": "Manaus",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "El Arenal"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/el-arenal/manaus/2527/2-228.jpg",
+ "city": "El Arenal",
+ "intro": [
+  "Hotel Manaus to kameralny, trzykwiazdkowy obiekt położony na Majorce w miejscowości El Arenal, w dzielnicy Llucmajor. Sześciopiętrowy budynek oferuje około 101 do 195 pokoi i znajduje się w okolicy tętniącej życiem, niedaleko lokalnego centrum.",
+  "Obiektywnie jest to budżetowa propozycja polecana głównie parom oraz grupom znajomych, którzy szukają zakwaterowania blisko plaży i lokalnych atrakcji nocnych. Hotel nie jest nastawiony na rodziny z dziećmi ze względu na brak animacji i dedykowanych stref dla najmłodszych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w El Arenal na Majorce, około 5 do 6 kilometrów od portu lotniczego Palma de Mallorca. Publiczna, piaszczysta plaża Playa de Palma oddalona jest od obiektu o około 500-600 metrów. Plaża nie jest prywatna, a leżaki oraz parasole są tam płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jednoosobowe, dwuosobowe w wariancie standardowym lub z widokiem oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, telewizor z płaskim ekranem, telefon oraz balkon. Korzystanie z sejfu i minibaru wiąże się często z dodatkowymi opłatami."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z restauracji bufetowej serwującej dania kuchni lokalnej i międzynarodowej oraz z baru przy basenie. Dostępne opcje wyżywienia obejmują zazwyczaj śniadania lub wariant HB, który zawiera śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen z tarasem słonecznym oraz jacuzzi. Hotel nie posiada krytego basenu ani własnego aquaparku, jednak w pobliżu mieści się park wodny Aqualand. W obiekcie brak jest siłowni, spa, animacji oraz mini klubu."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko plaży i życia nocnego",
+  "Smaczne posiłki w formie bufetu",
+  "Miła obsługa i dbałość o czystość",
+  "Obecność basenu z jacuzzi i tarasem"
+ ],
+ "cons": [
+  "Starsze wnętrza wymagające odświeżenia",
+  "Słaba izolacja akustyczna i cienkie ściany",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Dodatkowe opłaty za sejf i minibar w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 500 do 600 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Palma de Mallorca wynosi około 5 do 6 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Na terenie hotelu nie ma zjeżdżalni ani aquaparku, ale w pobliżu zlokalizowany jest miastowy park wodny Aqualand."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w wyznaczonych strefach ogólnodostępnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, przez co jest polecany głównie dorosłym."
+  }
+ ],
+ "address": "Carrer Josep Maria Quadrado, 7, 07600 S'Arenal",
+ "adultsOnly": false,
+ "airportKm": 5.5,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Jacuzzi",
+  "Wi-Fi w strefach ogólnych",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Llucmajor / Playa de Palma",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe standardowe",
+  "pokoje dwuosobowe z widokiem na las lub basen",
+  "pokoje rodzinne"
+ ],
+ "rooms": 148,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.4969913,
+  "lon": 2.754568,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelmanaus.com",
+  "agoda.com",
+  "google.com",
+  "h-rez.com",
+  "hotels-in-mallorca.net",
+  "travelweekly.com",
+  "kayak.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-03"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:indigo inn casa",
+ "slug": "indigo-inn-casa",
+ "name": "Indigo Inn Casa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Hersonissos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/hersonissos/indigo-inn-casa/c7b5953481ec0f6bd7681.jpg",
+ "city": "Hersonissos",
+ "intro": [
+  "Indigo Inn Casa to 4-gwiazdkowy hotel położony w centrum miejscowości Hersonissos na Kretce, ok. 25-26 km od lotniska w Heraklionie. Obiekt charakteryzuje się nowoczesnym, minimalistycznym designem w stylu boho i ma kameralny charakter boutique z łączną liczbą ok. 130 pokoi.",
+  "Hotel jest przeznaczony wyłącznie dla osób dorosłych (Adults Only, min. wiek to 17/18 lat) i dedykowany głównie dla par oraz osób szukających wypoczynku blisko miejskiego życia, sklepów i atrakcji Hersonissos."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centralnej części Hersonissos, co zapewnia łatwy dostęp do miejskich atrakcji. Odległość do morza wynosi około 80-100 metrów. W pobliżu znajduje się publiczna, piaszczysto-żwirowa plaża."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 130 pokoi urządzonych w minimalistycznym stylu. Na wyposażenie składa się klimatyzacja, telewizor, lodówka lub chłodziarka, sejf oraz łazienka z prysznicem i zestawem kosmetyków. Każdy pokój posiada także balkon lub taras z meblami ogrodowymi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działają restauracje serwujące m.in. świeżą kuchnię kreteńską oraz dania w stylu zdrowej żywności. Dostępne są bary przy basenie oferujące koktajle. Goście mogą wybierać spośród opcji ze śniadaniami lub w formule ze śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym basen typu infinity oraz baseny podgrzewane w sezonie, wokół których gra muzyka DJ-a. Na terenie obiektu znajduje się siłownia, centrum fitness oraz strefa SPA. Hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt skierowany jest wyłącznie do dorosłych gości, co sprzyja spokojnemu wypoczynkowi. To dobra propozycja dla par oraz osób ceniących nowoczesny design i bliskość miejskiego życia."
+  }
+ ],
+ "pros": [
+  "Nowoczesny, minimalistyczny design w stylu boho",
+  "Dobra lokalizacja w centrum miasteczka i blisko plaży",
+  "Smaczne jedzenie i miła obsługa",
+  "Bezpłatne Wi-Fi i parking na terenie obiektu"
+ ],
+ "cons": [
+  "Kompaktowe rozmiary łazienek w niektórych pokojach",
+  "Brak zjeżdżalni i aquaparku",
+  "Plaża jest publiczna, a w specyfikacji brak informacji o prywatnej strefie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest oddalony o około 80-100 metrów od morza."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Heraklionie wynosi około 25-26 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych (Adults Only, min. wiek 17/18 lat)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Eleftheriou Venizelou 1 / Agiou Vassiliou 1, 70014 Limenas Chersonissou",
+ "adultsOnly": true,
+ "airportKm": 25.5,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "Parking",
+  "Baseny zewnętrzne",
+  "Basen infinity",
+  "Siłownia",
+  "SPA",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Hersonissos - centrum",
+ "bars": 2,
+ "beachDistanceM": 90,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pory",
+  "dorośli",
+  "wypoczynek miejski"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, telewizorem, lodówką, sejfem, łazienką z prysznicem oraz balkonem lub tarasem."
+ ],
+ "rooms": 130,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3127115,
+  "lon": 25.3956137,
+  "src": "osm"
+ },
+ "sources": [
+  "grhotels.gr",
+  "mapcarta.com",
+  "gtp.gr",
+  "hersonissoshotels.net",
+  "thomascook.com",
+  "hotels.com",
+  "indigosuitescollection.gr",
+  "google.gr"
+ ],
+ "updated": "2026-12-03"
+}

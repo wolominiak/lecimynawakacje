@@ -1,0 +1,121 @@
+{
+ "id": "x:grecja:regina mare",
+ "slug": "regina-mare",
+ "name": "Regina Mare",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Paralia Katerinis"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/paralia-katerinis/regina-mare/8160/4_imageconverter-php-244.jpeg",
+ "city": "Paralia Katerinis",
+ "intro": [
+  "Regina Mare to trzygwiazdkowy hotel położony w miejscowości Paralia Katerinis na Riwierze Olimpijskiej w Grecji. Obiekt usytuowany jest w samym centrum, bezpośrednio przy reprezentacyjnym deptaku pieszym naprzeciwko kościoła Agia Fotini.",
+  "Hotel oferuje kameralną atmosferę i jest polecany głównie dla par oraz osób szukających wypoczynku blisko miejskich atrakcji, sklepów i życia nocnego. Bliskość plaży oraz centralna lokalizacja sprawiają, że to dobra baza wypadowa do zwiedzania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum Paralia Katerinis, tuż przy oświetlonym deptaku pieszym. Odległość do szerokiej, piaszczystej i publicznej plaży wynosi około 20-50 metrów, a dojście do niej prowadzi przez deptak. Leżaki i parasole na plaży są dodatkowo płatne i często wymagają zakupu napoju w barze plażowym. Najbliższe lotnisko w Salonikach oddalone jest o około 95-100 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 55 do 60 pokoi zlokalizowanych w jednym budynku hotelowym, który powstawał od lat 80. XX wieku i był wielokrotnie odnawiany, w tym nowsze pokoje Premium zbudowane w 2020 roku. Goście mogą wybierać spośród pokoi typu Economy, Standard, Premium, Superior oraz Junior Suites, w tym opcji rodzinnych i łączonych. Standardowe wyposażenie obejmuje klimatyzację, balkon, łazienkę z prysznicem i suszarką do włosów, telewizor z płaskim ekranem, minilodówkę, sejf oraz telefon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna oraz bar z tarasem przy deptaku. W restauracji serwowane są śniadania w formie bufetu oraz kolacje z daniami kuchni greckiej i śródziemnomorskiej. W standardowych ofertach biur podróży nie ma pełnej formuły All Inclusive, a najczęściej dostępne są pakiety ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt nie posiada basenów ani krytych, ani podgrzewanych. W ofercie hotelu brakuje również aquaparku, zjeżdżalni, strefy spa, siłowni, mini klubu oraz animacji dla gości. Na terenie całego hotelu można bezpłatnie korzystać z sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w ścisłym centrum",
+  "Bardzo blisko szerokiej i piaszczystej plaży",
+  "Nowsze pokoje Premium z 2020 roku",
+  "Smaczne posiłki i miła obsługa"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Hałas związany z położeniem przy tętniącym życiem deptaku",
+  "Brak własnej plaży i bezpłatnych leżaków",
+  "Brak strefy spa, siłowni i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel oddalony jest o około 20 do 50 metrów od plaży, a droga do niej prowadzi przez deptak."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Salonikach wynosi około 95 do 100 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada infrastruktury dziecięcej, takiej jak mini klub, animacje czy strefa dla dzieci, przez co nie jest specjalnie przystosowany dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "ul. Agias Paraskevis 1, 60100 Paralia Katerini",
+ "adultsOnly": false,
+ "airportKm": 97.5,
+ "airportName": "Lotnisko Saloniki im. Macedonii",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja główna",
+  "Bar z tarasem",
+  "Sejf w pokoju",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Olimpijska",
+ "bars": 1,
+ "beachDistanceM": 35,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku blisko miejskich atrakcji"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1980,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Economy",
+  "Pokoje Standard",
+  "Pokoje Premium",
+  "Pokoje Superior",
+  "Junior Suites"
+ ],
+ "rooms": 57,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.1565975,
+  "lon": 27.8662159,
+  "src": "osm"
+ },
+ "sources": [
+  "reginamare.com.gr",
+  "reserve-online.net",
+  "r.pl"
+ ],
+ "updated": "2026-12-03"
+}

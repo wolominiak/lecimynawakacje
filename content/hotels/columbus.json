@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:columbus",
+ "slug": "columbus",
+ "name": "Columbus",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Playa de Las Américas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/playa-de-las-americas/columbus-pl/a5e18831d368494f8285f435a90a1593_1.jpg",
+ "city": "Playa de Las Américas",
+ "intro": [
+  "Hotel Columbus położony jest w miejscowości Playa de Las Américas na Teneryfie, w dzielnicy Arona, w samym centrum kurortu blisko strefy rozrywkowej i handlowej. Obiekt składa się z dwóch 6-piętrowych budynków mieszczących około 476 do 480 pokoi.",
+  "Ten 3-gwiazdkowy obiekt o charakterze rozrywkowym polecany jest dla par, grup znajomych oraz rodzin z dziećmi, które szukają noclegu w centralnej części kurortu z dobrym dostępem do lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Playa de Las Américas, co zapewnia łatwy dostęp do sklepów i klubów. Najbliższe publiczne i piaszczyste plaże, takie jak Playa de Troya czy Playa de las Vistas, oddalone są o około 700-800 metrów. Leżaki oraz parasole na plaży są dodatkowo płatne. Odległość od lotniska Teneryfa Południe wynosi około 16-17 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, studia oraz apartamenty z jedną sypialnią w dwóch budynkach. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor, balkon lub taras oraz bezpłatne Wi-Fi (sejf jest płatny). Wybrane typy zakwaterowania, takie jak studia i apartamenty, posiadają dodatkowo aneks kuchenny z lodówką i kuchenką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt oferuje wyżywienie w ramach formuły All Inclusive, która obejmuje śniadania, obiady i kolacje w formie bufetu w restauracji głównej. W ciągu dnia w wyznaczonych godzinach dostępne są także przekąski oraz lokalne napoje bezalkoholowe i alkoholowe. Do dyspozycji gości jest również bar w holu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się 4 odkryte baseny, w tym jeden dla dzieci oraz jeden podgrzewany zimą, a także kryty basen w strefie spa. Hotel nie posiada zjeżdżalni ani aquaparku. Goście mogą korzystać z siłowni, pokoju gier z bilardem oraz strefy spa z sauną i jacuzzi, która jest dodatkowo płatna."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzieloną strefę oraz mini klub. Na terenie obiektu dostępny jest również basen dedykowany dzieciom. W hotelu organizowane są programy animacyjne i rozrywkowe."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja w centrum blisko życia nocnego i sklepów",
+  "Urozmaicone posiłki w formule All Inclusive",
+  "Czystość i miła obsługa",
+  "Cztery baseny na terenie obiektu"
+ ],
+ "cons": [
+  "Duży tłok w szczycie sezonu",
+  "Hałas wynikający z centralnego położenia blisko klubów",
+  "Płatne dodatkowo udogodnienia w pokojach, takie jak sejf"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystych, publicznych plaż wynosi około 700-800 metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Najbliższe lotnisko, Port lotniczy Teneryfa Południe, oddalone jest o około 16-17 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, ale są 4 odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje mini klub, strefę dla dzieci, brodzik oraz programy animacyjne."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w hotelu."
+  }
+ ],
+ "address": "Av. Santiago Puig, 8, 38660 Playa de las Américas, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Port lotniczy Teneryfa Południe",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "spa",
+  "pokój gier",
+  "bar"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Arona",
+ "bars": 1,
+ "beachDistanceM": 750,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe (Double/Twin) z klimatyzacją, łazienką i balkonem",
+  "studia z aneksem kuchennym i wyposażeniem",
+  "apartamenty z jedną sypialnią i aneksem kuchennym"
+ ],
+ "rooms": 478,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0609571,
+  "lon": -16.7272933,
+  "src": "osm"
+ },
+ "sources": [
+  "knhoteles.com",
+  "thomascook.com",
+  "hrs.com",
+  "google.com",
+  "islas.co.uk",
+  "trip.com",
+  "tui.co.uk",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

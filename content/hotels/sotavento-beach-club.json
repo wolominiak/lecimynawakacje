@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:sotavento beach club",
+ "slug": "sotavento-beach-club",
+ "name": "Sotavento Beach Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Costa Calma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/costa-calma/sotavento-beach-club-pl/1043/fe65875da165ff949188e26303b0b22f_186-jqn6922-244.jpg",
+ "city": "Costa Calma",
+ "intro": [
+  "Sotavento Beach Club to rozległy kompleks wypoczynkowy położony w centrum miejscowości Costa Calma na Fuerteventurze. Obiekt wyróżnia się niską zabudową w stylu arabsko-andaluzyjskim oraz zadbanym ogrodem z palmami, tworząc kameralną i spokojną atmosferę dla odwiedzających.",
+  "Hotel oferuje przestronne apartamenty z aneksami kuchennymi oraz bogate zaplecze sportowo-rekreacyjne. Jest to obiekt chętnie wybierany przez rodziny z dziećmi oraz pary szukające wypoczynku blisko szerokiej, piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum Costa Calma, co zapewnia łatwy dostęp do sklepów i restauracji w odległości kilku minut spacerem. Odległość od najbliższego lotniska na Fuerteventurze wynosi około 62-64 km. Do publicznej, szerokiej i piaszczystej plaży jest około 50-400 metrów w zależności od usytuowania na rozległym terenie kompleksu. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W skład obiektu wchodzi około 310 apartamentów standardowych i rodzinnych w budynkach o niskiej zabudowie. Każdy pokój składa się z sypialni oraz salonu z rozkładanymi sofami, a także łazienki z wanną lub prysznicem, bidetem i suszarką. Standardowe wyposażenie obejmuje balkon lub taras, telewizor satelitarny, płatny sejf oraz aneks kuchenny z lodówką, płytą grzewczą i czajnikiem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa główna restauracja bufetowa serwująca dania kuchni międzynarodowej. Do dyspozycji gości są także dwa bary przy basenie - El Teide oraz spokojniejszy El Taburiente - a także teatr i bar wieczorny. Oferta obejmuje formułę All Inclusive z posiłkami w formie bufetu oraz wybranymi napojami i przekąskami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa odkryte baseny, z których jeden jest podgrzewany w okresie zimowym. Aktywni podróżni mogą skorzystać z siłowni, kortów tenisowych, boiska do siatkówki oraz zajęć fitness. Centrum SPA oferuje saunę, masaże oraz zabiegi pielęgnacyjne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano osobny brodzik oraz tradycyjny plac zabaw ze ślizgawkami. Hotel oferuje również mini klub dla dzieci oraz urozmaicony program animacyjny. Obiekt nie posiada dużego aquaparku ze zjeżdżalniami wodnymi."
+  }
+ ],
+ "pros": [
+  "Bliskość szerokiej i piaszczystej plaży",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Smaczne i zróżnicowane posiłki",
+  "Zadbany teren zielony z ogrodem",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Powtarzalność niektórych śniadań",
+  "Dodatkowo płatny sejf w pokoju",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Odległość od plaży wynosi od 50 do 400 metrów w zależności od punktu wyjścia na terenie rozległego kompleksu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Odległość z lotniska na Fuerteventurze wynosi około 62 do 64 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku ani zjeżdżalni wodnych, ale oferuje baseny oraz plac zabaw dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi. Na miejscu znajduje się brodzik, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach publicznych."
+  }
+ ],
+ "address": "Av. Jahn Reisen, 3, 35627 Pájara",
+ "adultsOnly": false,
+ "airportKm": 63,
+ "airportName": "Fuerteventura",
+ "amenities": [
+  "basen odkryty",
+  "basen podgrzewany",
+  "brodzik dla dzieci",
+  "restauracja",
+  "bary",
+  "centrum SPA",
+  "siłownia",
+  "korty tenisowe",
+  "boisko do siatkówki",
+  "mini klub",
+  "animacje",
+  "Wi-Fi w miejscach publicznych"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Calma",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "pools": 2,
+ "privateBeach": false,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty standardowe i rodzinne z sypialnią, salonem z rozkładanymi sofami, łazienką, balkonem lub tarasem oraz aneksem kuchennym."
+ ],
+ "rooms": 310,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.1652887,
+  "lon": -14.2226541,
+  "src": "osm"
+ },
+ "sources": [
+  "sotaventobeachclub.com",
+  "mapy.com",
+  "hotels-in-fuerteventura.com",
+  "goibibo.com",
+  "fuerteventurahotelsmix.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-03"
+}

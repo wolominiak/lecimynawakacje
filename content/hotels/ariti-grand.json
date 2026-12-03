@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:ariti grand",
+ "slug": "ariti-grand",
+ "name": "Ariti Grand",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Miasto Korfu"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/korfu/ariti-grand-pl/4038/c91ce3d0a3b68d272288d-244.jpg",
+ "city": "Korfu",
+ "intro": [
+  "Hotel Ariti Grand zlokalizowany jest w Grecji, na wyspie Korfu, w miejscowości Korfu, w malowniczej dzielnicy Kanoni. Obiekt usytuowany jest na nadlagunowym wzgórzu z widokiem na jezioro Chalikiopoulou oraz zatokę.",
+  "Obiekt polecany jest głównie parami, osobom szukającym bazy wypadowej do zwiedzania miasta oraz podróżnym nastawionym na bliskość lotniska. Hotel dysponuje 156 pokojami rozmieszczonymi na 6 piętrach w budynku głównym otoczonym ogrodami."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt nie leży bezpośrednio przy plaży. Najbliższe plaże, takie jak Mon Repos, oddalone są o około 2,2 km. Jest to plaża miejska i publiczna, piaszczysto żwirowa, nienależąca do hotelu, gdzie leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel posiada 156 pokoi i suit rozmieszczonych na 6 piętrach. Do wyboru są pokoje jedno i dwuosobowe z widokiem na ogród, basen, góry lub jezioro, a także pokoje rodzinne i suity. Wyposażenie obejmuje klimatyzację, balkon lub taras, łazienkę, telewizor, zestaw do parzenia kawy i herbaty, małą lodówkę oraz sejf."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja główna, w której serwowane są śniadania i obiadokolacje w formie bufetu. Do dyspozycji gości są również bar główny, bar przekąskowy oraz bar przy basenie. Oferta standardowo obejmuje śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 odkryty basen ze słodką wodą o charakterze sezonowym oraz wydzielona część dla dzieci. Hotel nie posiada aquaparku, zjeżdżalni ani krytych basenów. Brak także dedykowanego mini klubu dla dzieci oraz zorganizowanych animacji."
+  }
+ ],
+ "pros": [
+  "pomocny personel",
+  "smaczne śniadania",
+  "czyste i zadbane pokoje",
+  "ładne widoki na lagunę i basen",
+  "bliskość przystanku autobusowego i miasta"
+ ],
+ "cons": [
+  "spore oddalenie od właściwych plaż",
+  "hałas związany z bliskością lotniska i lądującymi samolotami",
+  "wczesne godziny zamknięcia basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Najbliższe plaże, takie jak Mon Repos, oddalone są o około 2,2 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Korfu wynosi około 1,5 do 4 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach i pokojach."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada wydzieloną część dla dzieci w basenie, jednak nie ma dedykowanego mini klubu ani zorganizowanych animacji."
+  }
+ ],
+ "address": "ul. Nafsikas 41, 491 00 Korfu",
+ "adultsOnly": false,
+ "airportKm": 2.5,
+ "airportName": "Lotnisko Korfu Ioannis Kapodistrias",
+ "amenities": [
+  "Wi-Fi",
+  "klimatyzacja",
+  "basen odkryty",
+  "sejf",
+  "zestaw do parzenia kawy i herbaty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kanoni",
+ "bars": 3,
+ "beachDistanceM": 2200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 3.7,
+ "goodFor": [
+  "pary",
+  "zwiedzanie miasta",
+  "bliskość lotniska"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1976,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe",
+  "pokoje rodzinne",
+  "suity"
+ ],
+ "rooms": 156,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5932765,
+  "lon": 19.9186251,
+  "src": "osm"
+ },
+ "sources": [
+  "google.gr",
+  "hotelbrain.com",
+  "enchantingtravels.com",
+  "reserve-online.net",
+  "hotels.com",
+  "corfugreecehotels.com",
+  "gtp.gr",
+  "hotelplanner.com"
+ ],
+ "updated": "2026-12-03"
+}

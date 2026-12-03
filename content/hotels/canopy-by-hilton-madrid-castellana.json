@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:canopy by hilton madrid castellana",
+ "slug": "canopy-by-hilton-madrid-castellana",
+ "name": "Canopy By Hilton Madrid Castellana",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/canopy-by-hilton-madrid-castellana/f0af8cfe9583a07ab8225.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Canopy By Hilton Madrid Castellana to czterogwiazdkowy hotel o charakterze miejskim i biznesowym, zlokalizowany w dynamicznej dzielnicy finansowej AZCA w Madrycie. Obiekt mieści się w czternastopiętrowym budynku, który został gruntownie przebudowany i otwarty w nowej odsłonie w 2021 roku.",
+  "Hotel oferuje 314 nowoczesnych pokoi i suit. Jest polecany przede wszystkim parom, podróżnym miejskim, klientom biznesowym oraz fanom piłki nożnej ze względu na bliską odległość od stadionu Santiago Bernabéu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Obiekt leży w Madrycie, w dzielnicy finansowej AZCA / Cuatro Caminos, pod adresem Plaza Carlos Trías Bertrán 4. Odległość od ścisłego centrum miasta wynosi około 4 km. Najbliższe międzynarodowe lotnisko Madryt-Barajas oddalone jest o około 14 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 314 pokoi rozlokowanych na 14 piętrach budynku. W ofercie znajdują się pokoje standardowe oraz suity. Każdy z nich wyposażony jest w klimatyzację, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty, żelazko oraz bezpłatny dostęp do internetu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje i bary, w tym Canopy Central oraz food truck z tapas zlokalizowany na tarasie. Hotel nie oferuje formuły All Inclusive, a dostępne opcje wyżywienia obejmują śniadania lub wyżywienie częściowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego znajdującego się na dachu. Hotel dysponuje również całodobowym centrum fitness oraz nowoczesnym zapleczem biznesowym. W obiekcie nie ma aquaparku, krytych basenów ani animacji."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w dzielnicy finansowej",
+  "Nowoczesny design po gruntownej przebudowie",
+  "Bardzo miły personel",
+  "Smaczne śniadania"
+ ],
+ "cons": [
+  "Wolno działające windy",
+  "Niewielki basen na dachu",
+  "Brak formuły All Inclusive",
+  "Brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Madryt-Barajas wynosi około 14 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen lub aquapark?",
+   "a": "Hotel posiada jeden zewnętrzny basen sezonowy na dachu (rooftop). W obiekcie nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter miejski i biznesowy. Nie posiada mini klubu, strefy dla dzieci ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości na terenie obiektu."
+  }
+ ],
+ "address": "Plaza Carlos Trías Bertrán 4, 28020 Madryt",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Madryt-Barajas",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen na dachu",
+  "Restauracje i bary",
+  "Zaplecze biznesowe",
+  "Pet-friendly"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "AZCA / Cuatro Caminos",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "podróżni miejscy",
+  "klienci biznesowi",
+  "fani piłki nożnej"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1985,
+ "pools": 1,
+ "privateBeach": null,
+ "renovated": 2021,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, minibarem, sejfem i zestawem do kawy",
+  "Suity o podwyższonym standardzie"
+ ],
+ "rooms": 314,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4514577,
+  "lon": -3.6935409,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "hilton.com",
+  "travelweekly.com",
+  "hoteldesigns.net",
+  "reddit.com",
+  "esmadrid.com",
+  "google.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-03"
+}

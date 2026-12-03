@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:tinerfe garden",
+ "slug": "tinerfe-garden",
+ "name": "Tinerfe Garden",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/tinerfe-garden/3a27e034f08d047f97d0c.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Tinerfe Garden to budżetowy kompleks bungalowów położony w popularnej miejscowości Costa Adeje na Teneryfie, w dzielnicy San Eugenio. Obiekt oferuje kameralną atmosferę i składa się z niskich budynków rozlokowanych na terenie przypominającym osiedle.",
+  "Hotel jest polecany głównie oszczędnym turystom oraz parom, które szukają tańszej bazy wypadowej blisko lokalnych atrakcji i sklepów. Dzięki aneksom kuchennym w pokojach dobrze sprawdzi się również dla osób preferujących samodzielne przygotowywanie posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Costa Adeje przy ulicy Calle Avenida Los Pueblos 24, około 17 km od lotniska Reina Sofía. Do najbliższej publicznej, piaszczystej plaży jest około 500 do 700 metrów, co zajmuje w granicach 10 minut spacerem. Plaża nie jest prywatna, a leżaki i parasole są tam płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się apartamenty typu studio oraz lokale z jedną lub dwiema sypialniami. Każdy pokój wyposażony jest w aneks kuchenny z lodówką i kuchenką mikrofalową, prywatną łazienkę, telewizor z płaskim ekranem oraz taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen zewnętrzny z otaczającym go tarasem słonecznym, który w sezonie zimowym bywa podgrzewany. Hotel nie posiada rozbudowanego aquaparku ani dedykowanego mini klubu dla dzieci, jednak w bezpośrednim sąsiedztwie ulokowany jest park wodny Aqualand."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt dysponuje restauracją lub pizzerią działającą w formule á la carte oraz barem przy basenie. Większość ofert opiera się na formule bez wyżywienia z myślą o samodzielnym gotowaniu lub zawiera jedynie podstawowe opcje."
+  }
+ ],
+ "pros": [
+  "Świetna i centralna lokalizacja w Costa Adeje",
+  "Bliskość plaży, sklepów oraz atrakcji",
+  "Przyjemna strefa basenowa",
+  "Przystępne ceny noclegów"
+ ],
+ "cons": [
+  "Przestarzałe wyposażenie i wystrój niektórych wnętrz",
+  "Dodatkowe opłaty za klimatyzację, sejf oraz Wi-Fi",
+  "Brak rozbudowanego zaplecza dla dzieci i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 500-700 metrów, czyli w przybliżeniu 10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Hotel oddalony jest o około 17 km od lotniska Reina Sofía (TFS) na południu wyspy."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie ma własnego aquaparku, ale park wodny Aqualand znajduje się w jego bezpośrednim sąsiedztwie."
+  },
+  {
+   "q": "Czy w pokojach jest dostępny aneks kuchenny?",
+   "a": "Tak, apartamenty typu studio oraz z sypialniami są wyposażone w aneks kuchenny z lodówką i kuchenką mikrofalową."
+  },
+  {
+   "q": "Czy Wi-Fi jest darmowe?",
+   "a": "Wi-Fi jest dostępne, ale często jest dodatkowo płatne lub ograniczone do wyznaczonych stref."
+  }
+ ],
+ "address": "Calle Avenida Los Pueblos 24, 38660 Costa Adeje, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 17,
+ "airportName": "Reina Sofia",
+ "amenities": [
+  "basen zewnętrzny",
+  "Wi-Fi",
+  "bar przy basenie",
+  "restauracja á la carte",
+  "taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "San Eugenio",
+ "bars": 1,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "oszczędni turyści",
+  "pary"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty typu studio",
+  "Apartamenty z 1-2 sypialniami z aneksem kuchennym i tarasem"
+ ],
+ "rooms": 75,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0788442,
+  "lon": -16.7310891,
+  "src": "osm"
+ },
+ "sources": [
+  "tinerfegarden.com",
+  "thomascook.com",
+  "agoda.com",
+  "hotelsadeje.com",
+  "toptenerifehotels.com",
+  "oyster.com",
+  "onthebeach.ie",
+  "trip.com"
+ ],
+ "updated": "2026-12-03"
+}

@@ -1,0 +1,118 @@
+{
+ "id": 35383,
+ "slug": "bomo-zoe",
+ "name": "Bomo Zoe",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Thassos",
+  "Limenaria"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/bomo-zoe-obiekt-1580139963-570-428.jpg",
+ "city": "Limenaria",
+ "intro": [
+  "Hotel Bomo Zoe położony jest w Grecji na wyspie Thassos, w malowniczej miejscowości Limenaria, w rejonie zatoki Trypiti. Obiekt składa się z 12 budynków w stylu greckiej wioski, usytuowanych na wzniesieniu z pięknym widokiem.",
+  "Kompleks oferuje 102 pokoje po generalnym remoncie w 2019 roku. Hotel jest przyjazny rodzinom z dziećmi oraz parom szukającym spokojnego wypoczynku blisko natury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Plaża Trypiti znajduje się w odległości 300-500 metrów od hotelu, co zajmuje kilka minut spacerem. Jest to plaża piaszczysta z malowniczą jaskinią, ogólnodostępna, gdzie leżaki, parasole i ręczniki są dostępne w ramach infrastruktury hotelowej. Do centrum miejscowości Limenaria jest około 3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Superior Double, Deluxe Double, Superior Family Room, Deluxe Family Room oraz Deluxe Triple Room. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, bezpłatne Wi-Fi, mini lodówkę, sejf oraz łazienkę z prysznicem lub hydromasażem. Pokoje posiadają także balkon lub taras, moskitiery oraz zestaw kosmetyków, szlafroki i kapcie."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna oraz restauracja i tawerna Fish Bone. Goście mogą korzystać również z barów, takich jak Pool Bar przy basenie oraz Retro Bar 1992. Formuła wyżywienia obejmuje między innymi śniadania lub opcje ze zróżnicowanym wyżywieniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "W hotelu znajduje się basen zewnętrzny oraz brodzik dla dzieci. Do dyspozycji gości jest także plac zabaw, pokój gier z bilardem, piłkarzykami i tenisem stołowym, a także dzienne animacje. Po rozległym terenie na wzniesieniu kursują meleksy."
+  },
+  {
+   "title": "Wellness i usługi",
+   "text": "Hotel oferuje strefę spa, saunę hammam, masaże oraz zabiegi kosmetyczne, przy czym część usług dostępna jest w pobliskim hotelu partnerskim Blue Dream Palace. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi. Obiekt akceptuje zwierzęta i nie jest przeznaczony wyłącznie dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Piękny widok z wzniesienia",
+  "Bliskość urokliwej plaży Trypiti",
+  "Generalny remont przeprowadzony w 2019 roku",
+  "Smaczne posiłki i miła obsługa"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu wymagające korzystania z meleksów",
+  "Sporadyczne niedogodności związane z oczekiwaniem na transport na terenie obiektu",
+  "Odległość od centrum Limenaria wynosząca 3 km"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się w odległości około 300-500 metrów od hotelu, co stanowi kilka minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość?",
+   "a": "Najbliższe lotnisko to port lotniczy w Kawali Megas Alexandros, oddalony o około 40 km w linii prostej (ok. 60 km drogą lądową i promem)."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi, oferuje brodzik, plac zabaw oraz dzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Fakty nie wspominkają o obecności aquaparku, hotel dysponuje basenem zewnętrznym i brodzikiem."
+  }
+ ],
+ "address": "Trypiti, Limenaria 640 02, Grecja",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Lotnisko w Kawali (Megas Alexandros)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Sauna",
+  "Plac zabaw",
+  "Pokój gier",
+  "Meleksy transportowe"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Trypiti",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior Double",
+  "Deluxe Double",
+  "Superior Family Room",
+  "Deluxe Family Room",
+  "Deluxe Triple Room"
+ ],
+ "rooms": 102,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [],
+ "updated": "2026-12-03"
+}

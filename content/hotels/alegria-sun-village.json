@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:alegria sun village",
+ "slug": "alegria-sun-village",
+ "name": "Alegria Sun Village",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/alegria-sun-village-pl/4940/5e280c01ea0ba27ba41df-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Alegria Sun Village to czterogwiazdkowy hotel położony w miejscowości Lloret de Mar na hiszpanie Costa Brava. Obiekt usytuowany jest w pobliżu malowniczej zatoki i plaży Sa Caleta oraz zamku Castell d'en Plaja, oferując dogodną bazę wypadową do zwiedzania okolicy.",
+  "Hotel ma charakter miejski i jest polecany głównie parom oraz turystom szukającym wypoczynku blisko centrum i plaży. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, dlatego goście mogą liczyć na zróżnicowaną ofertę rekreacyjną."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 100 do 300 metrów od publicznej, piaszczystej plaży, do której można dojść w 3 do 5 minut spacerem. Plaża nie jest prywatna, a leżaki i parasole są dostępne za dodatkową opłatą. Najbliższe lotnisko w Gironie oddalone jest o około 30 km, a do ścisłego centrum Lloret de Mar można dotrzeć w niespełna 5 minut pieszo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się głównie pokoje dwuosobowe z możliwością dostawki. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, lodówkę, biurko, umeblowany balkon lub taras oraz łazienkę z prysznicem. Za korzystanie z sejfu pobierana jest dodatková opłata."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu podczas śniadań, obiadów i kolacji. Do dyspozycji gości jest również bar przy basenie oraz kawiarnia. Dostępna opcja All Inclusive obejmuje posiłki bufetowe, wybrane napoje alkoholowe i bezalkoholowe oraz przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny sezonowe oraz taras słoneczny z leżakami, natomiast hotel nie posiada basenów krytych, podgrzewanych ani aquaparku ze zjeżdżalniami. W ramach rekreacji można korzystać z siłowni, sali fitness, tenisa stołowego, bilarda, a także programu animacyjnego i muzyki na żywo."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży oraz ścisłego centrum Lloret de Mar",
+  "Darmowe Wi-Fi na terenie całego hotelu",
+  "Miła obsługa i smaczne śniadania",
+  "Dostęp do basenów zewnętrznych oraz opcji All Inclusive"
+ ],
+ "cons": [
+  "Plaża jest miejska, a leżaki i parasole są płatne",
+  "Niektóre wyższe piętra lub strefy są dostępne tylko po schodach z uwagi na ograniczenia windy",
+  "Brak basenów podgrzewanych, krytych oraz aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość wynosi około 100-300 metrów, co zajmuje 3-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko Girona-Costa Brava jest oddalone o około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest obiektem tylko dla dorosłych, a jego położenie blisko plaży i centrum sprzyja wypoczynkowi par i turystów."
+  }
+ ],
+ "address": "Carrer Turó de l'Estelat 26, 17310 Lloret de Mar",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Restauracja",
+  "Bar",
+  "Siłownia",
+  "Spa",
+  "Windy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Sa Caleta",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe z możliwością dostawki"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7023593,
+  "lon": 2.854496,
+  "src": "osm"
+ },
+ "sources": [
+  "alegria-hotels.com",
+  "hotelesasequibles.es",
+  "guestreservations.com",
+  "admiral.travel",
+  "giatadrive.com",
+  "yandex.ru",
+  "hotelsoflloretdemar.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-03"
+}
