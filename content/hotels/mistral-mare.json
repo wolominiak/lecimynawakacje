@@ -1,0 +1,128 @@
+{
+ "id": 6599,
+ "slug": "mistral-mare",
+ "name": "Mistral Mare",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Agios Nikolaos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001733585-570-428.jpg",
+ "city": "Agios Nikolaos",
+ "intro": [
+  "Hotel Mistral Mare położony jest na wzgórzu w miejscowości Kalo Chorio niedaleko Agios Nikolaos na Kretie, oferując panoramiczny widok na zatokę Mirabello. Obiekt został całkowicie odnowiony zimą 2020 roku i dysponuje 81 pokojami rozłożonymi na kilku piętrach.",
+  "Obiektywnie jest to kameralne miejsce polecane dla par oraz osób szukających spokojnego wypoczynku w regionie Lasithi. Ze względu na swoje usytuowanie na zboczu oraz skromną infrastrukturę dla dzieci, hotel dedykowany jest przede wszystkim dorosłym podróżnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 10 km od centrum Agios Nikolaos oraz 75-81 km od lotniska w Heraklionie. Do znanej, publicznej plaży Voulisma z piaszczystym brzegiem i łagodnym wejściem do wody jest około 300 metrów. Leżaki, parasole oraz ręczniki plażowe na tej plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 81 pokoi w typach standard oraz superior, w tym z widokiem na morze oraz w części Golden Wing. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, łazienkę z wanną lub prysznicem, małą lodówkę, telefon, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna z daniami w formie bufetu, restauracja a la carte oraz bary przy basenie. Formuła All Inclusive obejmuje podstawowe posiłki, przekąski oraz wybrane lokalne napoje alkoholowe i bezalkoholowe serwowane w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny ze świeżą wodą. Hotel nie posiada basenów krytych, podgrzewanych ani zjeżdżalni wodnych. Na miejscu działa mała strefa spa z masażami i sauną, centrum fitness, tenis stołowy oraz bilard."
+  }
+ ],
+ "pros": [
+  "Piękny panoramiczny widok na zatokę Mirabello",
+  "Bliskość ładnej piaszczystej plaży Voulisma",
+  "Wysoki standard po gruntownej renowacji z 2020 roku",
+  "Spokojna okolica sprzyjająca relaksowi"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu z dużą ilością schodów i podejść",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Dodatkowe opłaty za dostęp do sieci Wi-Fi",
+  "Brak bogatej infrastruktury i zjeżdżalni dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do piaszczystej plaży Voulisma jest około 300 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Heraklion oddalony jest o około 75 do 81 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Dostęp do internetu Wi-Fi w niektórych miejscach ogólnodostępnych lub pokojach jest płatny dodatkowo."
+  },
+  {
+   "q": "Czy plaża przy hotelu jest prywatna?",
+   "a": "Nie, najbliższa plaża Voulisma jest plażą publiczną, a leżaki i parasole są na niej płatne."
+  }
+ ],
+ "address": "Istron, 721 00 Agios Nikolaos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 78,
+ "airportName": "Heraklion",
+ "amenities": [
+  "basen odkryty",
+  "restauracja główna",
+  "restauracja a la carte",
+  "bary przy basenie",
+  "spa",
+  "siłownia",
+  "tenis stołowy",
+  "bilard",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kalo Chorio / Istron",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe z wyposażeniem",
+  "pokoje superior z widokiem na morze",
+  "pokoje w części Golden Wing"
+ ],
+ "rooms": 81,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.1242934,
+  "lon": 25.7446155,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "mistralmare.gr",
+  "thomascook.com",
+  "google.gr",
+  "expedia.com",
+  "hotels.com",
+  "guestreservations.com",
+  "google.com.my"
+ ],
+ "updated": "2026-12-04"
+}

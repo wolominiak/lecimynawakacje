@@ -1,0 +1,129 @@
+{
+ "id": 29669,
+ "slug": "bella-elena",
+ "name": "Bella Elena",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Malia"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/bella-elena-basen-1622645240-570-428.jpg",
+ "city": "Malia",
+ "intro": [
+  "Bella Elena to kameralny aparthotel położony w miejscowości Malia na Kretze, na skraju historycznego starego miasta. Obiekt składa się z dwóch budynków mieszczących łącznie 40 pokoi i oferuje spokojną, rodzinną atmosferę.",
+  "Hotel jest polecany głównie dla par oraz rodzin poszukujących budżetowego wypoczynku blisko miejskiej infrastruktury. Dogodna lokalizacja pozwala na dotarcie do centrum w zaledwie kilka minut spacerem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 32 km od międzynarodowego lotniska w Heraklionie. Publiczna, piaszczysta plaża oddalona jest o około 1,4-1,9 km, co oznacza spacer trwający 15-20 minut. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu standard, studio oraz apartamenty. Wyposażenie obejmuje łazienkę z prysznicem i suszarką do włosów, balkon lub taras oraz aneks kuchenny z lodówką, czajnikiem i podstawowymi naczyniami. Klimatyzacja w pokojach jest często dodatkowo płatna, a stan niektórych wnętrz może wymagać odświeżenia."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca śniadania w formie bufetu oraz bar przy basenie. Goście mogą wybrać opcję ze śniadaniami, połowę wyżywienia lub zdecydować się na wyżywienie we własnym zakresie dzięki aneksom kuchennym. Hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji 1 odkryty basen ze słoną wodą oraz wydzieloną, płytką część dla dzieci. Obiekt nie dysponuje basenem krytym, podgrzewanym, zjeżdżalniami ani aquaparkiem. Na terenie obiektu można skorzystać ze stołu do bilarda i tenisa stołowego."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzieloną, płytką część w basenie odkrytym. Hotel nie posiada zorganizowanego mini klubu ani animacji dla dzieci. Obiekt sprawdzi się dla rodzin szukających spokojnego wypoczynku."
+  }
+ ],
+ "pros": [
+  "Miła i rodzinna obsługa",
+  "Dobra lokalizacja blisko starego miasta",
+  "Basen ze słoną wodą",
+  "Aneks kuchenny w pokojach"
+ ],
+ "cons": [
+  "Duża odległość od plaży",
+  "Dodatkowe opłaty za klimatyzację",
+  "Starszy stan niektórych pokoi",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,4-1,9 km od hotelu, co zajmuje około 15-20 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel oddalony jest o około 32 km od międzynarodowego lotniska w Heraklionie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany dla rodzin szukających spokojnego wypoczynku i posiada płytką część dla dzieci w basenie, jednak nie oferuje animacji ani mini klubu."
+  }
+ ],
+ "address": "5 Omirou Street, 700 07 Malia",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "bar przy basenie",
+  "restauracja",
+  "bilard",
+  "tenis stołowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "stare miasto",
+ "bars": 1,
+ "beachDistanceM": 1650,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standard",
+  "studio",
+  "apartamenty"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.2808741,
+  "lon": 25.4643243,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "agoda.com",
+  "tui.co.uk",
+  "geoview.info",
+  "loveholidays.com",
+  "onthebeach.co.uk",
+  "booking.com",
+  "albenatour.bg"
+ ],
+ "updated": "2026-12-04"
+}

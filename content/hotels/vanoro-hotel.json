@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:vanoro hotel",
+ "slug": "vanoro-hotel",
+ "name": "Vanoro Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Saloniki i okolice",
+  "Saloniki"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/solun-a-okoli/solun/vanoro-hotel/55a21dfe7a7f07cfedf32.jpg",
+ "city": "Saloniki",
+ "intro": [
+  "Vanoro Hotel to elegancki, butikowy obiekt zlokalizowany w historycznym centrum Saloników, w dzielnicy Vardaris w pobliżu Placu Arystotelesa. Mieści się w odrestaurowanym budynku z 1932 roku, który łączy architekturę w stylu art déco z nowoczesnym, komfortowym wnętrzem.",
+  "Hotel miejski ma charakter kameralny i oferuje 45 pokoi. Jest doskonałym wyborem dla par, osób podróżujących służbowo oraz turystów poszukujących bazy wypadowej do zwiedzania miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Obiekt znajduje się w ścisłym centrum Saloników, co zapewnia łatwy dostęp do miejskich atrakcji. Odległość od międzynarodowego lotniska w Salonikach wynosi około 12-14 km. W najbliższej okolicy nie ma typowej plaży resortowej, a najbliższy brzeg morski oddalony jest o około 400 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje 45 nowocześnie urządzonego pokoju i apartamentu, w tym pokojami typu King, Premium oraz suitami. Każdy pokój wyposażony jest w klimatyzację, dźwiękoszczelne okna, duże łóżko, biurko oraz zestaw do parzenia kawy i herbaty. Goście mają do dyspozycji także sejf, minilodówkę, telewizor oraz łazienkę z prysznicem lub wanną, szlafrokami i kosmetykami."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja i bar ANZA Kitchen & Bar, która serwuje dania kuchni śródziemnomorskiej, autorskie koktajle oraz całodobowe menu śniadaniowe à la carte. Hotel nie oferuje formuły all inclusive, a w standardowej ofercie dostępne są śniadania."
+  },
+  {
+   "title": "Rekreacja i relaks",
+   "text": "Z uwagi na miejski charakter, obiekt nie posiada basenów, aquaparku ani animacji. Do dyspozycji gości jest natomiast centrum odnowy biologicznej oferujące spa, saunę i zabiegi inspirowane starożytną Grecją, a także nowoczesna siłownia."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w historycznym centrum Saloników",
+  "Elegancki design w historycznym budynku z 1932 roku",
+  "Wysoka jakość obsługi oraz pyszne posiłki",
+  "Zaplecze ze spa i siłownią"
+ ],
+ "cons": [
+  "Brak basenu i terenu resortowego",
+  "Brak typowej plaży przy hotelu",
+  "Brak formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "W ścisłym centrum miasta nie ma klasycznej plaży resortowej, a do najbliższego morskiego brzegu jest około 400 metrów."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Salonikach wynosi około 12-14 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, ze względu na miejski charakter obiektu hotel nie dysponuje basenami ani aquaparkiem."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, choć ze względu na swój butikowy i miejski profil nie posiada specjalnej strefy dziecięcej ani miniklubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Dodekanisou 6, 546 26 Saloniki",
+ "adultsOnly": false,
+ "airportKm": 13,
+ "airportName": "Międzynarodowy port lotniczy w Salonikach (Makedonia)",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "sauna",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "całodobowy serwis"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Vardaris / Plac Arystotelesa",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "miejska",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "podróże służbowe"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1932,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje typu King",
+  "pokoje typu Premium",
+  "suity"
+ ],
+ "rooms": 45,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6392654,
+  "lon": 22.9358901,
+  "src": "osm"
+ },
+ "sources": [
+  "vanorohotel.com",
+  "vresdot.eu",
+  "thessalonikihotels.travel",
+  "hrs.com",
+  "northstarmeetingsgroup.com",
+  "booking.com",
+  "reserve-online.net",
+  "michelin.com"
+ ],
+ "updated": "2026-12-04"
+}

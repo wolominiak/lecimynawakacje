@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:letsos hotel",
+ "slug": "letsos-hotel",
+ "name": "Letsos Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Alikanas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/alikanas/letsos-hotel-pl/3090/e4984b782885d11c66b802e30024c992_7-244.jpg",
+ "city": "Alikanas",
+ "intro": [
+  "Letsos Hotel położony jest w miejscowości Alikanas w regionie Zakynthos w Grecji. Hotel znajduje się w samym sercu kurortu, zaledwie około 100 metrów od lokalnego centrum, co zapewnia szybki dostęp do sklepów i restauracji.",
+  "Obiekt ma charakter ekonomiczny i składa się z budynków hotelowych oraz kompleksu apartamentowego z ogrodem. Jest chętnie wybierany przez pary oraz rodziny z dziećmi szukające wypoczynku blisko infrastruktury turystycznej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości od około 200 do 950 metrów od piaszczystej plaży Alykanas z łagodnym wejściem do morza. Plaża jest publiczna, a leżaki i parasole są na niej dodatkowo płatne. Najbliższe lotnisko na Zakynthos oddalone jest o około 14-16 km, a czas dojazdu wynosi 20-30 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje od 133 do 196 jednostek mieszkalnych, w tym pokoje standardowe, studia, apartamenty, maisonettes oraz pokoje rodzinne. Każdy pokój posiada łazienkę z wanną lub prysznicem i suszarką, telewizor, czajnik, minilodówkę oraz balkon lub taras. Klimatyzacja i sejf są zazwyczaj dodatkowo płatne na miejscu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna oraz bar przy basenie i snack-bar. W ofercie biur podróży dostępne są różne warianty wyżywienia, w tym posiłki bufetowe lub formuła All Inclusive obejmująca podstawowe posiłki i napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest główny basen zewnętrzny z tarasem słonecznym oraz leżakami. Obiekt oferuje również siłownię, strefę spa z masażami oraz wypożyczalnię rowerów i samochodów. Wokół basenu i w miejscach ogólnodostępnych dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano wydzieloną część w basenie głównym oraz plac zabaw na świeżym powietrzu. Na terenie obiektu znajduje się także pokój gier wyposażony w sprzęt do bilarda i darta."
+  }
+ ],
+ "pros": [
+  "Bliskość centrum kurortu z licznymi sklepami i restauracjami",
+  "Duży basen zewnętrzny z tarasem słonecznym",
+  "Bezpłatne Wi-Fi na terenie obiektu",
+  "Szeroki wybór typów pokoi, w tym studia i apartamenty"
+ ],
+ "cons": [
+  "Zróżnicowana i miejscami znaczna odległość od plaży do 950 metrów",
+  "Dodatkowe opłaty za klimatyzację, sejf oraz leżaki na plaży",
+  "Podstawowy standard wyposażenia i mankamenty starszej infrastruktury",
+  "Możliwy hałas z pobliskich barów w sezonie turystycznym"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 200 do 950 metrów od obiektu, w zależności od usytuowania konkretnego budynku."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Zakynthos im. Dionizjosa Solomosa jest oddalony o około 14-16 km, a transfer trwa 20-30 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku. Do dyspozycji gości jest główny basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich wydzieloną część basenową oraz plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Alikanas, 29090 Zakynthos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Port lotniczy Zakynthos",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Restauracja",
+  "Bar",
+  "Plac zabaw",
+  "Wypożyczalnia samochodów"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Khartata",
+ "bars": 1,
+ "beachDistanceM": 575,
+ "beachType": "piaszczysta",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "ekonomiczny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (twin/double)",
+  "Studia",
+  "Apartamenty",
+  "Maisonettes",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 165,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8371835,
+  "lon": 20.779037,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

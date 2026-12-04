@@ -1,0 +1,118 @@
+{
+ "id": 34882,
+ "slug": "evita-mare",
+ "name": "Evita Mare",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Rodos",
+  "Faliraki"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/evita-mare-basen-826668532-570-428.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Evita Mare to nowoczesny i kameralny hotel położony w południowej części miejscowości Faliraki na wyspie Rodos. Obiekt znajduje się w bliskim sąsiedztwie publicznej plaży Kathara oraz niedaleko ścisłego centrum kurortu.",
+  "Hotel oferuje spokojną atmosferę oraz kameralny teren, dzięki czemu jest chętnie wybierany przez pary oraz osoby szukające wypoczynku z dala od dużych i zatłoczonych kompleksów turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest około 50-80 metrów od piaszczystej plaży Kathara, która ma charakter publiczny. Leżaki i parasole na plaży są dodatkowo płatne, natomiast ręczniki plażowe można odebrać w hotelu zazwyczaj za kaucją. Do ścisłego centrum Faliraki można dojść w około 5 minut spacerem, pokonując dystans około 500 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe z widokiem na basen oraz pokoje typu Superior z bezpośrednim dostępem do wspólnego basenu. Każdy pokój wyposażony jest w indywidualną klimatyzację, łazienkę z prysznicem i WC, suszarkę do włosów, telewizor satelitarny, lodówkę oraz balkon lub taras. Korzystanie z sejfu wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu znajduje się jedna restauracja główna serwująca posiłki w formie bufetu oraz przekąski. Do dyspozycji gości jest również główny bar przy basenie. Formuła All Inclusive obejmuje lokalne posiłki i napoje serwowane w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z głównego basenu ze słodką wodą oraz z tarasu słonecznego. W obiekcie nie ma zjeżdżalni, aquaparku, krytego basenu ani rozbudowanego mini klubu. Na terenie całego hotelu dostępne jest bezpłatne Wi-Fi, a strefa spa z zabiegami kosmetycznymi oferowana jest na życzenie za opłatą."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i nowoczesny standard",
+  "Bliskość piaszczystej plaży Kathara",
+  "Krótki spacer do centrum Faliraki",
+  "Pokoje z dostępem do wspólnego basenu"
+ ],
+ "cons": [
+  "Ograniczone zaplecze sportowo-animacyjne",
+  "Płatne leżaki i parasole na plaży",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Kathara znajduje się około 50-80 metrów od obiektu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel oddalony jest o około 18 km od portu lotniczego Rodos Diagoras."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada rozbudowanego mini klubu ani animacji, dlatego jest polecany głównie dla par i osób szukających spokoju."
+  }
+ ],
+ "address": "Poseidonos Street, Faliraki 85105",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Port lotniczy Rodos Diagoras",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "restauracja",
+  "bar",
+  "spa",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Faliraki",
+ "bars": 1,
+ "beachDistanceM": 65,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z widokiem na basen",
+  "pokoje typu Superior z bezpośrednim dostępem do wspólnego basenu"
+ ],
+ "rooms": 60,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3353099,
+  "lon": 28.2062759,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "odeontravel.rs",
+  "google.com"
+ ],
+ "updated": "2026-12-04"
+}

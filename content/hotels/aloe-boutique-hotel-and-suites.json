@@ -1,0 +1,127 @@
+{
+ "id": "x:grecja:aloe boutique hotel and suites",
+ "slug": "aloe-boutique-hotel-and-suites",
+ "name": "Aloe Boutique Hotel And Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Almyryda"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/almyrida/aloe-boutique-hotel-and-suites-pl/8464/d3e63bbf609c6f6ad1ae4c9cebf56ad6_1-244.jpg",
+ "city": "Almyrida",
+ "intro": [
+  "Aloe Boutique Hotel And Suites to nowoczesny, kameralny obiekt usytuowany w miejscowości Almyrida w regionie Chania na Krecie. Hotel położony jest tuż przy nadmorskiej drodze naprzeciwko zatoki Souda, w centrum malowniczej okolicy.",
+  "Obiekt został zaprojektowany z myślą o parach oraz dorosłych podróżnych szukających spokojnego wypoczynku. Przyjmuje gości od 16. roku życia, oferując dorosłą atmosferę bez animacji, zjeżdżalni czy udogodnień dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum malowniczej miejscowości Almyrida, zaledwie 32 km od międzynarodowego lotniska w Chanii. Obiekt znajduje się około 30 metrów od publicznej, piaszczystej plaży wyróżnionej Błękitną Flagą, która oferuje łagodne wejście do wody. Leżaki i parasole na plaży są dodatkowo płatne, natomiast przy basenie hotelowym można z nich korzystać bezpłatnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W nowoczesnym obiekcie o powierzchni około 3150 m² znajduje się 57 pokoi podzielonych na kilka kategorii, w tym pokoje dwuosobowe Superior, lofty w stylu duplex oraz suity z opcją jacuzzi lub dostępem do basenu. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, sejf, lodówkę, zestaw do parzenia kawy i herbaty, suszarkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna, która serwuje dania kuchni greckiej, śródziemnomorskiej i europejskiej. Do dyspozycji gości są również bar główny oraz bar przy basenie. W ofercie dostępne są opcje wyżywienia obejmujące śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano sezonowy odkryty basen zewnętrzny. W obiekcie znajduje się strefa wellness z sauną i łaźnią parową oraz sala fitness, a na zamówienie dostępne są masaże. Hotel nie prowadzi animacji i nie posiada zjeżdżalni, aquaparku ani strefy dla dzieci."
+  }
+ ],
+ "pros": [
+  "Bardzo miła i pomocna obsługa",
+  "Wysoka czystość w całym obiekcie",
+  "Świetna lokalizacja blisko plaży i centrum",
+  "Smaczne śniadania"
+ ],
+ "cons": [
+  "Częściowy widok na morze z niektórych pokoi",
+  "Leżaki na publicznej plaży są dodatkowo płatne",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 30 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Chanii wynosi około 32 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla osób dorosłych (od 16 lat) i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Almyrida Beach Road, Plaka / Almyrida, 73008 Kreta, Grecja",
+ "adultsOnly": true,
+ "airportKm": 32,
+ "airportName": "Międzynarodowe lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Sauna",
+  "Łaźnia parowa",
+  "Siłownia",
+  "Stacja ładowania pojazdów elektrycznych",
+  "Restauracja",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Apokoronas, Chania",
+ "bars": 2,
+ "beachDistanceM": 30,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Superior / Double)",
+  "Lofty w stylu duplex (Executive Loft Suites)",
+  "Suity (wybrane opcje z jacuzzi lub dostępem do basenu)"
+ ],
+ "rooms": 57,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.445,
+  "lon": 24.208,
+  "src": "web"
+ },
+ "sources": [
+  "thomascook.com",
+  "google.gr",
+  "trip.com",
+  "aloesuites.gr",
+  "boutique-hotel.gr",
+  "kayak.com",
+  "booking.com",
+  "hotelscrete.net"
+ ],
+ "updated": "2026-12-04"
+}

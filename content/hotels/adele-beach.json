@@ -1,0 +1,128 @@
+{
+ "id": 14407,
+ "slug": "adele-beach",
+ "name": "Adele Beach",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Adelianos Kampos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/adele-beach-plaza-basen-1575370718-570-428.jpg",
+ "city": "Adelianos Kampos",
+ "intro": [
+  "Adele Beach to czterogwiazdkowy hotel położony w miejscowości Adelianos Kampos na Kretie, tuż obok Rethimno. Obiekt znajduje się bezpośrednio przy piaszczystej plaży i składa się z kompleksu budynków oraz bungalowów otoczonych zielonymi ogrodami.",
+  "Hotel oferuje spokojną atmosferę, co czyni go dobrym wyborem dla par oraz rodzin z dziećmi szukających wypoczynku nad morzem, a także dla osób traktujących obiekt jako bazę wypadową do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży w Adelianos Kampos, zaledwie kilkadziesiąt metrów od zabudowań. Plaża jest piaszczysta, jednak przy wejściu do wody miejscami pojawiają się kamienie, dlatego przydatne może być specjalne obuwie. Do dyspozycji gości jest wydzielona część plażowa, natomiast leżaki i parasole przy basenie są bezpłatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 121 pokoi zlokalizowanych w budynkach głównych i bungalowach. W ofercie znajdują się pokoje standardowe, superior, deluxe oraz apartamenty z widokiem na ogród lub morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, lodówkę, TV satelitarną oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu z pokazami gotowania. Goście mogą korzystać także z baru w lobby oraz baru przy basenie. Formuła All Inclusive obejmuje śniadania, obiady, kolacje oraz wybrane napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji jeden odkryty basen ze słoną lub świeżą wodą. W hotelu nie ma aquaparku ani zjeżdżalni wodnych. Dla aktywnych przewidziano ograniczone animacje, takie jak wieczorne rozrywki, a za dodatkową opłatą można skorzystać z masaży."
+  }
+ ],
+ "pros": [
+  "Bezpośrednie położenie przy plaży",
+  "Smaczne i urozmaicone posiłki",
+  "Spokojna i przyjemna atmosfera",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Kamieniste wejście do morza w niektórych miejscach",
+  "Starszy styl niektórych wnętrz",
+  "Brak aquaparku i dużego zaplecza rekreacyjnego",
+  "Płatny sejf w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy piaszczystej plaży."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska i odległość od nich?",
+   "a": "Najbliższe lotnisko w Chanii znajduje się ok. 73 km od hotelu, a w Heraklionie ok. 76 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje m.in. plac zabaw oraz strefę dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Adelianos Kampos, Rethymno 74100",
+ "adultsOnly": false,
+ "airportKm": 73,
+ "airportName": "Chania",
+ "amenities": [
+  "Wi-Fi",
+  "klimatyzacja",
+  "basen",
+  "restauracja",
+  "bary",
+  "plac zabaw",
+  "masaże"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Adelianos Kampos",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje superior",
+  "pokoje deluxe",
+  "apartamenty"
+ ],
+ "rooms": 121,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3730686,
+  "lon": 24.5427347,
+  "src": "osm"
+ },
+ "sources": [
+  "adelebeach.gr",
+  "onthebeach.ie",
+  "giatadrive.com",
+  "mapcarta.com",
+  "booking.com",
+  "mapy.com",
+  "com-crete-hotels.com",
+  "millennium.gr"
+ ],
+ "updated": "2026-12-04"
+}

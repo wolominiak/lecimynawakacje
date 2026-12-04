@@ -1,0 +1,117 @@
+{
+ "id": "x:grecja:happy days hotel tholos",
+ "slug": "happy-days-hotel-tholos",
+ "name": "Happy Days Hotel Tholos",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Theologos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/theologos/happy-days-hotel-tholos/6c13ed0f8ff3014277a19.jpg",
+ "city": "Theologos",
+ "intro": [
+  "Happy Days Hotel Tholos to trzygwiazdkowy obiekt zlokalizowany w miejscowości Theologos na zachodnim wybrzeżu wyspy Rodos w Grecji. Hotel działa w formule tylko dla dorosłych (Adults Only, 16+) i po głównej renowacji przeprowadzonej w 2019 roku oferuje nowoczesny budynek główny.",
+  "Obiekt jest polecany dla par, osób szukających spokojnego wypoczynku bez dzieci oraz fanów windsurfingu i kitesurfingu. Znajduje się w dogodnej lokalizacji niedaleko lotniska oraz około 250 metrów od publicznej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży na zachodnim wybrzeżu Rodos w miejscowości Theologos, około 1,5 km od centrum i 19 km od miasta Rodos. Odległość od Międzynarodowego Portu Lotniczego w Rodos wynosi zaledwie 4 do 5 km. Publiczna, piaszczysto-żwirowa plaża znajduje się około 250 metrów od obiektu, co odpowiada 5 minutom spaceru. Plaża znana jest z dobrych warunków do uprawiania windsurfingu i kitesurfingu, a leżaki oraz parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje standardowe oraz typu superior. Każde pomieszczenie wyposażone jest w klimatyzację, której działanie może być dodatkowo płatne w zależności od oferty biura podróży, łazienkę z prysznicem i suszarką do włosów, telewizor, lodówkę, płatny sejf oraz zestaw kosmetyków. Standardem jest także prywatny balkon lub taras z widokiem na ogród lub basen."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, która serwuje dania w formie bufetu oparte na kuchni międzynarodowej i greckiej. Do dyspozycji gości oddano również bar główny oraz bar przy basenie. Dostępna jest opcja wyżywienia All Inclusive, obejmująca śniadania, obiady, kolacje oraz wybrane lokalne napoje i przekąski, lub wersja ze śniadaniami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen ze słodką wodą oraz otaczający go taras słoneczny wyposażony w leżaki i parasole. Hotel nie dysponuje basenami krytymi, podgrzewanymi ani zjeżdżalniami. Wśród dostępnych aktywności znajduje się bilard oraz tenis stołowy, które są dodatkowo płatne, a w miejscach ogólnodostępnych można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Czystość na terenie obiektu",
+  "Smaczne jedzenie",
+  "Bliskość lotniska i plaży",
+  "Formuła tylko dla dorosłych"
+ ],
+ "cons": [
+  "Hałas związany z bliskością ścieżki podejścia samolotów",
+  "Dodatkowa opłata za klimatyzację",
+  "Płatne leżaki i parasole na plaży",
+  "Brak basenów krytych, podgrzewanych i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 250 metrów, co zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Międzynarodowy Port Lotniczy w Rodos znajduje się w odległości około 4-5 km od hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel działa w formule tylko dla dorosłych (Adults Only, 16+) i jest przeznaczony dla par oraz osób szukających spokojnego wypoczynku."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "address": "20th Rodou - Apolakkias (Rodou - Kamirou), Theologos 851 06, Grecja",
+ "adultsOnly": true,
+ "airportKm": 4.5,
+ "airportName": "Międzynarodowy Port Lotniczy w Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja główna",
+  "Bar przy basenie",
+  "Taras słoneczny",
+  "Bilard",
+  "Tenis stołowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "zachodnie wybrzeże",
+ "bars": 2,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.5,
+ "goodFor": [
+  "dorośli",
+  "pory",
+  "fani windsurfingu"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double/Twin",
+  "Superior Room"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.385,
+  "lon": 28.006,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

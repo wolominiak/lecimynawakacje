@@ -1,0 +1,132 @@
+{
+ "id": 18592,
+ "slug": "istion-club",
+ "name": "Istion Club",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Chalkidiki",
+  "Nea Potidea"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001623969-570-428.jpg",
+ "city": "Nea Potidea",
+ "intro": [
+  "Istion Club to pięciogwiazdkowy hotel położony bezpośrednio nad zatoką na półwyspie Chalcydzki w Grecji. Obiekt znajduje się około 2 km od miejscowości Nea Potidea i 4 km od Nea Moudania.",
+  "Hotel ma charakter nowoczesnego resortu o niskiej zabudowie otoczonego ogrodami. Jest on polecany rodzinom z dziećmi oraz param szukającym spokojnego wypoczynku w eleganckim otoczeniu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej plaży, która jest piaszczysto-żwirowa. Przy wejściu do wody miejscami występują kamienie, dlatego zalecane jest obuwie ochronne lub korzystanie ze specjalnych ścieжек. Goście mają do dyspozycji bezpłatne leżaki, parasole oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Double, rodzinne oraz suity z widokiem na ogród lub morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizor satelitarny, telefon, sejf, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest restauracja główna z daniami w formie bufetu, restauracja a la carte oraz kilka barów, w tym w lobby, przy basenie i na plaży. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz napoje i koktajle serwowane zazwyczaj do godziny 02:00 w nocy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik, plac zabaw oraz mini klub dla dzieci w wieku od 4 do 12 lat. Na terenie obiektu organizowane jest również mini disco oraz codzienne animacje dla dzieci."
+  },
+  {
+   "title": "Sport i rekreacja",
+   "text": "Goście mogą korzystać z basenów odkrytych, siłowni oraz centrum Spa o powierzchni około 600 m2 z krytym basenem, sauną i jacuzzi. Hotel oferuje także animacje sportowe, tenis stołowy oraz rzutki."
+  }
+ ],
+ "pros": [
+  "Bezpośrednio przy plaży z bezpłatnymi leżakami",
+  "Urozmaicona oferta gastronomiczna All Inclusive",
+  "Zadbany teren i czyste baseny",
+  "Bogate zaplecze dla dzieci i mini klub"
+ ],
+ "cons": [
+  "Kamieniste wejście do morza wymagające obuwia",
+  "Odległość od centrum miasteczka wymaga dojazdu",
+  "Brak aquaparku ze zjeżdżalniami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy prywatnej, piaszczysto-żwirowej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Salonikach wynosi około 55 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ze zjeżdżalniami, ale oferuje baseny odkryte oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi i oferuje mini klub, plac zabaw, brodzik oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu, w tym w pokojach."
+  }
+ ],
+ "address": "Main Street, Nea Potidaea, 632 00 Chalkidiki, Grecja",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Lotnisko Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Baseny odkryte",
+  "Restauracja a la carte",
+  "Bary",
+  "Plaża prywatna",
+  "Bus do miasteczka"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kassandra",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2007,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Double",
+  "Pokoje rodzinne",
+  "Suity"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.2131715,
+  "lon": 23.3188334,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "reserve-online.net",
+  "adorehotels.com",
+  "mapcarta.com",
+  "onthebeach.ie",
+  "google.gr",
+  "hotels.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-04"
+}

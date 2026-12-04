@@ -1,0 +1,119 @@
+{
+ "id": "x:grecja:corfu pelagos",
+ "slug": "corfu-pelagos",
+ "name": "Corfu Pelagos",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Mesongi i Moraitika"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/mesongi-a-moraitika/corfu-pelagos-pl/7722/7d50f0c8810fb754b72beada4b543eef_1-244.jpg",
+ "city": "Moraitika",
+ "intro": [
+  "Corfu Pelagos to kameralny hotel położony w Grecji na wyspie Korfu, w malowniczej miejscowości Moraitika i Mesongi. Obiekt usytuowany jest na wzniesieniu w starej części miejscowości, odkąd roztacza się ładny widok na Zatokę Moraitika.",
+  "Hotel oferuje spokojną atmosferę i jest rekomendowany dla par oraz rodzin z dziećmi, które szukają wypoczynku z dala od zgiełku wielkich resortów. Na gości czeka tu kameralna infrastruktura, w tym basen zewnętrzny i przyjazna obsługa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 200 metrów od centrum miejscowości Moraitika. Odległość do publicznej plaży piaszczysto-żwirowej wynosi około 500-600 metrów, a droga na nią prowadzi ze wzgórza i może wymagać zejścia oraz podejścia. Plaża charakteryzuje się łagodnym wejściem do wody, a leżaki i parasole są płatne. Najbliższe lotnisko na Korfu oddalone jest o około 19 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje niewielką bazą liczącą około 37-38 pokoi, które mieszczą się w budynku głównym oraz oddalonym o kilkadziesiąt metrów budynku bocznym. W ofercie znajdują się studia oraz apartamenty rodzinne z widokiem na ląd lub morze. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, lodówkę, sejf, telewizor oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna z tarasem, w której serwowane są śniadania w formie bufetu oraz dania kuchni greckiej i śródziemnomorskiej. Do dyspozycji gości są także bar w holu oraz bar przy basenie. Obiekt nie oferuje dużej, masowej formuły all inclusive znanej z wielkich resortów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 zewnętrzny basen ze słodką wodą oraz otoczony tarasem słonecznym. Na miejscu nie ma krytych basenów, podgrzewanej wody ani zjeżdżalni. Dla osób preferujących aktywność przygotowano małą salę fitness, natomiast hotel nie posiada pełnego, profesjonalnego ośrodka spa."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych gościach przygotowano mały, zewnętrzny plac zabaw. Hotelowa atmosfera oraz kameralny charakter sprzyjają spokojnemu wypoczynkowi rodzinnym."
+  }
+ ],
+ "pros": [
+  "Piękny widok na morze ze wzgórza",
+  "Miła i pomocna obsługa",
+  "Spokojna i kameralna atmosfera",
+  "Smaczne jedzenie"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu utrudniające chodzenie",
+  "Ograniczona różnorodność potraw",
+  "Przestarzałe wyposażenie niektórych starszych pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość wynosi około 500-600 metrów, a droga prowadzi ze wzgórza."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Korfu wynosi około 19 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Znajduje się tu tylko jeden zewnętrzny basen."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i posiada dla nich mały zewnętrzny plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Moraitika 490 84, Corfu, Grecja",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Międzynarodowy port lotniczy na Korfu im. Jana Kapodistriasa",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Basen zewnętrzny",
+  "Mała sala fitness",
+  "Plac zabaw dla dzieci"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Moraitika / Mesongi",
+ "bars": 2,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio Land View",
+  "Studio Sea View",
+  "Studio Premium Sea View",
+  "Family Room with Balcony/Sea View"
+ ],
+ "rooms": 38,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.4861794,
+  "lon": 19.9226189,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

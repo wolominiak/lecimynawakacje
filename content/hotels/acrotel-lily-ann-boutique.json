@@ -1,0 +1,116 @@
+{
+ "id": "x:grecja:acrotel lily ann boutique",
+ "slug": "acrotel-lily-ann-boutique",
+ "name": "Acrotel Lily Ann Boutique",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Elia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/elia/acrotel-lily-ann-boutique-pl/8963ea6bac87b3e5a5d4e5aa7be01826_1.jpg",
+ "city": "Elia",
+ "intro": [
+  "Acrotel Lily Ann Boutique to niewielki, kameralny hotel o niskiej zabudowie, położony w miejscowości Elia na półwyspie Sithonia w Grecji. Obiekt oferuje zaledwie 35 pokoi, co zapewnia spokojną i przytulną atmosferę podczas wakacji.",
+  "Hotel znajduje się bezpośrednio przy plaży i jest polecany głównie dla par oraz osób szukających wypoczynku z dala od zgiełku. Okolica wymaga jednak wynajęcia samochodu ze względu na swoje odosobnienie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży w pierwszej linii brzegowej w miejscowości Elia nad Zatoką Toroneos. Prywatna plaża jest piaszczysto-żwirowo-kamienista, a dla gości przygotowano na niej bezpłatne leżaki i parasole. Ze względu na kamieniste wejście do wody zaleca się używanie specjalnego obuwia ochronnego."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 35 pokojami typu Superior Room z widokiem na ogród lub morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, suszarkę, szlafroki, kapcie i kosmetyki. Do dyspozycji gości jest także telewizor, telefon, minibar, sejf, zestaw do parzenia kawy i herbaty oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen ze słodką wodą, przy którym działa bar. W hotelu nie ma zjeżdżalni, aquaparku, profesjonalnej siłowni, centrum SPA ani animacji. Na plaży można jednak skorzystać ze sportów wodnych oferowanych przez lokalnych dostawców."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Goście mogą korzystać z głównej restauracji bufetowej oraz restauracji a la carte. Dostępne opcje wyżywienia to najczęściej śniadania lub śniadania z obiadokolacjami, bez klasycznej oferty All Inclusive. Na terenie całego hotelu działa bezpłatne Wi-Fi, a dla zmotoryzowanych przygotowano parking ze stacjami ładowania aut elektrycznych."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość prywatnej plaży z bezpłatnymi leżakami",
+  "Kameralna atmosfera i butikowy charakter",
+  "Po gruntownym remoncie w 2021 roku",
+  "Smaczne jedzenie i pomocna obsługa"
+ ],
+ "cons": [
+  "Kamieniste wejście do wody wymagające obuwia ochronnego",
+  "Odosobniona okolica wymagająca wynajęcia samochodu",
+  "Sporadyczne hałasy od pobliskiej głównej drogi",
+  "Brak bogatego zaplecza rozrywkowego i pakietu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży, w pierwszej linii brzegowej."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Salonikach wynosi około 95-100 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu ani animacji dla dzieci, ale przy basenie znajduje się wydzielona część dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Elia Beach, Sithonia, 63088, Grecja",
+ "adultsOnly": false,
+ "airportKm": 98,
+ "airportName": "Lotnisko Saloniki im. Macedonii - SKG",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "stacje ładowania aut elektrycznych",
+  "leżaki i parasole na plaży"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sithonia, Akti Elia",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowo-kamienista",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "odpoczynek w kameralnej atmosferze"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1997,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2021,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior Room z widokiem na ogród - klimatyzacja, łazienka z prysznicem lub wanną, suszarka, szlafroki, kapcie, kosmetyki, TV, telefon, minibar, sejf, zestaw do kawy i herbaty, balkon lub taras",
+  "Superior Room z widokiem na morze - klimatyzacja, łazienka z prysznicem lub wanną, suszarka, szlafroki, kapcie, kosmetyki, TV, telefon, minibar, sejf, zestaw do kawy i herbaty, balkon lub taras"
+ ],
+ "rooms": 35,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.155,
+  "lon": 23.823,
+  "src": "web"
+ },
+ "sources": [
+  "gtp.gr"
+ ],
+ "updated": "2026-12-04"
+}

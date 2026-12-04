@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:nido del aguila",
+ "slug": "nido-del-aguila",
+ "name": "Nido Del Aguila",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Portoryko"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/puerto-rico/nido-del-aguila-pl/8891/26_aptosnidodelaguila-244.jpg",
+ "city": "Portoryko",
+ "intro": [
+  "Nido Del Aguila to trzykwiazdkowy kompleks położony na wzniesieniu w miejscowości Portoryko na Gran Canarii, składający się z niskich budynków w stylu kanaryjskim. Obiekt oferuje spokojną atmosferę oraz rozległe widoki na ocean i okolicę.",
+  "Hotel jest polecany parom, grupom znajomych oraz rodzinom szukającym budżetowego wypoczynku. Dzięki aneksom kuchennym w apartamentach dobrze sprawdza się dla osób preferujących samodzielne przygotowywanie posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na stromym wzgórzu, około 750 metrów od centrum miejscowości i stref handlowo-rozrywkowych. Odległość do publicznych, piaszczystych plaż wynosi około 2-2,5 km, co wiąże się z 20-30 minutowym spacerem oraz podejściem pod górę w drodze powrotnej. Obiekt nie posiada prywatnej plaży, a leżaki i parasole nad morzem są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje apartamenty i bungalowy wyposażone w sypialnię, salon z rozkładaną sofą oraz łazienkę z prysznicem lub wanną. Każdy lokal posiada balkon lub taras oraz aneks kuchenny wyposażony w lodówkę, kuchenkę mikrofalową i naczynia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny zewnętrzne otoczone tarasami słonecznymi z leżakami i parasolami, w tym baseny z wydzieloną częścią dla dzieci. Na terenie obiektu nie ma zjeżdżalni, krytych basenów ani rozbudowanego miniklubu. Animacje odbywają się w ograniczonym zakresie i obejmują okazjonalne wieczory z muzyką lub grillem."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja oraz bar przy basenie. W zależności od wybranej oferty goście mogą zdecydować się na pobyt bez wyżywienia lub z wyżywieniem podstawowym, takim jak śniadania i obiadokolacje."
+  }
+ ],
+ "pros": [
+  "Ładne widoki na ocean i okolicę",
+  "Spokojna atmosfera",
+  "Dobry stosunek jakości do ceny",
+  "Pokoje z aneksami kuchennymi"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu i konieczność pokonywania schodów",
+  "Duża odległość od plaży",
+  "Brak prywatnej plaży",
+  "Ograniczony zakres animacji i brak spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 2-2,5 km od hotelu, co oznacza około 20-30 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko Gran Canaria jest oddalone o około 50 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, dostępne są 2 odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom z dziećmi, choć nie posiada rozbudowanego miniklubu."
+  },
+  {
+   "q": "Czy na terenie hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, Wi-Fi jest bezpłatne w wyznaczonych strefach ogólnodostępnych lub pokojach."
+  }
+ ],
+ "address": "Calle Roque de los Muchachos 3, 35139 Mogán, Gran Canaria, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 50,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "baseny zewnętrzne",
+  "restauracja",
+  "bar przy basenie",
+  "aneksy kuchenne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Puerto Rico de Gran Canaria",
+ "bars": 1,
+ "beachDistanceM": 2250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.75,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty/bungalowy z salonem, aneksem kuchennym, sypialnią, łazienką i balkonem lub tarasem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.79,
+  "lon": -15.71,
+  "src": "web"
+ },
+ "sources": [
+  "urahotels.com",
+  "guestreservations.com",
+  "booking.com",
+  "google.com",
+  "ving.se",
+  "youtube.com",
+  "sunshine.co.uk"
+ ],
+ "updated": "2026-12-04"
+}

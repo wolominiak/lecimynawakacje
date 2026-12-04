@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:strogili",
+ "slug": "strogili",
+ "name": "Strogili",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Kamari"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/kamari/strogili-pl/6043/ad120c5edd219749cffe5a3766728f85_dji_0366-244.jpg",
+ "city": "Kamari",
+ "intro": [
+  "Hotel Strogili to kameralny obiekt położony w miejscowości Kamari na wschodnim wybrzeżu greckiej wyspy Santorini. Architektura hotelu nawiązuje do tradycyjnego stylu cykladzkiego z elementami minimal-chic, tworząc spokojną i estetyczną przestrzeń do wypoczynku.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych (Adults Only, od 18 lat), co czyni go idealnym wyborem dla par i podróżnych szukających ciszy. Doskonała lokalizacja zapewnia bliskość zarówno czarnej plaży, jak i centrum kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości zaledwie 2-3 minut spacerem (około 100-200 metrów) od słynnej, wulkanicznej i czarnej plaży w Kamari. Plaża jest publiczna, a leżaki i parasole są na niej dodatkowo płatne. Obiekt leży również około 2 minuty spacerem od centrum miejscowości oraz 2-4 km od międzynarodowego lotniska na Santorini."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 40 pokoi rozlokowanych na 2 poziomach, takich jak Standard Double, Superior Double/Twin, Junior Suite oraz Deluxe Suite, z których wybrane opcje posiadają prywatny basen typu plunge pool. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, minilodówkę, zestaw do parzenia kawy i herbaty, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny ze świeżą wodą, w tym jeden typu infinity. Wokół basenów można korzystać z bezpłatnych ręczników. Hotel oferuje także salę fitness oraz masaże, przy czym część zabiegów spa realizowana jest w partnerskim obiekcie położonym obok."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej dania kuchni greckiej i śródziemnomorskiej oraz z baru przekąskowego przy basenie. W ofertach najczęściej dostępne są śniadania lub śniadania z obiadokolacją, ponieważ hotel nie posiada standardowej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Wyjątkowa czystość na terenie całego obiektu",
+  "Bliskość plaży oraz centrum Kamari przy zachowaniu ciszy",
+  "Estetyczny wystrój w stylu cykladzkim",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Skromniejsze śniadania kontynentalne",
+  "Szybko zapełniające się leżaki przy basenie",
+  "Brak muzyki i animacji w strefie basenowej"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel oddalony jest o około 2-3 minuty spacerem (ok. 100-200 m) od publicznej, żwirowo-piaszczystej plaży w Kamari."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko na Santorini (JTR) znajduje się w odległości około 2-4 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni, aquaparku ani strefy dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest przyjazny rodzinom z dziećmi?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych (Adults Only, od 18 lat) i nie akceptuje pobytów dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Kamari 847 00, Santorini, Grecja",
+ "adultsOnly": true,
+ "airportKm": 3,
+ "airportName": "Lotnisko Santorini (JTR)",
+ "amenities": [
+  "basen infinity",
+  "siłownia",
+  "masaże",
+  "bar przy basenie",
+  "restauracja",
+  "sejf w pokoju",
+  "zestaw do kawy i herbaty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kamari",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "żwirowo-piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double",
+  "Superior Double/Twin",
+  "Junior Suite",
+  "Deluxe Suite z prywatnym basenem"
+ ],
+ "rooms": 40,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "strogili.gr",
+  "reserve-online.net",
+  "booking.com",
+  "uvaconline.com",
+  "onthebeach.co.uk",
+  "hotels.com",
+  "loveholidays.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-04"
+}

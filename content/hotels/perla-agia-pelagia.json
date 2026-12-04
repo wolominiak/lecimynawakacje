@@ -1,0 +1,113 @@
+{
+ "id": 26675,
+ "slug": "perla-agia-pelagia",
+ "name": "Perla (Agia Pelagia)",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Agia Pelagia"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/perla-agia-pelagia-teren-hotelu-basen-825696687-570-428.jpg",
+ "city": "Agia Pelagia",
+ "intro": [
+  "Perla to kameralny, odnowiony obiekt położony w centrum malowniczej osady turystycznej Agia Pelagia w północno-zachodniej części Krety. Tradycyjny styl zabudowy oraz bliskość urokliwej zatoki tworzą spokojną atmosferę sprzyjającą wypoczynkowi.",
+  "Hotel oferuje 28 przestronnych apartamentów i studiów z aneksami kuchennymi. Obiekt jest polecany głównie parom oraz osobom szukającym ekonomicznego zakwaterowania w dobrej lokalizacji blisko plaży i lokalnych tawern."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w sercu miejscowości Agia Pelagia, zaledwie kilka minut spacerem do centrum i klimatycznych tawern. Odległość od publicznej, piaszczystej plaży z łagodnym wejściem do wody wynosi około 300 metrów. Plaża jest wyróżniona Błękitną Flagą, a leżaki i ręczniki są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 28 apartamentami i studiami przeznaczonymi dla 2 do 5 osób, z których część posiada oddzielną sypialnię. Wnętrza przeszedł gruntowny remont zakończony w 2026 roku, obejmujący pokoje, recepcję i oświetlenie. Na wyposażenie składa się w pełni wyposażony aneks kuchenny z nowymi kuchenkami, lodówka, sejf, klimatyzacja, telewizor, łazienka oraz balkon z widokiem na morze."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden duży, odkryty basen ze świeżą wodą o powierzchni około 80 metrów kwadratowych. Hotel nie posiada basenu krytego, podgrzewanego, zjeżdżalni ani aquaparku. Ze względu na swój kameralny charakter, obiekt nie prowadzi zorganizowanych animacji i nie dysponuje profesjonalnym SPA ani siłownią."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje śniadania kontynentalne serwowane na miejscu. Do dyspozycji gości jest także snack-bar przy basenie, w którym można zamówić napoje oraz przekąski. Apartamenty posiadają aneksy kuchenne, a w najbliższej okolicy znajdują się liczne lokalne tawerny."
+  }
+ ],
+ "pros": [
+  "Gruntowny remont wnętrz zakończony w 2026 roku",
+  "Bliskość piaszczystej plaży i centrum miejscowości",
+  "Czysty basen i kameralna atmosfera",
+  "Pokoje z aneksami kuchennymi i balkonami"
+ ],
+ "cons": [
+  "Skromne śniadania kontynentalne",
+  "Brak bogatej infrastruktury resortowej, SPA i siłowni",
+  "Plaża jest publiczna, a leżaki są dodatkowo płatne",
+  "Brak animacji i udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży w Agia Pelagia wynosi około 300 metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Hotel znajduje się około 25 km na zachód od lotniska w Heraklionie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostęne Wi-Fi?",
+   "a": "Tak, darmowy dostęp do internetu Wi-Fi jest dostępny w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel nie dysponuje mini klubem ani zorganizowanymi animacjami dla dzieci."
+  }
+ ],
+ "address": "Agia Pelagia, 71500 Heraklion, Kreta, Grecja",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Port lotniczy Heraklion im. Nikosa Kazantzakisa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Snack-bar",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agia Pelagia",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2026,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym i balkonem",
+  "Apartament z oddzielną sypialnią, aneksem kuchennym i balkonem"
+ ],
+ "rooms": 28,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.8597518,
+  "lon": 18.4358689,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

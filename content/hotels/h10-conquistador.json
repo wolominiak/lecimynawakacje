@@ -1,0 +1,131 @@
+{
+ "id": 9691,
+ "slug": "h10-conquistador",
+ "name": "H10 Conquistador",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Playa de las Americas"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/h10-conquistador-basen-obiekt-1685786147-570-428.jpg",
+ "city": "Playa de las Americas",
+ "intro": [
+  "H10 Conquistador to czterogwiazdkowy hotel położony w miejscowości Playa de las Americas na Teneryfie. Obiekt usytuowany jest bezpośrednio przy nadmorskiej promenadzie, w centrum tętniącego życiem kurortu przy strefie handlowej i rozrywkowej.",
+  "Hotel oferuje duży wybór udogodnień i jest przeznaczony zarówno dla par, jak i dla rodzin z dziećmi. Charakteryzuje się rozbudowaną infrastrukturą gastronomiczną i basenową w kompaktowej, miejskiej zabudowie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy nadmorskiej promenadzie oddzielającej go od wybrzeża, w odległości krótkiego spaceru od lokalnych piaszczystych plaż. W pobliżu zlokalizowane są sklepy i restauracje Golden Mile. Odległość od lotniska Teneryfa Południe wynosi około 17 do 18 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 485 pokojami w jednym dużym budynku głównym. Do dyspozycji gości są pokoje typu Double z opcją widoku na morze, a także Junior Suites oraz Suites. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor, łazienkę z suszarką, lodówkę lub minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna bufetowa oraz kilka restauracji tematycznych à la carte, w tym włoska, azjatycka i steakhouse. Goście mogą również korzystać z kawiarni oraz barów przy basenie. Dostępna formuła All Inclusive obejmuje posiłki w formie bufetu, przekąski oraz napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym basen główny oraz basen typu infinity przeznaczony dla osób powyżej 16 roku życia. W sezonie zimowym wybrane baseny są podgrzewane. Hotel posiada płatne centrum spa i wellness, siłownię oraz bezpłatne Wi-Fi na całym terenie."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik oraz mini klub Daisy Club. Na terenie obiektu organizowany jest również program animacyjny dla całej rodziny. Hotel nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja w centrum kurortu blisko sklepów i plaży",
+  "Bardzo ładny i zadbany teren basenowy",
+  "Szeroki wybór restauracji tematycznych",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Masywna bryła budynku z zewnątrz",
+  "W niektórych miejscach widoczne ślady upływu czasu",
+  "Tłok wokół basenów w szczycie sezonu",
+  "Mniejszy metraż niektórych pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel leży tuż przy promenadzie oddzielającej go od wybrzeża, a piaszczyste plaże znajdują się w odległości krótkiego spaceru."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska Teneryfa Południe wynosi około 17 do 18 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, oferuje natomiast kilka basenów zewnętrznych i brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje mini klub oraz brodzik."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida Litoral / Avda. Rafael Puig Lluvina 36, 38650 Arona",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Teneryfa Południe",
+ "amenities": [
+  "baseny zewnętrzne",
+  "basen infinity 16+",
+  "spa i wellness",
+  "siłownia",
+  "restauracje a la carte",
+  "mini klub",
+  "wi-fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Golden Mile",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1984,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 5,
+ "roomTypes": [
+  "Double Standard",
+  "Double Sea View",
+  "Junior Suites",
+  "Suites"
+ ],
+ "rooms": 485,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0573891,
+  "lon": -16.734572,
+  "src": "osm"
+ },
+ "sources": [
+  "tenerife.org.es",
+  "webtenerife.co.uk",
+  "islas.co.uk",
+  "mapcarta.com",
+  "google.com.ng",
+  "trip.com",
+  "amimagazine.global",
+  "oyster.com"
+ ],
+ "updated": "2026-12-04"
+}

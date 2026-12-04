@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:playa calera",
+ "slug": "playa-calera",
+ "name": "Playa Calera",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "La Gomera"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/la-gomera/valle-gran-rey/playa-calera/3625/3c4d7c15e67944bc061f8491e9aaefbd_002-244.jpg",
+ "city": "Valle Gran Rey",
+ "intro": [
+  "Hotel Playa Calera znajduje się w miejscowości Valle Gran Rey w dzielnicy Playa de la Calera na wyspie La Gomera. Obiektywnie to kameralny, 4-gwiazdkowy hotel oferujący 63 pokoje rozmieszczone w 4-kondygnacyjnym budynku z windami.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających spokoju, niezależności i dobrej bazy wypadowej do pieszych wędrówek. Hotel nie jest przeznaczony wyłącznie dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum miasteczka Valle Gran Rey, około 100 metrów od publicznej, piaszczysto-żwirowej plaży z czarnym wulkanicznym piaskem. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są apartamenty typu Junior Suite z prywatnym balkonem lub tarasem. Każdy pokój wyposażony jest w klimatyzację, telewizor z kanałami satelitarnymi oraz w pełni wyposażony aneks kuchenny z lodówką i przyborami kuchennymi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej oraz bar. W ofertach biur podróży można wybrać pakiety ze śniadaniami lub śniadaniami i obiadokolacjami, ponieważ obiekt nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden podgrzewany basen zewnętrzny ze słodką wodą oraz taras słoneczny. W basenie wydzielono część dla dzieci, jednak w hotelu nie ma zjeżdżalni, aquaparku, animacji ani rozbudowanego zaplecza sportowego czy SPA."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i 63 pokoje",
+  "Basen na dachu z tarasem słonecznym i widokiem",
+  "Aneksy kuchenne w pokojach",
+  "Lokalizacja w centrum Valle Gran Rey blisko plaży"
+ ],
+ "cons": [
+  "Brak tradycyjnej formuły All Inclusive",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Brak animacji, aquaparku i rozbudowanego SPA",
+  "Dość skromne zaplecze typowo resortowe"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel oddalony jest o około 100 metrów od publicznej plaży z czarnym wulkanicznym piaskem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak dotrzeć do hotelu?",
+   "a": "Najbliższe lotnisko to Teneryfa Południe. Dotarcie na La Gomerę wymaga rejsu promem, a łączny czas transferu wynosi około 2,5 godziny."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Znajduje się tu jeden basen na dachu z wydzieloną częścią dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie ma dedykowanego mini klubu dla dzieci ani animacji, ale posiada basen z wydzieloną częścią dla najmłodszych i rodzinne apartamenty z aneksem kuchennym."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "Calle Punta Calera 2, 38870 Playa de la Calera",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Teneryfa Południe (TFS)",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "aneks kuchenny",
+  "restauracja",
+  "bar",
+  "winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de la Calera",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "niezależni podróżni",
+  "miłośnicy pieszych wędrówek"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite / apartament z balkonem lub tarasem, klimatyzacją, telewizorem satelitarnym i aneksem kuchennym"
+ ],
+ "rooms": 63,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0951646,
+  "lon": -17.3438949,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "centraldereservas.com",
+  "visitcanaryislands.org",
+  "wakacje.pl",
+  "firstchoice.co.uk",
+  "hotelplayacalera.com",
+  "cachet-travel.co.uk"
+ ],
+ "updated": "2026-12-04"
+}

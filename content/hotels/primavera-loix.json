@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:primavera loix",
+ "slug": "primavera-loix",
+ "name": "Primavera Loix",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/primavera-loix/2793/0262962f216411775d54b-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Primavera Loix to 2-gwiazdkowy aparthotel położony w Benidormie na hiszpańskiej Costa Blanca, w tętniącej życiem dzielnicy Rincon de Loix / Levante. Obiekt mieści się w 17-piętrowym budynku i oferuje 68 jednostek noclegowych z aneksami kuchennymi.",
+  "Obiekt ma charakter budżetowy i sprawdzi się jako baza wypadowa dla par oraz grup przyjaciół. Bliskość plaży Levante oraz lokalnych atrakcji sprawia, że jest to dobra propozycja dla osób szukających niedrogiego wypoczynku blisko miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Benidormie przy Av. Derramador 9, w dzielnicy Rincon de Loix / Levante. Do publicznej, piaszczystej plaży Levante można dojść w około 5-7 minut spacerem, co daje dystans około 550 metrów. Odległość do ścisłego centrum miasta wynosi około 1,5 do 2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 68 apartamentami mieszczącymi się w wysokim, 17-piętrowym budynku. Każdy apartament składa się z sypialni, salonu z rozkładaną sofą, łazienki oraz umeblowanego balkonu, z którego roztaczają się widoki, zwłaszcza z wyższych pięter. W pokojach znajduje się klimatyzacja, telewizor, sejf oraz aneks kuchenny wyposażony w lodówkę, kuchenkę, mikrofalówkę i czajnik lub ekspres do kawy."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości na terenie obiektu jest restauracja serwująca posiłki. Ponadto goście mogą korzystać z baru przy basenie oraz snack-baru lub kawiarni, gdzie można zamówić przekąski i napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się jeden odkryty basen zewnętrzny z tarasem słonecznym oraz leżakami. Obiekt nie posiada basenu krytego ani zjeżdżalni wodnych. Z dodatkowych rozrywek goście mogą skorzystać ze stołu do bilarda."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest polecany dla par oraz grup przyjaciół szukających budżetowego wypoczynku w pobliżu życia nocnego i plaży. Nie jest to obiekt typu adults only, więc mogą w nim przebywać różne grupy gości. Zaletą jest kameralna atmosfera i pomocna obsługa."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży Levante",
+  "Pokoje z aneksami kuchennymi i balkonami",
+  "Ładne widoki z wyższych pięter budynku",
+  "Darmowe Wi-Fi w pomieszczeniach ogólnodostępnych",
+  "Czystość i miła obsługa"
+ ],
+ "cons": [
+  "Podstawowe wyposażenie obiektu",
+  "Brak rozbudowanej infrastruktury rekreacyjnej",
+  "Brak krytego basenu oraz zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Levante oddalona jest o około 550 metrów, co oznacza spacer trwający 5-7 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższym portem lotniczym jest port lotniczy Alicante (ALC), oddalony o około 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden odkryty basen z tarasem słonecznym, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pomieszczeniach ogólnodostępnych."
+  },
+  {
+   "q": "Czy pokoje posiadają aneksy kuchenne?",
+   "a": "Tak, apartamenty są wyposażone w aneks kuchenny z lodówką, kuchenką, mikrofalówką oraz ekspresem do kawy lub czajnikiem."
+  }
+ ],
+ "address": "Av. Derramador 9, 03503 Benidorm",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Port lotniczy Alicante (ALC)",
+ "amenities": [
+  "Wi-Fi w pomieszczeniach ogólnodostępnych",
+  "Basen zewnętrzny",
+  "Taras słoneczny",
+  "Bilard",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rincon de Loix / Levante",
+ "bars": 2,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "grupy przyjaciół",
+  "budżetowe wakacje"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty z sypialnią, salonem z rozkładaną sofą, łazienką, aneksem kuchennym i balkonem"
+ ],
+ "rooms": 68,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5378805,
+  "lon": -0.1052312,
+  "src": "osm"
+ },
+ "sources": [
+  "primaveraloix.com",
+  "benidormehotel.com",
+  "kayak.com",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-04"
+}

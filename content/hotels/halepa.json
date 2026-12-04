@@ -1,0 +1,132 @@
+{
+ "id": "x:grecja:halepa",
+ "slug": "halepa",
+ "name": "Halepa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Chania"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/chania/halepa-pl/3013/aea2a8b72062b9719ac62a9274e0d9a2_1-244.jpg",
+ "city": "Chania",
+ "intro": [
+  "Hotel Halepa zlokalizowany jest w Grecji na Kretcie, w historycznej dzielnicy Halepa miasta Chania. Obiekt mieści się w dawnej neoklasycystycznej rezydencji z 1882 roku, która od 1990 roku funkcjonuje jako kameralny hotel z jednym budynkiem głównym, ogrodem i dziedzińcem.",
+  "Obiekty ma charakter butikowy i spokojny, co czyni go dobrym wyborem dla par oraz osób szukających bazy wypadowej do zwiedzania i wypoczynku blisko zabytkowego centrum oraz Starego Portu Weneckiego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się ok. 2 km od ścisłego centrum Chanii, do którego można dojść w 15-20 minut spacerem. Odległość do najbliższej publicznej, piaszczysto-żwirowej plaży Koum Kapi wynosi około 1-1,5 km. Na plaży leżaki oraz ręczniki są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się łącznie około 49 pokoi, w tym pokoje ekonomiczne, standardowe, superior, typu twin-double oraz suity. Wszystkie pomieszczenia wyposażone są w klimatyzację, telewizor z płaskim ekranem, minibar, sejf oraz łazienkę z suszarką do włosów. Goście mogą korzystać z bezpłatnego Wi-Fi dostępnego w pokojach."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne hotelu składa się z sali śniadaniowej oraz baru w lobby i kawiarni. W ofercie biur podróży obiekt dostępny jest zazwyczaj z wyżywieniem w formie śniadań, bez opcji All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada tradycyjnego basenu zewnętrznego, zjeżdżalni ani aquaparku, jednak na dachu budynku znajduje się ogólnodostępne jacuzzi. Na terenie obiektu działa małe spa z sauną i gabinetem zabiegowym, niewielka sala fitness oraz darmowe Wi-Fi."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany dla par oraz osób szukających zwiedzania i spokojnego wypoczynku w historycznej atmosferze. Hotel nie jest przeznaczony wyłącznie dla dorosłych, ale ze względu na swój profil nie posiada udogodnień dla dzieci, takich jak miniklub czy animacje."
+  }
+ ],
+ "pros": [
+  "Urokliwa, historyczna atmosfera w neoklasycystycznym budynku",
+  "Bardzo miła obsługa i wysoka czystość",
+  "Bliskie położenie historycznego centrum Chanii",
+  "Obfite śniadania i darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Brak tradycyjnego basenu zewnętrznego",
+  "Odległość od plaży wynosząca ponad 1 km",
+  "Niektóre pokoje z ograniczonym widokiem z okna",
+  "Wąski wjazd na parking"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Odległość do publicznej plaży Koum Kapi wynosi około 1-1,5 km."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Hotel znajduje się około 12-13 km od lotniska w Chanii."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Hotel nie posiada tradycyjnego basenu zewnętrznego ani aquaparku, ale na dachu znajduje się ogólnodostępne jacuzzi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt nie posiada udogodnień dla dzieci, takich jak strefa dla dzieci, miniklub czy animacje."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "El. Venizelou 164, 731 33 Chania",
+ "adultsOnly": false,
+ "airportKm": 12.5,
+ "airportName": "Lotnisko Chania",
+ "amenities": [
+  "Wi-Fi",
+  "Jacuzzi",
+  "Siłownia",
+  "Spa",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Halepa",
+ "bars": 1,
+ "beachDistanceM": 1250,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1882,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje ekonomiczne",
+  "pokoje standardowe",
+  "pokoje superior",
+  "pokoje typu twin/double",
+  "suity"
+ ],
+ "rooms": 49,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.5174706,
+  "lon": 24.0363224,
+  "src": "osm"
+ },
+ "sources": [
+  "halepa.com",
+  "trivago.com",
+  "google.gr",
+  "trip.com",
+  "crete-hotels.net",
+  "oyster.com",
+  "expedia.com",
+  "easyjet.com"
+ ],
+ "updated": "2026-12-04"
+}

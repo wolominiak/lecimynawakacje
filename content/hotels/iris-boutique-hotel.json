@@ -1,0 +1,116 @@
+{
+ "id": "x:grecja:iris boutique hotel",
+ "slug": "iris-boutique-hotel",
+ "name": "Iris Boutique Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Kamari"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/kamari/iris-boutique-hotel-pl/9151/3bf9570f9ce5e8c1704a4942cc45e97e_chr_9479-244.jpg",
+ "city": "Kamari",
+ "intro": [
+  "Iris Boutique Hotel to trzygwiazdkowy obiekt położony w miejscowości Kamari na malowniczej Santorini w Grecji. Hotel usytuowany jest w ścisłym centrum kurortu, tuż obok nadmorskiej promenady i zaledwie około 100 metrów od słynnej czarnej plaży. Nowoczesna architektura cykladzka łączy się tutaj z kameralną atmosferą dwóch budynków po renowacji.",
+  "Obiekt jest polecany dla par oraz osób szukających budżetowego zakwaterowania w pobliżu morza i lokalnych atrakcji. Hotel nie jest obiektem typu tylko dla dorosłych i akceptuje rodziny z dziećmi, choć nie posiada dedykowanych animacji ani stref dziecięcych. To dobra baza wypadowa do zwiedzania wyspy i korzystania z uroków greckiego kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum Kamari, około 100 metrów od nadmorskiej promenady. Odległość do publicznej, piaszczysto-żwirowej plaży z ciemnym wulkanicznym piaskem wynosi około 100 metrów. Plaża nie jest prywatna, a leżaki i parasole są na niej dodatkowo płatne. Międzynarodowe lotnisko na Santorini oddalone jest o około 6 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt składa się z dwóch budynków po renowacji i oferuje pokoje ekonomiczne, często zlokalizowane na poziomie półpiwnitwnym, oraz standardowe pokoje dwuosobowe z możliwością dostawki. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem, suszarką i zestawem kosmetyków, telewizor z kanałami satelitarnymi, lodówkę, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W cenie pobytu zazwyczaj wliczone są śniadania serwowane w formie bufetu. Na terenie obiektu działa bar przy basenie oferujący przekąski i napoje. Oferty z obiadokolacjami realizowane są w zewnętrznej restauracji oddalonej o kilka minut spacerem, natomiast hotel nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze słodką wodą oraz taras słoneczny wyposażony w leżaki i parasole. Na terenie obiektu nie ma basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Hotel nie dysponuje również strefą spa, siłownią ani obiektami sportowymi, ale zapewnia bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Swietna i centralna lokalizacja w kurorcie",
+  "Bliskość plaży i nadmorskiej promenady",
+  "Miła i pomocna obsługa oraz dbałość o czystość",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Skromne i niewielkie pokoje",
+  "Dodatkowo płatne leżaki i parasole na plaży",
+  "Brak bogatego zaplecza rekreacyjnego i animacji",
+  "Możliwy hałas z okolicy ze względu na centralne położenie"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się około 100 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Santorini wynosi około 6 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni, dostępny jest tylko jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada dedykowanego mini klubu, animacji ani strefy dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Kamari 847 00, Grecja",
+ "adultsOnly": false,
+ "airportKm": 6,
+ "airportName": "Lotnisko Santorini",
+ "amenities": [
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Taras słoneczny",
+  "Bezpłatne Wi-Fi",
+  "Sejf w pokoju",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kamari",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "osoby szukające budżetowego zakwaterowania",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje ekonomiczne",
+  "Standardowe pokoje dwuosobowe (Standard Double/Twin)"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 24.7877461,
+  "lon": 46.7310472,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

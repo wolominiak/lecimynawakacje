@@ -1,0 +1,128 @@
+{
+ "id": 894,
+ "slug": "chrousso-village",
+ "name": "Chrousso Village",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Chalkidiki",
+  "Paliouri"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/chrousso-village-teren-hotelu-1504699897-570-428.jpg",
+ "city": "Paliouri",
+ "intro": [
+  "Hotel Chrousso Village położony jest w miejscowości Paliouri na półwyspie Kassandra w regionie Chalkidiki w Grecji. Obiekt ma charakter spokojnej wioski wakacyjnej i składa się z niskich budynków oraz bungalowów otoczonych zielonymi ogrodami.",
+  "Obiekt jest polecany przede wszystkim dla rodzin z dziećmi oraz dla osób, które szukają wypoczynku w otoczeniu przyrody i bliskości znanej plaży. Hotel nie jest przeznaczony wyłącznie dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 400 do 500 metrów od publicznej, piaszczystej plaży Chrousso Beach, znanej także jako Xenia Beach. Droga na plażę prowadzi ścieżką przez las piniowy, a zejście do wody jest łagodne. Leżaki, parasole oraz bary na plaży są prowadzone przez zewnętrznych partnerów i są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje typu studio oraz apartamenty umieszczone w niskiej zabudowie. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów, telewizor, telefon, sejf, czajnik elektryczny, aneks kuchenny lub lodówkę, a także balkon lub taras z widokiem na ogród."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu z elementami show cooking i wieczorami tematycznymi, restauracja a la carte z kuchnią włoską i grecką, bar główny oraz bar przy basenie. Formuła All Inclusive obejmuje główne posiłki oraz wybrane lokalne napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny ze słodką wodą, kort tenisowy, siłownia, tenis stołowy, rzutki, bilard oraz boisko wielofunkcyjne. Dla gości dostępne jest również centrum nurkowe oraz płatna strefa spa z masażami. Hotel nie posiada zjeżdżalni wodnych ani krytych basenów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano 2 wydzielone brodziki ze słodką wodą, plac zabaw, miniklub dla dzieci w wieku od 4 do 12 lat oraz minidisko. W ciągu dnia i wieczorem organizowane są również animacje dla dzieci oraz dorosłych."
+  }
+ ],
+ "pros": [
+  "Piekny, zielony teren z ogrodami i otoczeniem sosnowym",
+  "Bliskość znanej i ładnej plaży Chrousso lub Xenia",
+  "Smaczne jedzenie w ramach bufetu",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Konieczność krótkiego spaceru ścieżką przez las na plażę",
+  "Pokoje zlokalizowane blisko basenów bywają głośne w ciągu dnia i wieczorem",
+  "Leżaki i parasole na plaży są dodatkowo płatne u zewnętrznych partnerów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 400-500 metrów, a droga na plażę prowadzi ścieżką przez las piniowy."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od lotniska w Salonikach wynosi około 103 do 120 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, na terenie są 2 odkryte baseny ze słodką wodą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, profil hotelu jest rodzinny, a dla dzieci przygotowano miniklub, brodziki, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy w pokojach dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w ogólnodostępnych miejscach, jak i w pokojach."
+  }
+ ],
+ "address": "Paliouri, 63085 Halkidiki, Grecja",
+ "adultsOnly": false,
+ "airportKm": 111.5,
+ "airportName": "Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Kort tenisowy",
+  "Centrum nurkowe",
+  "Sejf w pokoju",
+  "Aneks kuchenny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kassandra, Paliouri",
+ "bars": 2,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "osoby szukające spokojnego wypoczynku w otoczeniu przyrody"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1990,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Studio",
+  "Apartment (apartament)"
+ ],
+ "rooms": 179,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9526389,
+  "lon": 23.6740472,
+  "src": "osm"
+ },
+ "sources": [
+  "grhotels.gr",
+  "mapcarta.com",
+  "astravel.com.mk",
+  "chrousso.gr",
+  "fibula.rs",
+  "google.com",
+  "onthebeach.ie",
+  "kassandra-hotels.com"
+ ],
+ "updated": "2026-12-04"
+}

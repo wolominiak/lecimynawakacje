@@ -1,0 +1,127 @@
+{
+ "id": "x:grecja:la stella suites",
+ "slug": "la-stella-suites",
+ "name": "La Stella Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Adelianos Kampos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/adelianos-kampos/la-stella-suites-pl/5176/4d6e00165e783b9f91e2df18b3263ed4_1-244.jpg",
+ "city": "Adelianos Kampos",
+ "intro": [
+  "La Stella Suites to kameralny hotel butikowy położony w miejscowości Adelianos Kampos na Kretze, niedaleko Rethymno. Obiekt został całkowicie odnowiony w 2024 roku i oferuje 26 nowoczesnych apartamentów o wysokim standardzie.",
+  "Hotel jest przeznaczony głównie dla par oraz osób poszukujących spokojnego wypoczynku w kameralnej atmosferze. Dzięki bliskości sklepów, tawern i centrum miasteczka stanowi dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 400 metrów od publicznej, piaszczystej plaży wyróżnionej Błękitną Flagą, do której można dojść w około 10 minut spacerem. Leżaki i parasole na plaży są płatne, natomiast ręczniki plażowe można pobrać w hotelu. Obiekt leży 1,3 km od centrum Adelianos Kampos oraz 4 km od centrum Rethymno."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się Junior Suites, Superior Suites oraz Executive Suites. Pokoje wyposażone są w klimatyzację, telewizor satelitarny, sejf, telefon, łazienkę z prysznicem lub wanną oraz balkon lub taras. Do dyspozycji gości jest również w pełni wyposażony aneks kuchenny z lodówką, ekspresem do kawy i czajnikiem oraz ekologiczne materace marki Coco-Mat."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Goście mają do dyspozycji restaurację główną serwującą śniadania w formie bufetu oraz opcje posiłków takich jak HB we współpracy z pobliskimi punktami. Na terenie obiektu działa także bar przy basenie i snack bar oferujący przekąski oraz napoje. Hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 główny basen zewnętrzny ze słodką wodą oraz wydzielona sekcja dla dzieci. Hotel nie dysponuje zjeżdżalniami ani aquaparkiem. Do dyspozycji gości jest strefa spa z sauną i łaźnią parową, mała sala fitness oraz strefa zabaw, bez rozbudowanych animacji masowych."
+  }
+ ],
+ "pros": [
+  "Całkowicie odnowiony obiekt o nowoczesnym designie",
+  "Kameralna atmosfera i tylko 26 apartamentów",
+  "Bardzo pomocny i przyjazny personel",
+  "Dogodna lokalizacja blisko sklepów, marketu i tawern",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia przy plaży (około 400 m)",
+  "Płatne leżaki i parasole na plaży",
+  "Brak klasycznej formuły All Inclusive",
+  "Skromniejsze zaplecze rekreacyjne i brak animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 400 metrów od hotelu, co zajmuje około 10 minut spacerem."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Hotel oddalony jest o około 72-75 km od lotniska w Chanii oraz o około 75 km od lotniska w Heraklionie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Jakie opcje wyżywienia oferuje hotel?",
+   "a": "Dostępne są opcje ze śniadaniami lub śniadaniami i obiadokolacjami. Hotel nie posiada formuły All Inclusive."
+  }
+ ],
+ "address": "Nikomidias 7, Rethymno 741 00",
+ "adultsOnly": false,
+ "airportKm": 72,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Aneks kuchenny",
+  "Bar przy basenie",
+  "Strefa zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Adelianos Kampos",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 1.3,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suites",
+  "Superior Suites",
+  "Executive Suites"
+ ],
+ "rooms": 26,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3625,
+  "lon": 24.5247,
+  "src": "web"
+ },
+ "sources": [
+  "reserve-online.net",
+  "google.com",
+  "google.ro",
+  "lastella-hotel.gr",
+  "jet2holidays.com",
+  "crete-hotels.net",
+  "booking.com",
+  "kalamaki-travel.gr"
+ ],
+ "updated": "2026-12-04"
+}

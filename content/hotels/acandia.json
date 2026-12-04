@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:acandia",
+ "slug": "acandia",
+ "name": "Acandia",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Miasto Rodos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/rhodos/acandia-pl/6074/0a31212a6676a2550ff0d-244.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Hotel Acandia to czterogwiazdkowy obiekt o charakterze miejskim, zlokalizowany w miejscowości Rodos na greckiej wyspie Rodos. Obiekt znajduje się w dzielnicy Neo Chori, w pobliżu centrum miasta oraz historycznego Starego Miasta.",
+  "Hotel dedykowany jest przede wszystkim dla par, osób szukających wypoczynku miejskiego oraz turystów nastawionych na zwiedzanie zabytków. Obiekt akceptuje rodziny z dziećmi, choć nie posiada typowych udogodnień aquaparkowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 1,5 km od ścisłego centrum i Starego Miasta, do którego można dojść w kilka minut spacerem. Od słynnej plaży Elli Beach dzieli go odległość około 270-400 metrów. Plaża jest publiczna, piaszczysto-żwirowa, z dostępnymi za opłatą leżakami i parasolami. Ręczniki plażowe można odebrać w hotelu za depozytem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 86 pokoi rozmieszczonych na 5 piętrach budynku o miejskiej zabudowie. W ofercie znajdują się m.in. pokoje typu Deluxe Double Room, Superior Double Room oraz Mini Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor, minibar, sejf, czajnik, łazienkę z suszarką, a także umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna/à la carte oraz bar przy basenie i bar w lobby. Hotel nie działa w formule masowego All Inclusive i najczęściej oferowany jest ze śniadaniami lub w opcji ze śniadaniami i obiadokolacjami. Goście chwalą smaczne i urozmaicone śniadania serwowane w obiekcie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen sezonowy, otwarty od kwietnia do października i zamykany na zimę. W hotelu działa zaplecze spa Acandia Beauty Spa oferujące zabiegi, saunę i hammam. Goście mogą również skorzystać z bezpłatnego WiFi dostępnego w pokojach i przestrzeniach ogólnodostępnych."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja blisko Starego Miasta",
+  "Bliskość znanej plaży Elli Beach",
+  "Wysoki poziom czystości w całym obiekcie",
+  "Miły i profesjonalny personel",
+  "Smaczne i urozmaicone śniadania"
+ ],
+ "cons": [
+  "Niewielki rozmiar basenu i ograniczona przestrzeń wokół niego",
+  "Brak dużego terenu zielonego ze względu na miejski charakter",
+  "Płatny parking podziemny z ograniczoną liczbą miejsc"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 270-400 metrów od publicznej, piaszczysto-żwirowej plaży Elli Beach."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 15-17 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, dysponuje jednym zewnętrznym basenem sezonowym."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych strefach hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak ma charakter typowo miejski i nie posiada dedykowanych animacji ani mini klubu."
+  }
+ ],
+ "address": "Iroon Politechniou 6, 851 00 Rodos",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Międzynarodowe lotnisko na Rodos im. Diagorasa",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Spa i wellness",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bary",
+  "Wypożyczalnia samochodów i rowerów",
+  "Płatny parking podziemny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Neo Chori / centrum miasta",
+ "bars": 2,
+ "beachDistanceM": 335,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "wypoczynek miejski",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Double Room - klimatyzacja, TV sat, minibar, sejf, czajnik, łazienka z prysznicem lub wanną, suszarka, kosmetyki, kapcie, balkon lub taras",
+  "Superior Double Room - klimatyzacja, TV sat, minibar, sejf, czajnik, łazienka z prysznicem lub wanną, suszarka, kosmetyki, kapcie, balkon lub taras",
+  "Mini Suite - klimatyzacja, TV sat, minibar, sejf, czajnik, łazienka z prysznicem lub wanną, suszarka, kosmetyki, kapcie, balkon lub taras"
+ ],
+ "rooms": 86,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4524468,
+  "lon": 28.2215292,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "acandia.gr",
+  "loveholidays.com",
+  "google.gr",
+  "hotels.com",
+  "expedia.com",
+  "trivago.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-04"
+}

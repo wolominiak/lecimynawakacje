@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:elessa",
+ "slug": "elessa",
+ "name": "Elessa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Pyrgos"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/pyrgos/elessa/9589/5282166d16de2df67ac14-244.jpg",
+ "city": "Pyrgos",
+ "intro": [
+  "Elessa to ekskluzywny hotel butikowy o standardzie pięciu gwiazdek, położony w malowniczej miejscowości Pyrgos na wyspie Santorini w Grecji. Obiekt usytuowany jest na wzgórzu w głębi lądu, dzięki czemu oferuje spektakularne widoki na morze oraz okoliczne klify.",
+  "Kameralny obiekt dysponuje 25 apartamentami i willami. Hotel akceptuje gości od 16. roku życia, co czyni go idealnym wyborem dla par oraz osób poszukujących spokojnego, luksusowego wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w miejscowości Pyrgos, na wzniesieniu w głębi wyspy Santorini. Odległość od międzynarodowego lotniska wynosi około 5 kilometrów. Obiekt nie posiada własnej plaży w bezpośrednim sąsiedztwie, a strome i nierówne uliczki w okolicy mogą stanowić wyzwanie dla osób o ograniczonej mobilności."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Do dyspozycji gości oddano 25 ekskluzywnych apartamentów oraz willi, w tym typy Junior Suites, Comfort Suites, Superior Suites oraz Executive Villas. Każde pomieszczenie wyposażone jest w klimatyzację, smart TV, minibar, sejf, ekspres do kawy oraz bezpłatne Wi-Fi. Na wyposażeniu znajdują się także szlafroki, kapcie i markowe kosmetyki, a wybrane pokoje posiadają prywatny basen lub jacuzzi na tarasie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja Elani, która serwuje dania kuchni greckiej oraz codzienne śniadania. Do dyspozycji gości jest również bar oraz snack bar. W ofercie hotelu nie ma klasycznej opcji all inclusive, a w standardzie zapewnione są śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z ogólnodostępnego, sezonowego basenu zewnętrznego. Na terenie obiektu znajduje się również strefa wellness i spa, siłownia oraz kort tenisowy. Hotel zapewnia kameralną atmosferę i wysoki standard obsługi."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki panoramiczne na morze i klify",
+  "Kameralna atmosfera w butikowym obiekcie",
+  "Prywatne baseny lub jacuzzi w pokojach",
+  "Wysoka jakość obsługi i strefa wellness"
+ ],
+ "cons": [
+  "Brak plaży w bezpośrednim sąsiedztwie hotelu",
+  "Strome i nierówne uliczki w okolicy utrudniające poruszanie się",
+  "Brak oferty all inclusive w standardzie"
+ ],
+ "faq": [
+  {
+   "q": "Gdzie dokładnie znajduje się hotel Elessa?",
+   "a": "Hotel położony jest w miejscowości Pyrgos na wyspie Santorini w Grecji, na wzniesieniu w głębi wyspy."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Santorini wynosi około 5 kilometrów."
+  },
+  {
+   "q": "Czy hotel posiada własną plażę?",
+   "a": "Nie, hotel leży na wzgórzu w głębi lądu i nie posiada własnej plaży w bezpośrednim sąsiedztwie."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy obiekt jest przyjazny dzieciom?",
+   "a": "Hotel akceptuje gości od 16. roku życia, przez co jest skierowany głównie do dorosłych."
+  }
+ ],
+ "address": "Pyrgos 847 00, Santorini, Grecja",
+ "adultsOnly": true,
+ "airportKm": 5,
+ "airportName": "Międzynarodowy port lotniczy Santorini",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Strefa spa i wellness",
+  "Siłownia",
+  "Kort tenisowy",
+  "Wi-Fi",
+  "Bar",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Pyrgos Kallistis",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "brak bezpośredniej plaży",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "ludzie ceniący luksus"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suites",
+  "Comfort Suites",
+  "Superior Suites",
+  "Executive Villas"
+ ],
+ "rooms": 25,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "mrandmrssmith.com",
+  "agoda.com",
+  "planetofhotels.com",
+  "discovergreece.com",
+  "booking.com",
+  "hotelsofsantorini.com",
+  "myboutiquehotel.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-04"
+}

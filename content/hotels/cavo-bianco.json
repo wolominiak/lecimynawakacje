@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:cavo bianco",
+ "slug": "cavo-bianco",
+ "name": "Cavo Bianco",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Kamari"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/kamari/cavo-bianco-pl/6461/596f547fcb43699e1524fd5c1b656a33_pool_3-244.jpg",
+ "city": "Kamari",
+ "intro": [
+  "Cavo Bianco to kameralny hotel typu boutique położony w miejscowości Kamari na Santorini, niedaleko malowniczej nadmorskiej promenady oraz u stóp starożytnej Thiry. Obiekt charakteryzuje się tradycyjną, dwukondygnacyjną zabudową w stylu cykladzkim, która otoczona jest zadbanym ogrodem.",
+  "Hotel jest nastawiony przede wszystkim na spokój i relaks, dlatego chętnie wybierają go pary szukające romantycznej atmosfery. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, ale jego spokojny profil i brak animacji sprawiają, że lepiej sprawdzi się dla podróżnych ceniących ciszę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Kamari, blisko centrum miasteczka, co zapewnia łatwy dostęp do licznych sklepów, restauracji i barów. Odległość do międzynarodowego lotniska na Santorini wynosi około 5 km. Publiczna plaża o charakterystycznym czarnym, wulkanicznym piasku i żwirku oddalona jest o około 250 do 350 metrów, co odpowiada kilku minutom spaceru. Leżaki i parasole na plaży są płatne u lokalnych dostawców."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 33-35 pokoi usytuowanych w dwukondygnacyjnych budynkach. Do dyspozycji gości są pokoje standardowe, typu superior oraz suity junior i senior, z których część posiada prywatne jacuzzi lub baseny. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, minibarek, łazienkę z suszarką oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt dysponuje restauracją główną oraz barem przy basenie i snack barem. W zależności od wybranej oferty dostępne są śniadania lub opcje ze śniadaniami i obiadokolacjami. Hotel nie oferuje klasycznej, masowej formuły All Inclusive znanej z dużych resortów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny zewnętrzne oraz jeden basen kryty mieszczący się w strefie spa. Hotel nie posiada zjeżdżalni, aquaparku, miniklubu ani animacji. Goście mogą korzystać z siłowni oraz pełnozakresowego spa oferującego masaże, zabiegi na twarz i ciało oraz jacuzzi."
+  }
+ ],
+ "pros": [
+  "Bardzo miła i pomocna obsługa",
+  "Wysoki poziom czystości",
+  "Spokojna okolica będąca oazą relaksu",
+  "Bliskość plaży i centrum miasteczka"
+ ],
+ "cons": [
+  "Wyższe ceny",
+  "Brak położenia bezpośrednio przy plaży",
+  "Skromniejsze opcje wyżywienia dla wegetarian podczas śniadań"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 250-350 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska na Santorini do hotelu wynosi około 5 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, ponieważ jest nastawiony na spokój i relaks."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest obiektem wyłącznie dla dorosłych, jednak nie posiada udogodnień dla najmłodszych, takich jak miniklub czy animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Kamari 847 00, Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Międzynarodowy port lotniczy Santorini (JTR)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Jacuzzi",
+  "Bar przy basenie",
+  "Basen kryty",
+  "Baseny zewnętrzne"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kamari",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysto-żwirowa (czarny piasek wulkaniczny)",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Room",
+  "Superior Room",
+  "Junior Suite",
+  "Senior Suite"
+ ],
+ "rooms": 34,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.376,
+  "lon": 25.478,
+  "src": "web"
+ },
+ "sources": [
+  "cavobianco.com",
+  "reserve-online.net",
+  "thomascook.com",
+  "oyster.com",
+  "trip.com",
+  "hotels.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-04"
+}
