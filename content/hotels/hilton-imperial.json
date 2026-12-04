@@ -1,0 +1,129 @@
+{
+ "id": 30936,
+ "slug": "hilton-imperial",
+ "name": "Hilton Imperial",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Dalmacja Południowa",
+  "Dubrovnik"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001424666-570-428.jpg",
+ "city": "Dubrovnik",
+ "intro": [
+  "Hotel Hilton Imperial znajduje się w Dubrowniku w regionie Dalmacja Południowa w Chorwacji i posiada standard pięciu gwiazdek. Obiekt usytuowany jest tuż przy historycznym Starym Mieście w pobliżu bramy Pile. Hotel składa się z historycznego budynku głównego z 1897 roku oraz prywatnej willi z 1913 roku.",
+  "Obiekt skierowany jest głównie do par, miłośników historii i zwiedzania oraz osób szukających luksusu blisko zabytków. Hotel nie jest obiektem tylko dla dorosłych i przyjmuje gości z dziećmi, jednak nie posiada infrastruktury animacyjnej ani dedykowanej strefy najmłodszych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel położony jest na obrzeżach ścisłego centrum Dubrownika, tuż obok murów Starego Miasta. Odległość od najbliższego lotniska w Dubrowniku wynosi około 20 do 22 kilometrów. Najbliższe plaże, takie jak Šulić lub Banje, oddalone są o około 300 do 500 metrów. Są to plaże żwirowe i kamieniste, które mają charakter ogólnodostępny, a w standardzie nie ma darmowych leżaków ani ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W hotelu znajduje się 149 pokoi rozmieszczonych w historycznym budynku głównym oraz w prywatnej willi. Do dyspozycji gości są pokoje standardowe, typu executive oraz suites. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem i kanałami satelitarnymi, zestaw do parzenia kawy i herbaty, minibar, sejf, żelazko z deską do prasowania oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje wyżywienie w formie śniadań lub w opcji ze śniadaniem i obiadokolacją, nie posiada natomiast oferty typu All Inclusive. Na terenie hotelu działa restauracja główna Porat oraz Imperial Terrace serwujące dania kuchni śródziemnomorskiej. Do dyspozycji gości jest również bar w lobby i lounge bar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden kryty i podgrzewany basen. Hotel nie dysponuje aquaparkiem, zjeżdżalniami ani zewnętrzną strefą basenową. Dla gości przygotowano strefę spa z saunami, łaźnią parową oraz gabinetem masażu, a także w pełni wyposażone centrum fitness."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja tuż obok murów Starego Miasta",
+  "Piękny widok na historyczną część Dubrownika i morze",
+  "Wysoki standard obsługi oraz elegancki, historyczny charakter obiektu",
+  "Darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Wysokie ceny usług",
+  "Brak bezpośredniego położenia przy plaży",
+  "Dodatkowo płatny parking",
+  "Brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaże Šulić lub Banje znajdują się w odległości około 300-500 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego Dubrownik do hotelu wynosi około 20-22 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje gości z dziećmi, ale nie ma dla nich specjalnej strefy, mini klubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Marijana Blažića 2, 20000 Dubrovnik",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Dubrovnik",
+ "amenities": [
+  "spa",
+  "sauny",
+  "łaźnia parowa",
+  "gabinet masażu",
+  "centrum fitness",
+  "darmowe Wi-Fi",
+  "kryty basen",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "miłośnicy historii",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1897,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe (Guest Rooms)",
+  "pokoje executive",
+  "suites"
+ ],
+ "rooms": 149,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.6427428,
+  "lon": 18.1049238,
+  "src": "osm"
+ },
+ "sources": [
+  "hilton.com",
+  "croatia.hr",
+  "pleasantholidays.com",
+  "historichotelsthenandnow.com",
+  "classicvacations.com",
+  "booking.com",
+  "trip.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-04"
+}

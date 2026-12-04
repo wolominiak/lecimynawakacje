@@ -1,0 +1,128 @@
+{
+ "id": "x:cypr:alecos hotel apartments",
+ "slug": "alecos-hotel-apartments",
+ "name": "Alecos Hotel Apartments",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Pafos",
+  "Pafos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/kypr/zapadni-kypr/pafos/alecos-hotel-apartments/4919/ing-pool-alecos-hotel-244.jpg",
+ "city": "Pafos",
+ "intro": [
+  "Alecos Hotel Apartments to kameralny kompleks położony na Cyprze, w turystycznej dzielnicy Kato Pafos. Obiekt usytuowany jest blisko portu oraz centrum handlowego Kings Avenue Mall, oferując zakwaterowanie w otoczeniu zielonego, wewnętrznego ogrodu.",
+  "Ten 3-gwiazdkowy obiekt dysponuje około 43 pokojami typu studio oraz apartamentami z aneksami kuchennymi. Jest to budżetowa propozycja odpowiednia dla par oraz osób szukających wypoczynku blisko miejskich atrakcji i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w strefie turystycznej Kato Pafos, zaledwie około 300 metrów od publicznej, piaszczystej plaży Alykes. Odległość do portu lotniczego w Pafos wynosi około 10-16,5 km. W pobliżu obiektu zlokalizowany jest port oraz centrum handlowe Kings Avenue Mall oddalone o około 1,2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano studia oraz apartamenty z jedną lub dwiema sypialniami, które według opinii gości zostały odnowione. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z lodówką, płytą grzejną, czajnikiem i tosterem, a także łazienkę z prysznicem. Standardowe wyposażenie obejmuje również telewizor z płaskim ekranem, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekty oferują warianty wyżywienia obejmujące śniadania lub pobyty bez wyżywienia dzięki dostępnym aneksom kuchennym. Na terenie kompleksu działa restauracja serwująca dania kuchni brytyjskiej, greckiej i europejskiej. Do dyspozycji gości jest także bar oraz snack bar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się jeden odkryty basen sezonowy, przy którym można odpocząć. Obiekt nie dysponuje basenami krytymi, podgrzewanymi ani aquaparkiem. Dla gości przygotowano wannę z hydromasażem (jacuzzi) oraz pokój gier, natomiast brak tu profesjonalnego centrum spa i w pełni wyposażonej siłowni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel nie posiada dedykowanego mini klubu dla najmłodszych gości. Młodsze osoby mogą jednak skorzystać z dostępnego na terenie obiektu pokoju gier (arcade/game room). Ze względu na brak typowych udogodnień dziecięcych, obiekt skupia się głównie na obsłudze par i dorosłych podróżnych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko portu i plaży",
+  "Przyjazny personel",
+  "Czystość i korzystny stosunek jakości do ceny",
+  "Odnowione pokoje z aneksem kuchennym",
+  "Darmowe WiFi w pokojach i obszarach ogólnodostępnych"
+ ],
+ "cons": [
+  "Hałas dochodzący z pobliskiej ulicy pełnej barów (Bar Street)",
+  "Plaża jest publiczna, a leżaki i ręczniki są dodatkowo płatne",
+  "Brak profesjonalnego spa i w pełni wyposażonej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel oddalony jest o około 300 metrów od publicznej, piaszczystej plaży Alykes."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość z portu lotniczego w Pafos wynosi około 10-16,5 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel dysponuje tylko jednym odkrytym basenem sezonowym i nie posiada aquaparku."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne darmowe WiFi?",
+   "a": "Tak, darmowe WiFi jest dostępne w obiektach ogólnodostępnych oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci, a jego oferta skierowana jest głównie do par i osób szukających budżetowego wypoczynku blisko życia nocnego."
+  }
+ ],
+ "address": "Constantias 23, 8041 Pafos",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Port lotniczy w Pafos",
+ "amenities": [
+  "Basen odkryty",
+  "Jacuzzi",
+  "Pokój gier",
+  "Restauracja",
+  "Bar",
+  "WiFi",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kato Pafos",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studia",
+  "apartamenty z jedną lub dwiema sypialniami z aneksem kuchennym, klimatyzacją i łazienką"
+ ],
+ "rooms": 43,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 34.7581131,
+  "lon": 32.4167319,
+  "src": "web"
+ },
+ "sources": [
+  "alecoshotel.com",
+  "mapy.com",
+  "thomascook.com",
+  "hrs.com",
+  "booking.com",
+  "kayak.com",
+  "wanderlog.com"
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:elba madrid alcala",
+ "slug": "elba-madrid-alcala",
+ "name": "Elba Madrid Alcala",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/elba-madrid-alcala-pl/5484/3aac6c2bc76d20a537dc6-244.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Hotel Elba Madrid Alcala to czterogwiazdkowy obiekt miejski położony w dzielnicy San Blas-Canillejas w Madrycie. Główny budynek ma pięć pięter i mieści 261 pokoi o różnym standardzie.",
+  "Obiekt jest przeznaczony zarówno dla podróżnych biznesowych, uczestników targów ze względu na bliskość centrum kongresowego IFEMA, jak i dla par oraz turystów zwiedzających miasto."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się przy ulicy Calle de Alcalá w Madrycie, niedaleko stacji metra. Odległość do ścisłego centrum miasta wynosi około 6-7 kilometrów, co pozwala na dojazd w około 15 minut. Najbliższe lotnisko Adolfo Suárez Madrid-Barajas jest oddalone o około 10-12 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 261 pokoi w kategoriach takich jak Elba Double, Instyle Elba Double, Family Room, Executive Room, Superior Family Room oraz Double Room and Lounge. Każdy pokój wyposażony jest w klimatyzację, ogrzewanie, telewizor plaski, minibar, sejf, bezpłatne Wi-Fi oraz łazienkę z suszarką i kosmetykami. Wyższe kategorie oferują dodatkowo ekspres do kawy, szlafroki i kapcie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja bufetowa śniadaniowa oraz restauracja à la carte á476, która serwuje dania kuchni śródziemnomorskiej i lokalnej. Goście mogą również korzystać z Lobby Baru z tarasem typu lounge terrace. Hotel ma charakter miejski i nie oferuje formuły All Inclusive."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Goście mogą korzystać z bezpłatnego, szybkiego Wi-Fi na terenie całego obiektu. Do dyspozycji jest także centrum fitness z siłownią. Dla rodzin z dziećmi przygotowano specjalny kącik dziecięcy, choć obiekt nie posiada dedykowanego mini klubu."
+  }
+ ],
+ "pros": [
+  "Czystość i przestronne pokoje",
+  "Bliskość stacji metra ułatwiająca dojazd do centrum",
+  "Miła i pomocna obsługa",
+  "Dobre połączenie z lotniskiem i centrum targowym IFEMA",
+  "Bezpłatne szybkie Wi-Fi"
+ ],
+ "cons": [
+  "Lokalizacja poza ścisłym śródmieściem historycznym",
+  "Ograniczona oferta rekreacyjna typowa dla hoteli miejskich",
+  "Brak formuły All Inclusive",
+  "Brak dedykowanego mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższego lotniska?",
+   "a": "Lotnisko w Madrycie (Adolfo Suárez Madrid-Barajas) znajduje się w odległości około 10-12 km, a dojazd zajmuje w przybliżeniu 20 minut."
+  },
+  {
+   "q": "Czy hotel leży blisko centrum miasta?",
+   "a": "Hotel jest oddalony o około 6-7 km od centrum Madrytu, do którego można dotrzeć metrem w około 15 minut ze stacji położonej niedaleko obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne i szybkie Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt jest przystosowany dla rodzin z dziećmi?",
+   "a": "Hotel przyjmuje rezerwacje rodzinne i oferuje kącik dziecięcy, jednak nie posiada dedykowanego mini klubu."
+  },
+  {
+   "q": "Czy hotel posiada siłownię?",
+   "a": "Tak, na terenie obiektu dostępna jest siłownia (fitness center)."
+  }
+ ],
+ "address": "Calle de Alcalá 476, 28027 Madryt",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Adolfo Suárez Madrid-Barajas",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Kącik dziecięcy",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "San Blas-Canillejas",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 6.5,
+ "goodFor": [
+  "podróżni biznesowi",
+  "uczestnicy targów",
+  "pary",
+  "turyści",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Elba Double",
+  "Instyle Elba Double",
+  "Family Room",
+  "Executive Room",
+  "Superior Family Room",
+  "Double Room and Lounge"
+ ],
+ "rooms": 261,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4389776,
+  "lon": -3.631472,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "businesstravelnews.com",
+  "esmadrid.com",
+  "hotelplanner.com",
+  "kayak.com",
+  "hoteleselba.com",
+  "madridhotels360.net",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-04"
+}

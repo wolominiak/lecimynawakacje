@@ -1,0 +1,130 @@
+{
+ "id": 43673,
+ "slug": "romana-beach-resort",
+ "name": "Romana Beach Resort",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Dalmacja Środkowa",
+  "Makarska"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001604158-570-428.jpg",
+ "city": "Makarska",
+ "intro": [
+  "Romana Beach Resort to nowoczesny kompleks o charakterze apartamentowo-hotelowym położony w malowniczej miejscowości Makarska w Chorwacji. Obiekt oferuje kilkaset pokoi oraz apartamentów z aneksami kuchennymi, co zapewnia gościom dużą niezależność podczas pobytu.",
+  "Hotel jest polecany głównie rodzinom z dziećmi oraz parom, które szukają komfortowego wypoczynku w pobliżu morza. Dogodne położenie oraz liczne udogodnienia sprawiają, że jest to dobra baza wypadowa do zwiedzania Dalmacji Środkowej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 3 km od centrum Makarskiej, pod adresem Ulica Ivana Gorana Kovačića 16. Do publicznej, żwirowej plaży można dojść w około 15 minut spacerem. Leżaki i ręczniki na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są przestronne pokoje i apartamenty wyposażone w klimatyzację, telewizor oraz łazienkę z suszarką. Każdy pokój posiada umeblowany balkon lub taras oraz bezpłatne Wi-Fi. Dodatkowym udogodnieniem jest aneks kuchenny z lodówką, płytą grzewczą, czajnikiem oraz zestawem do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna brasserie Al Mar, która serwuje dania kuchni śródziemnomorskiej, oraz bary przy basenie. W zależności od wybranej oferty, goście mogą zarezerwować pobyt bez wyżywienia, ze śniadaniami lub w formule z częściowym wyżywieniem obejmującym śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji kilka odkrytych basenów zewnętrznych oraz strefę spa z sauną i wanną z hydromasażem. Dla osób dbających o formę przygotowano siłownię oraz centrum fitness. Obiekt nie posiada zjeżdżalni ani rozbudowanego aquaparku."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodziki zewnętrzne oraz podstawową strefę dla dzieci. Hotel nie prowadzi rozbudowanego mini klubu ani międzynarodowych animacji dla wszystkich gości. To dobre miejsce na rodzinny wyjazd dzięki przestrzeni w apartamentach."
+  }
+ ],
+ "pros": [
+  "Czyste i ładne baseny zewnętrzne",
+  "Nowoczesny wygląd kompleksu budynków",
+  "Aneksy kuchenne w pokojach zapewniające niezależność",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Odległość około 3 km od ścisłego centrum Makarskiej",
+  "Plaża oddalona o około 15 minut spacerem",
+  "Leżaki na plaży dodatkowo płatne",
+  "Czasowe zastrzeżenia gości co do jakości posiłków"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży żwirowej można dojść w około 15 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe lotnisko znajduje się w Splicie, a odległość wynosi około 85-90 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, są natomiast odkryte baseny i brodziki dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt jest polecany rodzinom z dziećmi, oferując brodziki oraz podstawową strefę dla najmłodszych, choć nie posiada rozbudowanego mini klubu."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach."
+  }
+ ],
+ "address": "Ulica Ivana Gorana Kovačića 16, 21300 Makarska",
+ "adultsOnly": false,
+ "airportKm": 87.5,
+ "airportName": "Port lotniczy Split",
+ "amenities": [
+  "Wi-Fi",
+  "baseny odkryte",
+  "strefa spa",
+  "sauna",
+  "hydromasaż",
+  "siłownia",
+  "restauracja",
+  "bary przy basenie",
+  "aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Makarska",
+ "bars": 2,
+ "beachDistanceM": 1200,
+ "beachType": "żwirowa",
+ "centerKm": 3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje i apartamenty z klimatyzacją, telewizorem, łazienką z suszarką, balkonem lub tarasem oraz aneksem kuchennym."
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 43.3061111,
+  "lon": 17.0025325,
+  "src": "osm"
+ },
+ "sources": [
+  "romana.hr",
+  "thomascook.com",
+  "google.com",
+  "hoteles.com",
+  "planetofhotels.com",
+  "trip.com",
+  "expedia.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-04"
+}

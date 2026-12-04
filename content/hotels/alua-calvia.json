@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:alua calvia",
+ "slug": "alua-calvia",
+ "name": "Alua Calvia",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Magalluf"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/magalluf/alua-calvia/39a84b1c9707095d670278f3a904b8b5_aerial__2_-244.jpg",
+ "city": "Magaluf",
+ "intro": [
+  "Hotel Alua Calvia znajduje się w miejscowości Magaluf na Majorce, w dzielnicy Torrenova, usytuowany bezpośrednio nad Zatoką Calvià. Obiekt oferuje nowoczesne warunki po gruntownym remoncie przeprowadzonym w 2022 roku i składa się z 391 pokoi ulokowanych w budynku w stylu śródziemnomorskim.",
+  "Obiekt jest przyjazny rodzinom z dziećmi oraz parom szukającym wypoczynku blisko plaży i lokalnych atrakcji. Położenie w rozrywkowej okolicy zapewnia łatwy dostęp do uroków śródziemnomorskiego kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 100 metrów od szerokiej, piaszczystej plaży Magaluf. Plaża jest ogólnodostępna i miejska, a leżaki oraz parasole są na niej płatne. Odległość do ścisłego centrum Magaluf wynosi około 200-400 metrów, a od portu lotniczego w Palmie de Mallorca dzieli obiekt dystans w granicach 18-30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 391 jednostek mieszkalnych, w tym pokoje dwuosobowe, jednoosobowe oraz suity i opcje w strefie podwyższonego standardu My Favorite Club. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny 49 cali, telefon, łazienkę z prysznicem z efektem deszczu i suszarką, zestaw do parzenia kawy lub herbaty, bezpłatny sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje kilka restauracji bufetowych i tematycznych, takich jak Terra, Ocean czy Fresco, oraz bary, w tym bar przy basenie. Dostępna formuła All Inclusive obejmuje główne posiłki w formie bufetu, przekąski, wybrane napoje bezalkoholowe i alkoholowe oraz uzupełniany minibar z wodą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 4 odkrytych basenów, w tym basenów dla dzieci, basenu głównego oraz ekskluzywnego basenu dla strefy My Favorite Club z własnym barem. Hotel zapewnia strefę spa z gabinetem masażu, siłownię oraz zajęcia z jogi i pilatesu, a na terenie całego obiektu działa bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowaną strefę dla dzieci oraz mini klub Camp Hyatt. Dodatkowo w ciągu dnia i wieczorami organizowane są animacje oraz pokazy na żywo."
+  }
+ ],
+ "pros": [
+  "Świeży wystrój po gruntownym remoncie z 2022 roku",
+  "Smaczne i urozmaicone posiłki",
+  "Bliskość szerokiej, piaszczystej plaży",
+  "Pomocny personel",
+  "Bogate zaplecze basenowe i rekreacyjne"
+ ],
+ "cons": [
+  "Lokalizacja w rozrywkowej okolicy bywa głośna",
+  "W szczycie sezonu przestrzenie wspólne mogą być zatłoczone",
+  "Leżaki i parasole na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 100 metrów od szerokiej, piaszczystej plaży Magaluf."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Palma de Mallorca wynosi około 18-30 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Hotel nie posiada krytego aquaparku ani zjeżdżalni, oferuje natomiast 4 odkryte baseny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje dla nich baseny, mini klub Camp Hyatt oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avinguda del Notari Alemany 34, 07181 Magaluf",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Strefa spa",
+  "Siłownia",
+  "Baseny odkryte",
+  "Mini klub",
+  "Animacje",
+  "Sejf w pokoju",
+  "Klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Torrenova",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2022,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double Room)",
+  "Pokoje jednoosobowe",
+  "Suity i opcje w strefie My Favorite Club"
+ ],
+ "rooms": 391,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5021057,
+  "lon": 2.5332835,
+  "src": "osm"
+ },
+ "sources": [
+  "hyatt.com",
+  "mapcarta.com",
+  "google.com",
+  "hyattinclusivecollection.com",
+  "agoda.com",
+  "trip.com",
+  "britishairways.com",
+  "frequentmiler.com"
+ ],
+ "updated": "2026-12-04"
+}

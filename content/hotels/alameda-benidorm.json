@@ -1,0 +1,122 @@
+{
+ "id": 28283,
+ "slug": "alameda-benidorm",
+ "name": "Alameda (Benidorm)",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/alameda-benidorm-balkon-taras-1103069611-570-428.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Alameda (Benidorm) znajduje się w Hiszpanii w regionie Costa Blanca, zlokalizowany w samym sercu historycznego Starego Miasta przy deptaku Calle Alameda. Obiekt mieści się w jednym zwartym budynku w zabudowie miejskiej i przeszedł całkowity remont w 2017 roku.",
+  "Ten kameralny hotel dysponuje około 76-84 pokojami i stanowi dogodną bazę wypadową dla par oraz osób, które chcą spędzić urlop blisko plaży oraz miejskich atrakcji, restauracji i barów tapas."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży w ścisłym centrum historycznym Benidormu, przy deptaku wyłączonym z ruchu samochodowego. Do piaszczystej, miejskiej plaży Levante jest zaledwie około 50 do 100 metrów. W okolicy znajdują się także inne miejskie plaże, takie jak Mal Pas oraz Poniente."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje standardowe oraz superior, które często posiadają balkon i widok na główną ulicę. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów, telewizor z płaskim ekranem oraz bezpłatne Wi-Fi. Za dodatkową opłatą można korzystać z sejfu i minibaru."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja bufetowa serwująca między innymi dania kuchni śródziemnomorskiej oraz bar kawiarnia przy ulicy. Dostępne są wyżywienia oparte na śniadaniach lub śniadaniach z obiadokolacją, przy czym hotel nie oferuje tradycyjnej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada klasycznego basenu zewnętrznego ani krytego. Do dyspozycji gości na czwartym piętrze oddano zewnętrzne jacuzzi, natomiast na ósmym piętrze znajduje się duży taras słoneczny czyli solarium z widokiem na morze. Obiekt nie prowadzi animacji ani nie posiada zaplecza sportowego czy strefy SPA."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w sercu Starego Miasta blisko plaży",
+  "Bliskość licznych barów tapas i atrakcji turystycznych",
+  "Taras dachowy z jacuzzi i widokiem na morze",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak tradycyjnego basenu",
+  "Brak własnego parkingu ze względu na położenie przy deptaku",
+  "Potencjalny hałas z okolicy wynikający z centralnej lokalizacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Levante oddalona jest od hotelu o około 50 do 100 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Alicante znajduje się w odległości około 59 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen lub aquapark?",
+   "a": "Hotel nie posiada tradycyjnego basenu ani aquaparku, ale na czwartym piętrze znajduje się zewnętrzne jacuzzi."
+  },
+  {
+   "q": "Czy obiekt jest przystosowany dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnych udogodnień dla dzieci, dlatego wybierany jest głównie przez dorosłych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Alameda del Alcalde Pedro Zaragoza Orts 34, 03501 Benidorm, Alicante",
+ "adultsOnly": false,
+ "airportKm": 59,
+ "airportName": "Port lotniczy Alicante (ALC)",
+ "amenities": [
+  "Wi-Fi",
+  "jacuzzi",
+  "taras słoneczny",
+  "restauracja bufetowa",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto",
+ "bars": 1,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzający"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z widokiem na patio lub ulicę",
+  "Pokoje superior z balkonem i widokiem na główną ulicę"
+ ],
+ "rooms": 80,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": -35.3323113,
+  "lon": -72.4163631,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "visitbenidorm.es",
+  "hotelalamedabenidorm.com",
+  "guestreservations.com",
+  "trivago.com",
+  "booking.com",
+  "costablanca-hotels.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-04"
+}

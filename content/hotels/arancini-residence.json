@@ -1,0 +1,125 @@
+{
+ "id": "x:chorwacja:arancini residence",
+ "slug": "arancini-residence",
+ "name": "Arancini Residence",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Dalmacja północna",
+  "Vodice - Srima"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-severni/vodice-srima/arancini-residence-pl/7449/3d124c1b222b3bb161ca1-244.jpg",
+ "city": "Vodice",
+ "intro": [
+  "Arancini Residence to nowoczesna rezydencja apartamentowa położona w miejscowości Vodice w północnej Dalmacji. Obiekt znajduje się niedaleko ścisłego centrum miasta, co zapewnia dogodny dostęp do lokalnej infrastruktury.",
+  "Hotel oferuje spokojny wypoczynek łączący niezależność własnego apartamentu z hotelowymi udogodnieniami. Jest to dobra propozycja zarówno dla par, jak i rodzin z dziećmi szukających komfortu w Chorwacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt jest zlokalizowany w regionie Vodice-Srima przy ulicy Stanka Mićina, około 100-300 metrów od ścisłego centrum miasteczka. Odległość do morza i lokalnych plaż wynosi około 300-400 metrów. Najbliższe porty lotnicze znajdują się w Zadarze w odległości około 65 km oraz w Splicie oddalonym o około 70 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W nowo wybudowanym budynku znajduje się 30 apartamentów oferujących łącznie około 72 miejsca łóżkowe. Goście mogą wybierać spośród pokoi typu studio oraz apartamentów z jedną lub dwiema sypialniami, z których część posiada widok na morze. Każdy lokum wyposażono w klimatyzację, balkon, aneks kuchenny z pełnym wyposażeniem, telewizor oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotel dysponuje własną restauracją oraz barem. W ofercie dostępne są śniadania serwowane w formie bufetu. Część rezerwacji obejmuje wyżywienie typu BB, podczas gdy niezależność apartamentów pozwala na samodzielne przygotowywanie posiłków."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu mieści się jeden odkryty basen zewnętrzny. Dla osób szukających relaksu przygotowano strefę wellness z sauną fińską oraz centrum fitness. Na terenie całego obiektu można korzystać z darmowego Wi-Fi."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Rezydencja jest polecana parom oraz rodzinom poszukującym spokojniejszego wypoczynku. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i zapewnia dobre warunki do niezależnego pobytu z dostępem do parkingu i podstawowego zaplecza rekreacyjnego."
+  }
+ ],
+ "pros": [
+  "Nowoczesny standard i wysoka czystość",
+  "Dobrze wyposażone aneksy kuchenne w apartamentach",
+  "Bliskość centrum miasteczka Vodice",
+  "Bezpłatny parking i darmowe Wi-Fi",
+  "Dostęp do basenu oraz strefy wellness"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia tuż przy plaży",
+  "Dystans do morza wynosi około 300-400 metrów",
+  "Brak animacji oraz zjeżdżalni dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do morza i lokalnych żwirowych plaż wynosi około 300-400 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe porty lotnicze to Zadar oddalony o około 65 km oraz Split w odległości około 70 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, na terenie znajduje się jeden odkryty basen."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości hotelowych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt jest polecany rodzinom szukającym spokojniejszego wypoczynku w apartamentach z aneksem kuchennym."
+  }
+ ],
+ "address": "Ulica Stanka Mićina 9D, 22211 Vodice",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Zadar",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Sauna fińska",
+  "Siłownia",
+  "Darmowe Wi-Fi",
+  "Parking",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Vodice - Srima",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "żwirowa",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studio",
+  "apartament z jedną sypialnią",
+  "apartament z dwiema sypialniami"
+ ],
+ "rooms": 30,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "arancini.hr",
+  "vodice.hr",
+  "broadwaytravel.com",
+  "thomascook.com",
+  "expedia.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:medano",
+ "slug": "medano",
+ "name": "Medano",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/el-medano/medano-pl/1051/0713ef04d1905e9cdea8fa41e4c00b87_hotel4-244.jpg",
+ "city": "El Médano",
+ "intro": [
+  "Hotel Medano to kameralny obiekt 3-gwiazdkowy położony w miejscowości El Médano na Teneryfie. Znajduje się w centralnej części kurortu, bezpośrednio przy szerokiej piaszczystej plaży znanej z doskonałych warunków do uprawiania sportów wodnych.",
+  "Budynek hotelu powstał w zaadaptowanym dawnym magazynie z początku XX wieku i oferuje niepowtarzalny klimat retro. Obiekt jest polecany dla par, osób szukających spokojnego wypoczynku oraz miłośników windsurfingu i kitesurfingu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy publicznej, piaszczystej plaży El Médano, oferując do niej kilka kroków lub bezpośredni dostęp. Na miejscu dostępne są tarasy słoneczne z bezpośrednim zejściem po schodkach do oceanu. Leżaki i parasole na plaży są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 90 pokoi mieszczących się w 6-kondygnacyjnym budynku. W ofercie znajdują się pokoje standardowe oraz odnowione pokoje w stylu retro-chic z widokiem na morze. Wyposażenie obejmuje łazienkę z prysznicem lub wanną, telewizor, lodówkę, telefon, suszarkę, sejf oraz w wybranych opcjach balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotel dysponuje jedną restauracją główną z widokiem na ocean oraz barem. W ofercie znajdują się pakiety obejmujące śniadania lub śniadania z obiadokolacją. Obiekt nie prowadzi klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu nie ma tradycyjnego zewnętrznego basenu, a jego funkcję pełnią tarasy słoneczne oraz bezpośrednie sąsiedztwo oceanu. Obiekt nie posiada zjeżdżalni, aquaparku, strefy dla dzieci ani animacji. Stanowi natomiast świetną bazę dla fanów windsurfingu, kitesurfingu i nurkowania."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest dedykowany parom, dorosłym podróżnym oraz miłośnikom sportów wodnych i klimatu retro. Nie jest to hotel typu adults only, jednak brak udogodnień dla dzieci sprawia, że rzadziej wybierają go rodziny z dziećmi."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja tuż przy plaży i oceanie",
+  "Wspaniałe widoki z okien i tarasów",
+  "Klimatyczne wnętrza w stylu retro",
+  "Smaczne śniadania i uprzejma obsługa"
+ ],
+ "cons": [
+  "Brak klimatyzacji w części pokoi",
+  "Brak tradycyjnego basenu zewnętrznego",
+  "Starszego typu proste wyposażenie niektórych wnętrz",
+  "Brak własnego parkingu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy piaszczystej plaży El Médano, z bezpośrednim dostępem lub kilkoma krokami do brzegu."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Odległość od najbliższego portu lotniczego Teneryfa Południe (TFS) wynosi około 8-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, hotel nie posiada tradycyjnego basenu zewnętrznego, zjeżdżalni ani aquaparku. Rolę kąpieliska pełni sąsiedztwo oceanu oraz tarasy słoneczne."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, animacji ani mini klubu, przez co nie jest specjalnie przystosowany dla rodzin z dziećmi."
+  }
+ ],
+ "address": "Calle Picachos 2, 38612 El Médano, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Port lotniczy Teneryfa Południe",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Taras słoneczny",
+  "Sejf w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "El Médano",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "miłośnicy sportów wodnych",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1963,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "odnowione pokoje dwuosobowe/superior (Double Room, Deluxe/Superior) z widokiem na morze"
+ ],
+ "rooms": 90,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 3.5829086,
+  "lon": 98.6848253,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "booking.com",
+  "jet2holidays.com",
+  "expedia.com",
+  "amimagazine.global",
+  "hotels.com",
+  "kayak.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-04"
+}

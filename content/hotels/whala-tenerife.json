@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:whala tenerife",
+ "slug": "whala-tenerife",
+ "name": "Whala!Tenerife",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Playa de Las Américas"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/playa-de-las-americas/whalatenerife/c1884448eb79deb895958.jpg",
+ "city": "Playa de Las Américas",
+ "intro": [
+  "Hotel Whala!Tenerife zlokalizowany jest w miejscowości Playa de Las Américas na Teneryfie, na granicy gmin Arona i Adeje. Obiekt funkcjonuje w formie niskiego aparthotelu, położonego w miejskiej dzielnicy blisko lokalnej infrastruktury handlowej i rozrywkowej.",
+  "Obiekt jest polecany przede wszystkim dla par oraz turystów szukających budżetowej bazy wypadowej do zwiedzania wyspy. Hotel nie jest obiektem typu only adults i przyjmuje rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 17 kilometrów od lotniska Reina Sofia oraz około 1,2 kilometra od ścisłego centrum Playa de Las Américas. Do publicznej plaży Playa de Las Vistas jest stąd około 700-800 metrów. Plaża jest piaszczysta, z jasnym piaskiem i łagodnym wejściem do wody, a leżaki i parasole są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu studio oraz apartamenty z łazienką oraz balkonem lub tarasem. Każdy pokój wyposażony jest w telewizor, wentylator, płatny sejf oraz aneks kuchenny z lodówką, czajnikiem i przyborami kuchennymi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny oraz wydzielona płytka strefa dla dzieci. Do dyspozycji gości jest także strefa masażu oraz możliwość gry w bilard, rzutki i tenisa stołowego za dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa bar przy basenie oferujący przekąski i śniadania. Obiekt nie posiada rozbudowanej bazy restauracyjnej i oferuje pobyty bez wyżywienia, ze śniadaniami lub w formule z aneksem kuchennym."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko sklepów i plaży",
+  "Pokoje z aneksem kuchennym",
+  "Pomocny personel i dbałość o czystość"
+ ],
+ "cons": [
+  "Skromne wyposażenie pokoi",
+  "Brak dużej infrastruktury resortowej",
+  "Pobierane kaucje zwrotne w gotówce przy zameldowaniu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży Playa de Las Vistas jest około 700-800 metrów."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Hotel znajduje się około 17 km od lotniska Reina Sofia."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni, jest tylko standardowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i posiada dla nich wydzieloną płytką strefę przy basenie."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie obiektu."
+  }
+ ],
+ "address": "Avenida Antonio Domínguez 20, 38650 Playa de las Américas",
+ "adultsOnly": false,
+ "airportKm": 17,
+ "airportName": "Lotnisko Reina Sofia",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Bar przy basenie",
+  "Wi-Fi",
+  "Strefa masażu",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de Las Américas",
+ "bars": 1,
+ "beachDistanceM": 750,
+ "beachType": "piaszczysta",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "turyści budżetowi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studio",
+  "Apartament"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0571353,
+  "lon": -16.7231438,
+  "src": "osm"
+ },
+ "sources": [
+  "yandex.com",
+  "hmhotels.com",
+  "loveholidays.ie",
+  "thomascook.com",
+  "hotels.com",
+  "travelweekly.com",
+  "expedia.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-04"
+}

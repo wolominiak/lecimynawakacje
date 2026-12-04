@@ -1,0 +1,137 @@
+{
+ "id": "x:bulgaria:lion borovets",
+ "slug": "lion-borovets",
+ "name": "Lion Borovets",
+ "country": "bulgaria",
+ "place": [
+  "bulgaria",
+  "Bansko",
+  "Sofia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/bulharsko/vnitrozemi/sofia/lion-borovets/n-hotel-borovetz-face.jpg",
+ "city": "Borowec",
+ "intro": [
+  "Lion Borovets to czterogwiazdkowy hotel o charakterze narciarsko-górskim, zlokalizowany w spokojnej części bułgarskiego kurortu Borowec, w pobliżu lasu i fontann. Obiekt otwarto w grudniu 2004 roku i mieści się w jednym głównym budynku. Goście mają do dyspozycji około 151-157 pokoi, w tym studia oraz apartamenty.",
+  "Obiekt jest polecany dla par, rodzin z dziećmi, a także miłośników sportów zimowych oraz górskich wędrówek. Hotel oferuje dogodne warunki do wypoczynku w otoczeniu góry Rila, zapewniając zarówno zaplecze relaksacyjne, jak i udogodnienia ułatwiające korzystanie z lokalnych atrakcji narciarskich."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w spokojnej części kurortu Borowec, w regionie górzystym przy stokach góry Rila, w pobliżu lasu i fontann. Odległość do centrum Borowca wynosi około 840 metrów, co pozwala na dotarcie tam w kilka minut spacerem. Najbliższe lotnisko w Sofii oddalone jest o około 70-72 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, typu twin, duże pokoje, studia oraz apartamenty, a część z nich jest przystosowana dla osób niepełnosprawnych. Wyposażenie obejmuje centralne ogrzewanie, telewizor z płaskim ekranem, telefon, minibar, sejf, łazienki z wanną i suszarką do włosów oraz zasłony zaciemniające."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa główna restauracja oraz bar w lobby z kominkiem. W zależności od oferty biur podróży najczęściej dostępne jest wyżywienie w formacie ze śniadaniami (BB) lub śniadaniami i obiadokolacjami (HB)."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 1 krytego, podgrzewanego basenu oraz rozbudowanego centrum spa, w skład którego wchodzą sauny, łaźnia parowa, jacuzzi oraz zewnętrzne jacuzzi pod sosnami. Hotel posiada również siłownię oraz przechowalnię sprzętu narciarskiego. Dla narciarzy przygotowano bezpłatny bus kursujący pod wyciągi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel przygotował udogodnienia dla najmłodszych gości w postaci sali zabaw, placu zabaw oraz mini klubu. Obiekt dobrze sprawdza się podczas wyjazdów rodzinnych."
+  }
+ ],
+ "pros": [
+  "miła obsługa",
+  "bardzo dobre i obfite jedzenie",
+  "czystość w obiekcie",
+  "świetna strefa spa",
+  "bezpłatny dowóz busem pod wyciągi"
+ ],
+ "cons": [
+  "w niektórych pokojach brak balkonu",
+  "czasami zbyt wysoka temperatura wewnątrz budynku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od najbliższego lotniska?",
+   "a": "Lotnisko w Sofii oddalone jest o około 70-72 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel ma profil narciarsko-górski i nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje salę zabaw, plac zabaw oraz mini klub."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Jak daleko znajduje się centrum kurortu?",
+   "a": "Odległość od centrum Borowca wynosi około 840 metrów."
+  }
+ ],
+ "address": "Borovets 2010, Bułgaria",
+ "adultsOnly": false,
+ "airportKm": 71,
+ "airportName": "Lotnisko w Sofii",
+ "amenities": [
+  "kryty basen",
+  "spa",
+  "sauny",
+  "jacuzzi",
+  "siłownia",
+  "przechowalnia sprzętu narciarskiego",
+  "bus dla narciarzy",
+  "mini klub",
+  "sala zabaw",
+  "bar z kominkiem"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Borowec",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.84,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy sportów zimowych",
+  "narciarze",
+  "miłośnicy górskich wędrówek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2004,
+ "pools": 1,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje typu twin",
+  "duże pokoje",
+  "studia",
+  "apartamenty"
+ ],
+ "rooms": 154,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.273974,
+  "lon": 23.6001433,
+  "src": "osm"
+ },
+ "sources": [
+  "lionhotelborovets.com",
+  "apartmentsbulgaria.bg",
+  "travelfinder.bg",
+  "hotelscombined.co.uk",
+  "trip.com",
+  "booking.com",
+  "youtube.com",
+  "bulgariaski.com"
+ ],
+ "updated": "2026-12-04"
+}

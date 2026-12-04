@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:bellamar",
+ "slug": "bellamar",
+ "name": "Bellamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Cala Ratjada"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/cala-ratjada/bellamar-pl/5991/0bb0d676b8b45ad0efcfbf1a31589c72_5-244.jpg",
+ "city": "Cala Ratjada",
+ "intro": [
+  "Hotel Bellamar położony jest w ścisłym centrum miejscowości Cala Ratjada na Majorce, w pobliżu placu Plaza de Los Pinos oraz lokalnego portu i deptaku. Obiekt usytuowany jest w odległości około 75 kilometrów od lotniska w Palma de Mallorca.",
+  "Ten trzygwiazdkowy obiekt mieści się w jednym budynku oferującym 107 pokoi i jest polecany głównie dla par oraz osób szukających budżetowego wypoczynku w bliskości miejskich atrakcji i piaszczystych plaż."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Cala Ratjada, co zapewnia łatwy dostęp do miejskiej infrastruktury. Najbliższa piaszczysta plaża Son Moll oddalona jest o około 600-750 metrów, natomiast do plaży Cala Agulla trzeba pokonać dystans około 1 kilometra. Plaże te są ogólnodostępne, a leżaki oraz ręczniki plażowe są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 107 pokoi mieszczących się w sześciokondygnacyjnym budynku, z których większość przeszła niedawny remont. W ofercie znajdują się pokoje jednoosobowe, standardowe dwuosobowe oraz warianty ekonomiczne typu Low Budget. Każdy pokój wyposażony jest w klimatyzację, balkon, telewizor z kanałami satelitarnymi, bezpłatne Wi-Fi oraz łazienkę z prysznicem lub wanną i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna, w której serwowane są śniadania w formie bufetu wraz z elementami show-cooking. Dostępny jest również bar przy basenie oferujący przekąski i napoje. W ofercie hotelu brak jest klasycznego pakietu All Inclusive, a najpopularniejsze opcje wyżywienia to same śniadania lub śniadania i obiadokolacje w formule HB."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z łącznie 3 odkrytych basenów, w tym z dedykowanego brodzika dla dzieci. W obiekcie nie ma zjeżdżalni, aquaparku, krytego basenu ani strefy SPA i siłowni. Z rozrywki sportowej dostępne są natomiast bilard oraz tenis stołowy."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w ścisłym centrum",
+  "Bardzo miła obsługa i dbałość o czystość",
+  "Korzystny stosunek jakości do ceny",
+  "Większość pokoi po niedawnym remoncie"
+ ],
+ "cons": [
+  "Brak własnego parkingu przy hotelu",
+  "Skromne zaplecze rekreacyjne bez siłowni i SPA",
+  "Konieczność spaceru na plażę",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do piaszczystej plaży Son Moll jest około 600-750 metrów, a do plaży Cala Agulla około 1 kilometra."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Hotel oddalony jest o około 75 km od lotniska w Palma de Mallorca."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel dysponuje 3 odkrytymi basenami i brodzikiem dla dzieci, ale nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel oferuje brodzik dla dzieci, jednak nie posiada dedykowanego mini klubu ani rozbudowanych animacji."
+  }
+ ],
+ "address": "Carrer de Méndez Núñez, 11, 07590 Cala Rajada",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Restauracja główna",
+  "Bar przy basenie",
+  "Taras słoneczny",
+  "Bilard",
+  "Tenis stołowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Plaza de Los Pinos",
+ "bars": 1,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe z klimatyzacją i balkonem",
+  "Pokoje standardowe dwuosobowe z łazienką i TV",
+  "Pokoje ekonomiczne Low Budget"
+ ],
+ "rooms": 107,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3520235,
+  "lon": -8.7407312,
+  "src": "osm"
+ },
+ "sources": [
+  "holidaycheck.de",
+  "visitcapdepera.com",
+  "google.de",
+  "booking.com",
+  "hotels-in-mallorca.net",
+  "majorca-mallorca.co.uk",
+  "hotels-of-mallorca.com",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-04"
+}

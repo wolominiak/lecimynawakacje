@@ -1,0 +1,126 @@
+{
+ "id": "x:cypr:kapetanios bay hotel protaras",
+ "slug": "kapetanios-bay-hotel-protaras",
+ "name": "Kapetanios Bay Hotel Protaras",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Limassol i Larnaka",
+  "Limassol"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/kypr/jizni-kypr/limassol/kapetanios-bay-hotel-protaras/356e7bf50ea6cc9d80705198e1ed3693_1.jpeg",
+ "city": "Protaras",
+ "intro": [
+  "Kapetanios Bay Hotel Protaras to trzygwiazdkowy obiekt zlokalizowany w samym centrum popularnego kurortu Protaras na wschodnim wybrzeżu Cypru, zaledwie kilkaset metrów od piaszczystej plaży. Hotel składa się z dwóch budynków i oferuje 140 pokoi dla gości szukających budżetowego wypoczynku.",
+  "Obiekt nie jest hotelem tylko dla dorosłych i ze względu na swoją lokalizację oraz udogodnienia sprawdza się zarówno w przypadku par, jak i rodzin z dziećmi. Goście mają do dyspozycji m.in. restaurację, bar przy basenie oraz podstawowe zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum kurortu Protaras przy ulicy Hotels Avenue. Od najbliższej piaszczystej plaży Yianna Marie dzieli go odległość ok. 400-500 metrów, co zajmuje około 5 minut spacerem. Plaża jest publiczna, z łagodnym wejściem do morza, a leżaki i parasole są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 140 pokoi typu standardowego oraz rodzinnego umieszczonych w dwóch budynkach. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z wanną lub prysznicem i suszarką do włosów, telefon, telewizję satelitarną, sejf cyfrowy, mini lodówkę, zestaw do parzenia kawy i herbaty oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna The Captain's Table, w której posiłki serwowane są w formie bufetu, oraz bar przy basenie Bridge Pool Bar. W ofercie znajdują się różne formy wyżywienia, w tym śniadania, śniadania z obiadokolacjami oraz opcja All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu sezonowego. Hotel nie posiada basenu krytego, zjeżdżalni ani aquaparku, oferuje jednak kort tenisowy, tenis stołowy oraz saunę i usługi masażu."
+  }
+ ],
+ "pros": [
+  "Świetna i centralna lokalizacja w kurorcie",
+  "Bliskość piaszczystej plaży z łagodnym wejściem",
+  "Darmowe Wi-Fi w całym obiekcie",
+  "Miła obsługa i czystość w hotelu"
+ ],
+ "cons": [
+  "Hałas dochodzący wieczorem z pobliskich barów i ulicy",
+  "Skromniejsze zaplecze rekreacyjne wynikające z 3 gwiazdek",
+  "Brak basenu krytego i aquaparku",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się ok. 400-500 metrów od plaży, co zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Larnace wynosi ok. 62-65 km, a czas dojazdu samochodem to ok. 35-45 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany m.in. dla rodzin z dziećmi i posiada dla nich wydzieloną sekcję lub brodzik."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Hotels Avenue 3 (Protara 3), 5013 Protaras, Cypr",
+ "adultsOnly": false,
+ "airportKm": 63.5,
+ "airportName": "Lotnisko Larnaka",
+ "amenities": [
+  "Wi-Fi",
+  "restauracja",
+  "bar",
+  "basen odkryty",
+  "sauna",
+  "kort tenisowy",
+  "tenis stołowy",
+  "sejf cyfrowy"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Protaras",
+ "bars": 1,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1987,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, łazienką, TV, sejfem, mini lodówką i balkonem",
+  "Pokoje rodzinne z klimatyzacją, łazienką, TV, sejfem, mini lodówką i balkonem"
+ ],
+ "rooms": 140,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.0181241,
+  "lon": 34.0468903,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "waze.com",
+  "kapetaniosbayhotel.com",
+  "chaf.com.cy",
+  "guestreservations.com",
+  "loveholidays.com",
+  "yandex.com",
+  "kapetanioshotels.com"
+ ],
+ "updated": "2026-12-04"
+}

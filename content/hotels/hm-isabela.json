@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:hm isabela",
+ "slug": "hm-isabela",
+ "name": "Hm Isabela",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Santa Ponsa"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/santa-ponsa/hm-isabela/8d0a39ec78ee2b0dab1e3700aeacfd41_2.jpg",
+ "city": "Santa Ponsa",
+ "intro": [
+  "Hm Isabela to nowoczesny hotel położony w miejscowości Santa Ponsa na Majorce, w odległości około 24 do 25 kilometrów od lotniska w Palma de Mallorca. Obiekt usytuowany jest w centralnej części kurortu, bezpośrednio przy piaszczystej plaży w zatoce Santa Ponsa.",
+  "Hotel funkcjonuje w formule przeznaczonej wyłącznie dla dorosłych, oferując spokojny wypoczynek bez dzieci. Obiekt polecamy jest przede wszystkim parom oraz osobom poszukującym bliskości morza i miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w pierwszej linii brzegowej w miejscowości Santa Ponsa, w bliskim sąsiedztwie sklepów, barów i restauracji. Publiczna, piaszczysta plaża z drobnym piaskiem i łagodnym wejściem do wody oddalona jest o około 150 do 200 metrów. Na plaży leżaki i parasole są płatne, a hotel nie posiada własnej prywatnej strefy plażowej."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W budynku znajduje się około 165 pokoi po gruntownych remontach, których ostatnie duże modernizacje zakończono w 2024 roku. Do wyboru są pokoje typu Twin lub Double ze standardowym lub częściowym widokiem na morze oraz większe Junior Suite. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, telewizor, sejf, mini-lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej w formie bufetu lub à la carte oraz bar przy basenie. W zależności od wybranej oferty goście mogą skorzystać ze śniadań, obiadokolacji lub pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 zewnętrzny basen z tarasem słonecznym i bezpłatnymi leżakami. W obiekcie znajduje się również siłownia oraz stoły do bilarda i tenisa stołowego. Hotel nie posiada basenu krytego, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest dedykowany wyłącznie dla dorosłych, dzięki czemu panuje tu kameralna i spokojna atmosfera. Ze względu na brak animacji, miniklubu i udogodnień dla najmłodszych, hotel nie jest przystosowany dla rodzin z dziećmi. To dobry wybór dla par oraz osób szukających wypoczynku w nowoczesnym otoczeniu blisko plaży."
+  }
+ ],
+ "pros": [
+  "Świetna centralna lokalizacja tu przy plaży",
+  "Nowoczesny wystrój po gruntownym remoncie",
+  "Formuła tylko dla dorosłych zapewniająca spokój",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Stosunkowo niewielkie metraże standardowych pokoi",
+  "Brak prywatnej strefy plażowej",
+  "Brak rozbudowanego zaplecza terenowego oraz basenu krytego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko w Palma de Mallorca jest oddalone o około 24-25 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only) i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt dysponuje jednym basenem zewnętrznym i nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Gran Via del Puig de Teix 1, 07180 Santa Ponsa",
+ "adultsOnly": true,
+ "airportKm": 24.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja",
+  "Sejf",
+  "Windsurfing i sporty wodne w pobliżu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Santa Ponsa",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "znajomi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Twin/Double - pokoje standardowe z widokiem na morze lub częściowym widokiem, klimatyzacja, łazienka, telewizor, sejf, mini-lodówka, balkon lub taras",
+  "Junior Suite - większe pokoje o podwyższonym standardzie z pełnym wyposażeniem"
+ ],
+ "rooms": 165,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5164205,
+  "lon": 2.4822441,
+  "src": "osm"
+ },
+ "sources": [
+  "youtube.com",
+  "yandex.com",
+  "santaponsahotels.com",
+  "booking.com",
+  "google.de",
+  "airbnb.com",
+  "hmhotels.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-04"
+}

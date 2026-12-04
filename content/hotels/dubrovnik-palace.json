@@ -1,0 +1,131 @@
+{
+ "id": 21783,
+ "slug": "dubrovnik-palace",
+ "name": "Dubrovnik Palace",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Dalmacja Południowa",
+  "Dubrovnik"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001447772-570-428.jpg",
+ "city": "Dubrovnik",
+ "intro": [
+  "Hotel Dubrovnik Palace (działający obecnie jako Rixos Premium Dubrovnik) położony jest w Chorwacji, w Dalmacji Południowej. Obiekt usytuowany jest na malowniczym, klifowym cyplu bezpośrednio nad brzegiem Adriatyku, w dzielnicy Lapad/Boninovo.",
+  "Ten luksusowy hotel oferuje panoramiczne widoki na morze i wyspy Elafickie. Jest to obiekt o wysokim standardzie, polecany przede wszystkim parom, dorosłym oraz rodzinom poszukującym eleganckiego wypoczynku blisko zabytków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na klifowym cyplu około 1,5 km od historycznego Starego Miasta w Dubrowniku oraz około 22-23 km od lotniska. Obiekt nie dysponuje tradycyjną plażą piaszczystą ani żwirową. Goście mają do dyspozycji prywatną strefę plażową z platformami i tarasami kaskadowo schodzącymi do czystych wód morza, gdzie wejście do wody odbywa się głównie po drabinkach lub z pomostu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje ponad 250-300 pokoi i apartamentów typu suites, które urządzone są w nowoczesnym stylu. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, sejf, minibar, zestaw do parzenia kawy i herbaty oraz łazienkę z suszarką i kosmetykami. Większość pokoi posiada balkon z bezpośrednim lub bocznym widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa kilka restauracji serwujących dania kuchni międzynarodowej, śródziemnomorskiej, rybnej oraz japońskiej. Do dyspozycji gości są również bary, w tym bar przy basenie z opcją swim-up. Podstawowe pakiety zazwyczaj zawierają śniadania lub śniadania z obiadokolacją, a formuła All Inclusive dostępna jest sezonowo w wybranych ofertach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są łącznie trzy baseny: odkryty basen główny, kryty basen oraz zewnętrzny brodzik dla dzieci. Obiekt nie posiada aquaparku ani zjeżdżalni wodnych. Na terenie hotelu znajduje się duże centrum wellness i spa o powierzchni około 2000 metrów kwadratowych, bogato wyposażona siłownia oraz korty tenisowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano zewnętrzny brodzik oraz klub dziecięcy Rixy Kids Club. W sezonie letnim organizowane są animacje oraz programy rozrywkowe dla całej rodziny. Hotel cechuje się luksusowym charakterem, ale pozostaje przyjazny rodzinom z dziećmi."
+  }
+ ],
+ "pros": [
+  "Wspaniałe panoramiczne widoki na morze i zachody słońca",
+  "Bliskość historycznego centrum Dubrownika",
+  "Wysoki standard obsługi i nowoczesny design wnętrz",
+  "Bardzo dobre zaplecze wellness i spa"
+ ],
+ "cons": [
+  "Brak tradycyjnej plaży piaszczystej lub żwirowej",
+  "Wejście do wody głównie z platform i skałek po drabinkach",
+  "Strome położenie kaskadowe i duża liczba schodów",
+  "Wysokie ceny usług i pobytu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio nad morzem i posiada prywatną strefę plażową w formie kaskadowych tarasów i platform z bezpośrednim dostępem do wody."
+  },
+  {
+   "q": "Jak daleko znajduje się najbliższe lotnisko?",
+   "a": "Odległość z hotelu do portu lotniczego w Dubrowniku wynosi około 22-23 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu nie ma aquaparku ani zjeżdżalni wodnych, dostępne są natomiast baseny zewnętrzny i kryty oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje m.in. brodzik, klub dziecięcy Rixy Kids Club oraz sezonowe animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Liechtensteinov put 3, 20000 Dubrovnik",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Dubrownik",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i wellness",
+  "Siłownia",
+  "Korty tenisowe",
+  "Restauracje",
+  "Bary",
+  "Baseny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Lapad / Boninovo",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "skalista z platformami",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2007,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Standard",
+  "Deluxe",
+  "Suites"
+ ],
+ "rooms": 275,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.6508568,
+  "lon": 18.0605534,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "alf.ua",
+  "michelin.com",
+  "mapcarta.com",
+  "google.com",
+  "rixos.com",
+  "adriaticluxuryhotels.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-04"
+}

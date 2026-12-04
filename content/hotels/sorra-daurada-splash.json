@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:sorra daurada splash",
+ "slug": "sorra-daurada-splash",
+ "name": "Sorra Daurada Splash",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Malgrat de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/malgrat-de-mar/sorra-daurada-splash/7369/73639b5a7df37a4db664ba50c106121f_5-244.jpg",
+ "city": "Malgrat de Mar",
+ "intro": [
+  "Hotel Sorra Daurada Splash mieści się w Malgrat de Mar na Costa Brava, bezpośrednio przy nadmorskiej promenadzie i alei. Obiekt znajduje się w odległości kilkudziesięciu metrów od piaszczystej plaży i blisko centrum turystycznego kurortu.",
+  "Ten piętrowy obiekt z 1989 roku oferuje 245 pokoi w jednym budynku głównym. Charakteryzuje się rodzinnym profilem działalności i bogatą strefą wodną ze zjeżdżalniami, dzięki czemu jest polecany głównie dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy promenadzie Passeig Marítim w Malgrat de Mar, w odległości krótkiego spaceru od centrum turystycznego. Najbliższe publiczne, szerokie i piaszczyste plaże znajdują się kilkadziesiąt metrów od obiektu, a dojście do nich zajmuje około 5 minut. Na plaży leżaki i parasole są płatne, natomiast hotel zapewnia bezpłatne ręczniki basenowe za zwrotnym depozytem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 5-piętrowym budynku znajduje się łącznie 245 pokoi w wersjach standardowych dla dwóch, trzech lub czterech osób. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizor z płaskim ekranem, balkon oraz małą lodówkę. Korzystanie z sejfu w pokoju wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Główna restauracja hotelowa serwuje posiłki w formie bufetu, oferując dania kuchni śródziemnomorskiej i międzynarodowej oraz organizując wieczory tematyczne. Na terenie obiektu działają także bar przy basenie oraz bar-kawiarnia z tarasem z widokiem na morze. Dostępna jest opcja All Inclusive, która obejmuje bufetowe posiłki oraz wybrane przekąski i napoje w określonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Dla gości przygotowano zewnętrzny basen dla dorosłych oraz brodzik dla dzieci z mini parkiem wodnym, w skład którego wchodzi statek piracki i zjeżdżalnie o różnej wielkości. Hotel nie posiada basenu krytego, podgrzewanego, profesjonalnej siłowni ani tradycyjnej strefy SPA. W ciągu dnia i wieczorem organizowany jest bogaty program animacyjny, mini klub oraz występy na żywo."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży i promenady",
+  "Atrakcyjna strefa wodna ze zjeżdżalniami dla dzieci",
+  "Smaczne posiłki w restauracji głównej",
+  "Bogaty program animacyjny i występy na żywo"
+ ],
+ "cons": [
+  "Brak profesjonalnego zaplecza sportowego i strefy SPA",
+  "Hałas w szczycie sezonu turystycznego",
+  "Ograniczona przestrzeń wokół basenu po południu",
+  "Płatny sejf w pokoju oraz leżaki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, w odległości kilkudziesięciu metrów, a dojście do niej zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska i odległości?",
+   "a": "Najbliższe lotnisko to Girona-Costa Brava oddalone o około 30-35 km, a port lotniczny w Barcelonie znajduje się w odległości około 70-75 km."
+  },
+  {
+   "q": "Czy w hotelu jest park wodny lub zjeżdżalnie?",
+   "a": "Tak, dla najmłodszych przygotowano basen z mini parkiem wodnym, który obejmuje statek piracki oraz zjeżdżalnie o różnej wielkości."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt ma profil typowo rodzinny i oferuje animacje, mini klub oraz specjalną strefę basenową ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "Passeig Marítim 6-10, 08380 Malgrat de Mar, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Girona-Costa Brava (GRO)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Mini klub",
+  "Animacje",
+  "Bar przy basenie",
+  "Restauracja bufetowa"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Maresme",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1989,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe dwuosobowe",
+  "Pokoje standardowe trzyosobowe",
+  "Pokoje standardowe czteroosobowe"
+ ],
+ "rooms": 245,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6405175,
+  "lon": 2.7371081,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "agoda.com",
+  "expedia.com",
+  "booking.com",
+  "hotelsorradauradasplash.com",
+  "h-rez.com",
+  "travelocity.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-04"
+}

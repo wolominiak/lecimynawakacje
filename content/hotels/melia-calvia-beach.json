@@ -1,0 +1,135 @@
+{
+ "id": "x:hiszpania:melia calvia beach",
+ "slug": "melia-calvia-beach",
+ "name": "Melia Calvia Beach",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Magalluf"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/magalluf/melia-calvia-beach-pl/4534/iacalviabeach-general-244.jpg",
+ "city": "Magalluf",
+ "intro": [
+  "Melia Calvia Beach to nowoczesny, wielopiętrowy hotel położony w miejscowości Magalluf na Majorce, bezpośrednio przy piaszczystej zatoce i plaży Calviá Beach. Obiekt przeszedł gruntowny remont, oferując wypoczynek w eleganckim i odświeżonym standardzie.",
+  "Hotel jest dobrze przygotowany zarówno dla par, jak i rodzin z dziećmi. Dzięki swojej lokalizacji stanowi świetną bazę wypadową do korzystania z uroków nadmorskiej okolicy oraz lokalnych atrakcji turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się tuż przy piaszczystej, publicznej plaży Calviá Beach wyróżnionej Błękitną Flagą. Odległość od lotniska w Palma de Mallorca wynosi około 26 km, a sam obiekt usytuowany jest na skraju centrum Magalluf, blisko głównych punktów rozrywki. Goście mogą korzystać z bezpośredniego dojścia do morza oraz tarasów słonecznych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje typu Melia Guestroom, a także opcje z widokiem na basen, góry lub morze oraz ekskluzywną strefę The Level. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z suszarką i zestawem kosmetyków, minibar, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu z show-cooking, restauracja z klubem plażowym Cape Nao oraz bar w lobby. Dostępne opcje wyżywienia obejmują śniadania, obiadokolacje oraz pakiet All Inclusive z wybranymi przekąskami i napojami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych oraz strefy relaksu, a także kryty basen w strefie SPA. Hotel oferuje Yhi Spa z sauną i jacuzzi, całodobową siłownię oraz zajęcia sportowe takie jak pilates i fitness. W sezonie organizowane są dzienne i wieczorne animacje oraz muzyka na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt zapewnia udogodnienia dla najmłodszych gości, w tym brodzik oraz plac zabaw. W sezonie letnim funkcjonuje mini klub dla dzieci. Hotel przyjmuje rodziny z dziećmi, łącząc strefy rodzinne z przestrzeniami dedykowanymi dorosłym."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy pięknej plaży",
+  "Smaczne posiłki i bogaty wybór w restauracji głównej",
+  "Nowoczesny wystrój po gruntownym remoncie",
+  "Duży wybór udogodnień rekreacyjnych, w tym Yhi Spa i siłownia"
+ ],
+ "cons": [
+  "Wyższe ceny dodatków i napojów",
+  "Dodatkowo płatny parking hotelowy",
+  "Położenie blisko głośniejszej i rozrywkowej części kurortu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy piaszczystej plaży Calviá Beach, zaledwie kilka kroków od morza."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od lotniska w Palma de Mallorca wynosi około 26 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku ze zjeżdżalniami, ale oferuje kilka basenów zewnętrznych oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, plac zabaw oraz mini klub w sezonie letnim."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Violeta 1, 07181 Magalluf (Calviá)",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Palma de Mallorca (Son Sant Joan)",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "SPA",
+  "Siłownia",
+  "Restauracje",
+  "Bary",
+  "Mini klub",
+  "Plac zabaw",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Calviá Beach",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 2,
+ "roomTypes": [
+  "Meliá Guestroom",
+  "Pokoje z widokiem na basen",
+  "Pokoje z widokiem na góry",
+  "Pokoje z widokiem na morze",
+  "Pokoje w strefie The Level"
+ ],
+ "rooms": 500,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5036032,
+  "lon": 2.5332144,
+  "src": "osm"
+ },
+ "sources": [
+  "calvia.com",
+  "melia.com",
+  "oyster.com",
+  "britishairways.com",
+  "travelweekly.com",
+  "amimagazine.global",
+  "google.com",
+  "calviabeachresort.com"
+ ],
+ "updated": "2026-12-04"
+}

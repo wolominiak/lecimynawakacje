@@ -1,0 +1,126 @@
+{
+ "id": "x:tunezja:riviera",
+ "slug": "riviera-port-el-kantaoui",
+ "name": "Riviera",
+ "country": "tunezja",
+ "place": [
+  "tunezja",
+  "Tunezja - wybrzeże wschodnie",
+  "Port El Kantaoui"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/tunisko/tunisko/port-el-kantaoui/riviera-pl/7235/viera_4161_119761_3x2-247.jpg",
+ "city": "Port El Kantaoui",
+ "intro": [
+  "Hotel Riviera położony jest w malowniczym regionie Susa w Tunezji, a dokładniej w kurorcie Port El Kantaoui. Obiekt znajduje się na rozległym, zielonym terenie parkowym o powierzchni około 8 hektarów i charakteryzuje się architekturą łączącą styl arabsko-mauurejski z nowoczesnymi udogodnieniami.",
+  "Obiekt ma profil rodzinny i jest chętnie wybierany zarówno przez rodziny z dziećmi, jak i pary szukające spokojnego wypoczynku. Oferuje on udogodnienia takie jak aquapark, mini klub oraz bliskość plaży i lokalnej mariny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 200 do 250 metrów od szerokiej, piaszczystej plaży z łagodnym wejściem do morza, na której wydzielono prywatną strefę dla gości. Dojście na plażę zajmuje zaledwie kilka minut spacerem. Odległość do centrum Port El Kantaoui z mariną wynosi około 1,5 do 2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, rodzinne oraz przestronne suity zlokalizowane w budynku głównym oraz blokach mieszkalnych. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, telewizor, telefon oraz balkon lub taras. Goście mają również do dyspozycji bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu mieści się duży basen odkryty oraz basen kryty, który czynny jest przez cały rok. Dla najmłodszych przygotowano mały park wodny ze zjeżdżalniami. Wśród aktywności sportowych wymienić można korty tenisowe, bliskość pola golfowego oraz ofertę strefy spa z hammamem i thalasoterapią."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel funkcjonuje w formule All Inclusive, która obejmuje śniadania, obiady i kolacje w formie bufetu serwowane w restauracji głównej. Do dyspozycji gości są także restauracje a la carte oraz bary zlokalizowane przy basenie i na plaży, gdzie podawane są wybrane napoje lokalne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowaną strefę wodną ze zjeżdżalniami oraz mini klub. Hotel zapewnia również bogaty program dziennych i wieczornych animacji, które umilają pobyt rodzinom z dziećmi."
+  }
+ ],
+ "pros": [
+  "Rozległy, zielony teren parkowy",
+  "Bliskość piaszczystej plaży i mariny",
+  "Bogate zaplecze rekreacyjne z basenami i zjeżdżalniami",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Widoczny upływ czasu i potrzeba odświeżenia wnętrz",
+  "Przeciętna, powtarzalna oferta gastronomiczna",
+  "Zróżnicowana liczba pokoi w zależności od źródeł"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 200-250 metrów od hotelu, co odpowiada kilku minutom spaceru."
+  },
+  {
+   "q": "Jakie lotniska znajdują się najbliżej hotelu?",
+   "a": "Najbliżej jest z portu lotniczego Enfidha-Hammamet oraz z lotniska w Monastirze, do których dojazd zajmuje około 35-40 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu dostępne są zjeżdżalnie oraz mały park wodny dedykowany głównie dzieciom."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt ma profil rodzinny i oferuje mini klub, zjeżdżalnie oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, dostęp do bezprzewodowego internetu Wi-Fi jest zapewniony dla gości."
+  }
+ ],
+ "address": "Hammam Sousse, 4089 Port El Kantaoui",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Port lotniczy Enfidha-Hammamet",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Basen kryty",
+  "Zjeżdżalnie",
+  "Spa",
+  "Hammam",
+  "Siłownia",
+  "Korty tenisowe",
+  "Mini klub",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Port El Kantaoui",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1995,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, łazienką i balkonem",
+  "Pokoje rodzinne",
+  "Suity"
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7851342,
+  "lon": -122.4126828,
+  "src": "osm"
+ },
+ "sources": [
+  "mindat.org",
+  "riviera.tn"
+ ],
+ "updated": "2026-12-04"
+}

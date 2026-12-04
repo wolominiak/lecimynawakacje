@@ -1,0 +1,126 @@
+{
+ "id": 39665,
+ "slug": "hermes-athens",
+ "name": "Hermes (Athens)",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Attyka",
+  "Ateny"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/hermes-athens-teren-hotelu-1617652581-570-428.jpg",
+ "city": "Ateny",
+ "intro": [
+  "Hotel Hermes to 3-gwiazdkowy obiekt położony w Grecji, w regionie Attyka, w samym sercu Aten. Mieści się w historycznej dzielnicy Plaka przy ulicy Apollonos 19. Sześciokondygnacyjny budynek dysponuje 45 pokojami i jest nastawiony głównie na obsługę turystów zwiedzających miasto oraz osób podróżujących służbowo.",
+  "Obiekt znajduje się w ścisłym centrum turystycznym, blisko najważniejszych zabytków greckiej stolicy. Oferuje kameralną atmosferę, bezpłatne Wi-Fi oraz taras widokowy na dachu, stanowiąc dobrą bazę wypadową do odkrywania uroków Aten."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel jest zlokalizowany w historycznej dzielnicy Plaka, niedaleko Placu Syntagma i Akropolu. Znajduje się w ścisłym centrum miasta, z dala od wybrzeża morskiego, co oznacza brak bezpośredniego dostępu do plaży. Najbliższe plaże Riwiery Ateńskiej oddalone są o kilkanaście lub kilkadziesiąt minut jazdy. Odległość od portu lotniczego w Atenach wynosi około 30 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 45 pokoi rozmieszczonych na 6 kondygnacjach. W ofercie znajdują się pokoje typu Economy, Superior z balkonem lub dużym oknem oraz pokoje rodzinne z drzwiami łączącymi. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, suszarką i zestawem kosmetyków, a także TV satelitarną, sejf, małą lodówkę oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie posiada pełnej oferty gastronomicznej ani formuły all inclusive. Goście mogą korzystać z restauracji śniadaniowej, gdzie serwowane są śniadania w formie bufetu. Na terenie obiektu znajduje się również bar zlokalizowany na tarasie na dachu."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Hotel nie dysponuje basenami, strefą spa, siłownią ani zapleczem sportowym. Na dachu budynku mieści się taras typu roof garden z barem, skąd roztacza się widok na okolicę. Na terenie całego obiektu można korzystać z bezpłatnego dostępu do internetu Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja blisko Placu Syntagma i Akropolu",
+  "Pomocny i życzliwy personel",
+  "Smaczne śniadania w formie bufetu",
+  "Taras widokowy na dachu z barem"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Niewielkie metraże niektórych pokoi",
+  "Starszy typ łazienek w pokojach ekonomicznych",
+  "Brak basenu, spa i zaplecza rekreacyjnego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży w ścisłym centrum miasta i nie ma bezpośredniego dostępu do plaży. Najbliższe plaże Riwiery Ateńskiej są oddalone o kilkanaście lub kilkadziesiąt minut jazdy."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego w Atenach im. Elefteriosa Wenizelosa wynosi około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, animacji ani mini klubu, choć dostępne są pokoje rodzinne."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, w tym w pokojach."
+  }
+ ],
+ "address": "ul. Apollonos 19, 105 57 Ateny, Grecja",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Ateny (ATH)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Taras na dachu",
+  "Bar",
+  "Restauracja śniadaniowa",
+  "Winda",
+  "Sejf w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Plaka",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "brak plaży na miejscu",
+ "centerKm": 0,
+ "goodFor": [
+  "Pary",
+  "Turyści zwiedzający miasto",
+  "Podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1967,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Economy",
+  "Pokoje Superior z balkonem lub dużym oknem",
+  "Pokoje rodzinne z drzwiami łączącymi"
+ ],
+ "rooms": 45,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.9745952,
+  "lon": 23.7312825,
+  "src": "osm"
+ },
+ "sources": [
+  "gtp.gr",
+  "hermeshotel.gr",
+  "h-rez.com",
+  "agoda.com",
+  "travelweekly.com",
+  "google.com",
+  "adorehotels.com",
+  "hermeshotelsantorini.site"
+ ],
+ "updated": "2026-12-04"
+}

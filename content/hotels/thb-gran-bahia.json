@@ -1,0 +1,118 @@
+{
+ "id": "x:hiszpania:thb gran bahia",
+ "slug": "thb-gran-bahia",
+ "name": "Thb Gran Bahia",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Can Picafort"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/can-picafort/thb-gran-bahia/_002-p-pool_110534238.jpg",
+ "city": "Can Picafort",
+ "intro": [
+  "THB Gran Bahia to czterogwiazdkowy hotel położony w miejscowości Can Picafort na Majorce w Hiszpanii. Obiekt usytuowany jest bezpośrednio przy nadmorskiej promenadzie i oferuje widoki na Zatokę Alcudia.",
+  "Hotel sprawdzi się jako miejsce na wypoczynek dla par, rodzin z dziećmi oraz osób uprawiających kolarstwo. Bliskość plaży oraz infrastruktura dostosowana do potrzeb rowerzystów to główne cechy tego miejsca."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży kilkadziesiąt metrów od szerokiej, piaszczystej plaży Can Picafort, do której wychodzi się bezpośrednio z terenu obiektu. Plaża jest publiczna, a leżaki i parasole są na niej płatne. Odległość do centrum Can Picafort wynosi około 300 do 500 metrów, a najbliższe lotnisko w Palmie de Mallorca oddalone jest o 60 do 65 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W skład kompleksu wchodzą dwa budynki oferujące pokoje dwuosobowe, jednoosobowe, studia oraz apartamenty z jedną lub dwiema sypialniami. Wyposażenie obejmuje klimatyzację, łazienkę z suszarką, telewizor, balkon lub taras oraz bezpłatne Wi-Fi. W apartamentach znajduje się dodatkowo aneks kuchenny z mikrofalówką i płytą grzewczą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu, restauracja a la carte z daniami śródziemnomorskimi oraz bar przy basenie. Standardowe oferty zazwyczaj nie obejmują pełnego wyżywienia all inclusive i opierają się na śniadaniach lub śniadaniach z kolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen z widokiem na zatokę oraz wydzielona część dla dzieci. Goście mogą korzystać ze sali fitness, strefy wellness z masażami oraz specjalnego zaplecza dla rowerzystów z warsztatem i przechowalnią sprzętu."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży i promenadzie",
+  "Piękne widoki na Zatokę Alcudia",
+  "Rozbudowane zaplecze dla rowerzystów",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Stosunkowo mały basen w stosunku do liczby gości",
+  "Ograniczona liczba leżaków przy basenie",
+  "Plaża jest publiczna, a leżaki na niej są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel stoi bezpośrednio przy szerokiej, piaszczystej plaży Can Picafort, w odległości zaledwie kilkudziesięciu metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z portu lotniczego Palma de Mallorca wynosi około 60 do 65 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji jest jeden basen zewnętrzny oraz wydzielona część dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich wydzieloną część basenową oraz przestronne apartamenty."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer Almirante Cervera, 1, 07458 Can Picafort, Majorka, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 62.5,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Strefa wellness",
+  "Sala fitness",
+  "Pomieszczenie na rowery",
+  "Warsztat rowerowy",
+  "Restauracja a la carte",
+  "Bar przy basenie"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Paseo Marítimo",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "rowerzyści"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje dwusześcioosobowe Double z widokiem na ulicę, boczny lub frontalny na morze",
+  "Pokoje jednoosobowe Single",
+  "Studia",
+  "Apartamenty z 1 lub 2 sypialniami i aneksem kuchennym"
+ ],
+ "rooms": 180,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.7684,
+  "lon": 3.1517,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

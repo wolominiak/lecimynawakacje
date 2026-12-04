@@ -1,0 +1,125 @@
+{
+ "id": 33416,
+ "slug": "melrose",
+ "name": "Melrose",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Rethymnon"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/melrose-obiekt-teren-hotelu-1016750027-570-428.jpg",
+ "city": "Rethymno",
+ "intro": [
+  "Hotel Melrose to obiekt o charakterze miejskim i śródziemnomorskim, położony w dzielnicy Paralia w miejscowości Rethymno na greckiej Krecie. Obiekt oferuje zmodernizowane wnętrza o nowoczesnym designie i znajduje się w niewielkiej odległości od historycznego centrum miasta.",
+  "Hotel jest nastawiony przede wszystkim na spokój i wypoczynek. Ze względu na swój profil i kameralny charakter, jest on polecany głównie dla par oraz osób szukających bazy wypadowej do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Rethymnie przy skrzyżowaniu ulic Machis Potamon i Kapetan Lemonia, około 800 metrów do 1,5 km od historycznego centrum. Publiczna, piaszczysta plaża oddalona jest o około 250 do 300 metrów, co pozwala na dotarcie do niej kilkuminutowym spacerem. Leżaki i parasole na plaży są płatne dodatkowo i pochodzą z oferty zewnętrznej."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen z tarasem słonecznym oraz jeden basen kryty połączony z jacuzzi w strefie wellness. Obiekt nie posiada zjeżdżalni, aquaparku ani dedykowanych animacji dla gości. W hotelu funkcjonuje również strefa spa z ofertą masaży i zabiegów kosmetycznych, sauna oraz siłownia."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna oraz bar Amelia przy basenie, które serwują śniadania w formie bufetu oraz dania kuchni greckiej i śródziemnomorskiej. Do dyspozycji gości jest także bar w salonie oraz bar przekąskowy. W standardowych ofertach najczęściej dostępne jest wyżywienie ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje pokoje dwuosobowe oraz suity, między innymi typu Pure lub Essential. W każdym pokoju znajduje się indywidualnie sterowana klimatyzacja, telewizor z satelitą, lodówka, zestaw do parzenia kawy i herbaty, sejf oraz łazienka z suszarką i zestawem kosmetyków. Pokoje posiadają także umeblowany balkon lub taras z widokiem na miasto lub morze."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i historycznej starówki",
+  "Nowoczesny design po zmodernizowaniu wnętrz",
+  "Czystość oraz miły i pomocny personel",
+  "Smaczne śniadania i dobra kuchnia śródziemnomorska"
+ ],
+ "cons": [
+  "Brak dużego terenu zielonego wokół budynku ze względu na miejski charakter",
+  "Ograniczone udogodnienia dla dzieci i brak mini klubu",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 250-300 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jakie są odległości do najbliższych lotnisk?",
+   "a": "Hotel jest oddalony o około 70 km od lotniska w Chanii oraz o około 81 km od lotniska w Heraklionie."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest nastawiony na rodziny z dziećmi - nie ma tu dedykowanego mini klubu ani animacji, a profil obiektu sprzyja ciszy i spokoju."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Machis Potamon i Kapetan Lemonia, Paralia, Rethymno, Kreta, Grecja",
+ "adultsOnly": false,
+ "airportKm": 70,
+ "airportName": "Lotnisko w Chanii (CHQ)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Wi-Fi",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paralia",
+ "bars": 2,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające zwiedzania",
+  "wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "suity (np. typu Pure lub Essential) z balkonem lub tarasem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3660651,
+  "lon": 24.4904694,
+  "src": "osm"
+ },
+ "sources": [
+  "xo.gr",
+  "google.com",
+  "rethymnohotels.net",
+  "melrosehotel.gr",
+  "rethymnotownhotels.com",
+  "trip.com",
+  "reserve-online.net",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-04"
+}

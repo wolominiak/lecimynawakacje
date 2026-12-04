@@ -1,0 +1,133 @@
+{
+ "id": "x:hiszpania:sunset beach club",
+ "slug": "sunset-beach-club",
+ "name": "Sunset Beach Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Benalmadena"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/benalmadena-costa/sunset-beach-club/e5bcfcb4688342b95d7d5.jpg",
+ "city": "Benalmádena",
+ "intro": [
+  "Hotel Sunset Beach Club leży w miejscowości Benalmádena na hiszpanie Costa del Sol, bezpośrednio w pierwszej linii od morza przy plaży Sunset Beach. To 4-gwiazdkowy kompleks typu aparthotel mieszczący się w wysokim budynku.",
+  "Obiekt jest przystosowany dla rodzin z dziećmi oraz par szukających wypoczynku w apartamentach z pełnym zapleczem hotelowym. Oferuje bogate zaplecze rekreacyjne oraz dogodne połączenie z pobliskim lotniskiem w Maladze."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Benalmádena Costa, bezpośrednio przy piaszczystej i publicznej plaży Sunset Beach. Odległość do centrum miejscowości oraz portu jachowego Puerto Marina wynosi około 2 do 3 kilometrów. Najbliższe lotnisko w Maladze jest oddalone o około 15 do 20 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje pokojami typu studio, apartamentami z jedną lub dwiema sypialniami oraz suitami. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor, sejf, telefon, bezpłatne Wi-Fi oraz balkon lub taras. Dodatkowo goście mają do dyspozycji aneks kuchenny z lodówką, mikrofalówką i płytą grzewczą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działają restauracje, bary, w tym bar przy basenie, oraz kawiarnia. Ze względu na charakter aparthotelu oferta wyżywienia obejmuje zazwyczaj opcje bez wyżywienia, ze śniadaniami lub warianty typu półwyżywienie. W obiekcie nie ma klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny zewnętrzne, sezonowy kryty basen płatny oraz centrum fitness i siłownia. Na terenie obiektu znajduje się również sauna, salon urody, fryzjer oraz organizowane są animacje. Bezpłatne Wi-Fi dostępne jest w pokojach i miejscach ogólnodostępnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany dla rodzin z dziećmi i oferuje dla najmłodszych brodzik, plac zabaw oraz bezpłatny mini klub działający w sezonie letnim. Na miejscu prowadzone są także animacje dla dzieci."
+  }
+ ],
+ "pros": [
+  "Piekne widoki na morze z balkonow",
+  "Przestronne i czyste pokoje z aneksem kuchennym",
+  "Dogodna lokalizacja blisko plaży i lotniska",
+  "Bezpłatne Wi-Fi w pokojach i na terenie obiektu"
+ ],
+ "cons": [
+  "Głośniejsza okolica w sezonie",
+  "Dodatkowe opłaty za niektóre usługi, takie jak basen kryty czy sauna",
+  "Tłok przy basenach w szczycie sezonu",
+  "Plaża jest publiczna, a leżaki i ręczniki są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel usytuowany jest bezpośrednio przy publicznej, piaszczystej plaży Sunset Beach."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Málaga wynosi około 15-20 km, co stanowi około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie ma informacji o aquaparku ani zjeżdżalniach; hotel oferuje 2 baseny zewnętrzne, brodzik dla dzieci oraz sezonowy basen kryty."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Tak, hotel jest przystosowany dla rodzin z dziećmi i oferuje brodzik, plac zabaw, bezpłatny mini klub w sezonie letnim oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Avenida del Sol 5, 29630 Benalmádena, Málaga, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Port lotniczy Málaga",
+ "amenities": [
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Siłownia",
+  "Sauna",
+  "Spa",
+  "Wi-Fi",
+  "Restauracje",
+  "Bary",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Benalmádena Costa",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "Apartament z jedną sypialnią z aneksem kuchennym",
+  "Apartament z dwiema sypialniami z aneksem kuchennym",
+  "Suita"
+ ],
+ "rooms": 476,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.5825329,
+  "lon": -4.5350456,
+  "src": "osm"
+ },
+ "sources": [
+  "sunsetbeachclub.com",
+  "travelweekly.com",
+  "sunsetbeachwatersports.com",
+  "mapstr.com",
+  "mapcarta.com",
+  "andalucia.org",
+  "trip.com",
+  "travelocity.com"
+ ],
+ "updated": "2026-12-04"
+}

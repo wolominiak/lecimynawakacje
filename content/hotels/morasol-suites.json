@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:morasol suites",
+ "slug": "morasol-suites",
+ "name": "Morasol Suites",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Portoryko"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/puerto-rico/morasol-suites/eb1dce76ccb4df4926ac5.jpg",
+ "city": "Puerto Rico",
+ "intro": [
+  "Hotel Morasol Suites to czterogwiazdkowy obiekt położony w miejscowości Puerto Rico na Gran Canarii, tuż przy malowniczej marinie i zatoce. Obiekt usytuowany jest w jednym, czteropiętrowym budynku liczącym 88 pokoi, oferując gościom spokojną atmosferę.",
+  "Obiekt jest polecany dla par oraz rodzin z dziećmi, które szukają wypoczynku w formie apartamentów z aneksem kuchennym. Dzięki swojej lokalizacji stanowi dobrą bazę wypadową do zwiedzania okolicy i korzystania z pobliskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy portu jachtowego, około 700-1000 metrów od centrum miejscowości. Najbliższa ogólnodostępna piaszczysta plaża Playa de Puerto Rico oddalona jest o około 500-600 metrów. Na plaży leżaki i ręczniki są dodatkowo płatne. Port lotniczy Gran Canaria oddalony jest o około 35-49 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są studia, apartamenty z jedną sypialnią oraz suity. Wszystkie pokoje wyposażone są w klimatyzację, telewizor, telefon, łazienkę z suszarką do włosów, balkon lub taras oraz płatny sejf. Pokoje posiadają także aneks kuchenny wyposażony w lodówkę, kuchenkę mikrofalową, czajnik lub ekspres do kawy, toster oraz przybory kuchenne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca m.in. śniadania, bar przy basenie oraz bar w lobby. Standardowa oferta nie obejmuje klasycznej formuły All Inclusive, a najczęściej dostępne są opcje ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z głównego zewnętrznego basenu ze słodką wodą, który jest podgrzewany w sezonie zimowym. Na dachu budynku znajduje się taras słoneczny z jacuzzi oraz gabinet masażu. W obiekcie brak jest w pełni wyposażonej siłowni, aquaparku oraz zjeżdżalni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Strefa dla najmłodszych w hotelu ogranicza się do wydzielonego brodzika dla dzieci. W obiekcie nie ma dedykowanego mini klubu ani animacji dla dzieci, jednak hotel przyjmuje rodziny z dziećmi."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na ocean i port jachtowy",
+  "Pokoje wyposażone w aneks kuchenny",
+  "Darmowe Wi-Fi na terenie całego obiektu",
+  "Czystość i miła obsługa"
+ ],
+ "cons": [
+  "Ograniczone zaplecze gastronomiczne i brak All Inclusive",
+  "Plaża oddalona o 500-600 metrów",
+  "Brak animacji oraz mini klubu",
+  "Brak w pełni wyposażonej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Playa de Puerto Rico znajduje się w odległości około 500-600 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 35-49 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi, choć jego zaplecze dla najmłodszych ogranicza się do brodzika (brak mini klubu i animacji)."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Calle Juan Díaz Rodríguez 12, 35130 Puerto Rico, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 42,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen podgrzewany",
+  "Jacuzzi na dachu",
+  "Gabinet masażu",
+  "Wi-Fi",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "marina",
+ "bars": 2,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia",
+  "Apartamenty z jedną sypialnią",
+  "Suity"
+ ],
+ "rooms": 88,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7822887,
+  "lon": -15.7088762,
+  "src": "osm"
+ },
+ "sources": [
+  "myhotels.sa",
+  "thomascook.com",
+  "grancanaria.com",
+  "onthebeach.ie",
+  "trip.com",
+  "hotels.com",
+  "trivago.ie",
+  "firstchoice.co.uk"
+ ],
+ "updated": "2026-12-04"
+}
