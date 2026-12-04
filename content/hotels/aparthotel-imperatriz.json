@@ -1,0 +1,125 @@
+{
+ "id": "x:portugalia:aparthotel imperatriz",
+ "slug": "aparthotel-imperatriz",
+ "name": "Aparthotel Imperatriz",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/funchal/aparthotel-imperatriz/aa31f3fbd77de86bf5a1d51fa4777256_515478-244.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Aparthotel Imperatriz położony jest w Portugalii na Maderze, w mieście Funchal, w dzielnicy Sé, w pobliżu kasyna oraz Muzeum CR7. Ten trzygwiazdkowy, kameralny obiekt otwarty w 1991 roku i odnowiony w 2020 roku oferuje 27 pokoi rozlokowanych na trzech piętrach w jednym budynku z ogrodem zimowym.",
+  "Hotel jest polecany przede wszystkim dla par, osób zwiedzających wyspę na własną rękę oraz turystów budżetowych, którzy cenią niezależność dzięki aneksom kuchennym. Obiekt znajduje się blisko miejskich atrakcji, oferując dogodną bazę wypadową do odkrywania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1 km od ścisłego centrum Funchal i katedry, co pozwala na dotarcie tam w kilka minut spacerem. Odległość do mariny i nadmorskich atrakcji wynosi około 1,5 km. W okolicy nie ma prywatnej plaży hotelowej, a lokalne wybrzeże charakteryzuje się plażami kamienisto-żwirowymi oraz betonowymi zejściami i pomostami."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się głównie studia oraz apartamenty z umeblowanymi balkonami. Pokoje wyposażone są w telewizor z płaskim ekranem, łazienkę z wanną lub prysznicem, suszarką i bidetem oraz aneks kuchenny zawierający płytę grzewczą, mikrofalówkę, lodówkę, czajnik i przybory kuchenne. W pokojach nie ma klimatyzacji."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja Bernini serwująca dania kuchni lokalnej i międzynarodowej oraz bar lub snack bar. Hotel nie oferuje formuły All Inclusive, a pobyty opierają się głównie na wyżywieniu własnym, z opcją śniadań lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu ulokowanego na dachu i tarasie słonecznym, który służy głównie do schłodzenia się i nie jest podgrzewany. W obiekcie dostępne są także gabinety masażu oraz pokój gier z bilardem, natomiast brak tu siłowni, zjeżdżalni, aquaparku czy animacji."
+  }
+ ],
+ "pros": [
+  "Świetna, centralna lokalizacja w Funchal blisko głównych atrakcji",
+  "Praktyczne aneksy kuchenne w pokojach zapewniające niezależność",
+  "Czystość oraz miły i pomocny personel",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Brak klimatyzacji w pokojach, przez co w ciepłe miesiące bywa duszno",
+  "Hałas z ulicy dochodzący do pokoi położonych od frontu",
+  "Mały basen na dachu i ograniczona przestrzeń parkingowa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel oddalony jest o około 1,5 km od mariny i nadmorskich atrakcji, a w okolicy dominują plaże kamienisto-żwirowe oraz betonowe zejścia i pomosty."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do aparthotelu?",
+   "a": "Port lotniczy Madera (FNC) znajduje się w odległości około 20 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma aquaparku ani zjeżdżalni, dostępny jest jeden zewnętrzny basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, miniklubu ani animacji, dlatego jest polecany głównie parom i osobom dorosłym podróżującym samodzielnie."
+  },
+  {
+   "q": "Czy w pokojach dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "Rua Imperatriz D. Amelia 72, 9000-018 Funchal",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Port lotniczy Madera (FNC)",
+ "amenities": [
+  "Wi-Fi",
+  "restauracja",
+  "bar",
+  "basen na dachu",
+  "taras słoneczny",
+  "gabinet masażu",
+  "pokój gier",
+  "ogród zimowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sé",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "kamienisto-żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby zwiedzające wyspę na własną rękę",
+  "turyści budżetowi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1991,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia i apartamenty z balkonem, aneksem kuchennym i łazienką"
+ ],
+ "rooms": 27,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.6440568,
+  "lon": -16.9182948,
+  "src": "osm"
+ },
+ "sources": [
+  "hotel-imperatriz.com",
+  "mapcarta.com",
+  "reserving.com",
+  "bookstaygo.com",
+  "hotels.com",
+  "booking.com",
+  "expedia.com",
+  "google.pt"
+ ],
+ "updated": "2026-12-04"
+}

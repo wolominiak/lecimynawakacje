@@ -1,0 +1,123 @@
+{
+ "id": 30240,
+ "slug": "dom-henrique",
+ "name": "Dom Henrique",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Porto"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/dom-henrique-balkon-taras-restauracja-1470544277-570-428.jpg",
+ "city": "Porto",
+ "intro": [
+  "Hotel Dom Henrique to czterogwiazdkowy obiekt położony w ścisłym, tradycyjnym centrum Porto, w dzielnicy Santo Ildefonso. Obiekt mieści się w osiemnastokondygnacyjnym wieżowcu z 1973 roku, który był wielokrotnie odnawiany, w tym gruntownie modernizowany w latach 2014-2017.",
+  "Hotel jest polecany głównie dla par oraz osób podróżujących turystycznie lub biznesowo, które planują zwiedzanie miasta. Obiekt nie dysponuje udogodnieniami rekreacyjnymi ani plażą, skupiając się na obsłudze gości miejskich."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel znajduje się bezpośrednio w centrum Porto przy ulicy Rua do Bolhão, blisko stacji metra i głównych atrakcji turystycznych. Odległość od portu lotniczego w Porto wynosi około 15-20 km, a dojazd zajmuje w granicach 30 minut. Obiekt położony jest w głębi lądu, z dala od morskich plaż."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Wysoki budynek mieści 111 do 112 pokoi, w tym około 20 suit. Wszystkie pomieszczenia są wyposażone w klimatyzację, bezpłatne WiFi, telewizor z kanałami satelitarnymi, część wypoczynkową oraz łazienkę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Além Mar, gdzie podawane są śniadania w formie bufetu. Goście mogą również korzystać z panoramicznego lokalu 17 Restaurant & Bar umieszczonego na najwyższych piętrach, który posiada taras widokowy."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Obiekt oferuje gościom małą salę fitness oraz siłownię. Na terenie całego budynku dostępne jest bezpłatne WiFi. Hotel nie posiada basenów, aquaparku, stacji SPA ani zaplecza animacyjnego."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum blisko stacji metra i atrakcji",
+  "Wspaniałe widoki z najwyższych pięter",
+  "Pomocna obsługa",
+  "Bezpłatne WiFi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Starszy styl budynku",
+  "Brak własnego parkingu naziemnego",
+  "Hałas z ulicy w centralnej lokalizacji",
+  "Brak plaży oraz basenów i rekreacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel mieści się w głębi lądu, w centrum miasta, i nie ma bezpośredniej bliskości plaży morskiej."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od portu lotniczego Porto wynosi około 15-20 km, a podróż trwa blisko 30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub baseny?",
+   "a": "Nie, obiekt nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnego zaplecza dla dzieci, jest skierowany głównie do par oraz turystów i osób biznesowych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi działa na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua do Bolhão 223, 4000-112 Porto, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Porto-Francisco Sá Carneiro",
+ "amenities": [
+  "WiFi",
+  "Siłownia",
+  "Restauracja",
+  "Bar panoramiczny",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Santo Ildefonso",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1973,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, WiFi, telewizorem satelitarnym, częścią wypoczynkową i łazienką",
+  "Suity z klimatyzacją, WiFi, telewizorem satelitarnym, częścią wypoczynkową i łazienką"
+ ],
+ "rooms": 111,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.1522198,
+  "lon": -8.6072337,
+  "src": "osm"
+ },
+ "sources": [
+  "hoteldomhenrique.pt",
+  "e-gds.com",
+  "hotelsporto.net",
+  "travelweekly.com",
+  "visitporto.travel",
+  "culturalheritageonline.com",
+  "pedroalarcao.com",
+  "google.com"
+ ],
+ "updated": "2026-12-04"
+}

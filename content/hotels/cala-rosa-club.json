@@ -1,0 +1,121 @@
+{
+ "id": "x:wlochy:cala rosa club",
+ "slug": "cala-rosa-club",
+ "name": "Cala Rosa Club",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia",
+  "Stintino"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/stintino/cala-rosa-club/94246e56cb6f303311764b10db10d5d2_dsfdsf.jpg",
+ "city": "Stintino",
+ "intro": [
+  "Hotel Cala Rosa Club leży na malowniczej Sardynii we Włoszech, w miejscowości Stintino, naprzeciwko Parku Narodowego Asinara. Obiekt ma formę rozległej wioski turystycznej z budynkami bungalowowymi rozproszonymi w bujnym ogrodzie.",
+  "Obiektywnie rzecz biorąc, miejsce to jest nastawione na rodzinne wakacje oraz spokojny wypoczynek par w otoczeniu przyrody. Hotel zapewnia kameralną atmosferę i dogodny dostęp do lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się ok. 2,5 km od centrum Stintino i ok. 45-50 km od lotniska w Alghero. Odległość do partnerskiej plaży wynosi ok. 600-700 metrów, a do znanej plaży La Pelosa jest ok. 1-4 km. Goście mogą korzystać z bezpłatnego busa hotelowego kursującego na plażę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 125 pokojach umieszczonych w niskich budynkach na terenie parku goście mają do dyspozycji klimatyzację oraz łazienkę z suszarką do włosów. Wyposażenie obejmuje telewizor z płaskim ekranem, minibar i sejf. Wybrane pokoje posiadają dodatkowo balkon, taras lub część wypoczynkową."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen ze strefą dla dzieci oraz basen ze słoną wodą na plaży partnerskiej. Do dyspozycji gości oddano kort tenisowy, boisko do piłki nożnej oraz stoły do ping-ponga. Dostępna jest również strefa odnowy biologicznej z masażami i salonem urody."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest bardzo dobrze przystosowany do potrzeb rodzin z dziećmi. Na najmłodszych czekają mini klub, junior club oraz plac i sala zabaw. W programie uwzględniono także dedykowane animacje."
+  }
+ ],
+ "pros": [
+  "ładny i zadbany teren ogrodowy",
+  "smaczne jedzenie",
+  "bezpłatny transfer busem na plażę",
+  "bogate zaplecze dla dzieci"
+ ],
+ "cons": [
+  "konieczność dojeżdżania busem na plażę",
+  "dodatkowo płatny serwis plażowy",
+  "duże zatłoczenie w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Odległość do plaży partnerskiej wynosi ok. 600-700 metrów, a hotel zapewnia bezpłatny bus."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko to Alghero, oddalone o około 45-50 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast basen odkryty i basen na plaży."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest silnie nastawiony na rodziny z dziećmi i oferuje mini klub, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne w ogólnodostępnych miejscach, takich jak recepcja czy hall."
+  }
+ ],
+ "address": "Via dei Ginepri 25, 07040 Stintino SS, Włochy",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Alghero",
+ "amenities": [
+  "Wi-Fi w miejscach publicznych",
+  "wypożyczalnia rowerów",
+  "fryzjer",
+  "salon urody",
+  "parking"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zatoka Asinara",
+ "bars": 1,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysto-skalista",
+ "centerKm": 2.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "standardowe pokoje w bungalowach z klimatyzacją, minibarem i sejfem"
+ ],
+ "rooms": 125,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.9165,
+  "lon": 8.2325,
+  "src": "web"
+ },
+ "sources": [
+  "conad.it",
+  "hotelcalarosa.it",
+  "italyfamilyhotels.it",
+  "google.com",
+  "emporiovacanze.com",
+  "booking.com",
+  "h-rez.com",
+  "oyster.com"
+ ],
+ "updated": "2026-12-04"
+}

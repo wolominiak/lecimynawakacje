@@ -1,0 +1,128 @@
+{
+ "id": 42961,
+ "slug": "nira",
+ "name": "Nira",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Alta Valtellina",
+  "Isolaccia"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/nira-obiekt-1185353899-570-428.jpg",
+ "city": "Isolaccia",
+ "intro": [
+  "Hotel Nira to nowoczesny obiekt w zabudowie alpejskiej położony w miejscowości Isolaccia w dolinie Alta Valtellina we włoskiej Lombardii. Znajduje się w regionie górskim, niedaleko stacji kolei linowej.",
+  "Obiekt jest dedykowany miłośnikom sportów zimowych, narciarstwa, rowerzystom oraz parom i rodzinom poszukującym aktywnego wypoczynku w górach i niezależności."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w miejscowości Isolaccia pod adresem Via Nazionale 41, około 100 m od stacji kolei linowej Isolaccia - Pian dela Mota. Do centrum Bormio jest stąd około 7 km. Obiekt leży bezpośrednio koło stoków narciarskich Cima Piazzi, co umożliwia korzystanie z udogodnienia ski-in/ski-out."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje nowoczesne apartamenty oraz luksusowe suity, w tym poddasza z odsłoniętymi drewnianymi belkami i panoramiczne balkony. W wyposażeniu znajduje się między innymi telewizor Smart TV, bezpłatne Wi-Fi, sejf, ekspres do kawy Nespresso oraz kominek. Wybrane suity posiadają dodatkowo prywatne spa i prysznic z chromoterapią."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu dostępna jest restauracja oraz bar. Obiekt oferuje noclegi w formie apartamentów i suit, w niektórych opcjach z dostępnym śniadaniem. Formuła all inclusive nie występuje."
+  },
+  {
+   "title": "Sport i rekreacja",
+   "text": "W obiekcie znajduje się strefa spa i wellness, w której dostępne są sauny, zewnętrzne jacuzzi oraz strefa relaksu. W okolicy panują doskonałe warunki do uprawiania narciarstwa, a także jazdy na rowerze i turystyki pieszej. Dodatkową atrakcją na miejscu jest farma z alpakami i llamas."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko stoków narciarskich",
+  "Nowoczesny design i wysoki standard apartamentów",
+  "Prywatne strefy spa w wybranych suitach",
+  "Atrakcja w postaci farmy z alpakami i llamas"
+ ],
+ "cons": [
+  "Brak codziennego serwisu sprzątającego w standardzie",
+  "Konieczność samodzielnego wynoszenia śmieci",
+  "Brak tradycyjnych dużych basenów pływackich i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Czy hotel posiada plażę?",
+   "a": "Nie, obiekt znajduje się w regionie alpejskim i nie ma dostępu do plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Bolzano oddalone jest o około 79 km w linii prostej, jednak w praktyce droga lądowa jest znacznie dłuższa."
+  },
+  {
+   "q": "Czy w obiekcie jest aquapark lub duże baseny?",
+   "a": "Nie, hotel dysponuje jedynie zewnętrzną strefą spa z wannami z hydromasażem, bez dużych basenów pływackich czy aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, jest polecany dla rodzin z dziećmi szukających aktywnego wypoczynku w górach, choć nie posiada miniklubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Via Nazionale 41, 23038 Isolaccia (Valdidentro SO), Włochy",
+ "adultsOnly": false,
+ "airportKm": 79,
+ "airportName": "Bolzano",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "jacuzzi",
+  "sauna",
+  "restauracja",
+  "bar",
+  "kominek",
+  "ekspres do kawy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Alta Valtellina",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.1,
+ "goodFor": [
+  "miłośnicy sportów zimowych",
+  "narciarze",
+  "rowerzyści",
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "nowoczesne apartamenty",
+  "luksusowe suity z poddaszem i drewnianymi belkami",
+  "suity z prywatnym spa i prysznicem z chromoterapią"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 46.4880289,
+  "lon": 10.3019854,
+  "src": "osm"
+ },
+ "sources": [
+  "niraresort.it",
+  "hamiczech.tips",
+  "trip.com",
+  "snowtrex.it",
+  "snowtrex.ie",
+  "secretescapes.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-04"
+}

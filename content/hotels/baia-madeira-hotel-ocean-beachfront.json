@@ -1,0 +1,124 @@
+{
+ "id": "x:portugalia:baia madeira hotel ocean beachfront",
+ "slug": "baia-madeira-hotel-ocean-beachfront",
+ "name": "Baía Madeira Hotel - Ocean Beachfront",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Machico"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/machico/baia-madeira-hotel-ocean-beachfront-portugalsko/640e95c6c98dc5f6b821ddac60a18aa3_piscina-244.jpg",
+ "city": "Machico",
+ "intro": [
+  "Baía Madeira Hotel - Ocean Beachfront zlokalizowany jest w miejscowości Machico na wschodnim wybrzeżu Madery, bezpośrednio nad Zatoką Machico. Obiekt oferuje 237 pokoi i otoczony jest subtropikalnymi ogrodami w sąsiedztwie historycznej XVI-wiecznej kaplicy.",
+  "Hotel ma charakter spokojnego miejsca wypoczynkowego i jest polecany dla par, miłośników nurkowania oraz osób szukających bazy do aktywnego zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 50 metrów od publicznej plaży z jasnym, sprowadzanym piaskiem oraz fragmentami żwirowymi. Obiekt oddalony jest o około 10 km od portu lotniczego Madera, a dojazd zajmuje w przybliżeniu 10 minut. Odległość do ścisłego centrum Machico wynosi około 2 do 3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 237 pokoi i suit z widokiem na ocean, zatokę, ogród lub góry. Standardowe wyposażenie obejmuje klimatyzację, telewizję satelitarną, łazienkę z suszarką, sejf oraz balkon lub okna sięgające od podłogi do sufitu w wybranych typach pokoi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Baía de Zarco serwująca dania kuchni regionalnej i międzynarodowej oraz bary, w tym bar przy basenie. Formuła All Inclusive obejmuje wyżywienie w formie bufetu, lokalne napoje oraz wybrane aktywności."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest duży odkryty basen ze słoną wodą z widokiem na zatokę oraz brodzik dla dzieci. Na terenie obiektu znajduje się również kort tenisowy, boisko do siatkówki oraz centrum nurkowe. Animacje są ograniczone lub podstawowe, a hotel nie posiada rozbudowanego aquaparku."
+  }
+ ],
+ "pros": [
+  "Piekny widok na ocean i zatokę",
+  "Bliskość plaży z jasnym piaskiem",
+  "Pomocny personel",
+  "Smaczne śniadania"
+ ],
+ "cons": [
+  "Widoczny upływ czasu i potrzeba modernizacji",
+  "Plaża jest publiczna, a leżaki i ręczniki mogą wiązać się z dodatkowymi opłatami",
+  "Ograniczone lub podstawowe animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 50 metrów od publicznej plaży."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od portu lotniczego Madera wynosi około 10 km, a podróż trwa około 10 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada rozbudowanego aquaparku, oferuje natomiast odkryty basen ze słoną wodą i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pokojach i miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest przyjazny rodzinom, choć nie posiada dedykowanej strefy tylko dla dorosłych; na najmłodszych czeka brodzik."
+  }
+ ],
+ "address": "Estrada de São Roque, 9200-126 Machico, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Port lotniczy Madera (FNC)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Centrum nurkowe",
+  "Kort tenisowy",
+  "Boisko do siatkówki",
+  "Ogród subtropikalny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zatoka Machico",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "miłośnicy nurkowania",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje i suity z widokiem na ocean, zatokę, ogród lub góry, wyposażone w klimatyzację, telewizję satelitarną, łazienkę z suszarką, sejf oraz balkon lub okna sięgające od podłogi do sufitu"
+ ],
+ "rooms": 237,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 32.7158,
+  "lon": -16.7645,
+  "src": "web"
+ },
+ "sources": [
+  "britishairways.com",
+  "trivago.pt",
+  "baiamadeirahotel.com",
+  "jet2holidays.com",
+  "madeira-islandshotels.com",
+  "expedia.com",
+  "visitmadeira.com",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-04"
+}

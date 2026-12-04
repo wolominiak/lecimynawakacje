@@ -1,0 +1,127 @@
+{
+ "id": "x:wlochy:cala caterina",
+ "slug": "cala-caterina",
+ "name": "Cala Caterina",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia",
+  "Villasimius"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/villasimius/cala-caterina/3320/0fd_aitcagc71c_778540-244.jpg",
+ "city": "Villasimius",
+ "intro": [
+  "Hotel Cala Caterina położony jest w malowniczej okolicy w miejscowości Villasimius na południowej Sardynii, blisko portu jachtowego oraz przylądka Capo Carbonara. Obiekt otoczony jest dużym, śródziemnomorskim ogrodem i oferuje kameralną atmosferę w niskiej zabudowie.",
+  "Hotel jest polecany głównie dla par oraz osób poszukujących ciszy, spokoju i kontaktu z naturą. Od sezonu 2026 obiekt przyjmuje gości od 12. roku życia, co sprzyja wypoczynkowi w relaksującej atmosferze."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 56 km od lotniska w Cagliari oraz 5 km od centrum Villasimius. Do małej, malowniczej plaży w zatoczce jest około 100 metrów, a droga prowadzi przez prywatny park. Na przylegającym do plaży trawniku hotelowym goście mogą bezpłatnie korzystać z leżaków, parasoli i ręczników."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 48 pokoi w budynkach o niskiej zabudowie. W ofercie znajdują się pokoje typu Comfort, Prestige Sea View, Deluxe Sea View oraz apartamenty Suite i Junior Suite. Każdy pokój wyposażony jest w klimatyzację, bezpłatne Wi-Fi, telewizor, minibar, sejf oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna, która serwuje śniadania w formie bufetu oraz kolacje w formule à la carte lub menu gourmet. Do dyspozycji gości są także bar na tarasie, bar przy basenie oraz bar przekąskowy. W ofercie nie ma formuły all inclusive, a najczęściej dostępne są opcje ze śniadaniem lub śniadaniem i kolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu zewnętrznego z widokiem na morze. Hotel posiada również strefę spa z łaźnią parową, jaskinią parową i gabinetami masażu. W okolicy można uprawiać sporty wodne, nurkować lub wypożyczyć rowery."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i tylko 48 pokoi",
+  "Piękny, zadbany ogród śródziemnomorski",
+  "Wysoka jakość obsługi i smaczne jedzenie",
+  "Bliskość plaży i bezpłatne leżaki na hotelowym trawniku"
+ ],
+ "cons": [
+  "Duża odległość od ścisłego centrum Villasimius",
+  "Brak formuły all inclusive",
+  "Ograniczona przestrzeń bezpośrednio na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 100 metrów od hotelu, a dojście prowadzi przez prywatny park."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Cagliari wynosi około 56 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel dysponuje jednym odkrytym basenem zewnętrznym bez zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji, a od sezonu 2026 wprowadził formułę dla dorosłych i młodzieży od 12. roku życia."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Via Lago Maggiore 32, 09049 Villasimius CA, Włochy",
+ "adultsOnly": true,
+ "airportKm": 56,
+ "airportName": "Cagliari-Elmas",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "spa",
+  "restauracja",
+  "bary",
+  "ogród",
+  "wypożyczalnia rowerów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cala Caterina",
+ "bars": 3,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-skalisto-kamienista",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "osoby szukające ciszy",
+  "miłośnicy natury"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Comfort z widokiem na ogród",
+  "Prestige Sea View z widokiem na morze",
+  "Deluxe Sea View z widokiem na morze",
+  "Suite i Junior Suite"
+ ],
+ "rooms": 48,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.1077588,
+  "lon": 9.5118105,
+  "src": "osm"
+ },
+ "sources": [
+  "italytraveller.com",
+  "google.co.nz",
+  "hotelcalacaterina.it",
+  "trivago.com",
+  "caractere.be",
+  "audleytravel.com",
+  "kayak.com",
+  "adorehotels.com"
+ ],
+ "updated": "2026-12-04"
+}

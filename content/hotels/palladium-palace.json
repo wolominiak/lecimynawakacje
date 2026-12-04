@@ -1,0 +1,122 @@
+{
+ "id": 41204,
+ "slug": "palladium-palace",
+ "name": "Palladium Palace",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Lazio",
+  "Rzym"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/palladium-palace-teren-hotelu-budynek-glowny-obiekt-992135149-570-428.jpg",
+ "city": "Rzym",
+ "intro": [
+  "Palladium Palace to czterogwiazdkowy hotel mieszczący się w historycznym pałacu z końca XIX wieku, położony w Rzymie w dzielnicy Esquilino przy ulicy Via Gioberti 36. Obiekt oferuje 81 pokoi rozlokowanych w zwartym, sześciopiętrowym budynku, który przeszedł ostatni większy remont w 2009 roku.",
+  "Hotel jest polecany głównie dla par oraz turystów nastawionych na intensywne zwiedzanie miasta ze względu na bliskość zabytków i stacji kolejowej. Obiekt akceptuje rodziny z dziećmi, choć nie posiada specjalnej infrastruktury ani animacji dedykowanych najmłodszym gościom."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się około 1,5 km od ścisłego centrum Rzymu, w dzielnicy Esquilino niedaleko stacji Termini. Odległość do najbliższego portu lotniczego Rzym-Fiumicino wynosi około 30 km, a do lotniska Rzym-Ciampino jest około 15 km. Okolica dworca bywa zatłoczona, dlatego wieczorami zalecana jest ostrożność."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 81 jednostek mieszkalnych w typach Standard (Double, Triple, Quadruple) oraz Deluxe i Superior. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, sejf oraz łazienkę z suszarką do włosów i darmowe Wi-Fi. Wybrane pokoje posiadają dodatkowo jacuzzi, chromoterapię lub zachowane zabytkowe freski."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel nie oferuje formuły All Inclusive i zapewnia wyżywienie w postaci śniadań w formie bufetu w stylu amerykańskim serwowanych w sali śniadaniowej. Na terenie obiektu działa również bar na dachu z widokiem na miasto. Pozostałe posiłki goście organizują we własnym zakresie w okolicznych restauracjach."
+  },
+  {
+   "title": "Rekreacja i wellness",
+   "text": "Na terenie obiektu znajduje się mała siłownia oraz sala fitness, przy czym sauna pozostaje tymczasowo nieczynna. W hotelu nie ma basenów, zjeżdżalni, aquaparku ani strefy rekreacyjnej na świeżym powietrzu. Goście mogą korzystać z darmowego Wi-Fi w całym budynku."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko stacji Termini i rzymskich zabytków",
+  "Pomocny i życzliwy personel",
+  "Przestronne pokoje z darmowym Wi-Fi",
+  "Atrakcyjny bar na dachu z widokiem na miasto"
+ ],
+ "cons": [
+  "Budynek i niektóre elementy wyposażenia noszą ślady upływu czasu",
+  "Okolica dworca bywa zatłoczona i wymaga ostrożności wieczorami",
+  "Brak basenu oraz udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Fakty nie podają informacji o odległości do plaży, ponieważ hotel znajduje się w centrum Rzymu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy Rzym-Fiumicino oddalony jest o około 30 km, a lotnisko Rzym-Ciampino o około 15 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnej infrastruktury, mini klubu, animacji ani strefy dziecięcej."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie oraz w pokojach."
+  }
+ ],
+ "address": "Via Gioberti 36, 00185 Rzym, Włochy",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Rzym-Fiumicino",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "sala fitness",
+  "bar na dachu",
+  "klimatyzacja",
+  "sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Esquilino",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "turyści nastawieni na zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": null,
+ "renovated": 2009,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard (Double, Triple, Quadruple) z klimatyzacją, telewizorem, minibarem, sejfem i łazienką",
+  "Deluxe / Superior z wyposażeniem standardowym, wybrane z jacuzzi, chromoterapią lub zabytkowymi freskami"
+ ],
+ "rooms": 81,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.8984389,
+  "lon": 12.5003513,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "bookstaygo.com",
+  "britishairways.com",
+  "hotelpalladiumpalace.com",
+  "travelweekly.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-04"
+}

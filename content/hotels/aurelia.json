@@ -1,0 +1,133 @@
+{
+ "id": "x:wlochy:aurelia",
+ "slug": "aurelia",
+ "name": "Aurelia",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Środkowe wybrzeże Adriatyku",
+  "Cervia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/stredni-jadranske-pobrezi/cervia/aurelia-pl/4097/cb3548c1bb3bca3918512-244.jpg",
+ "city": "Cervia",
+ "intro": [
+  "Hotel Aurelia to czterogwiazdkowy obiekt położony we Włoszech, w malowniczej miejscowości Cervia, a dokładniej w jej dzielnicy Milano Marittima. Hotel znajduje się tuż przy piaszczystej plaży nad Morzem Adriatyckim, w otoczeniu ogrodu. Na kompleks składa się budynek główny oraz aneksy w formie willi, mieszczące łącznie około 110 pokoi.",
+  "Obiekt jest polecany dla par, rodzin z dziećmi oraz osób poszukujących wypoczynku o wyższym standardzie blisko morza. Hotel nie jest przeznaczony wyłącznie dla dorosłych i akceptuje rodziny. W ofercie znajduje się zaplecze rekreacyjne, w tym basen, strefa spa oraz korty tenisowe."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio przy plaży nad Adriatykiem i posiada do niej bezpośrednie przejście. Plaza jest piaszczysta, prywatna i należy do hotelu, a goście mają zapewniony dostęp do leżaków oraz ręczników. Odległość od ścisłego centrum Cervii wynosi około 1 kilometra. Najbliższe lotnisko znajduje się w Rimini w odległości około 30 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 110 pokoi podzielonych na typy Classic, Double oraz Executive. Wszystkie pokoje są klimatyzowane i wyposażone w telewizor LCD z kanałami satelitarnymi, minibar, sejf oraz biurko. W łazienkach znajduje się prysznic lub wanna, bidet oraz suszarka do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna z widokiem na ogród, w której serwowane są śniadania w formie bufetu. Goście mogą również korzystać z kilku barów, w tym baru w salonie, baru przy basenie oraz baru na plaży. Oferta gastronomiczna skupia się na zapewnieniu wygodnego dostępu do posiłków i napojów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie kompleksu znajduje się duży, odkryty i podgrzewany basen z hydromasażem. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Dla aktywnych przygotowano centrum fitness, siłownię oraz korty tenisowe, a dla szukających relaksu strefę spa i wellness z sauną, łaźnią turecką oraz gabinetem masażu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel akceptuje rodziny z dziećmi i jest do nich odpowiednio przystosowany. W ofercie dostępna jest opcja skorzystania z usługi opieki nad dziećmi za dodatkową opłatą. Obiekt nie posiada jednak typowego miniklubu dla najmłodszych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy prywatnej, piaszczystej plaży",
+  "Podgrzewany basen z hydromasażem i rozległy ogród",
+  "Strefa spa oraz zaplecze sportowe z kortami tenisowymi",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak aquaparku i zjeżdżalni wodnych",
+  "Sporadyczne uwagi dotyczące organizacji lub drobnych niedogodności technicznych",
+  "Opieka nad dziećmi dostępna za dodatkową opłatą"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży i posiada do niej bezpośrednie przejście."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to port lotniczy w Rimini, oddalony o około 30 km, lub lotnisko w Bolonii."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, ale dysponuje dużym, odkrytym basenem z hydromasażem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi, choć opieka nad dziećmi jest płatna dodatkowo i obiekt nie posiada dedykowanego miniklubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Viale Due Giugno 34, 48015 Milano Marittima RA, Włochy",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Rimini",
+ "amenities": [
+  "basen odkryty",
+  "podgrzewany basen",
+  "spa",
+  "sauna",
+  "łaźnia turecka",
+  "siłownia",
+  "korty tenisowe",
+  "Wi-Fi",
+  "prywatna plaża",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Milano Marittima",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "klienci szukający wyższego standardu"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Double",
+  "Executive"
+ ],
+ "rooms": 110,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 44.2697054,
+  "lon": 12.3544509,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "google.com",
+  "geoview.info",
+  "haurelia.it",
+  "easemytrip.com",
+  "hotelmilano-marittima.com",
+  "lastminute.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,116 @@
+{
+ "id": 43055,
+ "slug": "amphoras-aqua",
+ "name": "Amphoras Aqua",
+ "country": "egipt",
+ "place": [
+  "Egipt",
+  "Sharm el Sheikh",
+  "Sharm El Sheikh"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/amphoras-aqua-basen-1210377824-570-428.jpg",
+ "city": "Sharm El Sheikh",
+ "intro": [
+  "Hotel Amphoras Aqua to czterogwiazdkowy obiekt położony w egipskim kurorcie Sharm El Sheikh, w malowniczej dzielnicy Om El-Seid Hill / El Fanar. Ośrodek oferuje swoim gościom wypoczynek w rekreacyjnej atmosferze, zapewniając dostęp do licznych udogodnień oraz własnego parku wodnego.",
+  "Obiekt dysponuje 267 klimatyzowanymi pokojami i jest polecany głównie dla par oraz osób poszukujących relaksu. Hotel obsługuje gości dorosłych i w części ofert oznaczany jest jako przyjazny dorosłym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 500 metrów od Morza Czerwonego, co oznacza spacer trwający 5 do 7 minut. Goście mogą korzystać z wydzielonej części piaszczystej plaży siostrzanego hotelu Amphoras Blu, gdzie dostępne są bezpłatne leżaki oraz ręczniki plażowe. Przybrzeżna strefa charakteryzuje się obecnością rafy koralowej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie ośrodka znajduje się 267 klimatyzowanych pokoi. Każde pomieszczenie wyposażone jest w balkon lub taras, telewizor z płaskim ekranem, sejf oraz minibar. Goście mają również do dyspozycji łazienkę z prysznicem oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano baseny zewnętrzne, w tym basen w stylu laguny, oraz aquapark ze zjeżdżalniami wodnymi. Na terenie obiektu organizowane są animacje, imprezy przy basenie, programy rozrywkowe oraz pokazy wieczorne. Dodatkowo dla aktywnych przygotowano siłownię, centrum fitness oraz boisko do siatkówki."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Ośrodek zapewnia wyżywienie w formule All Inclusive, która obejmuje posiłki w formie bufetu serwowane w restauracji głównej. Do dyspozycji gości są także bary, w tym bar przy basenie, oferujące lokalne napoje oraz przekąski."
+  }
+ ],
+ "pros": [
+  "Dostęp do aquaparku ze zjeżdżalniami",
+  "Smaczne jedzenie i miła obsługa",
+  "Żywa ekipa animacyjna i bogaty program rozrywkowy",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Odległość od plaży wynosi około 500 metrów",
+  "Starsze wyposażenie niektórych wnętrz",
+  "Położenie w pewnej odległości od głównego centrum"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 500 metrów, co zajmuje około 5 do 7 minut spacerem."
+  },
+  {
+   "q": "Jak daleko znajduje się najbliższe lotnisko?",
+   "a": "Międzynarodowe lotnisko w Sharm el-Sheikh oddalone jest o około 15 do 22 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się aquapark ze zjeżdżalniami wodnymi oraz baseny zewnętrzne."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, hotel oferuje bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Jakie jest centrum najbliższej miejscowości?",
+   "a": "Hotel znajduje się około 5 km od centrum Sharm el-Sheikh, czyli Naama Bay."
+  }
+ ],
+ "address": "31 Salah Taher Street",
+ "adultsOnly": true,
+ "airportKm": 18.5,
+ "airportName": "Sharm el-Sheikh",
+ "amenities": [
+  "aquapark",
+  "baseny zewnętrzne",
+  "centrum spa",
+  "siłownia",
+  "boisko do siatkówki",
+  "Wi-Fi",
+  "bary",
+  "restauracja główna"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Om El-Seid Hill / El Fanar",
+ "bars": 2,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "osoby szukające wypoczynku bez dzieci"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokój klimatyzowany z balkonem lub tarasem, minibarem, sejfem, telewizorem, łazienką z prysznicem oraz zestawem do parzenia kawy i herbaty"
+ ],
+ "rooms": 267,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.8678887,
+  "lon": 34.3166268,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

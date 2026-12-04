@@ -1,0 +1,119 @@
+{
+ "id": 61071,
+ "slug": "florida",
+ "name": "Florida",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Jezioro Garda",
+  "Limone"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/florida-obiekt-1534409162-570-428.jpg",
+ "city": "Limone sul Garda",
+ "intro": [
+  "Hotel Florida w Limone sul Garda położony jest w urokliwym gaju oliwnym, oferując spokojną atmosferę i ładne widoki na okolicę. Obiekt znajduje się około 800 metrów od centrum miejscowości i jest usytuowany w pojedynczym budynku hotelowym.",
+  "Ten trzygwiazdkowy hotel jest szczególnie polecany dla par oraz osób, które poszukują spokojnego wypoczynku w otoczeniu przyrody. Hotel nie jest obiektem tylko dla dorosłych, ale nie posiada również specjalnych udogodnień ani animacji dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w gaju oliwnym pod adresem Via Tamas, 18. Do publicznej plaży Spiaggia Cola można dojść w około 10 minut spacerem. Odległość do centrum Limone sul Garda wynosi około 800 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Pokoje są klimatyzowane i posiadają łazienkę z prysznicem oraz suszarką do włosów. Na wyposażeniu znajduje się także telewizor, sejf, telefon, wentylator sufitowy, radio, budzik oraz balkon lub taras. Goście w opiniach wskazują na skromniejsze wyposażenie standardowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden sezonowy odkryty basen zewnętrzny. Na terenie obiektu znajduje się również sala fitness oraz stół do tenisa stołowego. Hotel nie posiada krytych basenów, aquaparku, animacji ani pełnego zaplecza spa."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Codziennie rano serwowane są śniadania w formie bufetu lub o charakterze kontynentalnym. Na terenie obiektu działa bar z dużym tarasem oraz salon z telewizorem satelitarnym. Goście mogą korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica w gaju oliwnym",
+  "Ładne widoki i czystość",
+  "Miła obsługa",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Droga do centrum lub spacer z plaży wiążą się z podejściem pod górę",
+  "Brak prywatnej plaży oraz leżaków i ręczników plażowych w cenie",
+  "Skromniejsze wyposażenie standardowe pokoi",
+  "Brak animacji, basenów krytych i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Do publicznej plaży Spiaggia Cola można dojść w około 10 minut spacerem."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w obiektach hotelowych."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości jest jeden sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnych udogodnień dla dzieci, jest polecany głównie dla par i osób szukających spokoju."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe lotniska to m.in. Werona-Villafranca oraz porty lotnicze w Mediolanie i Bergamo (brak dokładnej odległości w oficjalnych danych)."
+  }
+ ],
+ "address": "Via Tamas, 18, 25010 Limone sul Garda (BS)",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Werona-Villafranca / Mediolan / Bergamo",
+ "amenities": [
+  "Klimatyzacja",
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Sala fitness",
+  "Bar z tarasem",
+  "Tenis stołowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Gaj oliwny",
+ "bars": 1,
+ "beachDistanceM": 800,
+ "beachType": "publiczna żwirowa/kamienistia",
+ "centerKm": 0.8,
+ "goodFor": [
+  "Pary",
+  "Osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje z klimatyzacją, łazienką (prysznic, suszarka), TV, sejfem, telefonem, wentylatorem sufitowym, radiem, budzikiem oraz balkonem lub tarasem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 45.8102662,
+  "lon": 10.7872477,
+  "src": "osm"
+ },
+ "sources": [
+  "floridalimone.com",
+  "mapy.com",
+  "limonesulgardahotels.com",
+  "google.com.ng"
+ ],
+ "updated": "2026-12-04"
+}

@@ -1,0 +1,133 @@
+{
+ "id": 777,
+ "slug": "tivoli-carvoeiro",
+ "name": "Tivoli Carvoeiro",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Carvoeiro"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/tivoli-carvoeiro-balkon-taras-1460295590-570-428.jpg",
+ "city": "Carvoeiro",
+ "intro": [
+  "Hotel Tivoli Carvoeiro leży w malowniczej miejscowości Carvoeiro w regionie Algarve w Portugalii, dokładnie w dzielnicy Vale do Covo. Obiekt wznosi się na klifie bezpośrednio nad zatoką i małą plażą Vale Covo.",
+  "Obiekt ma charakter eleganckiego i spokojnego miejsca wypoczynku o wysokim standardzie. Jest to dobra propozycja dla par, osób ceniących widoki na ocean oraz rodzin z dziećmi poszukujących komfortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy klifie, co zapewnia wspaniałe widoki na ocean. Zejście na małą plażę Vale Covo prowadzi schodami, a dostępność zależy od pływów. Do większej, piaszczystej plaży miejskiej w Carvoeiro oraz plaży Vale Centeanes można dojść w około 10 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 248 pokoi w jednym głównym budynku. Oferowane są pokoje typu Superior, Deluxe oraz suity, w tym opcje rodzinne i z widokiem na ocean. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar, zestaw Nespresso oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Med Food & Wine, restauracja à la carte The One Wine, bistro przy basenie oraz bary Sky Bar Rooftop i Azur Bar. Najpopularniejsze formy wyżywienia to śniadania oraz śniadania z obiadokolacją, ponieważ hotel nie oferuje formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenu zewnętrznego, podgrzewanego basenu krytego oraz brodzika dla dzieci. W obiekcie znajduje się Tivoli Spa, siłownia, sauna, jacuzzi oraz kort tenisowy. Hotel oferuje również bezpłatne Wi-Fi na terenie całego obiektu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik dla dzieci oraz mini klub. W ofercie znajdują się także lekkie animacje i rozrywka. Hotel przyjmuje rodziny z dziećmi, choć nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na ocean z położonego na klifie budynku",
+  "Wysoka jakość posiłków i różnorodna oferta gastronomiczna",
+  "Bliskość urokliwego centrum Carvoeiro w odległości krótkiego spaceru",
+  "Rozbudowane zaplecze rekreacyjne ze spa, siłownią i basenami"
+ ],
+ "cons": [
+  "Ograniczony dostęp do plaży pod hotelem ze względu na położenie na klifie",
+  "Brak klasycznej formuły All Inclusive",
+  "Wyższe ceny usług dodatkowych na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel leży bezpośrednio przy klifie i małej plaży Vale Covo z dostępem przez schody. Do piaszczystej plaży miejskiej w Carvoeiro i Vale Centeanes jest około 900 metrów, czyli 10 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Międzynarodowe lotnisko w Faro oddalone jest o około 54 - 62 km, a czas dojazdu samochodem lub taksówką wynosi około 50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich brodzik, mini klub oraz lekkie animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Estrada do Farol, 8401-911 Carvoeiro",
+ "adultsOnly": false,
+ "airportKm": 58,
+ "airportName": "Lotnisko w Faro (FAO)",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty",
+  "Tivoli Spa",
+  "siłownia",
+  "kort tenisowy",
+  "mini klub",
+  "restauracje",
+  "bary",
+  "WiFi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Vale do Covo",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.9,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1991,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Suity",
+  "Pokoje rodzinne",
+  "Pokoje z widokiem na ocean"
+ ],
+ "rooms": 248,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.094191,
+  "lon": -8.4595138,
+  "src": "osm"
+ },
+ "sources": [
+  "tivolihotels.com",
+  "internationallodging.info",
+  "britishairways.com",
+  "travelweekly.com",
+  "teneohg.com",
+  "onthebeach.co.uk",
+  "google.com"
+ ],
+ "updated": "2026-12-04"
+}

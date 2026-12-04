@@ -1,0 +1,122 @@
+{
+ "id": 13192,
+ "slug": "baia-grande",
+ "name": "Baia Grande",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Sesmarias"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/baia-grande-basen-845250235-570-428.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Hotel Baia Grande położony jest w miejscowości Albufeira, w malowniczej dzielnicy Sesmarias, niedaleko pięknej zatoki i plaży Praia da Coelha. Obiekt oferuje spokojną atmosferę i otoczony jest zadbanymi ogrodami, co sprzyja wypoczynkowi z dala od miejskiego zgiełku.",
+  "Ten czterogwiazdkowy obiekt dysponuje łącznie 121-131 jednostkami mieszkalnymi w jednym budynku głównym, które przeszły remont w 2020 roku. Hotel ze względu na swój profil oraz brak rozbudowanej infrastruktury dziecięcej jest wybierany głównie przez pary i dorosłych szukających relaksu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 3 km od centrum Albufeiry oraz 46-49 km od lotniska w Faro. Do piaszczystej plaży Praia da Coelha w malowniczej zatoce jest około 750-800 metrów spacerem. Plaża nie jest prywatna, a leżaki i ręczniki są zazwyczaj płatne we własnym zakresie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W jednym głównym budynku znajduje się od 121 do 131 jednostek mieszkalnych, w tym około 111 pokoi standardowych oraz 10 suit. Do wyboru są pokoje dwuosobowe z widokiem na ląd, basen lub ocean. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, sejf, łazienkę z suszarką oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna z widokiem panoramicznym oraz kilka barów, w tym bar główny z fortepianem oraz bar przy basenie. W ofercie biur podróży dostępne są śniadania, obiadokolacje lub pakiety z posiłkami i napojami. Hotel nie oferuje klasycznego, szerokiego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen oraz kryty, podgrzewany basen zajęciowy. Obiekt nie posiada zjeżdżalni ani aquaparku. W sezonie letnim organizowane są wieczory przy muzyce na żywo oraz grille przy basenie."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel nie jest obiektem typu tylko dla dorosłych, ale ze względu na brak infrastruktury dla najmłodszych, mini klubu i animacji jest polecany głównie parom oraz dorosłym. Na miejscu znajduje się strefa spa z sauną, łaźnią turecką i masażami oraz siłownia."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica sprzyjająca relaksowi",
+  "Przyjemna strefa basenowa i zadbane ogrody",
+  "Czystość oraz smaczne jedzenie",
+  "Miła i pomocna obsługa",
+  "Strefa spa i bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru",
+  "Oddalenie od ścisłego centrum życia nocnego Albufeiry",
+  "Brak tradycyjnej formuły All Inclusive",
+  "Brak udogodnień, mini klubu i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża Praia da Coelha znajduje się około 750-800 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Faro wynosi około 46-49 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada rozbudowanej strefy dla dzieci, mini klubu ani animacji, dlatego jest dedykowany głównie dorosłym."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Praia da Coelha, R. de João Guita 403H, 8200-385 Albufeira, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Faro Airport",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty podgrzewany",
+  "Strefa spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Ogród",
+  "Muzyka na żywo"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sesmarias",
+ "bars": 3,
+ "beachDistanceM": 775,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Deluxe Twin/Double) z widokiem na ląd, basen lub ocean",
+  "Suity"
+ ],
+ "rooms": 126,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0783035,
+  "lon": -8.2895305,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-04"
+}

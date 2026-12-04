@@ -1,0 +1,126 @@
+{
+ "id": 11998,
+ "slug": "janelas-do-mar",
+ "name": "Janelas Do Mar",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/janelas-do-mar-teren-hotelu-1464656362-570-428.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Janelas Do Mar to trzygwiazdkowy kompleks wypoczynkowy typu aparthotel, położony w portugalskiej Albufeirze, w dzielnicy Montechoro. Obiekt wznosi się na wzgórzu, dzięki czemu z jego terenu roztacza się ładny widok na miasto oraz morze.",
+  "Hotel oferuje ekonomiczne zakwaterowanie w apartamentach z aneksami kuchennymi, co sprawia, że jest chętnie wybierany przez pary oraz rodziny z dziećmi szukające swobody i samodzielności podczas urlopu w regionie Algarve."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się około 2 km od historycznego centrum Albufeiry oraz około 38-40 km od międzynarodowego lotniska w Faro. Do piaszczystej plaży, takiej jak Praia da Oura, jest stąd około 2-2,5 km, co wymaga spaceru lub dojazdu. Plaża jest ogólnodostępna i niehotelowa, a leżaki oraz ręczniki są na niej płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks składa się z trzech połączonych budynków oferujących łącznie około 149 pokoi i apartamentów, w tym typy T0 (studio), T1, T2 oraz penthouse. Wszystkie posiadają klimatyzację, telewizor, łazienkę z suszarką, sejf, balkon lub taras oraz aneks kuchenny wyposażony w lodówkę, mikrofalówkę, czajnik i naczynia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa baseny odkryte, z których jeden jest podgrzewany sezonowo, jeden basen kryty oraz brodzik dla dzieci. Dla aktywnych przygotowano siłwnię, wielofunkcyjne boisko sportowe, mini-golf, saunę oraz jacuzzi. W budynku dostępny jest także pokój gier."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Oferty pobytu najczęściej bazują na śniadaniach lub opcji bez wyżywienia, ponieważ apartamenty dysponują własnymi aneksami kuchennymi. Do dyspozycji gości jest sala śniadaniowa oraz bar przy basenie, natomiast klasyczna formuła all inclusive nie jest standardowo oferowana przez biura podróży."
+  }
+ ],
+ "pros": [
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Ładne widoki na miasto i morze ze wzgórza",
+  "Dostęp do basenu krytego i odkrytych",
+  "Bezpłatne Wi-Fi w pokojach i strefach ogólnych"
+ ],
+ "cons": [
+  "Duża odległość do plaży wymagająca spaceru",
+  "Głośniejsza okolica w sezonie ze względu na bliskość strefy Montechoro Strip",
+  "Konieczność wpłaty zwrotnego depozytu przy zameldowaniu",
+  "Brak klasycznej formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do najbliższej piaszczystej plaży jest około 2-2,5 km."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Faro wynosi około 38-40 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, obiekt nie dysponuje dużym aquaparkiem, ma natomiast baseny odkryte, basen kryty oraz brodzik."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik oraz plac zabaw, choć nie posiada dedykowanego miniklubu."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "Rua de Correira, Urb. de Montechoro - Lote 215, 8200-361 Albufeira, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 39,
+ "airportName": "Faro",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "Brodzik dla dzieci",
+  "Siłwnia",
+  "Sauna",
+  "Jacuzzi",
+  "Mini-golf",
+  "Boisko sportowe",
+  "Wi-Fi",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Montechoro",
+ "bars": 1,
+ "beachDistanceM": 2250,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio (T0) z aneksem kuchennym i balkonem",
+  "Apartament z 1 sypialnią (T1) z aneksem kuchennym",
+  "Apartament z 2 sypialniami (T2) z aneksem kuchennym",
+  "Penthouse z aneksem kuchennym i tarasem"
+ ],
+ "rooms": 149,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.098751,
+  "lon": -8.2357543,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "thomascook.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-04"
+}

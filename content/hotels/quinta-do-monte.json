@@ -1,0 +1,136 @@
+{
+ "id": 23345,
+ "slug": "quinta-do-monte",
+ "name": "Quinta Do Monte",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/quinta-do-monte-obiekt-119673408-570-428.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Quinta Do Monte to czterogwiazdkowy hotel położony w górskiej dzielnicy Monte w Funchal na Maderze. Obiekt mieści się w historycznej rezydencji otoczonej rozległymi, zabytkowymi ogrodami i znajduje się w głębi lądu, z dala od plaż.",
+  "Hotel jest polecany dla par, osób szukających spokoju, a także miłośników przyrody i zwiedzania. Oferuje kameralną atmosferę zaledwie 42 pokoi oraz wspaniałe widoki na okolicę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w górskiej strefie Monte przy ulicy Caminho do Monte 192-194. Odległość od najbliższego portu lotniczego Madera wynosi około 20 km. Do ścisłego centrum Funchal jest około 3-5 km, a dogodny dostęp zapewnia pobliska stacja kolei linowej. Obiekt znajduje się w pobliżu Ogrodu Tropikalnego Monte Palace."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 42 pokoi w budynkach będących historyczną rezydencją. W ofercie znajdują się pokoje standardowe, superior oraz suity. Wyposażenie obejmuje balkon z widokiem na ogród, miasto lub ocean, klimatyzację, telewizję kablową, sejf, minibar oraz łazienkę z suszarką do włosów i szlafroki."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Monte Garden oraz bar i kawiarnia. Standardowa oferta nie obejmuje formuły all inclusive, a posiłki serwowane są najczęściej w formie śniadań lub z opcją śniadań i obiadokolacji. Goście chwalą bardzo dobre śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kryty basen oraz sala fitness i siłownia. Strefa relaksu obejmuje saunę oraz jacuzzi. Hotel nie posiada zjeżdżalni, aquaparku ani odkrytych basenów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik przy basenie krytym oraz pokój gier i zabaw. W hotelu nie są prowadzone zorganizowane animacje."
+  }
+ ],
+ "pros": [
+  "Malownicza i spokojna lokalizacja w historycznych ogrodach",
+  "Wspaniałe widoki na miasto, ocean lub ogród",
+  "Bliskość stacji kolejek linowych i Ogrodu Tropikalnego",
+  "Kameralna atmosfera i miła obsługa"
+ ],
+ "cons": [
+  "Oddalenie od plaży i strefy nadmorskiej",
+  "Oddalenie od ścisłego centrum Funchal",
+  "Starszy wystrój niektórych wnętrz ze względu na wiek budynku i remont w 2002 roku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest w głębi lądu w strefie górskiej, w bezpośrednim sąsiedztwie nie ma plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od portu lotniczego Madera (FNC) wynosi około 20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji jest kryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest nastawiony głównie na pary i osoby szukające spokoju, ale posiada brodzik oraz pokój gier i zabaw dla dzieci. Brak tu jednak zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  },
+  {
+   "q": "Czy dostępna jest formuła All Inclusive?",
+   "a": "Nie, formuła all inclusive nie występuje w standardowej ofercie. Posiłki serwowane są głównie ze śniadaniami lub w opcji ze śniadaniem i obiadokolacją."
+  }
+ ],
+ "address": "Caminho do Monte 192 - 194, 9050-288 Funchal",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Port lotniczy Madera",
+ "amenities": [
+  "kryty basen",
+  "sauna",
+  "jacuzzi",
+  "sala fitness",
+  "bilard",
+  "ogród",
+  "Wi-Fi",
+  "pokój gier i zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Monte",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 4,
+ "goodFor": [
+  "pory",
+  "osoby szukające spokoju",
+  "miłośnicy przyrody",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1999,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2002,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje superior",
+  "suity"
+ ],
+ "rooms": 42,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.6767518,
+  "lon": -16.9012248,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "trivago.com",
+  "travelmaniac.org",
+  "booking.com",
+  "mapy.com",
+  "kayak.com",
+  "funchalehotel.com",
+  "madeira-islandshotels.com"
+ ],
+ "updated": "2026-12-04"
+}

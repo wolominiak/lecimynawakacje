@@ -1,0 +1,128 @@
+{
+ "id": 44960,
+ "slug": "nord-nuova-roma",
+ "name": "Nord Nuova Roma",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Lazio",
+  "Rzym"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/nord-nuova-roma-budynek-glowny-obiekt-1782713333-570-428.jpg",
+ "city": "Rzym",
+ "intro": [
+  "Hotel Nord Nuova Roma to trwgwiazdkowy obiekt usytuowany w śródmieściu Rzymu, w dzielnicy Esquilino. Mieści się w historycznym budynku z początku XX wieku i oferuje zakwaterowanie w 149 pokojach. Obiekt ma charakter miejski i jest nastawiony na obsługę turystów zwiedzających miasto oraz osób podróżujących służbowo.",
+  "Lokalizacja w ścisłym centrum, zaledwie kilka minut spacerem od stacji Termini, zapewnia dogodny dostęp do najważniejszych zabytków stolicy Włoch. Hotel sprawdzi się jako baza wypadowa dla par oraz osób szukających noclegu w pobliżu głównego węzła komunikacyjnego miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Rzymu przy ulicy Via Giovanni Amendola, kilka minut spacerem od stacji Termini oraz głównych zabytków. Obiekt jest oddalony o około 30 km od portu lotniczego Rzym-Fiumicino. Ze względu na położenie w metropolii, hotel leży z dala od wybrzeża morskiego i nie posiada dostępu do plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 149 pokoi podzielonych na typy Classic, Superior oraz Deluxe. Wnętrza mieszczą się w historycznym budynku o zwartej zabudowie miejskiej, który był wielokrotnie odnawiany. Wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem i kanałami satelitarnymi, minibar, zestaw do parzenia kawy i herbaty oraz biurko. Łazienki wyposażone są w prysznic lub wannę, bidet oraz suszarkę do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt dysponuje restauracją serwującą dania kuchni lokalnej oraz barem. Goście mogą również korzystać z panoramicznego tarasu na dachu, z którego roztacza się widok na Termy Diocleziano. Wyżywienie oferowane jest najczęściej w formule ze śniadaniami."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Na terenie hotelu nie ma basenów, zjeżdżalni, aquaparku ani strefy spa. Goście dbający o formę mogą korzystać z sali fitness wyposażonej w sprzęt marki Technogym, do której dociera naturalne światło. Na terenie całego obiektu dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel nie posiada udogodnień dla dzieci, takich jak mini klub, animacje czy specjalna strefa, a także nie jest obiektem typu tylko dla dorosłych. Obiekt jest polecany głównie parom, turystom nastawionym na zwiedzanie miasta oraz gościom biznesowym."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja blisko stacji Termini i atrakcji",
+  "Pomocna obsługa",
+  "Utrzymana czystość w obiekcie",
+  "Panoramiczny taras z widokiem na Termy Diocleziano"
+ ],
+ "cons": [
+  "Niewielkie rozmiary niektórych pokoi standardowych",
+  "Miejski zgiełk w okolicy stacji kolejowej",
+  "Brak basenu oraz strefy spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel mieści się w śródmieściu metropolii i w pobliżu nie ma plaży."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Port lotniczy Rzym-Fiumicino jest oddalony o około 30 km."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark lub baseny?",
+   "a": "Nie, obiekt nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, animacji ani mini klubu, przez co nie jest specjalnie przystosowany dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Via Giovanni Amendola 3, 00185 Rzym, Włochy",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Rzym-Fiumicino",
+ "amenities": [
+  "Restauracja",
+  "Bar",
+  "Taras panoramiczny",
+  "Siłownia",
+  "Darmowe Wi-Fi",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Esquilino",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie miasta",
+  "podróże służbowe"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1930,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Superior",
+  "Deluxe"
+ ],
+ "rooms": 149,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.9010599,
+  "lon": 12.4977979,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "google.it",
+  "turismoroma.it",
+  "hotelnordnuovaroma.it",
+  "hotelrom.org",
+  "hotel-roma.org",
+  "google.com"
+ ],
+ "updated": "2026-12-04"
+}

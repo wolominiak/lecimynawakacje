@@ -1,0 +1,125 @@
+{
+ "id": "x:wlochy:i mulini resort",
+ "slug": "i-mulini-resort",
+ "name": "I Mulini Resort",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/trapani/i-mulini-resort/f8fe346d8c0e521f7aa4d.jpg",
+ "city": "Erice",
+ "intro": [
+  "I Mulini Resort znajduje się na Sycylii w miejscowości Erice, na obrzeżach Trapani, bezpośrednio przy nadmorskiej promenadzie Lungomare Dante Alighieri. Obiekt powstał w wyniku adaptacji zabytkowego, XVIII-wiecznego młyna solnego i oferuje kameralną atmosferę zaledwie kilkanaście kilometrów od lotniska.",
+  "Ten czterogwiazdkowy hotel mieści około 24 pokoje i suity otoczone zielonym ogrodem. Obiekt jest polecany głównie dla par oraz osób poszukujących spokojnego wypoczynku w historycznym otoczeniu nad Morzem Tyrreńskim, z bezpośrednim dostępem do prywatnej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio przy nadmorskiej promenadzie w miejscowości Erice, niedaleko Trapani. Goście mają do dyspozycji bezpośredni dostęp do prywatnej, piaszczystej plaży z serwisem plażowym obejmującym leżaki. Odległość do najbliższego lotniska w Trapani wynosi około 15 km, natomiast do centrum Trapani jest około 4,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Baza noclegowa liczy około 24 pokoje i suity rozmieszczone na jednym poziomie. W ofercie znajdują się pokoje dwuosobowe Superior i Deluxe o powierzchni około 16 m2 oraz ekskluzywne suity o powierzchni od 25 do 40 m2. Wyposażenie obejmuje klimatyzację, telewizor, minibar, sejf, bezpłatne Wi-Fi oraz łazienkę z prysznicem lub wanną, a wybrane suity posiadają dodatkowo wanny z hydromasażem i chromoterapią lub patio."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja z widokiem na morze, która serwuje dania kuchni sycylijskiej i włoskiej, oraz bar. Dostępne formy wyżywienia opierają się zazwyczaj na śniadaniach lub częściowym wyżywieniu. Hotel nie posiada standardowego, dużego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen, przy czym część apartamentów typu suite zapewnia bezpośredni dostęp do basenu dzielonego. Hotel nie prowadzi głośnych animacji masowych i nie posiada aquaparku ani zjeżdżalni. Na miejscu można korzystać z bezpłatnego Wi-Fi oraz bezpłatnego parkingu."
+  }
+ ],
+ "pros": [
+  "Unikalny klimat historycznego budynku dawnego młyna",
+  "Bezpośredni dostęp do prywatnej, piaszczystej plaży",
+  "Kameralna atmosfera i zadbany ogród",
+  "Piękne widoki na morze i zachody słońca"
+ ],
+ "cons": [
+  "Wyższe ceny pobytu",
+  "Oddalenie od ścisłego centrum miasta wymagające dojazdu",
+  "Ograniczone opcje rozrywek dla dzieci ze względu na kameralny charakter"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel posiada bezpośredni dostęp do prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od najbliższego portu lotniczego w Trapani wynosi około 15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje gości w każdym wieku i nie jest obiektem tylko dla dorosłych, jednak jego kameralny charakter sprzyja ciszy i relaksowi, a nie masowym rozrywkom dziecięcym."
+  }
+ ],
+ "address": "Lungomare Dante Alighieri, 91016 Erice (TP), Włochy",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Trapani-Vincenzo Florio Airport",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "basen odkryty",
+  "serwis plażowy",
+  "hydromasaż"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Casa Santa / Lungomare Dante Alighieri",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Superior",
+  "Pokoje Deluxe",
+  "Junior Suite",
+  "Exclusive Suite",
+  "Suite w dawnym młynie",
+  "Suite Marettimo"
+ ],
+ "rooms": 24,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 38.0421674,
+  "lon": 12.5422175,
+  "src": "osm"
+ },
+ "sources": [
+  "imuliniresort.it",
+  "google.com.ng",
+  "expedia.com",
+  "planetofhotels.com",
+  "google.com.bz",
+  "hotels.com",
+  "booking.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-04"
+}
