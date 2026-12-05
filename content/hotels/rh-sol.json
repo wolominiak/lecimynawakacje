@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:rh sol",
+ "slug": "rh-sol",
+ "name": "Rh Sol",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/rh-sol/_hotel-rh-sol-fachada.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Rh Sol to miejski, trzygwiazdkowy obiekt położony w hiszpańskim Benidormie na Costa Blanca, tuż przy początku znanej plaży Levante oraz w sąsiedztwie Starego Miasta. Budynek przeszedł gruntowny remont, oferując odnowione wnętrza i kameralną atmosferę w ścisłym centrum turystycznym regionu.",
+  "Obiekt jest dedykowany przede wszystkim parami oraz osobom, które szukają aktywnego wypoczynku blisko miejskich atrakcji, plaży i życia nocnego. Hotel nie posiada rozbudowanej infrastruktury rekreacyjnej ani basenu, skupiając się na wygodnej bazie noclegowej w świetnej lokalizacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum turystycznym i historycznym Benidormu, pod adresem Calle Pintor Lozano 10. Zaledwie 25 metrów dzieli obiekt od publicznej, piaszczystej plaży Levante. Leżaki, parasole oraz ręczniki plażowe są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jedno-, dwu- i trzyosobowe, w tym warianty z tarasem. Każde pomieszczenie wyposażone jest w klimatyzację, ogrzewanie, telewizor z płaskim ekranem oraz bezpłatne Wi-Fi. W łazienkach znajduje się wanna lub prysznic, suszarka do włosów oraz zestaw kosmetyków, a większość pokoi posiada także balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni śródziemnomorskiej i międzynarodowej oraz bar typu lounge. Dostępne opcje wyżywienia zależą od oferty biur podróży, przy czym obiekt nie oferuje pełnego programu All Inclusive i skupia się głównie na śniadaniach lub śniadaniach z obiadokolacjami."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Obiekt nie dysponuje basenem, strefą SPA, jacuzzi ani profesjonalną siłownią. Na miejscu nie ma również zjeżdżalni, miniklubu ani animacji dla dzieci. Goście mogą jednak korzystać z bezpłatnego i stabilnego dostępu do sieci Wi-Fi na terenie całego budynku."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja tuż przy plaży i starówce",
+  "Bardzo wysoka czystość w całym obiekcie",
+  "Wyjątkowo miły i pomocny personel"
+ ],
+ "cons": [
+  "Brak basenu i strefy rekreacyjnej na terenie hotelu",
+  "Małe balkony w niektórych pokojach",
+  "Brak własnego parkingu dla samochodów",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Levante znajduje się około 25 metrów od hotelu, czyli zaledwie kilka kroków."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Najbliższe lotnisko w Alicante oddalone jest o około 58 km, a transfer trwa zazwyczaj 45 do 50 minut."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenu, aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i nie jest obiektem tylko dla dorosłych, jednak nie posiada infrastruktury dziecięcej, takiej jak miniklub czy animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Pintor Lozano 10, 03501 Benidorm, Alicante",
+ "adultsOnly": false,
+ "airportKm": 58,
+ "airportName": "Port lotniczy w Alicante",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto (Old Town) / Plaża Levante",
+ "bars": 1,
+ "beachDistanceM": 25,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "miejscy podróżnicy",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Room z tarasem",
+  "Triple Room",
+  "Pokoje jedno-, dwu- i trzyosobowe"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5351252,
+  "lon": -0.1303157,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "hotelrhsol.com",
+  "google.com",
+  "hotelesrh.com",
+  "booking.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-05"
+}

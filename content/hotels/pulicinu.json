@@ -1,0 +1,124 @@
+{
+ "id": "x:wlochy:pulicinu",
+ "slug": "pulicinu",
+ "name": "Pulicinu",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia",
+  "Baja Sardinia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/baja-sardinia/pulicinu/1323/d1d403913e9882c0be2c7a199cc320f6_3-244.jpg",
+ "city": "Baja Sardinia",
+ "intro": [
+  "Hotel Pulicinu położony jest we Włoszech, na Sardynii, w malowniczej miejscowości Baja Sardinia w dzielnicy Loc. Pulicinu. Obiekt wznosi się na wzgórzu z panoramicznym widokiem na Zatokę Porto Sole, otoczony bujną śródziemnomorską roślinnością oraz granitowymi skałami. Kameralna zabudowa w tradycyjnym sardyńskim stylu nadaje mu wyjątkowy, urokliwy charakter.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób szukających spokoju, relaksu i pięknych widoków. Jednocześnie hotel przyjmuje rodziny z dziećmi, choć ze względu na swój nastawiony na ciszę charakter nie jest typowym obiektem animacyjno-klubowym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na wzgórzu w regionie Baja Sardinia, około 35 km od lotniska w Olbii. Do najbliższej piaszczystej plaży jest około 1,5 km, a centrum miasteczka oddalone jest o 1,8 do 3 km. Obiekt zapewnia bezpłatny transfer busem na plażę dla wygody gości."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje typu Classic, Deluxe oraz Suity, z których wybrane oferują widok na basen lub morze oraz prywatne jacuzzi lub patio. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, sejf, minibar oraz balkon lub werandę ze stolikiem i krzesłami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja główna serwująca dania kuchni włoskiej i sardyńskiej oraz bar. Hotel nie oferuje standardowej formuły All Inclusive, a dostępne pakiety obejmują zazwyczaj śniadania lub śniadanie z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Główną atrakcją rekreacyjną jest basen zewnętrzny wtopiony w naturalne formacje skalne, posiadający wydzieloną część dla dzieci. W hotelu nie ma zjeżdżalni, aquaparku, krytego basenu ani zorganizowanych animacji, co sprzyja wypoczynkowi w ciszy."
+  }
+ ],
+ "pros": [
+  "Piękny widok na Zatokę Porto Sole",
+  "Urokliwy i zadbany teren otoczony przyrodą",
+  "Spokojna i kameralna atmosfera",
+  "Hotelowy bus na plażę"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dojazdu",
+  "Wyższe ceny dodatkowych usług i napojów",
+  "Skromniejsze opcje wyżywienia w ocenie niektórych gości"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Najbliższa piaszczysta plaża oddalona jest o około 1,5 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko w Olbii oddalone jest o około 35 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, dostępny jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i posiada wydzieloną część dla najmłodszych w basenie, jednak nie prowadzi zorganizowanych animacji i nastawiony jest na spokój."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach hotelu."
+  }
+ ],
+ "address": "Via Pulicinu, snc, 07020 Baja Sardinia (SS), Włochy",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Olbia-Costa Smeralda",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Transfer na plażę",
+  "Restauracja",
+  "Bar",
+  "Jacuzzi w wybranym pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Loc. Pulicinu",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 2.4,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Deluxe",
+  "Suity z widokiem na basen lub morze oraz wybrane z jacuzzi"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.1163535,
+  "lon": 9.4702904,
+  "src": "osm"
+ },
+ "sources": [
+  "lacortedipulicinu.it",
+  "trivago.ie",
+  "lastminute.com",
+  "sardinianatour.com",
+  "destinia.com",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:vincci seleccion posada del patio",
+ "slug": "vincci-seleccion-posada-del-patio",
+ "name": "Vincci Seleccion Posada Del Patio",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Malaga"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/malaga/vincci-seleccion-posada-del-patio/3813/3c0d694f5641a5c359752-244.jpg",
+ "city": "Malaga",
+ "intro": [
+  "Vincci Seleccion Posada Del Patio to pięciogwiazdkowy hotel o charakterze miejskim, położony w historycznym centrum Malagi na Costa del Sol w Hiszpanii. Obiekt w unikalny sposób łączy nowoczesną architekturę z historycznymi elementami, takimi jak fragmenty starożytnych murów rzymskich i arabskich.",
+  "Hotel jest dedykowany głównie parom, turystom zwiedzającym miasto oraz osobom podróżującym biznesowo, które cenią sobie luksus i unikalny design. Ze względu na swoją lokalizację w ścisłym centrum, obiekt stanowi dobrą bazę wypadową do poznawania atrakcji regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Centro Histórico w Malagie, bezpośrednio w centrum miasta. Odległość do najbliższej miejskiej plaży, takiej jak Playa de la Malagueta, wynosi około 2-2,5 km. Plaża jest piaszczysta i ogólnodostępna, ponieważ obiekt nie posiada własnej plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest ponad 100 pokoi, w tym pokoje typu standard, superior, z balkonem oraz luksusowe suity takie jak Junior Suite i Deluxe Suite. Wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem lub wanną, szlafroki, kapcie, zestaw do parzenia kawy lub herbaty oraz minibar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się odkryty basen typu plunge pool z widokiem na miasto. Na terenie obiektu dostępna jest również mała sala fitness lub siłownia oraz strefa spa z jacuzzi. Hotel nie posiada animacji, aquaparku ani zjeżdżalni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracje oraz bar, które serwują między innymi dania kuchni śródziemnomorskiej i lokalne tapas. Oferty zazwyczaj ograniczają się do śniadań lub opcji ze śniadaniami i obiadokolacjami. Hotel nie oferuje klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum blisko głównych atrakcji",
+  "Unikalny design z historycznymi elementami rzymskimi i arabskimi",
+  "Basen na dachu z widokiem na miasto",
+  "Wysoka czystość oraz pomocna obsługa"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Brak bezpośredniego dostępu do plaży",
+  "Dość mała siłownia"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Najbliższa miejska plaża, Playa de la Malagueta, znajduje się około 2-2,5 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Lotnisko w Maladze jest oddalone od obiektu o około 9-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada specjalnych stref dla dzieci, mini klubu ani animacji, ponieważ jest nastawiony na turystykę miejską i wypoczynek dla dorosłych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Pasillo de Santa Isabel, 7, 29005 Málaga",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Lotnisko w Maladze",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "spa",
+  "jacuzzi",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro Histórico",
+ "bars": 1,
+ "beachDistanceM": 2250,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie miasta",
+  "podróże biznesowe"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "standard",
+  "superior",
+  "z balkonem",
+  "Junior Suite",
+  "Deluxe Suite"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.7216,
+  "lon": -4.4243,
+  "src": "web"
+ },
+ "sources": [
+  "vinccihoteles.com",
+  "timetomomo.com",
+  "andalucia.org",
+  "vincciposadadelpatio.com",
+  "michelin.com",
+  "kayak.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

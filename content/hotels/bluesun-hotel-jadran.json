@@ -1,0 +1,126 @@
+{
+ "id": "x:chorwacja:bluesun hotel jadran",
+ "slug": "bluesun-hotel-jadran",
+ "name": "Bluesun Hotel Jadran",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Środkowa Dalmacja",
+  "Tučepi"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-stredni/tucepi/bluesun-hotel-jadran/830c0f7029af2a372943d.jpg",
+ "city": "Tučepi",
+ "intro": [
+  "Bluesun Hotel Jadran położony jest w miejscowości Tučepi w Środkowej Dalmacji, bezpośrednio przy plaży i Adriatyku w malowniczej zatoce Riwierry Makarskiej. Obiekt mieści się w historycznym budynku z 1950 roku zaprojektowanym w stylu Bauhaus, który przeszedł generalny remont i oferuje wysoki, pięciogwiazdkowy standard wypoczynku.",
+  "Hotel ze względu na swój charakter i ofertę polecany jest głównie dla par oraz osób poszukujących spokojnego wypoczynku w eleganckim otoczeniu. Goście mogą liczyć na nowoczesny design, wyśmienite wyżywienie oraz bezpośrednią bliskość morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Slatina, zaledwie około 10 metrów od pięknej, żwirowej plaży publicznej. Do centrum miejscowości Tučepi jest stąd około 1,5 kilometra. Leżaki i parasole na plaży są dodatkowo płatne dla gości hotelowych, ale na miejscu dostępne są ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 161-162 pokoi zlokalizowanych w jednym głównym, sześciopiętrowym budynku. W ofercie znajdują się pokoje standardowe, z widokiem na morze oraz luksusowe pokoje typu swim-up z bezpośrednim dostępem do basenu z tarasu. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, Wi-Fi, sejf, łazienkę z prysznicem, zestaw kosmetyków oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Główna restauracja hotelowa serwuje posiłki w formie bufetu, a podstawowa formuła wyżywienia oferowana przez biura podróży to śniadania i obiadokolacje. Na terenie obiektu działają również restauracje à la carte oraz bary, w tym popularny bar na plaży. Wyżywienie zbiera wysokie oceny za szeroki wybór i dobrą jakość."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2-3 baseny zewnętrzne, w tym basen typu infinity z widokiem na morze oraz baseny ogrodowe. Goście mogą korzystać ze strefy spa i wellness z sauną, łaźnią parową, masażami i zabiegami kosmetycznymi, a także z siłowni. Hotel nie posiada krytych basenów ani zjeżdżalni."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość morza i plaży",
+  "Nowoczesny design po generalnym remoncie",
+  "Bardzo dobre wyżywienie w formule HB",
+  "Piękny basen infinity z widokiem na morze",
+  "Przemiły personel i wysoka jakość obsługi"
+ ],
+ "cons": [
+  "Leżaki i parasole na plaży są dodatkowo płatne",
+  "Ograniczona infrastruktura typowo dla małych dzieci",
+  "Brak krytych basenów i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się zaledwie około 10 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z lotniska w Splicie wynosi około 82 do 101 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani bogatej infrastruktury dla najmłodszych, dlatego polecany jest głównie dla par i dorosłych."
+  }
+ ],
+ "address": "Slatina ul. 1, 21325 Tučepi, Chorwacja",
+ "adultsOnly": false,
+ "airportKm": 91.5,
+ "airportName": "Lotnisko Split",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bary",
+  "Basen infinity",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Slatina",
+ "bars": 2,
+ "beachDistanceM": 10,
+ "beachType": "żwirowa",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1950,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, Wi-Fi, sejfem i łazienką",
+  "Pokoje z widokiem na morze",
+  "Pokoje typu swim-up z bezpośrednim dostępem do basenu z tarasu"
+ ],
+ "rooms": 161,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 43.273486,
+  "lon": 17.045267,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "plugshare.com",
+  "bluesunhotels.com",
+  "holidaycheck.at",
+  "booking.com",
+  "tui.co.uk",
+  "hotels-split-dalmatia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-05"
+}

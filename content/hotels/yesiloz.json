@@ -1,0 +1,131 @@
+{
+ "id": 23258,
+ "slug": "yesiloz",
+ "name": "Yesiloz",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Riwiera Turecka",
+  "Side"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/yesiloz-basen-teren-hotelu-1093010420-570-428.jpg",
+ "city": "Side",
+ "intro": [
+  "Hotel Yesiloz to kameralny, 4-gwiazdkowy obiekt położony w miejscowości Side na Tureckiej Riwierze. Oferuje on spokojną atmosferę oraz prostą, ekonomiczną bazę noclegową zlokalizowaną w niskiej zabudowie głównego budynku.",
+  "Obiekt jest polecany głównie dla par oraz rodzin z dziećmi, które szukają niedrogiego wypoczynku w pobliżu zabytków starożytnego Side i chcą połączyć zwiedzanie z czasem spędzanym przy basenie lub na plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Yalı w Side, około 1,5 do 2 kilometrów od ścisłego centrum i zabytkowej starówki. Odległość do publicznej i piaszczystej plaży zachodniej wynosi około 1 kilometra. Na miejscu dla gości przygotowano wydzieloną część plaży z bezpłatnymi leżakami, parasolami oraz barem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 32 pokojami standardowymi umieszczonymi w jednym głównym budynku. Pomieszczenia są prosto urządzone i klimatyzowane. Wyposażenie obejmuje prywatną łazienkę z prysznicem i suszarką, telewizję satelitarną, telefon, sejf, mini bar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu, w tym śniadania, obiady i kolacje. Do dyspozycji są także dwa bary: bar przy basenie oraz bar na plaży. Formuła All Inclusive obejmuje lokalne posiłki i napoje w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się basen zewnętrzny z wydzieloną częścią dla dzieci oraz zjeżdżalniami wodnymi. Dla najmłodszych przygotowano także plac zabaw. Oprócz tego obiekt oferuje okazjonalne animacje i programy wieczorne, takie jak karaoke, rzutki, bilard czy tenis stołowy."
+  },
+  {
+   "title": "Wellness i usługi",
+   "text": "Do dyspozycji gości jest centrum SPA z sauną, łaźnią turecką oraz masażami. Hotel nie posiada jednak profesjonalnej, dużej siłowni. Na terenie całego obiektu, w tym w pokojach, dostępny jest internet Wi-Fi, który miejscami może być płatny."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i mała liczba pokoi",
+  "Bliskość zabytkowego centrum Side",
+  "Zjeżdżalnie wodne przy basenie",
+  "Miła obsługa i przystępna cena"
+ ],
+ "cons": [
+  "Odległość od plaży wynosząca około 1 km",
+  "Skromniejszy wybór dań w bufecie",
+  "Brak profesjonalnej siłowni",
+  "Starsze, prosto urządzone pokoje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży wynosi około 1 kilometra."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Międzynarodowe lotnisko w Antalyi oddalone jest o około 64-65 kilometrów."
+  },
+  {
+   "q": "Czy hotel posiada zjeżdżalnie wodne?",
+   "a": "Tak, przy basenie zewnętrznym znajdują się zjeżdżalnie wodne."
+  },
+  {
+   "q": "Czy w obiekcie jest dostęp do internetu Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne w pokojach oraz miejscach ogólnodostępnych, choć miejscami może być dodatkowo płatne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt oferuje brodzik dla dzieci, zjeżdżalnie, plac zabaw oraz formułę All Inclusive."
+  }
+ ],
+ "address": "Yalı Mahallesi, Cemal Gürsel Bulvarı No:36, 07600 Manavgat/Antalya",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Antalya",
+ "amenities": [
+  "basen zewnętrzny",
+  "zjeżdżalnie wodne",
+  "SPA",
+  "łaźnia turecka",
+  "Wi-Fi",
+  "plac zabaw",
+  "bar przy basenie",
+  "bar na plaży",
+  "sejf"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Yalı Mahallesi",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2007,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2011,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, łazienką (prysznic, suszarka), TV, sejfem, minibarem i balkonem lub tarasem"
+ ],
+ "rooms": 32,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.7841705,
+  "lon": 31.3978582,
+  "src": "osm"
+ },
+ "sources": [
+  "sideyesilozhotel.com.tr",
+  "hotels.com",
+  "onthebeach.co.uk",
+  "google.pl",
+  "expedia.com",
+  "booking.com",
+  "reserving.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-05"
+}

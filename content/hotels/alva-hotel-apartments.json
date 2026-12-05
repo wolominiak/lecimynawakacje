@@ -1,0 +1,122 @@
+{
+ "id": "x:cypr:alva hotel apartments",
+ "slug": "alva-hotel-apartments",
+ "name": "Alva Hotel Apartments",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Limassol i Larnaka",
+  "Protaras"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/kypr/jizni-kypr/protaras/alva-hotel-apartments-pl/69fcb_poolandbuilding.jpg",
+ "city": "Protaras",
+ "intro": [
+  "Alva Hotel Apartments to trzygwiazdkowy obiekt położony w miejscowości Protaras na Cyprze, tuż przy głównej alei Protaras Avenue. Kompleks znajduje się w ścisłym centrum turystycznym, w sąsiedztwie licznych sklepów, restauracji i barów, oferując dogodną bazę wypadową.",
+  "Obiekt składa się z 85 pokoi rozmieszczonych w budynku głównym oraz przyległym. Hotel jest polecany głównie dla par oraz rodzin z dziećmi, które poszukują budżetowego wypoczynku i cenią sobie możliwość przygotowywania posiłków we własnym zakresie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum turystycznym Protaras, niedaleko znanej zatoki Fig Tree Bay. Publiczna, piaszczysta plaża z łagodnym wejściem do wody oddalona jest o około 200 do 300 metrów. Plaża nie jest własnością hotelu, a leżaki oraz parasole są tam dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Studio oraz apartamenty z jedną sypialnią. Każdy pokój wyposażony jest w aneks kuchenny z lodówką, płytą grzewczą, mikrofalówką, czajnikiem, tosterem i naczyniami, a także w łazienkę z prysznicem, telewizor, balkon oraz suszarkę do włosów. Klimatyzacja oraz sejf w pokojach są płatne dodatkowo."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar przy basenie. W zależności od wybranej oferty, hotel zapewnia pobyt bez wyżywienia w opcji Self Catering, ze śniadaniami lub w formule ze śniadaniami i obiadokolacjami. Obiekt nie oferuje klasycznego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze słodką wodą o powierzchni około 155 metrów kwadratowych oraz wydzielona sekcja brodzika dla dzieci. Leżaki i parasole przy basenie są bezpłatne. Hotel nie posiada aquaparku, krytego basenu, profesjonalnej siłowni, zaplecza SPA ani animacji."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum Protaras blisko plaży Fig Tree Bay",
+  "Przestronne pokoje z funkcjonalnym aneksem kuchennym",
+  "Bezpłatne Wi-Fi na terenie obiektu",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Skromna infrastruktura bez animacji, siłowni i SPA",
+  "Płatna klimatyzacja oraz sejf w pokojach",
+  "Leżaki i parasole na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Fig Tree Bay znajduje się około 200-300 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest lotnisko w Larnace, oddalone o około 50-67 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i posiada brodzik, jednak nie oferuje animacji ani mini klubu."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie obiektu."
+  }
+ ],
+ "address": "Leoforos Protara 58, 5296 Protaras, Cypr",
+ "adultsOnly": false,
+ "airportKm": 58.5,
+ "airportName": "Larnaca International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Restauracja",
+  "Bar przy basenie",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Fig Tree Bay",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "wypoczynek budżetowy"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym",
+  "Apartament z jedną sypialnią i aneksem kuchennym"
+ ],
+ "rooms": 85,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.01205,
+  "lon": 34.05555,
+  "src": "web"
+ },
+ "sources": [
+  "yandex.com",
+  "mapcarta.com",
+  "booking.com",
+  "britishairways.com",
+  "alvahotel.com",
+  "jet2holidays.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-05"
+}

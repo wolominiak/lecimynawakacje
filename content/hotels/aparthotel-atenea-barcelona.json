@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:aparthotel atenea barcelona",
+ "slug": "aparthotel-atenea-barcelona",
+ "name": "Aparthotel Atenea Barcelona",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/aparthotel-atenea-barcelona-pl/4202/6665c86399b004eb9f13e-244.JPG",
+ "city": "Barcelona",
+ "intro": [
+  "Aparthotel Atenea Barcelona to obiekt o charakterze miejskim, zlokalizowany w Hiszpanii, w stolicy Katalonii. Hotel mieści się w jednym budynku w spokojnej i bezpiecznej dzielnicy Les Corts, około 3 kilometry od ścisłego centrum miasta. Obiekty tego typu stanowią dobrą bazę wypadową do zwiedzania oraz cel podróży dla osób odwiedzających miasto w celach turystycznych i biznesowych.",
+  "Hotel oferuje zakwaterowanie w przestronnych apartamentach i studiach wyposażonych w aneks kuchenny. Ze względu na swój miejski charakter obiekt nie posiada basenów, plaży ani typowych udogodnień resortowych. Jest to propozycja dla par, rodzin oraz klientów biznesowych ceniących niezależność."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w Barcelonie, w dzielnicy Les Corts, pod adresem Carrer de Joan Güell, 207-211. Obiekt leży w śródmieściu, w dogodnej i bezpiecznej okolicy blisko stacji metra oraz słynnego stadionu Camp Nou. Odległość od międzynarodowego lotniska w Barcelonie wynosi około 11 kilometrów, natomiast do ścisłego centrum miasta jest około 3 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt oferuje od 105 do 181 pokoi typu apartament lub studio, które zostały odremontowane w 2019 roku. W każdym z nich znajduje się sypialnia, salon, łazienka oraz w pełni wyposażony aneks kuchenny z lodówką, kuchenką mikrofalową i naczeniami. Standardowe wyposażenie obejmuje także klimatyzację, telewizor z kanałami satelitarnymi oraz sejf."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie aparthotelu działa restauracja serwująca m.in. śniadania oraz bar. Oferta zazwyczaj obejmuje pobyt ze śniadaniem lub bez wyżywienia, bez opcji all inclusive. Śniadania serwowane w obiekcie są dodatkowo płatne."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "W obiekcie zapewniono bezpłatne Wi-Fi dostępne na terenie całego budynku. Z uwagi na miejski charakter hotelu, na miejscu nie ma basenów, zjeżdżalni, aquaparku, strefy spa, siłowni, animacji ani mini klubu dla dzieci. Hotel nie leży w pobliżu wybrzeża i brak jest informacji o plaży hotelowej."
+  }
+ ],
+ "pros": [
+  "Dogodna i bezpieczna okolica",
+  "Bliskość stacji metra oraz stadionu Camp Nou",
+  "Przestronne apartamenty z aneksem kuchennym",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak basenu oraz strefy rekreacyjnej",
+  "Śniadania i parking są dodatkowo płatne",
+  "Obiekt położony z dala od plaży i wybrzeża"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel znajduje się w śródmieściu Barcelony, z dala od wybrzeża. W dostępnych ofertach brak jest bezpośrednich informacji o plaży hotelowej."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska w Barcelonie (BCN) do hotelu wynosi około 11 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, na terenie obiektu nie ma basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany dla rodzin i par, jednak nie posiada typowych udogodnień dziecięcych, takich jak animacje czy mini klub."
+  }
+ ],
+ "address": "Carrer de Joan Güell, 207-211, 08028 Barcelona",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Międzynarodowy port lotniczy w Barcelonie (BCN)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Aneks kuchenny w pokojach",
+  "Klimatyzacja",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Les Corts",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny",
+  "podróżujący służbowo",
+  "turyści"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1992,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty i studia z sypialnią, salonem, łazienką oraz aneksem kuchennym"
+ ],
+ "rooms": 143,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.5306773,
+  "lon": 2.4438093,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.bz",
+  "hrs.com",
+  "travelweekly.com",
+  "barcelonashotel.com",
+  "expedia.com",
+  "trip.com",
+  "cityhotels.es",
+  "barcelonabesthotels.com"
+ ],
+ "updated": "2026-12-05"
+}

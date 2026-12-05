@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:hm mar blau",
+ "slug": "hm-mar-blau",
+ "name": "Hm Mar Blau",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Sa Coma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/sa-coma/hm-mar-blau-pl/_galeria_de_fotos_002.jpg",
+ "city": "Sa Coma",
+ "intro": [
+  "Hotel Hm Mar Blau znajduje się w malowniczej miejscowości Sa Coma na Majorce w Hiszpanii. Obiekty tworzą kompleks niskich budynków otoczonych zielonym ogrodem, co sprzyja spokojnemu wypoczynkowi z dala od miejskiego zgiełku.",
+  "Miejsce to jest polecane głównie rodzinom z dziećmi oraz parom, które szukają komfortowych warunków blisko lokalnych sklepów i urokliwej plaży. Goście mogą liczyć na przyjazną atmosferę oraz bogate zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 500 do 800 metrów od publicznej, piaszczystej plaży, co zajmuje około 8 do 10 minut spacerem. Plaża nie posiada prywatnej strefy hotelowej, a leżaki i parasole są dodatkowo płatne. W najbliższej okolicy znajdują się liczne sklepy, restauracje oraz pasaż handlowy."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się przestronne studia oraz apartamenty z aneksami kuchennymi i lodówkami. Każdy pokój wyposażony jest w klimatyzację, bezpłatne Wi-Fi, telewizor z płaskim ekranem, sejf za dopłatą oraz łazienkę z suszarką do włosów i balkon. Goście mają do dyspozycji także biurko oraz telefon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, która serwuje posiłki w formie bufetu wraz z wieczorami tematycznymi. Do dyspozycji gości jest również bar przy basenie oraz bar główny. Dostępne są różne warianty wyżywienia, w tym popularna opcja All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano basen zewnętrzny oraz taras słoneczny z leżakami. Miłośnicy aktywnego wypoczynku mogą skorzystać z siłowni, sali fitness oraz strefy spa z krytym basenem, sauną i łaźnią parową. Hotel zapewnia również programy animacyjne oraz wieczorne występy rozrywkowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowany basen dziecięcy oraz mini klub. Obiekt oferuje przyjazną przestrzeń dla rodzin, co ułatwia spędzanie wolnego czasu z dziećmi w różnym wieku."
+  }
+ ],
+ "pros": [
+  "Miły i pomocny personel",
+  "Spokojna okolica blisko sklepów i plaży",
+  "Smaczne posiłki w restauracji głównej",
+  "Przyjemny teren basenowy i zadbany ogród",
+  "Darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca kilkuminutowego spaceru",
+  "Płatne leżaki i parasole na plaży",
+  "Uwagi dotyczące niedokładnego sprzątania pokoi",
+  "Sporadyczne problemy techniczne w łazienkach",
+  "Płatny sejf w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 500-800 metrów od publicznej, piaszczystej plaży, co stanowi około 8-10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Palma de Mallorca jest oddalone od hotelu o około 67-70 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecanym miejscem dla rodzin z dziećmi ze względu na basen dla dzieci, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer Gessamins, 1, 07560 Sa Coma (Illes Balears)",
+ "adultsOnly": false,
+ "airportKm": 68.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "mini klub",
+  "animacje",
+  "restauracja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Sa Coma",
+ "bars": 2,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z klimatyzacją, aneksem kuchennym i łazienką",
+  "Apartament z klimatyzacją, aneksem kuchennym i łazienką"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.8162749,
+  "lon": 3.1163009,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "onthebeach.co.uk",
+  "kayak.com",
+  "expedia.com",
+  "youtube.com"
+ ],
+ "updated": "2026-12-05"
+}

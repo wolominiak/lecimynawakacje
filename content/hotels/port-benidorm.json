@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:port benidorm",
+ "slug": "port-benidorm",
+ "name": "Port Benidorm",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/port-benidorm/6490ab0e741904be3bc1f.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Port Benidorm to czterogwiazdkowy hotel położony w hiszpańskim kurorcie Benidorm, w popularnej dzielnicy Rincon de Loix. Obiekt znajduje się niedaleko piaszczystej plaży Levante i oferuje dogodny dostęp do miejskiej infrastruktury.",
+  "Kompleks składa się z dwóch połączonych wież po gruntownych renowacjach i jest skierowany zarówno do par, jak i rodzin z dziećmi. Na gości czekają liczne udogodnienia, w tym baseny, strefa spa oraz urozmaicone zaplecze gastronomiczne."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel lezy w dzielnicy Rincon de Loix w Benidormie, zaledwie ok. 150 metrów od publicznej, piaszczystej plazy Levante. Dojazd z lotniska w Alicante zajmuje okolo 48 do 50 kilometrów. Od centrum miasta obiekt dzieli dystans ok. 2-3 kilometrów, co umozliwia szybki spacer promenada lub dojazd samochodem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt posiada ok. 410 pokoi rozmieszczonych w dwóch wiezach: Blue Tower oraz Sky Tower. W ofercie dostepne sa pokoje dwuosobowe, w tym typu Superior i rodzinne, a takze ekskluzywna strefa The Iconic by Port Hotels. Kazdy pokoj wyposazony jest w balkon lub taras, klimatyzacje, telewizor, sejf, minibar, czajnik oraz lazienke z suszarka."
+  },
+  {
+   "title": "Wywzywienie i restauracje",
+   "text": "Do dyspozycji gosci jest restauracja glówna serwujaca posiłki w formie bufetu z show cooking, restauracja a la carte oraz kilka barów, w tym bar przy basenie i rooftop bar La Terrasse z widokiem na zatoke. Hotel oferuje m.in. formułe All Inclusive obejmujaca posiłki i wybrane napoje w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduja sie 3 baseny, w tym glówny basen zewnętrzny, basen kryty oraz strefa wodnego splash parku dla najmlodszych. Goscie moga korzystac ze strefy spa z sauna, laznia turecka i jacuzzi, a takze z w pelni wyposazonej silowni. Hotel zapewnia rowniez dzienne i wieczorne animacje dla doroslych oraz dzieci."
+  }
+ ],
+ "pros": [
+  "Bliskosc plazy Levante",
+  "Nowoczesny wystrój po gruntownych renowacjach",
+  "Rozbudowane zaplecze z basenami i rooftop barem",
+  "Urozmaicone posiłki w formie bufetu"
+ ],
+ "cons": [
+  "Ograniczenia prywatnosci w niektórych lazienkach o otwartym planie",
+  "Potencjalny halas zwiazany z miejskim otoczeniem",
+  "Platne lezaki i parasole na plazy"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odleglosc hotelu od plazy?",
+   "a": "Hotel znajduje sie ok. 150 metrów od plazy Levante."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odleglosc od lotniska w Alicante wynosi ok. 48-50 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje strefę wodnego splash parku oraz animacje dla najmlodszych."
+  },
+  {
+   "q": "Czy w hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, bezplatne Wi-Fi jest dostepne na terenie calego obiektu."
+  },
+  {
+   "q": "Czy obiekt posiada basen kryty lub podgrzewany?",
+   "a": "Tak, w hotelu znajduje sie basen kryty i podgrzewany."
+  }
+ ],
+ "address": "Calle San Valero 1, 03503 Benidorm, Alicante, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 49,
+ "airportName": "Alicante (ALC)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Silownia",
+  "Baseny",
+  "Animacje",
+  "Rooftop bar"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Rincon de Loix",
+ "bars": 3,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziecmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "pokoje typu Superior",
+  "pokoje rodzinne",
+  "strefa The Iconic by Port Hotels"
+ ],
+ "rooms": 410,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.533902,
+  "lon": -0.1062612,
+  "src": "osm"
+ },
+ "sources": [
+  "h-rez.com",
+  "sonder.com",
+  "guestreservations.com",
+  "trivago.com",
+  "trip.com",
+  "visitbenidorm.es",
+  "comunitatvalenciana.com",
+  "travelocity.com"
+ ],
+ "updated": "2026-12-05"
+}

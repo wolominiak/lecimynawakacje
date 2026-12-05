@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:bluesea golden beach",
+ "slug": "bluesea-golden-beach",
+ "name": "Bluesea Golden Beach",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Costa Calma"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/costa-calma/bluesea-golden-beach/golden-beach-pool-037.jpg",
+ "city": "Costa Calma",
+ "intro": [
+  "Bluesea Golden Beach to trzygwiazdkowy hotel położony w miejscowości Costa Calma w południowej części Fuerteventury w Hiszpanii. Obiekt oferuje 152 pokoje mieszczące się w jednym budynku głównym, który w 2023 roku przeszedł całkowity remont. Bliskość znanych plaż oraz lokalizacja w pobliżu centrum czyni go dobrą bazą wypadową.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób, które szukają spokojnego wypoczynku w pobliżu wybrzeża. Oferuje formułę All Inclusive, zaplecze rekreacyjne oraz odnowione wnętrza, co zapewnia komfortowe warunki podczas urlopu na tej kanaryjskiej wyspie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 400-550 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do wody. W pobliżu leżą także inne znane plaże, takie jak Sotavento. Do centrum miejscowości oraz pasażu handlowego można dojść w około 5 minut spacerem. Odległość od lotniska na Fuerteventurze wynosi mniej więcej 68 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 152 pokojami po całkowitym remoncie zakończonym w 2023 roku. Do wyboru są pokoje typu Double, Junior Suite oraz pokoje Swim-Up z bezpośrednim dostępem do basenu. Wszystkie wyposażono w klimatyzację, telewizor, minilodówkę, czajnik, sejf za dopłatą oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz bary, w tym bar przy basenie. Dostępna formuła All Inclusive obejmuje posiłki bufetowe oraz wybrane napoje. Goście mogą liczyć na smaczne potrawy przygotowywane w ramach serwowanych dań."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen, który bywa podgrzewany w chłodniejszych sezonach. Hotel nie posiada aquaparku ani zjeżdżalni. Dla aktywnych przygotowano siłownię, kort tenisowy, tenis stołowy oraz zajęcia takie jak joga czy aquafit."
+  }
+ ],
+ "pros": [
+  "Całkowity remont zakończony w 2023 roku",
+  "Smaczne posiłki w formie bufetu",
+  "Bliskość centrum i sklepów",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Śliska nawierzchnia wokół basenu",
+  "Plaża jest publiczna i oddalona o kilkaset metrów",
+  "Ograniczone opcje napojów i przekąsek w ciągu dnia",
+  "Brak stacji do napełniania wodą"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 400-550 metrów do publicznej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska na Fuerteventurze wynosi około 68 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel posiada własne pokoje z basenem?",
+   "a": "Tak, w ofercie znajdują się ekskluzywne pokoje typu Swim-Up z bezpośrednim dostępem do prywatnego basenu."
+  }
+ ],
+ "address": "Av. Jahn Reisen, 35627 Costa Calma, Las Palmas, Hiszpania",
+ "adultsOnly": null,
+ "airportKm": 68,
+ "airportName": "Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Kort tenisowy",
+  "Basen odkryty",
+  "Animacje",
+  "Restauracja",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Calma",
+ "bars": 2,
+ "beachDistanceM": 475,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double",
+  "Junior Suite",
+  "Swim-Up z dostępem do basenu"
+ ],
+ "rooms": 152,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 28.1567333,
+  "lon": -14.2327203,
+  "src": "osm"
+ },
+ "sources": [
+  "blueseahotels.com",
+  "hotelplanner.com",
+  "google.com.ph",
+  "giatadrive.com",
+  "hotels-in-fuerteventura.com",
+  "travelbefore.it",
+  "booking.com",
+  "youtube.com"
+ ],
+ "updated": "2026-12-05"
+}

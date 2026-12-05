@@ -1,0 +1,121 @@
+{
+ "id": "x:grecja:the island",
+ "slug": "the-island",
+ "name": "The Island",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Gouves"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/gouves/the-island-pl/6622/f0d447e4b2360fbcf9477-244.jpg",
+ "city": "Gouves",
+ "intro": [
+  "Hotel The Island położony jest w miejscowości Kato Gouves na greckiej Crecie, tuż przy piaszczysto-żwirowej plaży. Obiekt znajduje się około 17 kilometrów od międzynarodowego lotniska w Heraklionie.",
+  "Kompleks oferuje 298 pokoi rozlokowanych w niskich budynkach i działa w formule przeznaczonej wyłącznie dla dorosłych. To propozycja skierowana głównie do par i osób poszukujących spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy publicznej, piaszczysto-żwirowej plaży z wydzieloną częścią hotelową. Odległość do morza wynosi zaledwie około 5 metrów. Goście mogą bezpłatnie korzystać z leżaków i parasoli na plaży, a ręczniki plażowe wydawane są na terenie obiektu. Do centrum Kato Gouves jest około 1,5 do 2 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Na terenie hotelu znajduje się 298 pokoi w niskich budynkach. W ofercie są pokoje standardowe, jednoosobowe, w wariantach typu Superior oraz z dostępem do wspólnego lub prywatnego basenu. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, suszarkę do włosów, telewizor, sejf, minilodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości są 4 restauracje, w tym restauracja główna z bufetem oraz restauracje a la carte serwujące dania kuchni greckiej i śródziemnomorskiej. Na terenie kompleksu działają także bary, w tym przy basenach oraz na plaży. Dostępne opcje wyżywienia obejmują śniadania, obiadokolacje oraz pakiet All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "W obiekcie znajdują się 4 baseny zewnętrzne, w tym basen główny z muzyką, basen relaksacyjny oraz basen z hydromasażem, a także 1 basen kryty. Hotel nie posiada zjeżdżalni ani aquaparku. Na terenie obiektu działa centrum Spa, siłownia oraz kort tenisowy, a animacje mają charakter relaksacyjny."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość plaży",
+  "Formuła tylko dla dorosłych",
+  "Szeroki wybór basenów",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Urozmaicone śniadania"
+ ],
+ "cons": [
+  "Starsze budownictwo i dawny rok remontu",
+  "Hałas przy basenie głównym w ciągu dnia",
+  "Brak udogodnień i strefy dla dzieci",
+  "Przeciętna jakość niektórych dań ciepłych w bufecie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, w odległości około 5 metrów od brzegu."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla dzieci?",
+   "a": "Nie, jest to obiekt typu tylko dla dorosłych. Minimalny wiek gości wynosi 16 lat."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Heraklionie wynosi około 17 kilometrów."
+  },
+  {
+   "q": "Czy na terenie obiektu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "ul. Vlihadas, 70014 Kato Gouves, Heraklion, Kreta, Grecja",
+ "adultsOnly": true,
+ "airportKm": 17,
+ "airportName": "Lotnisko Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Baseny zewnętrzne",
+  "Kort tenisowy",
+  "Restauracje a la carte",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Gouves",
+ "bars": 3,
+ "beachDistanceM": 5,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 5,
+ "privateBeach": false,
+ "renovated": 2001,
+ "restaurants": 4,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje jednoosobowe",
+  "pokoje typu Superior / XL",
+  "pokoje z dostępem do basenu"
+ ],
+ "rooms": 298,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.8122138,
+  "lon": -97.0767419,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-05"
+}

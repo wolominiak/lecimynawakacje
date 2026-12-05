@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:corallium beach",
+ "slug": "corallium-beach",
+ "name": "Corallium Beach",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "San Agustin"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/san-agustin/corallium-beach-pl/4063/_beach_piscinas04_min-244.jpg",
+ "city": "San Agustin",
+ "intro": [
+  "Corallium Beach to trzygwiazdkowy hotel położony w miejscowości San Agustin na Gran Canarii w Hiszpanii. Obiekt usytuowany jest bezpośrednio przy publicznej, piaszczystej plaży z ciemnym wulkanicznym piaskiem, do której można dojść bezpośrednio przez hotelowy ogród.",
+  "Hotel oferuje kameralną atmosferę i posiada 210 pokoi. Jest to obiekt przeznaczony wyłącznie dla dorosłych, polecany przede wszystkim dla par oraz osób szukających spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy plaży San Agustin, do której prowadzi droga przez tropikalny ogród. Obiekt oddalony jest o około 25-26 kilometrów od lotniska na Gran Canarii. W bezpośrednim sąsiedztwie hotelu zlokalizowane jest centrum handlowe oraz kasyno, a także centrum miejscowości."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny w stylu laguny oraz 2 zewnętrzne jacuzzi usytuowane w ogrodzie. Na dachu budynku znajduje się taras słoneczny, który pełni funkcję strefy nudystów. Hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje dzienne animacje, muzykę na żywo oraz wieczorne pokazy."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonują 2 restauracje, w tym restauracja bufetowa serwująca dania tematyczne. Goście mogą korzystać również z 2 barów. W ofercie dostępny jest pakiet wyżywienia All Inclusive."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie hotelu znajduje się 210 pokoi podzielonych na kilka typów, w tym pokoje standardowe, pokoje typu Deluxe oraz suity Junior. Każdy pokój wyposażony jest w balkon lub taras, łazienkę, telewizor oraz sejf. Z większości pomieszczeń roztacza się widok na morze lub basen."
+  }
+ ],
+ "pros": [
+  "Świetna i spokojna lokalizacja tuż przy plaży",
+  "Kameralna atmosfera i otoczenie tropikalnego ogrodu",
+  "Hotel przeznaczony wyłącznie dla dorosłych",
+  "Miła obsługa i wysoki poziom czystości"
+ ],
+ "cons": [
+  "Możliwy hałas z okolicznych lokali lub wieczornych animacji",
+  "Płatne leżaki i parasole na plaży",
+  "Ograniczenia w polityce ręcznikowej",
+  "Brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży San Agustin, na którą można dojść pieszo przez teren hotelowego ogrodu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego Gran Canaria wynosi około 25-26 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje 2 baseny w stylu laguny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, Corallium Beach to obiekt Adults Only, przeznaczony wyłącznie dla osób dorosłych powyżej 18 roku życia."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "C/. Los Jazmines, 25, 35100 San Bartolomé de Tirajana",
+ "adultsOnly": true,
+ "airportKm": 25.5,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny",
+  "Jacuzzi",
+  "Taras słoneczny",
+  "Siłownia",
+  "Spa",
+  "Masaż",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "San Agustín",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe (Standard Double)",
+  "Pokoje typu Deluxe",
+  "Suity (Junior Suite)"
+ ],
+ "rooms": 210,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7715935,
+  "lon": -15.5403144,
+  "src": "osm"
+ },
+ "sources": [
+  "lopesan.com",
+  "expedia.com",
+  "grancanaria.com",
+  "trivago.com",
+  "booking.com",
+  "trip.com",
+  "google.com",
+  "dnatatravel.com"
+ ],
+ "updated": "2026-12-05"
+}

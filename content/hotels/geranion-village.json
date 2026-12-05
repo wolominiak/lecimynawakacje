@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:geranion village",
+ "slug": "geranion-village",
+ "name": "Geranion Village",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Nikiti"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/nikiti/geranion-village/0689cf89bb90cb5e1f281.jpg",
+ "city": "Nikiti",
+ "intro": [
+  "Geranion Village położony jest w miejscowości Nikiti na półwyspie Sithonia w regionie Chalkidiki. Obiekt usytuowany jest na wzniesieniu wśród zieleni, gajów oliwnych i winnic, oferując widoki na Zatokę Toroneos.",
+  "Ten kameralny kompleks w stylu tradycyjnej greckiej wioski składa się z pięciu budynków. Hotel polecany jest dla par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku w malowniczym otoczeniu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1-2 km od najbliższej ogólnodostępnej plaży piaszczysto-żwirowej z łagodnym wejściem do wody. Obiekt zapewnia gościom bezpłatny bus dowożący na plażę o określonych godzinach. Leżaki i parasole na plaży są płatne dodatkowo. Odległość do centrum Nikiti wynosi około 1,6-2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jednoosobowe, dwuosobowe oraz rodzinne superior. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, suszarkę do włosów, lodówkę, telewizor, telefon, sejf oraz zestaw do parzenia kawy i herbaty. Każdy pokój posiada balkon lub taras z widokiem na morze, ogród, basen lub góry."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, tradycyjna tawerna a la carte, główny bar w kamiennej wieży oraz bar przy basenie. W ofercie biur podróży dostępne jest wyżywienie w formule ze śniadaniami lub śniadaniami i obiadokolacjami. Posiłki bazują na kuchni domowej."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden duży basen zewnętrzny o owalnym kształcie z tarasem słonecznym oraz widokiem na zatokę. Hotel oferuje kort tenisowy, boisko do koszykówki, siatkówki plażowej i podstawowy sprzęt do ćwiczeń. Dwa razy w tygodniu organizowane są wieczory greckie z muzyką na żywo i tańcami."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzieloną sekcję lub brodzik przy basenie. Na terenie obiektu znajduje się również plac zabaw oraz pokój gier, czyli świetlica."
+  }
+ ],
+ "pros": [
+  "Piękne widoki na Zatokę Toroneos i okoliczną zieleń",
+  "Kameralna, rodzinna atmosfera i gościnna obsługa",
+  "Bezpłatny bus hotelowy dowożący na plażę",
+  "Bezpłatne Wi-Fi w pokojach i na terenie obiektu"
+ ],
+ "cons": [
+  "Oddalenie od plaży i centrum miejscowości",
+  "Położenie na wzniesieniu uciążliwe dla osób z ograniczoną mobilnością",
+  "Leżaki i parasole na plaży dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1-2 km od hotelu. Obiekt zapewnia bezpłatny bus dowożący gości na plażę o ustalonych godzinach."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższe międzynarodowe lotnisko znajduje się w Salonikach (SKG) w odległości około 85-100 km. Czas dojazdu wynosi od 1 godziny 15 minut do 1,5 godziny."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel chętnie odwiedzają rodziny z dziećmi. Na miejscu znajduje się brodzik, plac zabaw oraz pokój gier."
+  },
+  {
+   "q": "Czy plaża przy hotelu jest prywatna?",
+   "a": "Nie, plaża jest ogólnodostępna, a leżaki i parasole są na niej płatne dodatkowo."
+  }
+ ],
+ "address": "Nikiti 63088, region Chalcydyki",
+ "adultsOnly": false,
+ "airportKm": 92.5,
+ "airportName": "Lotnisko Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "kort tenisowy",
+  "boisko",
+  "plac zabaw",
+  "pokój gier",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Sithonia",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.8,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (double/twin)",
+  "Pokoje rodzinne superior"
+ ],
+ "rooms": 83,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.2137442,
+  "lon": 23.6845022,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "admiral.travel",
+  "vrisko.gr",
+  "gujjutours.com",
+  "xo.gr",
+  "dnatatravel.com",
+  "visit.guide",
+  "hotels.com"
+ ],
+ "updated": "2026-12-05"
+}

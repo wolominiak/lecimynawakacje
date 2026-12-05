@@ -1,0 +1,129 @@
+{
+ "id": "x:wlochy:caparena",
+ "slug": "caparena",
+ "name": "Caparena",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Listy"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/letojani/caparena/9e_imageconverter__1_.jpg",
+ "city": "Taormina",
+ "intro": [
+  "Hotel Caparena to czterogwiazdkowy obiekt położony na Sycylii, we Włoszech, w malowniczej miejscowości Taormina, a dokładniej w dzielnicy Taormina Mare. Otoczony jest śródziemnomorskim ogrodem i znajduje się tuż przy prywatnej plaży, oferując kameralną atmosferę zaledwie kilka kilometrów od historycznego centrum miasta.",
+  "Obiektywnie rzecz biorąc, hotel jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku nad morzem, które chcą jednocześnie łatwo zwiedzać okolicę dzięki bezpłatnemu busowi zapewnianemu przez obsługę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy prywatnej plaży o charakterze kamienisto-żwirowym. Na plażę przechodzi się przez kamienne podpassy oraz linię kolejową. Goście mogą korzystać tam z bezpłatnych leżaków i parasoli, a także z dedykowanego baru na plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W czteropiętrowym budynku znajduje się około 83-85 pokoi, w tym pokoje standardowe oraz suity. Wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem i bidetem, telewizor satelitarny, minibar, sejf, telefon, biurko oraz darmowe Wi-Fi, a część z nich posiada balkon z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główny serwująca śniadania w formie bufetu i kolacje, restauracja na plaży czynna w sezonie letnim, a także bary przy basenie i na plaży. W ofercie hotelu nie ma klasycznego systemu all inclusive, a przeważają opcje ze śniadaniem lub połowicznym wyżywieniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen sezonowy z tarasem słonecznym, mały brodzik dla dzieci oraz kryty basen w strefie wellness, który jest częściowo podgrzewany. Hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Spa i wellness",
+   "text": "Caparena Wellness Club oferuje saunę, łaźnię parową, wannę z hydromasażem oraz zabiegi kosmetyczne. Dla aktywnych przygotowano w pełni wyposażoną siłownię i klub fitness, a w całym obiekcie działa bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Prywatna i spokojna plaża z bezpłatnymi leżakami",
+  "Bezpłatny transport busem do historycznego centrum Taorminy",
+  "Rozbudowana strefa wellness i spa",
+  "Smaczne śniadania i pomocny personel"
+ ],
+ "cons": [
+  "Pobliska linia kolejowa oddzielająca budynek od plaży",
+  "Pokoje bywają oceniane jako wymagające odświeżenia",
+  "Brak klasycznego systemu all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej plaży, na którą przechodzi się przez kamienne podpassy i linię kolejową."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Katania-Fontanarossa, oddalony o około 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, oferuje natomiast basen zewnętrzny, brodzik dla dzieci oraz kryty basen w strefie wellness."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada mały brodzik dla dzieci oraz opcję opieki nad dziećmi za dopłatą, jednak jest dedykowany głównie parom i osobom szukającym spokoju."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w przestrzeniach ogólnodostępnych."
+  }
+ ],
+ "address": "Via Nazionale 189, 98039 Taormina ME",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "port lotniczy Katania-Fontanarossa",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa i wellness",
+  "Siłownia",
+  "Bezpłatny bus do centrum",
+  "Prywatna plaża"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Taormina Mare / Mazzeo",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "kamienisto-żwirowa",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "wypoczynek nad morzem"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1992,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2015,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Suity"
+ ],
+ "rooms": 84,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8686855,
+  "lon": 15.2984712,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "travelweekly.com",
+  "citalia.com",
+  "oyster.com",
+  "booking.com",
+  "hotels.com",
+  "agoda.com",
+  "skyscanner.com"
+ ],
+ "updated": "2026-12-05"
+}

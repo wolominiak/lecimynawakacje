@@ -1,0 +1,125 @@
+{
+ "id": "x:chorwacja:falkensteiner family hotel diadora",
+ "slug": "falkensteiner-family-hotel-diadora",
+ "name": "Falkensteiner Family Hotel Diadora",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Dalmacja północna",
+  "Petrčane"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-severni/petrcane/falkensteiner-family-hotel-diadora-pl/5727/b17cf1127660c27e5bee3-244.jpg",
+ "city": "Petrćane",
+ "intro": [
+  "Falkensteiner Family Hotel Diadora to pięciogwiazdkowy hotel położony w miejscowości Petrćane w północnej Dalmacji w Chorwacji. Obiekt znajduje się na malowniczym półwyspie Punta Skala tuż nad samym morzem i dysponuje 230 pokojami oraz apartamentami.",
+  "Hotel ma profil silnie rodzinny i jest dedykowany przede wszystkim rodzinom z dziećmi. Oferuje rozbudowane zaplecze rekreacyjne, nowoczesne strefy wodne oraz bogaty program animacyjny dla najmłodszych gości."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy morzu na półwyspie Punta Skala, około 1-1,5 km od centrum miejscowości Petrćane. Do dyspozycji gości jest prywatna plaża żwirowo-kamienista ze strefami do opalania oraz bezpłatnymi leżakami i ręcznikami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 230 pokojach i apartamentach po remoncie z 2022 roku znajduje się wydzielona część lub pokój dla dzieci. Wyposażenie obejmuje klimatyzację, telewizor, sejf, mini lodówkę oraz łazienkę z prysznicem, a w wybranych pokojach zamontowano także ścianki wspinaczkowe."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt oferuje wyżywienie w formacie All Inclusive lub HB w zależności od wybranej oferty. Na gości czeka restauracja główna z bufetem i menu dla dzieci, restauracja a la carte Artigiani oraz bary, w tym bar przy basenie i na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Kompleks basenowy zajmuje ponad 2000 m2 i obejmuje baseny zewnętrzne, kryte, zjeżdżalnię wodną oraz leniwą rzekę. Dla dorosłych przygotowano strefę wellness Acquapura SPA ze saunami i łaźniami oraz nowoczesną siłownię w pobliskim obiekcie."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Przestrzeń zabaw Falky Land zajmuje ponad 1250 m2 i oferuje salę kinową, multimedia oraz strefę soft-play. Na miejscu organizowane są codzienne animacje, szkółka pływacka oraz liczne atrakcje sportowe dla najmłodszych."
+  }
+ ],
+ "pros": [
+  "Rewelacyjne i nowoczesne zaplecze dla dzieci",
+  "Bezpośrednia bliskość morza i prywatna plaża",
+  "Duży kompleks basenowy ze zjeżdżalnią",
+  "Wysoka jakość jedzenia i opcje All Inclusive"
+ ],
+ "cons": [
+  "Wysokie ceny w sezonie letnim",
+  "Duże obłożenie rodzinne i głośna atmosfera",
+  "Mniej odpowiedni dla osób szukających ciszy i spokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy morzu, na jego terenie znajduje się prywatna plaża żwirowo-kamienista."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko w Zadarze oddalone jest o około 20-22 km, a dojazd samochodem zajmuje około 20-30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Tak, w kompleksie basenowym o powierzchni ponad 2000 m2 znajduje się zjeżdżalnia wodna oraz leniwa rzeka."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil silnie rodzinny, oferuje strefę Falky Land o powierzchni ponad 1250 m2, animacje oraz pokoje z udogodnieniami dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Ulica 1/151, 23231 Petrćane",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Zadar Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Zjeżdżalnia wodna",
+  "Minigolf",
+  "Korty tenisowe"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Półwysep Punta Skala",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "żwirowa",
+ "centerKm": 1.25,
+ "goodFor": [
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2007,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2022,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje i apartamenty (suites) z wydzieloną częścią dla dzieci, klimatyzacją, telewizorem, sejfem, mini lodówką i łazienką"
+ ],
+ "rooms": 230,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 44.1933428,
+  "lon": 15.1498716,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "falkensteiner.com",
+  "mapcarta.com",
+  "travelweekly.com",
+  "expedia.com",
+  "croatiaweek.com",
+  "thelittlevoyager.com",
+  "google.com"
+ ],
+ "updated": "2026-12-05"
+}

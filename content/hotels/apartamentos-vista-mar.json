@@ -1,0 +1,119 @@
+{
+ "id": "x:hiszpania:apartamentos vista mar",
+ "slug": "apartamentos-vista-mar",
+ "name": "Apartamentos Vista Mar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Puerto del Carmen"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/puerto-del-carmen/apartamentos-vista-mar-pl/artamentosvistamar002.jpg",
+ "city": "Puerto del Carmen",
+ "intro": [
+  "Apartamentos Vista Mar to kameralny, 3-gwiazdkowy kompleks zlokalizowany w miejscowości Puerto del Carmen na Lanzarote. Obiekt oferuje tradycyjną, białą zabudowę w stylu mauretańskim i dysponuje łącznie 21 apartamentami.",
+  "Hotel jest przeznaczony wyłącznie dla osób dorosłych powyżej 16 roku życia i stanowi doskonały wybór dla par oraz podróżnych szukających spokojnego wypoczynku w centralnej części kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży w centralnej części kurortu Puerto del Carmen, pomiędzy nowym a starym centrum, w pobliżu starego miasta i portu. Dojazd z najbliższego lotniska na Lanzarote zajmuje około 10-15 minut. Najbliższa publiczna, piaszczysta plaża z białym piaskiem znajduje się w odległości około 800 metrów, co wymaga około 10-minutowego spaceru."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są apartamenty z jedną lub dwiema sypialniami oraz salonem, w wersjach Economy i Standard. Każdy pokój posiada prywatną łazienkę, balkon lub taras, telewizor z płaskim ekranem, sejf, bezpłatne Wi-Fi oraz aneks kuchenny wyposażony w lodówkę, mikrofalówkę, płytę grzewczą, czajnik i przybory kuchenne. Pokoje nie posiadają klimatyzacji, ale dostępne są przenośne wiatraki."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje zakwaterowanie w formule bez wyżywienia we własnym zakresie, czemu sprzyjają aneksy kuchenne w apartamentach. Na terenie obiektu nie ma restauracji ani formuły All Inclusive. W bezpośrednim sąsiedztwie hotelu znajduje się jednak wiele lokalnych restauracji i barów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie kompleksu znajduje się jeden zewnętrzny basen. Basen jest głęboki i nie posiada płytkiej strefy, przez co nie jest zalecany dla osób nieumiejących pływać. W obiekcie nie ma spa, siłowni, zjeżdżalni, aquaparku ani animacji."
+  }
+ ],
+ "pros": [
+  "Czystość i codzienne sprzątanie pokoi",
+  "Dobra i centralna lokalizacja blisko plaży i starego portu",
+  "Miła i pomocna obsługa",
+  "Wspaniałe widoki z niektórych balkonów"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu wymagające pokonywania stromych podejść",
+  "Bardzo głęboki basen nieodpowiedni dla osób niepływających",
+  "Brak klimatyzacji w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej piaszczystej plaży wynosi około 800 metrów, co stanowi spacer trwający w granicach 10 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Najbliższy port lotniczy Lanzarote oddalony jest o około 10-15 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni. Na terenie znajduje się jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, obiekt jest przeznaczony wyłącznie dla osób dorosłych powyżej 16. roku życia i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, w tym w pokojach."
+  }
+ ],
+ "address": "Calle Las Majadas 4, 35510 Puerto del Carmen, Lanzarote, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": null,
+ "airportName": "Port Lotniczy Lanzarote",
+ "amenities": [
+  "Wi-Fi",
+  "Aneks kuchenny",
+  "Basen zewnętrzny",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Puerto del Carmen",
+ "bars": null,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Apartamenty z 1 lub 2 sypialniami oraz salonem (Economy i Standard) z aneksem kuchennym i łazienką"
+ ],
+ "rooms": 21,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 1.8595048,
+  "lon": 9.7584648,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "agoda.com",
+  "vistamarlanzarote.com",
+  "puertodelcarmenhotels.net",
+  "onthebeach.ie",
+  "trivago.co.uk"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "x:grecja:serenity suites",
+ "slug": "serenity-suites",
+ "name": "Serenity Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Nikiti"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/nikiti/serenity-suites/7601/82e5f5ed28d8b46012e4a-244.jpg",
+ "city": "Nikiti",
+ "intro": [
+  "Serenity Suites to kameralny i nowoczesny aparthotel o standardzie 4*, zlokalizowany w miejscowości Nikiti na półwyspie Sithonia, który jest częścią regionu Chalkidiki w Grecji. Obiekt wyróżnia się współczesną architekturą niskiej zabudowy i oferuje łącznie około 20 przestronnych apartamentów.",
+  "Hotel jest położony blisko plaży miejskiej oraz centrum i portu w Nikiti. Z uwagi na brak typowej infrastruktury resortowej, takiej jak animacje czy aquapark, obiekt jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku we własnym zakresie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w miejscowości Nikiti przy ulicy Theodorou Kolokotroni, w odległości kilkuminutowego spaceru od centrum i portu. Odległość do najbliższej piaszczystej plaży miejskiej z krystalicznie czystą wodą wynosi około 200 do 350 metrów. Plaża jest publiczna, a leżaki i parasole są na niej zazwyczaj dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 20 apartamentów i suit, w tym wersje Deluxe z widokiem na basen oraz suity z bezpośrednim dostępem do basenu z poziomu parteru. Pokoje są klimatyzowane i wyposażone w aneks kuchenny z lodówką, płytą grzewczą, czajnikiem, ekspresem do kawy i tosterem. Do dyspozycji gości jest także telewizor, sejf, łazienka z prysznicem i suszarką, pościel marki COCO-MAT oraz umeblowany balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie i infrastruktura",
+   "text": "Aparthotel nie posiada klasycznych restauracji, barów ani formuły All Inclusive, oferując pobyt z wyżywieniem we własnym zakresie lub ze śniadaniami. Na terenie obiektu znajduje się zewnętrzny basen sezonowy typu infinity. Hotel nie dysponuje strefą SPA, siłownią, podgrzewanymi basenami ani zapleczem sportowym."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel nie jest obiektem typu tylko dla dorosłych, jednak ze względu na swój kameralny charakter bywa wybierany głównie przez pary oraz osoby ceniące spokój. Obiekt nie posiada mini klubu dla dzieci, placu zabaw ani animacji. Na terenie całego aparthotelu goście mogą korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Wysoki standard czystości i nowoczesny design",
+  "Pokoje z aneksami kuchennymi i markowymi materacami",
+  "Możliwość wyboru suit z bezpośrednim wyjściem do basenu",
+  "Bliskie sąsiedztwo centrum i portu w Nikiti"
+ ],
+ "cons": [
+  "Brak restauracji, barów i oferty All Inclusive",
+  "Brak infrastruktury dla dzieci i animacji",
+  "Plaża jest publiczna, a leżaki i parasole są dodatkowo płatne",
+  "Brak strefy SPA, siłowni i krytych basenów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży miejskiej wynosi około 200-350 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe międzynarodowe lotnisko znajduje się w Salonikach (SKG) i jest oddalone o około 88 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani dedykowanego zaplecza dla dzieci, dlatego jest wybierany głównie przez dorosłych i pary."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Theodorou Kolokotroni, 63088 Nikiti",
+ "adultsOnly": false,
+ "airportKm": 88,
+ "airportName": "Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "aneks kuchenny w pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sithonia, Chalkidiki",
+ "bars": 0,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "apartamenty i suity",
+  "suity Deluxe z widokiem na basen",
+  "suity z bezpośrednim dostępem do basenu z parteru"
+ ],
+ "rooms": 20,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4210084,
+  "lon": 25.4296749,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels.com",
+  "reserve-online.net",
+  "holidayshalkidiki.com",
+  "booking.com",
+  "serenitysuiteshalkidiki.gr",
+  "expedia.co.uk"
+ ],
+ "updated": "2026-12-05"
+}

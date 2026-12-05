@@ -1,0 +1,130 @@
+{
+ "id": "x:wlochy:sirius",
+ "slug": "sirius-taormina",
+ "name": "Sirius",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Taormina"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/taormina/sirius-italie/a876d0da5b7a9e248f971730b6bd8f9a_200822513.jpg",
+ "city": "Taormina",
+ "intro": [
+  "Hotel Sirius znajduje się na Sycylii w malowniczej Taorminie, na zboczu wzgórza w pobliżu historycznego centrum oraz zatok Mazzaro i Isola Bella. Obiekt otoczony jest ogrodem i oferuje piękne widoki panoramiczne na morze.",
+  "Kameralny obiekt z 1970 roku, po remoncie w 2013 roku, posiada zaledwie kilkadziesiąt pokoi. Jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku blisko zabytków i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 300-500 metrów od historycznego centrum Taorminy. Dojście do pobliskich plaż Mazzaro i Isola Bella zajmuje około 15 minut, a stacja kolejki linowej znajduje się zaledwie 200 metrów od budynku. Plaża jest publiczna, a leżaki i ręczniki są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Single, Double/Twin, Triple, Quad oraz Family. Wszystkie posiadają klimatyzację, łazienkę z prysznicem lub wanną, telewizor satelitarny, sejf, minibar oraz balkon lub taras z widokiem na morze lub ogród."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja panoramiczna serwująca dania kuchni sycylijskiej i międzynarodowej oraz bar przy basenie. Oferty zazwyczaj obejmują śniadania lub śniadanie z obiadokolacją, bez formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego z tarasem słonecznym. Hotel nie posiada strefy SPA, siłowni, basenu krytego, zjeżdżalni ani animacji."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki panoramiczne",
+  "Bliskość historycznego centrum Taorminy",
+  "Miła i pomocna obsługa",
+  "Bliskość stacji kolejki linowej na plażę",
+  "Darmowe Wi-Fi w pokojach i na terenie"
+ ],
+ "cons": [
+  "Stromy podjazd i podejście do hotelu",
+  "Ograniczone miejsca parkingowe",
+  "Brak formuły All Inclusive",
+  "Brak udogodnień i atrakcji dla dzieci",
+  "Plaża jest ogólnodostępna i płatna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Droga na plażę zajmuje około 15 minut, a stacja kolejki linowej znajduje się 200 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe międzynarodowe lotnisko to Katania-Fontanarossa, oddalone o około 50-60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden basen zewnętrzny i nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt nie posiada udogodnień dla najmłodszych, takich jak mini klub, animacje czy strefa dla dzieci."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych przestrzeniach."
+  }
+ ],
+ "address": "Via Guardiola Vecchia, 34, 98039 Taormina (ME), Włochy",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Katania-Fontanarossa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Tarasy słoneczne",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mazzaro i Isola Bella",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "dla szukających spokoju",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1970,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2013,
+ "restaurants": 1,
+ "roomTypes": [
+  "Single",
+  "Double/Twin",
+  "Triple",
+  "Quad",
+  "Family"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8538367,
+  "lon": 15.294092,
+  "src": "osm"
+ },
+ "sources": [
+  "siriushotel.it",
+  "google.com",
+  "hotelstaormina.net",
+  "guestreservations.com",
+  "booking.com",
+  "travelweekly.com",
+  "kayak.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-05"
+}

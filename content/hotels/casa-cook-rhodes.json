@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:casa cook rhodes",
+ "slug": "casa-cook-rhodes",
+ "name": "Casa Cook Rhodes",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Kolymbia"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/kolymbia/casa-cook-rhodes/4814/d3a6eb735d162bea341c64699b3cfb82_18-244.jpg",
+ "city": "Kolymbia",
+ "intro": [
+  "Hotel Casa Cook Rhodes to obiekt o charakterze butikowym, położony w miejscowości Kolymbia u podnóża wzgórz na wyspie Rodos w Grecji. Hotel wyróżnia się nowoczesną, niską zabudową w stylu boho oraz spokojną atmosferą.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych i polecany głównie dla par oraz podróżnych szukających relaksu i ceniących unikalny design. Do dyspozycji gości jest 119 pokoi oraz udogodnienia takie jak basen i strefa spa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Kolymbia, około 29-30 kilometrów od międzynarodowego lotniska na Rodos oraz 26 kilometrów od Starego Miasta w Rodos. Publiczna, piaszczysto-żwirowa plaża oddalona jest o około 600-850 metrów, co wymaga krótkiego spaceru trwającego 5-9 minut. Leżaki i ręczniki plażowe dostępne są w strefie hotelowej przy basenach."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji 119 pokoi mieszczących się w niskich budynkach i bungalowach. W ofercie znajdują się pokoje typu Double Standard z wyjściem na wspólny basen oraz suity typu Loft Suite. Standardowe wyposażenie obejmuje łóżko typu king-size, klimatyzację, telewizor satelitarny, sejf, łazienkę z prysznicem, szlafroki, kapcie, minilodówkę oraz prywatny taras lub werandę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Kitchen Club serwująca dania kuchni greckiej i śródziemnomorskiej w stylu share-style oraz restauracja z barem Olive Restaurant & Bar. Najczęściej wybierane formy wyżywienia to śniadania lub śniadania i obiadokolacje w ramach opcji half-board. Obiekt nie oferuje tradycyjnego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest duży, zewnętrzny i podgrzewany basen. W strefie basenowej i relaksacyjnej muzykę puszcza DJ, a goście mogą korzystać z okazjonalnych zajęć jogi. Hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "title": "Wellness, sport i udogodnienia",
+   "text": "Obiekt oferuje strefę spa z ofertą masaży, w pełni wyposażoną siłwnię oraz kort tenisowy. Na terenie całego hotelu można korzystać z bezpłatnego internetu Wi-Fi. Ze względu na położenie zalecany jest wynajem samochodu."
+  }
+ ],
+ "pros": [
+  "Unikalny, butikowy styl boho",
+  "Smaczna kuchnia śródziemnomorska",
+  "Spokojna atmosfera bez dzieci",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Konieczność dojścia na plażę spacerem",
+  "Brak tradycyjnej formuły All Inclusive",
+  "Oddalenie od głównych atrakcji wyspy wymagające wynajmu samochodu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 600-850 metrów od hotelu, co zajmuje około 5-9 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość z międzynarodowego lotniska na Rodos wynosi około 29-30 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, jest to hotel wyłącznie dla dorosłych (adults-only), bez strefy dla dzieci i mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "European Union Street, 851 02 Kolymbia, Rodos",
+ "adultsOnly": true,
+ "airportKm": 30,
+ "airportName": "Lotnisko Rodos-Diagoras",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłwnia",
+  "Kort tenisowy",
+  "Basen podgrzewany"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kolymbia",
+ "bars": 1,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": null,
+ "goodFor": [
+  "pory",
+  "dorośli",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Double Standard z wyjściem na wspólny basen",
+  "Loft Suite"
+ ],
+ "rooms": 119,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.2423332,
+  "lon": 28.1555561,
+  "src": "osm"
+ },
+ "sources": [
+  "casacook.com",
+  "google.com",
+  "michelin.com",
+  "trip.com",
+  "adoremagazine.com",
+  "guestreservations.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-05"
+}

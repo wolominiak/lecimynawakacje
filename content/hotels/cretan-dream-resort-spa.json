@@ -1,0 +1,136 @@
+{
+ "id": "x:grecja:cretan dream resort and spa",
+ "slug": "cretan-dream-resort-spa",
+ "name": "Cretan Dream Resort & Spa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Stalos"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/stalos/cretan-dream-resort-a-spa/amsuitesexteriorhotel.jpg",
+ "city": "Stalos",
+ "intro": [
+  "Cretan Dream Resort & Spa to pięciogwiazdkowy hotel położony w miejscowości Kato Stalos na Kretie, tu względu na zatokę Chania. Obiekt usytuowany jest na wzniesieniu lub skarpie, co zapewnia gościom piękne widoki na morze. Kompleks składa się z budynku głównego oraz skrzydła luksusowego.",
+  "Hotel oferuje spokojny wypoczynek i jest polecany zarówno dla par, jak i rodzin z dziećmi. Na miejscu goście mają do dyspozycji zaplecze rekreacyjne oraz bliskość piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Kato Stalos, około 6 km od centrum Chanii oraz 21-24 km od międzynarodowego lotniska. Piaszczysta plaża oddalona jest o około 20-50 metrów, a droga do niej prowadzi przez lokalną drogę. Plaża jest publiczna, a znajdujące się na niej leżaki i parasole są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 80-105 pokoi i suitów z widokiem na ląd, ogród lub morze, w tym opcje z prywatnym basenem oraz jacuzzi. W każdym pokoju znajduje się klimatyzacja, aneks kuchenny z lodówką, płytą grzewczą i naczyniami, telewizor satelitarny, sejf, łazienka z wanną lub prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna i à la carte serwująca dania kuchni greckiej oraz międzynarodowej. Do dyspozycji gości są także bar oraz bar przy basenie. Dostępne opcje wyżywienia obejmują między innymi śniadania lub częściowe wyżywienie."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Goście mogą korzystać z zewnętrznego basenu typu infinity z widokiem na morze oraz strefy SPA oferującej saunę, jacuzzi, gabinet masażu i łaźnię parową. Do dyspozycji jest również siłownia lub sala fitness. W hotelu dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano osobny basen dla dzieci oraz plac zabaw. W hotelu znajduje się także pokój gier i odbywają się okazjonalne animacje."
+  }
+ ],
+ "pros": [
+  "Piękne widoki na morze",
+  "Bliskość piaszczystej plaży",
+  "Dobre zaplecze SPA i basen infinity",
+  "Pokoje z prywatnymi basenami lub jacuzzi"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu i skarpie wymagające pokonywania schodów",
+  "Leżaki i parasole na plaży są dodatkowo płatne",
+  "Brak w pełni wyposażonych aneksów kuchennych w niektórych pokojach",
+  "Okazjonalne, a nie codzienne animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 20-50 metrów od obiektu, a przejście do niej prowadzi przez lokalną drogę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko w Chanii oddalone jest o około 21-24 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, goście mogą korzystać z basenu zewnętrznego."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich osobny basen, plac zabaw oraz pokój gier."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only i przyjmuje rodziny z dziećmi."
+  }
+ ],
+ "address": "Kato Stalos, 73110 Chania, Grecja",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Lotnisko Chania",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "strefa SPA",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kato Stalos",
+ "bars": 2,
+ "beachDistanceM": 35,
+ "beachType": "piaszczysta",
+ "centerKm": 6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2004,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "suity z widokiem na ląd, ogród lub morze",
+  "pokoje z prywatnym basenem",
+  "suity z jacuzzi"
+ ],
+ "rooms": 92,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.511889,
+  "lon": 23.952636,
+  "src": "web"
+ },
+ "sources": [
+  "cretandreamresort.gr",
+  "bookstaygo.com",
+  "google.com",
+  "super.com",
+  "trip.com",
+  "travelweekly.com",
+  "anatravel.net",
+  "gtp.gr"
+ ],
+ "updated": "2026-12-05"
+}

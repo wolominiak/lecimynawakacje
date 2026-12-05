@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:sirena beach",
+ "slug": "sirena-beach",
+ "name": "Sirena Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Gouvia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/gouvia/sirena-beach-pl/6545/fc0b7fc218f462f014b23331830e65e8_1-244.jpg",
+ "city": "Gouvia",
+ "intro": [
+  "Hotel Sirena Beach mieści się w miejscowości Gouvia na greckiej wyspie Korfu, niedaleko słynnej lokalnej mariny. Obiekt jest zlokalizowany w odległości około 500 metrów od centrum miejscowości, co zapewnia łatwy dostęp do sklepów i restauracji w pieszej odległości.",
+  "Ten kameralny obiekt dysponuje kilkunastoma pokojami zlokalizowanymi w dwupiętrowym budynku głównym bez windy. Hotel jest polecany dla par oraz osób szukających budżetowego zakwaterowania blisko plaży i nastawionych na samodzielne zwiedzanie wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 30 do 70 metrów od publicznej, piaszczystej plaży o długości około 4 km, do której dociera się przez ulicę. Plaża nie jest własnością hotelu, a leżaki i parasole są płatne. W okolicy plaży dostępne są zewnętrzne sporty wodne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe typu twin lub double oraz pokoje czteroosobowe z łóżkami pojedynczymi i piętrowymi. Każdy pokój wyposażony jest w klimatyzację, telewizor z kanałami satelitarnymi, lodówkę, telefon, łazienkę z wanną lub prysznicem, suszarką i zestawem kosmetyków oraz balkon, z którego większość oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje jedna restauracja lub sala śniadaniowa oraz jeden lounge bar. Standardowa oferta biur podróży obejmuje zazwyczaj śniadania w formie bufetu, a niektóre posiłki główne bywają realizowane w restauracjach hoteli partnerskich."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada własnego basenu, strefy SPA, siłowni, zjeżdżalni ani aquaparku. Na miejscu nie ma także animacji ani mini klubu dla dzieci, jednak oferta rozrywkowa w postaci pokazów dostępna jest w pobliskim obiekcie siostrzanym oddalonym o kilkadziesiąt metrów."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży, mariny i restauracji",
+  "Pomocna obsługa i utrzymana czystość",
+  "Bezpłatne WiFi w pokojach i pomieszczeniach ogólnodostępnych",
+  "Dobre śniadania w formie bufetu"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Brak windy w dwupiętrowym budynku",
+  "Skromne wyposażenie pokoi i brak własnej infrastruktury plażowej",
+  "Dojście do plaży przez ulicę"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od plaży wynosi około 30 do 70 metrów, a dojście prowadzi przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Korfu im. Jana Kapodistriasa wynosi około 8 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, na terenie hotelu nie ma basenu ani aquaparku."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji na swoim terenie."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne WiFi?",
+   "a": "Tak, WiFi jest bezpłatne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "Gouvia 491 00, Korfu, Grecja",
+ "adultsOnly": false,
+ "airportKm": 8,
+ "airportName": "Port lotniczy Korfu im. Jana Kapodistriasa",
+ "amenities": [
+  "WiFi",
+  "klimatyzacja",
+  "restauracja",
+  "bar",
+  "balkon",
+  "lodówka"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Gouvia",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające budżetowego zakwaterowania",
+  "osoby nastawione na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1976,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (twin/double) z klimatyzacją, lodówką, łazienką i balkonem",
+  "pokoje czteroosobowe z łóżkami pojedynczymi i piętrowymi"
+ ],
+ "rooms": 18,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 24.8714091,
+  "lon": 34.9850198,
+  "src": "osm"
+ },
+ "sources": [
+  "sirenabeachhotel.com",
+  "coraltravel.pl",
+  "hotels-corfu.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-05"
+}

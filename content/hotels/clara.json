@@ -1,0 +1,126 @@
+{
+ "id": 13253,
+ "slug": "clara",
+ "name": "Clara",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Lesbos",
+  "Petra"
+ ],
+ "stars": 3.5,
+ "photo": "/no-index/hotel/clara-basen-821583043-570-428.jpg",
+ "city": "Petra",
+ "intro": [
+  "Hotel Clara to urokliwy kompleks obiektów położony w malowniczej miejscowości Petra na wyspie Lesbos w Grecji. Usytuowany jest w spokojnej dzielnicy Avlaki na wzgórzu, skąd rozpościera się panoramiczny widok na morze.",
+  "Obiekt ma kameralny charakter z około 50 pokojami i otoczony jest terenem o powierzchni 14 000 m2. Stanowi doskonały wybór dla par oraz rodzin z dziećmi szukających spokojnego wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1 km od centrum miejscowości Petra i 65-68 km od lotniska w Mitylenie. Do najbliższej publicznej plaży Avlaki jest około 200-300 metrów, co zajmuje około 5 minut spacerem. Droga na plażę prowadzi trasą bez chodnika, a sama plaża jest piaszczysta."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje standardowe, typu superior, trinke, apartamenty rodzinne oraz suity z widokiem na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor, minibar, sejf, łazienkę oraz balkon lub taras. Wybrane pokoje posiadają również aneks kuchenny."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 główny basen zewnętrzny napełniony wodą morską z wydzieloną sekcją dla dzieci. Hotel nie dysponuje siłownią, centrum SPA ani aquaparkiem, a na miejscu nie są prowadzone animacje. Goście mogą jednak cieszyć się spokojną atmosferą i pięknymi zachodami słońca."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna będąca jednocześnie tawerną przy basenie oraz bar przy basenie. W ofercie gastronomicznej dominuje kuchnia grecka i śródziemnomorska. Najczęściej dostępne są pakiety ze śniadaniami lub śniadaniami i obiadokolacjami, bez klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Piekny widok na morze i zachody słońca",
+  "Urokliwy basen zewnętrzny z wodą morską",
+  "Przyjazna i rodzinna obsługa",
+  "Darmowe Wi-Fi w pokojach i miejscach publicznych"
+ ],
+ "cons": [
+  "Teren ze względu na położenie na wzgórzu ma dużo schodów i wzniesień",
+  "Droga na plażę nie posiada chodnika",
+  "Przestarzałe wyposażenie niektórych łazienek i pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 200-300 metrów od hotelu, co oznacza około 5 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Mitylenie wynosi około 65-68 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i posiada wydzieloną sekcję dla dzieci w basenie głównym."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Avlaki, Petra, Lesbos 81109",
+ "adultsOnly": false,
+ "airportKm": 66.5,
+ "airportName": "Lotnisko Mitylena",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Sejf",
+  "Minibar",
+  "Aneks kuchenny w wybranym pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Avlaki",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1991,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2008,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje typu superior",
+  "trinke",
+  "apartamenty rodzinne",
+  "suity"
+ ],
+ "rooms": 50,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.3219931,
+  "lon": 26.1599237,
+  "src": "osm"
+ },
+ "sources": [
+  "grhotels.gr",
+  "anatravel.net",
+  "kunchevtravel.com",
+  "expedia.co.uk",
+  "trivago.co.uk",
+  "booking.com",
+  "welcometolesvos.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-05"
+}

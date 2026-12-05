@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:lena mare",
+ "slug": "lena-mare",
+ "name": "Lena Mare",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Acharavi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/acharavi/lena-mare-pl/6289/76ef6546def093b362dcefbf38d76672_1-244.jpg",
+ "city": "Acharavi",
+ "intro": [
+  "Hotel Lena Mare to kameralny obiekt o charakterze boutique, położony na północnym wybrzeżu wyspy Korfu w miejscowości Acharavi. Obiekt otoczony jest zielonym ogrodem i dysponuje około 20 do 28 pokojami, co zapewnia spokojną atmosferę z dala od dużych tłumów.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób poszukujących relaksu w cichym otoczeniu. Nie jest to hotel typu tylko dla dorosłych, ale ze względu na brak hucznych animacji i udogodnień dla dzieci, najlepiej sprawdza się na wyjazd we dwoje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 500 metrów od centrum miejscowości Acharavi oraz około 38-40 km od międzynarodowego lotniska na Korfu. Do publicznej, piaszczysto-żwirowej plaży trzeba dojść na pieszo, pokonując dystans około 500-700 metrów, co zajmuje około 9-10 minut spacerem. Na plaży leżaki i parasole są zazwyczaj płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu standard, studio, apartamenty oraz suity, z których część posiada widok na morze lub prywatne jacuzzi. Wszystkie pomieszczenia wyposażone są w klimatyzację, telewizor, sejf, lodówkę lub aneks kuchenny, zestaw do parzenia kawy i herbaty oraz balkon lub taras. W łazienkach znajduje się wanna lub prysznic, często z hydromasażem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się odkryte baseny otoczone ogrodem, przy których działa bar. Goście mogą korzystać ze strefy spa i wellness oferującej zabiegi oraz wanny z hydromasażem, a także z siłowni. W hotelu nie ma basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa sala śniadaniowa oraz bary, w tym bar przy basenie i lounge bar. W ofertach zazwyczaj dostępne są śniadania lub formuły bazujące na śniadaniach i lekkich posiłkach w barze. Obiekt nie oferuje klasycznego, szerokiego pakietu All Inclusive znanego z dużych kurortów."
+  }
+ ],
+ "pros": [
+  "Bardzo miła obsługa i wysoka czystość",
+  "Spokojna, kameralna atmosfera w otoczeniu ogrodów",
+  "Nowoczesny wystrój i dobrze wyposażone pokoje",
+  "Dostęp do strefy spa, wanien z hydromasażem i siłowni"
+ ],
+ "cons": [
+  "Konieczność dojścia na plażę na pieszo",
+  "Brak rozbudowanej infrastruktury animacyjnej i rozrywkowej",
+  "Brak klasycznego pakietu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 500-700 metrów od hotelu, co zajmuje około 9-10 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska na Korfu wynosi około 38-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani animacji, dlatego jest polecany głównie dla par i osób szukających spokoju."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Acharavi 49081, Korfu, Grecja",
+ "adultsOnly": false,
+ "airportKm": 39,
+ "airportName": "Międzynarodowy port lotniczy Korfu",
+ "amenities": [
+  "basen odkryty",
+  "spa",
+  "siłownia",
+  "wanny z hydromasażem",
+  "bar przy basenie",
+  "ogród",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Acharavi",
+ "bars": 2,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1996,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje typu standard",
+  "studio",
+  "apartamenty",
+  "suity z jacuzzi lub widokiem na morze"
+ ],
+ "rooms": 24,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.7931743,
+  "lon": 19.8203807,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "lenamare.com",
+  "onthebeach.ie",
+  "corfugreecehotels.com",
+  "trip.com",
+  "gtp.gr",
+  "mapy.com",
+  "hotelplanner.com"
+ ],
+ "updated": "2026-12-05"
+}

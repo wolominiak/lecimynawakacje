@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:kivotos mykonos",
+ "slug": "kivotos-mykonos",
+ "name": "Kivotos Mykonos",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Mykonos",
+  "Ornos"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/mykonos/ornos/kivotos-mykonos/757_agrjmk6qpu_904774.jpg",
+ "city": "Ornos",
+ "intro": [
+  "Kivotos Mykonos to pięciogwiazdkowy hotel położony w miejscowości Ornos na wyspie Mykonos w Grecji. Obiekt usytuowany jest na wzgórzu opadającym ku zatoce Ornos i oferuje kameralną, luksusową atmosferę.",
+  "Hotel jest polecany dla par oraz osób szukających prywatności i spokoju. Łączy w sobie tradycyjną zabudowę w stylu cykladzkim z unikalnym designem nawiązującym do sztuki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w zatoce Ornos w miejscowości Ornos, około 3 do 4 km od lotniska międzynarodowego na Mykonos oraz około 3 do 4 km od centrum stolicy wyspy, czyli Mykonos Town. Obiekt jest położony bezpośrednio przy małej, prywatnej, piaszczystej plaży przeznaczonej wyłącznie dla gości hotelowych. Na plaży dostępne są leżaki oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje około 39 do 40 pokojami, na które składają się suity i wille. W ofercie znajdują się pokoje typu Junior Suites, Deluxe Suites, suity Signature oraz luksusowe wille, z których wiele posiada prywatne baseny lub jacuzzi. Wyposażenie obejmuje klimatyzację, telewizję satelitarną, minibar, sejf, zestaw kosmetyków oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje serwujące dania kuchni śródziemnomorskiej i fusion oraz bary, w tym bar w basenie. Hotel nie działa w formule All Inclusive, a standardem są śniadania lub opcje à la carte."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są baseny odkryte, w tym basen ze słoną wodą, muzyką podwodną oraz barem wodnym. Dla miłośników relaksu i aktywności przygotowano strefę wellness ze spa, tradycyjnym hammamem oraz siłownię. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Prywatna plaża bezpośrednio przy hotelu",
+  "Kameralna atmosfera i wysoki poziom obsługi",
+  "Piękny widok na zatokę Ornos",
+  "Unikalny design nawiązujący do sztuki"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Eklektyczny wystrój wnętrz, który nie każdemu odpowiada",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel jest położony bezpośrednio przy małej, prywatnej, piaszczystej plaży w zatoce Ornos."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Mykonos wynosi około 3 do 4 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny i nie jest obiektem tylko dla dorosłych, jednak nie posiada dedykowanego mini klubu dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ornos Bay, 84600 Mykonos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 3.5,
+ "airportName": "Lotnisko Mykonos",
+ "amenities": [
+  "Basen odkryty",
+  "Basen ze słoną wodą",
+  "Bar w basenie",
+  "Spa",
+  "Hammam",
+  "Siłownia",
+  "Wi-Fi",
+  "Prywatna plaża"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ornos Bay",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "szukający luksusu",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1993,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2011,
+ "restaurants": 2,
+ "roomTypes": [
+  "Junior Suites",
+  "Deluxe Suites",
+  "Signature Suites",
+  "Wille luksusowe z prywatnymi basenami lub jacuzzi"
+ ],
+ "rooms": 40,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.424,
+  "lon": 25.319,
+  "src": "web"
+ },
+ "sources": [
+  "kivotoshotels.com",
+  "boutiquehotelclub.com",
+  "google.com.ng",
+  "preferredhotels.com",
+  "travelweekly.com",
+  "google.gr",
+  "thetasteedit.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

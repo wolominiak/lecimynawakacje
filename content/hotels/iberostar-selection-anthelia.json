@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:iberostar selection anthelia",
+ "slug": "iberostar-selection-anthelia",
+ "name": "Iberostar Selection Anthelia",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/iberostar-selection-anthelia/9e4235ab84022ceb9b45132a272cda61_1-244.jpeg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel Iberostar Selection Anthelia leży w miejscowości Costa Adeje na Teneryfie, w dzielnicy Playa Fañabé. Kompleks zlokalizowany jest bezpośrednio przy promenadzie i plaży, w otoczeniu dużych, zadbanych ogrodów.",
+  "Obiekt ma charakter eleganckiego kurortu o tradycyjnej architekturze nawiązującej do stylu kanaryjskiego. Hotel skierowany jest przede wszystkim do rodzin z dziećmi oraz par szukających wypoczynku o wyższym standardzie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej plaży publicznej z łagodnym wejściem do oceanu. Odległość od najbliższego lotniska Teneryfa Południe wynosi około 19-20 kilometrów. Do centrum turystycznego Costa Adeje oraz lokalnych sklepów i restauracji można dojść w kilka minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje ponad 290 pokoi w różnych wariantach, takich jak pokoje dwuosobowe, pokoje Priority Location, suity oraz suity duplex. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor, minibar, sejf, ekspres do kawy lub herbaty oraz balkon lub taras. Wybrane jednostki posiadają dodatkowo prywatne jacuzzi lub leżaki."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mają do dyspozycji restaurację główną działającą w formie bufetu oraz kilka restauracji á la carte, w tym włoską i gourmet. Na terenie obiektu działa również kilka barów, w tym bary przy basenach. Dostępne opcje wyżywienia obejmują śniadania, połwyżywienie oraz pakiet All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano kilka odkrytych basenów, w tym basen ze słoną wodą oraz baseny podgrzewane w sezonie zimowym. Strefa wellness Spa Sensations oferuje sauny, masaże i zabiegi kosmetyczne, a na aktywnych czeka w pełni wyposażona siłownia oraz korty tenisowe. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Najmłodsi goście mogą korzystać z brodzików oraz basenu ze zjeżdżalniami i atrakcjami wodnymi. W hotelu działa miniklub Star Camp, a dla dzieci i dorosłych organizowany jest bogaty program animacyjny."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość plaży i promenady",
+  "Bogata infrastruktura basenowa i dla dzieci",
+  "Wysoka czystość i obsługa",
+  "Smaczne jedzenie"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Tłumy w restauracji głównej w godzinach szczytu",
+  "Leżaki na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości kilkudziesięciu metrów od hotelu, tuż przy wyjściu z terenu obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska Reina Sofía wynosi około 19-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie dla dzieci?",
+   "a": "Tak, hotel dysponuje brodzikami oraz basenem ze zjeżdżalniami i atrakcjami wodnymi dla najmłodszych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje miniklub Star Camp, program animacyjny oraz brodziki i zjeżdżalnie, dzięki czemu jest bardzo dobrze przystosowany dla rodzin z dziećmi."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Londres 15, 38660 Costa Adeje",
+ "adultsOnly": false,
+ "airportKm": 19.5,
+ "airportName": "Teneryfa Południe - TFS",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny odkryte",
+  "Zjeżdżalnie",
+  "Miniklub",
+  "Korty tenisowe",
+  "Restauracje á la carte"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Playa Fañabé",
+ "bars": null,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": null,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Pokoje dwuosobowe standardowe",
+  "Pokoje dwuosobowe z widokiem na ogród lub ocean",
+  "Pokoje Priority Location na wyższych piętrach",
+  "Suity",
+  "Suity duplex"
+ ],
+ "rooms": 293,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0894002,
+  "lon": -16.7386522,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "travelweekly.com",
+  "designertravel.co.uk",
+  "prestigetravel.co.uk",
+  "google.com",
+  "h-rez.com",
+  "momentsinthesky.com",
+  "wanderlog.com"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,121 @@
+{
+ "id": "x:chorwacja:milenij",
+ "slug": "milenij",
+ "name": "Milenij",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Środkowa Dalmacja",
+  "Riwiera Makarska"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-stredni/makarska-rivijera/milenij/dcc297da6ea59866643b7.jpg",
+ "city": "Makarska",
+ "intro": [
+  "Hotel Milenij to kameralny obiekt położony w Chorwacji, w Środkowej Dalmacji na Riwierze Makarskiej. Znajduje się w miejscowości Makarska, w malowniczej dzielnicy Ratac pod adresem Put Cvitačke 4a, bezpośrednio nad brzegiem morza.",
+  "Obiekt oferuje spokojną atmosferę i jest polecany głównie dla par oraz osób szukających kameralnego wypoczynku z dala od dużych kompleksów turystycznych. Bliskość natury i morza sprawia, że jest to dobre miejsce na relaks w urokliwej okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży i tuż nad brzegiem morza. Spacer do znanej plaży Donja Luka zajmuje około 5 minut. W okolicy znajduje się żwirowa plaża, a odległość od centrum Makarskiej wynosi około 1 do 1,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 18 pokoi oraz 3 suity, łącznie 21 jednostek mieszkalnych. Pokoje dwuosobowe i apartamenty wyposażone są w klimatyzację, łazienkę z prysznicem, telewizor satelitarny, minibar, sejf, telefon, suszarkę do włosów oraz balkon z widokiem na morze, park lub górę Biokovo. Budynek posiada windę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja z tarasem jadalnym oraz bar. Standardowe oferty nie zawierają formuły All Inclusive i obejmują zazwyczaj śniadania lub wyżywienie częściowe. Goście mogą korzystać z oferty gastronomicznej na miejscu."
+  },
+  {
+   "title": "Infrastruktura i usługi",
+   "text": "Na terenie hotelu zapewniono bezpłatny dostęp do internetu Wi-Fi. Obiekt jest przyjazny zwierzętom domowym i posiada całodobowo monitorowany podziemny garaż. Hotel nie dysponuje własną dużą strefą SPA, siłownią, basenami ani zapleczem animacyjnym."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja bezpośrednio nad morzem",
+  "Pokoje z balkonami i widokiem na morze",
+  "Kameralna atmosfera i czystość w obiekcie",
+  "Bezpłatne Wi-Fi oraz obiekt przyjazny zwierzętom"
+ ],
+ "cons": [
+  "Brak basenów i typowego zaplecza kurortowego",
+  "Ograniczona przestrzeń parkingowa",
+  "Brak formuły All Inclusive oraz strefy SPA i siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, a spacer do znanej plaży Donja Luka zajmuje około 5 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczy w Splicie, oddalony o około 34 do 65 km w zależności od wybranej trasy."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany głównie dla par i osób szukających spokoju. Nie posiada dedykowanego mini klubu, placu zabaw ani animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępny jest bezpłatny internet Wi-Fi."
+  }
+ ],
+ "address": "Put Cvitačke 4a, 21300 Makarska",
+ "adultsOnly": false,
+ "airportKm": 49.5,
+ "airportName": "Split Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Winda",
+  "Garaż podziemny",
+  "Akceptacja zwierząt",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ratac",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "żwirowa",
+ "centerKm": 1.25,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "pools": 0,
+ "privateBeach": false,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje 2-osobowe z klimatyzacją, łazienką, TV sat, minibarem, sejfem, telefonem, suszarką i balkonem",
+  "Suites (apartamenty) z klimatyzacją, łazienką, wyposażeniem i balkonem"
+ ],
+ "rooms": 21,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.3023881,
+  "lon": 17.0089082,
+  "src": "osm"
+ },
+ "sources": [
+  "hotel-makarska.com",
+  "google.com.gh",
+  "map-of-croatia.com",
+  "hotel-milenij.com",
+  "hotelmakarska.net",
+  "kayak.com",
+  "trivago.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "x:grecja:petrino suites hotel",
+ "slug": "petrino-suites-hotel",
+ "name": "Petrino Suites Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Afitos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/afitos/petrino-suites-hotel/6c52459b9fdd4756cb4fa.jpg",
+ "city": "Afitos",
+ "intro": [
+  "Petrino Suites Hotel to kameralny, czterogwiazdkowy obiekt butikowy położony w miejscowości Afitos na półwyspie Kassandra w regionie Chalkidiki w Grecji. Hotel wybudowany jest w stylu ekologicznym z kamienia i drewna, a jego teren otoczony jest ogrodami z drzewami oliwnymi.",
+  "Obiekt jest polecany dla par szukających spokojnego wypoczynku oraz rodzin z dziećmi, które cenią kameralną i domową atmosferę. Znajduje się w odległości krótkiego spaceru od centrum malowniczej miejscowości oraz niedaleko plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 800-1000 metrów od piaszczysto-żwirowej plaży. Dla gości organizowany jest bezpłatny transfer hotelowy na plażę. Leżaki i parasole na plaży są płatne dodatkowo. Centrum miejscowości Afitos oddalone jest o około 500-800 metrów, a najbliższe lotnisko w Salonikach leży w odległości 70-80 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks składa się z budynku głównego i budynków pomocniczych mieszczących około 33-39 pokoi. W ofercie znajdują się pokoje standardowe, Junior Suites, pokoje rodzinne, apartamenty oraz maisonette, z których część posiada prywatny basen lub hydromasaż. Wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, suszarką, szlafrokami i kapciami, a także telewizor satelitarny, lodówkę lub minibar, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, która serwuje dania w formie bufetu oraz potrawy à la carte kuchni śródziemnomorskiej i lokalnej. Goście mogą również korzystać z baru przy basenie. W opiniach gości posiłki i śniadania są oceniane jako smaczne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest otwarty basen zewnętrzny oraz strefa spa i wellness oferująca masaże, zabiegi relaksacyjne i jogę. Na terenie obiektu można także skorzystać z wypożyczalni rowerów. W miejscach ogólnodostępnych dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel przygotował udogodnienia dla najmłodszych, takie jak wydzielony basen lub brodzik dla dzieci oraz ogrodzony plac zabaw położony wśród drzew. Obiekt jest przyjazny rodzinom z dziećmi."
+  }
+ ],
+ "pros": [
+  "Piękny, rustykalny styl",
+  "Czystość i zadbane ogrody",
+  "Miła i pomocna obsługa",
+  "Smaczne posiłki",
+  "Bezpłatny transfer na plażę"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru lub dojazdu busikami",
+  "Lokalizacja blisko drogi generująca słyszalny ruch uliczny w wybranych pokojach",
+  "Leżaki i parasole na plaży płatne dodatkowo"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 800-1000 metrów od obiektu, a hotel zapewnia dla gości bezpłatny transfer."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Salonikach (SKG) jest oddalone o około 70-80 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni, do dyspozycji jest basen zewnętrzny i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom z dziećmi i oferuje brodzik oraz ogrodzony plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Afitos, Chalkidiki 63077, Grecja",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Lotnisko w Salonikach (SKG)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Masaż",
+  "Joga",
+  "Wypożyczalnia rowerów",
+  "Plac zabaw",
+  "Transfer na plażę",
+  "Parking"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Kassandra",
+ "bars": 1,
+ "beachDistanceM": 900,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Junior Suites",
+  "Pokoje rodzinne",
+  "Apartamenty",
+  "Maisonette (niektóre z prywatnym basenem lub hydromasażem)"
+ ],
+ "rooms": 36,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.1074003,
+  "lon": 23.4262849,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "petrino-hotel.gr",
+  "visit.guide",
+  "thomascook.com",
+  "onthebeach.co.uk",
+  "zoover.nl",
+  "tui.co.uk",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

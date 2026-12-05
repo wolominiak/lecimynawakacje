@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:europa hotel",
+ "slug": "europa-hotel",
+ "name": "Europa Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Miasto Rodos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/rhodos/europa-hotel/4b8d970ba4d1c48c1a45f.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Europa Hotel to trzygwiazdkowy obiekt położony w Grecji na wyspie Rodos, w miejscowości Rodos, w dzielnicy Neochori przy ulicy 28th October Str. 94. Znajduje się bezpośrednio naprzeciwko publicznej plaży Psaropoula, zaledwie 500-600 metrów od ścisłego centrum miasta.",
+  "Ten miejski hotel z 1970 roku, odnowiony w 2012 roku, oferuje jeden sześciopiętrowy budynek ze 100 pokojami. Obiekt jest polecany głównie dla par oraz osób szukających niedrogiego wypoczynku blisko miejskich atrakcji, sklepów i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży ok. 15 km od międzynarodowego lotniska im. Diagorasa na Rodos. Naprzeciwko obiektu znajduje się publiczna plaża piaszczysto-żwirowa Psaropoula, oddalona o ok. 50 metrów, na którą przechodzi się przez ulicę. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jedno-, dwuosobowe typu Twin oraz trzyosobowe i studia. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, lodówkę, bezpłatne Wi-Fi, sejf oraz balkon, przy czym część z nich oferuje widok na morze lub basen."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu mieści się jedna restauracja główna, w której serwowane są śniadania w formie bufetu, oraz jeden bar przekąskowy przy basenie. Hotel nie posiada oferty all inclusive i najczęściej zapewnia pobyty ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu dla dorosłych, który nie jest podgrzewany. Wokół niego znajduje się bardzo mała liczba leżaków. Hotel nie dysponuje krytym basenem, aquaparkiem, strefą SPA, siłownią ani zapleczem animacyjnym."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest odpowiedni dla par i podróżnych szukających budżetowego zakwaterowania w pobliżu centrum i plaży. Hotel nie jest przeznaczony wyłącznie dla dorosłych, jednak ze względu na brak animacji, mini klubu oraz strefy dla dzieci nie jest to typowy hotel rodzinny."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i centrum miasta",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Pomocny personel",
+  "Ładne widoki na morze lub basen z wyższych pięter"
+ ],
+ "cons": [
+  "Hałas z pobliskich ulic i barów nocnych w sezonie",
+  "Bardzo mała liczba leżaków przy basenie",
+  "Skromne i starsze wyposażenie pokoi",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Psaropoula znajduje się ok. 50 metrów od hotelu, po przejściu przez ulicę."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Międzynarodowe lotnisko im. Diagorasa na Rodos oddalone jest od hotelu o ok. 15 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku, dostępny jest tylko jeden zewnętrzny basen dla dorosłych."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi działa na terenie całego obiektu, w tym także w pokojach."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie all inclusive?",
+   "a": "Nie, hotel nie oferuje formuły all inclusive. Dostępne są oferty ze śniadaniami lub bez wyżywienia."
+  }
+ ],
+ "address": "28th October Str. 94, Rodos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Lotnisko Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "klimatyzacja",
+  "sejf",
+  "balkon",
+  "lodówka"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Neochori",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "niedrogi wypoczynek",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1970,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2012,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe Twin z klimatyzacją, łazienką, telewizorem, lodówką, sejfem i balkonem",
+  "Pokoje trzyosobowe i studia z podstawowym wyposażeniem"
+ ],
+ "rooms": 100,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4503533,
+  "lon": 28.216795,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "europahotelrodos.gr",
+  "hrs.com",
+  "trivago.com",
+  "reserve-online.net",
+  "agoda.com",
+  "google.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-05"
+}

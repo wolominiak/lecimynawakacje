@@ -1,0 +1,123 @@
+{
+ "id": "x:chorwacja:hotel villa bacchus",
+ "slug": "hotel-villa-bacchus",
+ "name": "Hotel Villa Bacchus",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Środkowa Dalmacja",
+  "Baška Voda"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-stredni/baska-voda/hotel-villa-bacchus-pl/5975/83ca302cdeb5b06b8a7e8-244.jpg",
+ "city": "Baska Voda",
+ "intro": [
+  "Hotel Villa Bacchus zlokalizowany jest w miejscowosci Baska Voda w Chorwacji, bezpośrednio przy słynnej, żwirowej plaży Nikolina wyróżnionej Błękitną Flagą. Obiekt znajduje się tuż przy lokalnej promenadzie i zaledwie około 200 metrów od ścisłego centrum miasteczka, co zapewnia dogodny dostęp do lokalnych atrakcji.",
+  "Ten kameralny, prowadzony w rodzinnym klimacie obiekt oferuje kilkadziesiąt pokoi w jednym głównym budynku. Hotel jest polecany przede wszystkim dla par oraz osób ceniących bliskość morza, plaży i centrum, które szukają spokojnego wypoczynku w Środkowej Dalmacji."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel leży przy plaży Nikolina w miejscowości Baska Voda, od której dzieli go zaledwie 20 do 30 metrów po przejściu przez lokalną promenadę. Plaża jest publiczna, żwirowa, a leżaki i parasole są dostępne za dodatkową opłatą. Najbliższe międzynarodowe lotnisko w Splicie oddalone jest o około 55 do 60 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt oferuje kilkadziesiąt pokoi (od 29 do 41) w jednym budynku głównym, które zostały otwarte w 2003 roku i odnowione w 2010 roku. Do wyboru są pokoje standardowe oraz suity, w tym rodzinne, wyposażone w klimatyzację, łazienkę z prysznicem lub wanną i suszarką. W pokojach znajduje się także telewizor satelitarny, minibar, sejf, telefon oraz umeblowany balkon, z którego część oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W hotelu działa restauracja główna oraz bar Captains Tavern. Śniadania serwowane są w formie bufetu, często na tarasie z widokiem na morze. Obiekt nie oferuje formuły All Inclusive, a dostępne pakiety zazwyczaj obejmują śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się kameralna strefa spa z niewielkim basenem krytym, sauną oraz gabinetem masażu. Hotel nie posiada basenu zewnętrznego, zjeżdżalni, aquaparku, miniklubu ani animacji dla dzieci i dorosłych. W obiekcie nie ma również typowej siłowni."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna, centralna lokalizacja tuż przy plaży i centrum miasteczka",
+  "Bardzo miła i pomocna, rodzinna obsługa",
+  "Smaczne śniadania serwowane na tarasie z widokiem na morze",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Starsze budownictwo i nieco przestarzałe wyposażenie pokoi",
+  "Ograniczona liczba miejsc parkingowych wymagająca dopłaty i rezerwacji",
+  "Brak basenu zewnętrznego oraz atrakcji typu zjeżdżalnie czy animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się zaledwie około 20-30 metrów od hotelu, po przejściu przez lokalną promenadę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko w Split (SGU) jest oddalone o około 55-60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Znajduje się tu jedynie niewielki basen kryty w strefie spa."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień dla najmłodszych, takich jak miniklub czy animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Obala Sv. Nikole 89, 21320 Baška Voda",
+ "adultsOnly": false,
+ "airportKm": 57.5,
+ "airportName": "Split",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Basen kryty",
+  "Sauna",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwirowa Makarska",
+ "bars": 1,
+ "beachDistanceM": 25,
+ "beachType": "żwirowa",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "osoby ceniące bliskość plaży",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2003,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2010,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, łazienką, TV satelitarną, minibarem, sejfem i balkonem",
+  "Suity, w tym rodzinne, z pełnym wyposażeniem i opcjonalnym widokiem na morze"
+ ],
+ "rooms": 35,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 43.3553345,
+  "lon": 16.9495959,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "google.com.gh",
+  "guestreservations.com",
+  "hotels-split-dalmatia.com",
+  "reserving.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

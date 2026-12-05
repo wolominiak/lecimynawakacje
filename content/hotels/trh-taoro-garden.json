@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:trh taoro garden",
+ "slug": "trh-taoro-garden",
+ "name": "Trh Taoro Garden",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/trh-taoro-garden-pl/2033/d599c_taoro_garden_01-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Trh Taoro Garden położony jest w miejscowości Puerto de la Cruz na Teneryfie, w spokojnej i zielonej okolicy w pobliżu parku Taoro. Obiekt znajduje się na wzniesieniu i oferuje ładne widoki na okolice.",
+  "Ten czterogwiazdkowy hotel funkcjonuje jako obiekt przeznaczony wyłącznie dla osób dorosłych. Jest to dobre miejsce na spokojny wypoczynek dla par oraz osób szukających noclegu z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt zlokalizowany jest przy ulicy Calle de Dinamarca, niedaleko parku Taoro. Do najbliższej publicznej plaży Playa Jardín z czarnym wulkanicznym piaskiem jest około 1,3-1,5 km, co oznacza spacer trwający 20-25 minut. Plaża nie posiada prywatnej strefy hotelowej, a leżaki i parasole są tam płatne. Ścisłe centrum miasta oddalone jest o około 800-900 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje około 131 pokoi umieszczonych w jednym głównym, wielopiętrowym budynku. Wśród dostępnych typów zakwaterowania znajdują się pokoje standardowe Double lub Twin, pokoje Triple oraz apartamenty Suite. Standardowe wyposażenie obejmuje klimatyzację, łazienkę, telewizor, balkon lub taras oraz sejf, który może być dodatkowo płatny."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, w której organizowane są m.in. pokazy gotowania na żywo. Do dyspozycji gości jest również bar. W zależności od oferty można wykupić wyżywienie w opcji ze śniadaniami, obiadokolacjami lub wariancie All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen, który bywa podgrzewany w sezonie. W obiekcie przygotowano strefę solarium, salę fitness oraz siłownię, a także bilard i tenisa stołowego. Wieczorami organizowane są programy animacyjne, muzyka na żywo lub występy."
+  }
+ ],
+ "pros": [
+  "Spokojna i zielona okolica w sąsiedztwie parku Taoro",
+  "Hotel tylko dla dorosłych gwarantujący ciszę",
+  "Ładne widoki z terenu obiektu",
+  "Bezpłatne Wi-Fi w całym hotelu"
+ ],
+ "cons": [
+  "Usytuowanie na stromym wzgórzu utrudnia powrót pieszo z centrum i plaży",
+  "Wnętrza w niektórych partiach obiektu są starsze i wymagają odświeżenia",
+  "Brak prywatnej plaży i bezpłatnych leżaków nad morzem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do najbliższej publicznej plaży Playa Jardín jest około 1,3-1,5 km, czyli około 20-25 minut spacerem."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla dzieci?",
+   "a": "Nie, hotel funkcjonuje jako obiekt typu Only Adults i jest przeznaczony wyłącznie dla osób dorosłych."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższe lotnisko to Tenerife Norte oddalone o około 21-22 km, natomiast lotnisko Tenerife Sur znajduje się w odległości około 90 km."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, na terenie znajduje się jeden basen odkryty."
+  }
+ ],
+ "address": "Calle de Dinamarca 3, 38400 Puerto de la Cruz, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 21,
+ "airportName": "Lotnisko Tenerife Norte",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "siłownia",
+  "solarium",
+  "restauracja",
+  "bar"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Parque Taoro",
+ "bars": 1,
+ "beachDistanceM": 1400,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "dla dorosłych"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe Double lub Twin",
+  "pokoje Triple",
+  "pokoje Suite"
+ ],
+ "rooms": 131,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4109675,
+  "lon": -16.5463441,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "mapcarta.com",
+  "google.com",
+  "hotelspuertodelacruz.com",
+  "youtube.com",
+  "trhhoteles.com",
+  "com-tenerife.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:mar blau",
+ "slug": "mar-blau",
+ "name": "Mar Blau",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Calella"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/calella/mar-blau/8ebb7ed5d33d70e2bad11.jpg",
+ "city": "Calella",
+ "intro": [
+  "Hotel Mar Blau to trzygwiazdkowy obiekt położony w miejscowości Calella na Costa Brava w Hiszpanii. Znajduje się w bliskiej odległości od handlowego deptaka oraz centrum turystycznego, oferując dogodne warunki do wypoczynku.",
+  "Obiekt jest odpowiedni zarówno dla par, jak i dla rodzin z dziećmi. Charakteryzuje się dogodną lokalizacją blisko morza oraz wieloma udogodnieniami na terenie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 450-500 metrów od szerokiej, piaszczystej plaży publicznej. Plaża nie jest własnością hotelu, a leżaki oraz parasole są płatne dodatkowo. Obiekt usytuowany jest blisko centrum turystycznego oraz handlowego deptaka."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje standardowe, rodzinne oraz odnowione pokoje typu premium. Każde pomieszczenie wyposażone jest w klimatyzację, prywatną łazienkę z suszarką, telewizor oraz balkon lub taras. W pokojach standardowych korzystanie z sejfu i lodówki może wiązać się z dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa odkryte baseny zewnętrzne, brodzik dla dzieci oraz jacuzzi. Na terenie obiektu działa siłownia oraz strefa spa z sauną. W sezonie letnim organizowane są animacje i zajęcia dla najmłodszych."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania w formie bufetu kuchni śródziemnomorskiej i międzynarodowej. Dostępny jest także bar oraz bar przy basenie. W zależności od wybranej oferty można skorzystać z opcji ze śniadaniami, HB, FB lub All Inclusive."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko centrum i plaży",
+  "Miła obsługa",
+  "Czystość na terenie obiektu",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Starszy standard w części nieodnowionych pokoi",
+  "Hałas w restauracji lub okolicy w szczycie sezonu",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do plaży wynosi około 450-500 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliżej jest z lotniska w Gironie (ok. 41-50 km) oraz z lotniska w Barcelonie (ok. 68 km)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada krytego aquaparku ze zjeżdżalniami, ale oferuje dwa baseny zewnętrzne oraz brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt przyjmuje rodziny z dziećmi, oferując brodzik, animacje oraz warsztaty w sezonie."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Carrer de Valldebanador, 23-29, 08370 Calella, Barcelona",
+ "adultsOnly": false,
+ "airportKm": 45,
+ "airportName": "Girona (GRO)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "jacuzzi",
+  "siłownia",
+  "spa",
+  "klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava / Wybrzeże Maresme",
+ "bars": 2,
+ "beachDistanceM": 475,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje rodzinne",
+  "Pokoje premium"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6141892,
+  "lon": 2.6511863,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "youtube.com",
+  "mapy.com",
+  "thomascook.com",
+  "itaka.pl",
+  "hotelmarblau.cat",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

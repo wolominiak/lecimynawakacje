@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:astron hotel",
+ "slug": "astron-hotel",
+ "name": "Astron Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Ierapetra"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/ierapetra/astron-hotel-pl/6960/f44f1d79a95ad171b8f94e68e20e683a_general-view-244.jpg",
+ "city": "Ierapetra",
+ "intro": [
+  "Astron Hotel to trzygwiazdkowy obiekt o charakterze miejskim, położony w ścisłym centrum miejscowości Ierapetra na południowej Krecie, bezpośrednio nad brzegiem Morza Libijskiego. Hotel stanowi dobry wybór dla osób szukających kameralnej bazy wypadowej do zwiedzania okolicy.",
+  "Obiekt oferuje około 64-66 pokoi mieszczących się w jednym głównym budynku. Ze względu na brak basenu oraz skromniejsze zaplecze rekreacyjne, hotel polecany jest przede wszystkim parom oraz podróżnym nastawionym na aktywne spędzanie czasu poza hotelem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Ierapetry, blisko lokalnej promenady i tawern. Publiczna plaża piaszczysto-żwirowa oddalona jest o około 100-200 metrów, co odpowiada 4-6 minutom spaceru. Plaża nie jest prywatna, a leżaki i parasole są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 64-66 pokoi w budynkach miejskich, w tym typy Economy, Standard Twin/Double, Triple oraz Suite. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf, łazienkę z prysznicem i suszarką, minilodówkę oraz balkon, przy czym część pokoi oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja hotelowa, w której serwowane są m.in. certyfikowane śniadania grecko-kreteńskie, oraz bar typu snack bar. Hotel nie działa w formule All Inclusive, a dostępne pakiety zazwyczaj obejmują śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada basenu ani zewnętrznej strefy rekreacyjnej ze zjeżdżalniami. Do dyspozycji gości pozostają natomiast płatne zabiegi spa i masaże. Na terenie całego obiektu można korzystać z darmowego internetu Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt nie dysponuje infrastrukturą przystosowaną specjalnie dla najmłodszych gości. W ofercie brakuje mini klubu, placu zabaw, animacji oraz brodzików, co wynika bezpośrednio z miejskiego charakteru hotelu."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w ścisłym centrum Ierapetry",
+  "Bliskość promenady, tawern i plaży",
+  "Bardzo dobre śniadania z elementami kuchni kreteńskiej",
+  "Darmowe Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Brak basenu na terenie obiektu",
+  "Plaża jest publiczna i leżaki są płatne",
+  "Skromne zaplecze rekreacyjne bez animacji i mini klubu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-200 metrów od hotelu, co zajmuje pieszo około 4-6 minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Heraklion oddalony jest od hotelu o około 93 kilometry."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, obiekt nie posiada basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, hotel nie funkcjonuje w formule All Inclusive. Dostępne są oferty ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ouranias Papaioannou 1 & Michail Kothri 56, P.O. 72200 Ierapetra",
+ "adultsOnly": false,
+ "airportKm": 93,
+ "airportName": "Port lotniczy Heraklion (HER)",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Spa",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "centrum miasta",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające bazy wypadowej"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Economy",
+  "Standard Twin/Double",
+  "Triple",
+  "Suite"
+ ],
+ "rooms": 65,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.0101069,
+  "lon": 25.7425316,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "hotels.com",
+  "hrs.com",
+  "hotelastron.com",
+  "google.gr",
+  "booking.com",
+  "businesstravelnews.com",
+  "cretetophotels.com"
+ ],
+ "updated": "2026-12-05"
+}

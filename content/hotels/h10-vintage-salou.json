@@ -1,0 +1,118 @@
+{
+ "id": "x:hiszpania:h10 vintage salou",
+ "slug": "h10-vintage-salou",
+ "name": "H10 Vintage Salou",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Dorada",
+  "Salou"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-dorada/salou/h10-vintage-salou/l_piscina_de_dia_0006-244.jpg",
+ "city": "Salou",
+ "intro": [
+  "H10 Vintage Salou to obiekt o standardzie 4 gwiazdek, położony w centrum miejscowości Salou na Costa Dorada w Hiszpanii. Hotel znajduje się w pobliżu Plaza Europa, w otoczeniu licznych sklepów, barów i restauracji.",
+  "Obiekt funkcjonuje w formule tylko dla dorosłych, co czyni go odpowiednim wyborem dla par oraz grup znajomych szukających miejskiego wypoczynku blisko plaży i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest w ścisłym centrum Salou, przy ulicy Calle Birmingham 3. Odległość od głównej, piaszczystej i publicznej plaży miejskiej Platja de Llevant wynosi około 400 do 600 metrów. Na plaży leżaki i parasole są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje w wersjach Standard, Deluxe oraz odnowione pokoje o wystroju nawiązującym do stylu vintage. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, łazienkę z prysznicem i suszarką do włosów, bezpłatny sejf, małą lodówkę oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna Les Vinyes, która serwuje posiłki w formie bufetu z pokazami gotowania na żywo. Do dyspozycji gości są także bar przy basenie oraz bar koktajlowy. Dostępne opcje wyżywienia obejmują śniadania, obiadokolacje, pełne wyżywienie oraz formułę all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości należą dwa baseny zewnętrzne, w tym basen na dachu z tarasem słonecznym. Hotel zapewnia dzienne i wieczorne programy animacyjne, w tym muzykę na żywo. Dla aktywnych przygotowano siłownię oraz strefę wellness z sauną i masażami."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w ścisłym centrum",
+  "Atrakcyjny basen na dachu z tarasem",
+  "Urozmaicone posiłki i opcja all inclusive",
+  "Formuła tylko dla dorosłych zapewniająca spokój"
+ ],
+ "cons": [
+  "Hałas z otoczenia ze względu na centralne położenie",
+  "Ograniczona izolacja akustyczna w niektórych pokojach",
+  "Plaża jest ogólnodostępna, a leżaki płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do głównej plaży miejskiej Platja de Llevant wynosi około 400-600 metrów."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe jest lotnisko w Reus oddalone o około 10-14 km, a port lotniczny w Barcelonie znajduje się w odległości około 100 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel ma charakter wyłącznie dla dorosłych (wiek gości od 16. roku życia) i nie posiada udogodnień dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Birmingham 3, 43840 Salou, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 12,
+ "airportName": "Reus",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Basen zewnętrzny",
+  "Basen na dachu",
+  "Stacja ładowania pojazdów elektrycznych"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Plaza Europa",
+ "bars": 2,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "pools": 2,
+ "privateBeach": false,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Deluxe",
+  "Pokoje odnowione w stylu vintage"
+ ],
+ "rooms": 237,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.0779462,
+  "lon": 1.1429772,
+  "src": "osm"
+ },
+ "sources": [
+  "kayak.com",
+  "onthebeach.ie",
+  "saloushotel.com",
+  "hotels.com",
+  "guestreservations.com",
+  "travelisto.com",
+  "h10hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:kaktus albir",
+ "slug": "kaktus-albir",
+ "name": "Kaktus Albir",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "El Albir"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/el-albir/kaktus-albir-pl/b7ee_hotelkaktusalbir.jpg",
+ "city": "El Albir",
+ "intro": [
+  "Hotel Kaktus Albir znajduje się w miejscowości El Albir na hiszpańskim wybrzeżu Costa Blanca. Obiekt położony jest tuż przy szerokiej promenadzie, bezpośrednio przy publicznej plaży Playa de Albir.",
+  "Ten czterogwiazdkowy hotel oferuje około 200 do 220 pokoi w jednym głównym budynku. Obiekt charakteryzuje się spokojną atmosferą i jest polecany dla par, osób starszych oraz rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy nadmorskiej promenadzie Paseo de las Estrellas w miejscowości El Albir. Odległość od plaży wynosi zaledwie 10 do 20 metrów. Plaża jest kamienisto-żwirowa, z łagodnym wejściem do wody. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się głównie pokoje dwuosobowe oraz rodzinne, w większości z widokiem na morze i balkonem. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z suszarką, telewizor, telefon oraz minibar. Sejf w pokoju jest płatny dodatkowo."
+  },
+  {
+   "title": "Wyżywienie i gastronomia",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu oraz bary. Hotel oferuje wyżywienie w wariancie ze śniadaniami, dwoma posiłkami lub trzema posiłkami. Tradycyjna formuła All Inclusive występuje rzadko."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa baseny, w tym jeden odkryty na parterze oraz kryty i podgrzewany basen na dachu z tarasem słonecznym. Hotel nie posiada aquaparku ani zjeżdżalni. Goście mogą korzystać z siłowni, strefy spa z jacuzzi oraz lekkich animacji."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja bezpośrednio przy plaży i promenadzie",
+  "Basen na dachu z pięknym widokiem na morze",
+  "Bliskość sklepów i restauracji w centrum El Albir",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Kamienisto-żwirowa plaża zamiast piaszczystej",
+  "Miejscami starszy wystrój wnętrz",
+  "Płatny sejf w pokoju oraz płatny parking"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel dzieli od plaży zaledwie około 10 do 20 metrów, wystarczy przejść przez nadmorską promenadę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy w Alicante jest oddalony o około 61 do 65 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich brodzik, mini klub oraz lekkie animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer Pau Casals 4, 03581 El Albir",
+ "adultsOnly": false,
+ "airportKm": 63,
+ "airportName": "Alicante",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Jacuzzi",
+  "Basen na dachu",
+  "Basen odkryty",
+  "Mini klub",
+  "Windy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Paseo de las Estrellas",
+ "bars": 2,
+ "beachDistanceM": 15,
+ "beachType": "kamienisto-żwirowa",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "osoby starsze",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1998,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Standard",
+  "Family Standard"
+ ],
+ "rooms": 210,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5758653,
+  "lon": -0.0649937,
+  "src": "osm"
+ },
+ "sources": [
+  "kaktushotels.com",
+  "mapy.com",
+  "wakacje.pl",
+  "coral.ge",
+  "travelplanet.pl",
+  "trivago.pl",
+  "itaka.pl",
+  "coraltravel.pl"
+ ],
+ "updated": "2026-12-05"
+}
