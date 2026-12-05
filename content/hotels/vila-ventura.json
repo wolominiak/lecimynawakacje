@@ -1,0 +1,124 @@
+{
+ "id": "x:portugalia:vila ventura",
+ "slug": "vila-ventura",
+ "name": "Vila Ventura",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/funchal/vila-ventura/1d_imageconverter__1_.jpg",
+ "city": "Caniço",
+ "intro": [
+  "Hotel Vila Ventura to kameralny obiekt o tradycyjnym charakterze, położony w miejscowości Caniço de Baixo na Maderze, w pobliżu wybrzeża i punktu widokowego Ponta da Oliveira. Dwukondygnacyjny budynek otoczony jest niewielkim, urokliwym ogrodem i oferuje zaledwie 21 pokoi typu studio.",
+  "Obiektywnie jest to miejsce przeznaczone głównie dla par, osób ceniących spokój oraz turystów, którzy planują aktywne zwiedzanie wyspy wypożyczonym samochodem. Ze względu na brak zaplecza rekreacyjnego dla dzieci oraz brak basenu, hotel nie jest dedykowany rodzinom z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 12 km od centrum Funchal oraz 10-12 km od portu lotniczego na Maderze. Do najbliższej publicznej plaży Reis Magos jest około 800 metrów. Plaża ma charakter żwirowo-kamienisty, a leżaki i ręczniki są tam płatne we własnym zakresie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 21 pokoi typu studio przeznaczonych dla 2 osób. Każdy pokój wyposażony jest w łazienkę, balkon lub taras, sejf oraz aneks kuchenny z lodówką, mikrofalą i czajnikiem lub ekspresem do kawy. Warto pamiętać, że budynek nie posiada windy, a w pokojach nie ma klimatyzacji."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca m.in. dania z ryb i mięsa z grilla oraz bar. Hotel nie oferuje klasycznego programu All Inclusive. Goście mogą korzystać z wyżywienia we własnym zakresie dzięki aneksom kuchennym, a także z opcji ze śniadaniami lub częściowym wyżywieniem."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Obiekt nie dysponuje dużym basenem hotelowym, parkiem wodnym ani animacjami. Na terenie nie ma również siłowni ani profesjonalnego zaplecza SPA. W miejscach ogólnodostępnych można korzystać z bezpłatnego Wi-Fi, które bywa jednak niestabilne."
+  }
+ ],
+ "pros": [
+  "Miła i przyjazna obsługa",
+  "Spokojna okolica i urokliwy ogród",
+  "Pokoje z aneksami kuchennymi",
+  "Czystość i kameralna atmosfera"
+ ],
+ "cons": [
+  "Brak klimatyzacji w pokojach",
+  "Brak wind w budynku i konieczność wnoszenia bagaży",
+  "Brak basenu oraz skromne zaplecze",
+  "Spory dystans do plaży i brak własnego zaplecza plażowego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Do publicznej, żwirowo-kamienistej plaży Reis Magos jest około 800 metrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy na Maderze oddalony jest o około 10-12 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, na terenie obiektu nie ma ani basenu, ani aquaparku czy zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel nie posiada stref dla dzieci, mini klubu, animacji ani basenu, dlatego nie jest dedykowany rodzinom."
+  },
+  {
+   "q": "Czy w obiektach ogólnodostępnych działa Wi-Fi?",
+   "a": "Tak, dostępne jest bezpłatne Wi-Fi, choć bywa ono zgłaszane jako niestabilne."
+  }
+ ],
+ "address": "Caminho Cais da Oliveira, 9125-028 Caniço de Baixo, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Cristiano Ronaldo International Airport",
+ "amenities": [
+  "Wi-Fi w miejscach publicznych",
+  "Restauracja",
+  "Bar",
+  "Ogród",
+  "Aneks kuchenny w pokoju",
+  "Sejf w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Caniço de Baixo",
+ "bars": 1,
+ "beachDistanceM": 800,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 12,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "turyści zwiedzający wyspę"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia dla 2 osób z aneksem kuchennym (lodówka, mikrofalą, czajnik/ekspres do kawy), łazienką oraz balkonem lub tarasem"
+ ],
+ "rooms": 21,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7516508,
+  "lon": -9.2037117,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.pt",
+  "madeira-islandshotels.com",
+  "broadwaytravel.com",
+  "travelweekly.com",
+  "trip.com",
+  "easyjet.com",
+  "hoteis.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

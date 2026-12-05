@@ -1,0 +1,123 @@
+{
+ "id": 27192,
+ "slug": "turim-iberia",
+ "name": "Turim Iberia",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/turim-iberia-obiekt-1769224060-570-428.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Turim Iberia to czterogwiazdkowy hotel miejski zlokalizowany w Lizbonie, w dzielnicy Avenidas Novas. Obiekt mieści się w jedenastokondygnacyjnym budynku przy alei Avenida 5 de Outubro, w pobliżu placu Campo Pequeno.",
+  "Hotel ma charakter biznesowo-turystyczny i jest przeznaczony dla par, osób podróżujących służbowo oraz turystów planujących intensywne zwiedzanie miasta. Oferuje komfortowe zakwaterowanie w spokojnej okolicy z dobrym dostępem do komunikacji miejskiej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Lizbony, w dzielnicy biznesowo-mieszkalnej. Odległość do międzynarodowego lotniska wynosi około 5 km, co pozwala na dojazd w około 10 minut. W pobliżu obiektu, w odległości zaledwie 150 metrów, znajduje się stacja metra ułatwiająca poruszanie się po mieście."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt dysponuje 157 pokojami rozmieszczonymi w jednym budynku. Do wyboru są pokoje typu Standard, Executive/Superior oraz Suite. Każde pomieszczenie wyposażono w klimatyzację, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty oraz dźwiękoszczelne okna."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna, w której serwowane są śniadania oraz danie kuchni portugalskiej. Goście mogą również korzystać z hotelowego baru Turim Vintage Bar. W obiekcie nie ma oferty all inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Hotel nie posiada basenów, strefy spa, siłowni, zjeżdżalni ani zaplecza animacyjnego. Na terenie całego budynku dostępne jest bezpłatne Wi-Fi. Obiekt akceptuje rodziny z dziećmi, choć nie posiada dedykowanego mini klubu."
+  }
+ ],
+ "pros": [
+  "Bliskość stacji metra w odległości 150 metrów",
+  "Czyste i dobrze wyciszone pokoje",
+  "Dobre śniadania i miła obsługa",
+  "Dogodny dojazd z lotniska"
+ ],
+ "cons": [
+  "Brak basenu, siłowni oraz strefy spa",
+  "Położenie z dala od plaży i nadmorskich terenów",
+  "Dzielnica biznesowa oddalona od historycznego ścisłego centrum"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży w głębi lądu w centrum miasta i nie ma dostępu do plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Lizbonie wynosi około 5 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, obiekt nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień dla najmłodszych, takich jak mini klub czy animacje."
+  }
+ ],
+ "address": "Avenida 5 de Outubro 160, 1050-062 Lizbona",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Humberto Delgado",
+ "amenities": [
+  "Wi-Fi",
+  "klimatyzacja",
+  "windy",
+  "dźwiękoszczelne okna"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Avenidas Novas",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "turyści"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1993,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2007,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Executive/Superior",
+  "Suite"
+ ],
+ "rooms": 157,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7405371,
+  "lon": -9.1482998,
+  "src": "osm"
+ },
+ "sources": [
+  "turim-hotels.com",
+  "mapcarta.com",
+  "hrs.com",
+  "oyster.com",
+  "travelweekly.com",
+  "lisbonahotel.com",
+  "visitlisboa.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

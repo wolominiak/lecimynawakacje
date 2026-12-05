@@ -1,0 +1,131 @@
+{
+ "id": 41942,
+ "slug": "parque-la-paz",
+ "name": "Parque La Paz",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Playa de las Americas"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001422318-570-428.jpg",
+ "city": "Playa de las Americas",
+ "intro": [
+  "Parque La Paz to rodzinny hotel położony w miejscowości Playa de las Americas na Teneryfie. Obiekt znajduje się w centralnej części miasta, blisko licznych atrakcji, sklepów i lokali rozrywkowych.",
+  "Kompleks oferuje zakwaterowanie w ponad 200 apartamentach z aneksami kuchennymi. To dobra propozycja dla rodzin z dziećmi oraz par szukających budżetowego wypoczynku w pobliżu plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum Playa de las Americas w dzielnicy Arona. Odległość od najbliższego lotniska Teneryfa Południe wynosi około 15 do 18 kilometrów. Publiczna, piaszczysta plaża oddalona jest od obiektu o około 400 do 600 metrów, co zajmuje około 5 do 8 minut spacerem. Na plaży leżaki i parasole są płatne, a ręczniki plażowe można pobrać za kaucją."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie hotelu znajdują się studia, apartamenty z jedną lub dwiema sypialniami oraz pokoje typu duplex. Każde pomieszczenie wyposażone jest w aneks kuchenny z lodówką, łazienkę z prysznicem, telewizor, sejf oraz balkon lub taras. Klimatyzacja w części pokoi jest dostępna za dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu oraz restauracja przy basenie La Barbacoa. Na terenie obiektu działają także dwa bary: bar przy basenie oraz bar w lobby. Formuła All Inclusive obejmuje śniadania, obiady, kolacje, lokalne napoje oraz przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie kompleksu znajduje się basen zewnętrzny oraz brodzik dla dzieci, przy czym główny basen bywa podgrzewany w sezonie zimowym. Hotel nie posiada zjeżdżalni ani aquaparku. Dla gości przygotowano dzienne i wieczorne animacje, a także mini klub dla najmłodszych."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt nie jest hotelem tylko dla dorosłych i ma profil typowo rodzinny. Dobrze odnajdą się tu osoby poszukujące budżetowego zakwaterowania z własnym wyżywieniem lub opcją All Inclusive. Centralna lokalizacja sprzyja zwiedzaniu i korzystaniu z miejskich atrakcji."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i centrum",
+  "Przestronne pokoje z aneksem kuchennym",
+  "Miła obsługa i bogaty program animacyjny",
+  "Dostępna opcja All Inclusive"
+ ],
+ "cons": [
+  "Brak bezpłatnej klimatyzacji w standardzie",
+  "Hałas z otaczających ulic i lokali rozrywkowych",
+  "Brak klasycznego spa i profesjonalnej siłowni",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 400-600 metrów od hotelu, co zajmuje około 5-8 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z lotniska Teneryfa Południe wynosi około 15-18 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji jest basen zewnętrzny oraz brodzik."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil rodzinny, oferuje brodzik, mini klub oraz animacje dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu działa internet Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Calle Luis Díaz de Losada 2, 38650 Playa de las Américas, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Lotnisko Teneryfa Południe (TFS)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Restauracja bufetowa",
+  "Bary",
+  "Mini klub",
+  "Animacje",
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "Aneks kuchenny w pokojach"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Arona",
+ "bars": 2,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1987,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 2,
+ "roomTypes": [
+  "studia",
+  "apartamenty z jedną lub dwiema sypialniami",
+  "jednostki typu duplex"
+ ],
+ "rooms": 200,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0557881,
+  "lon": -16.7288433,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "parquelapaz.com",
+  "my-tenerife.com",
+  "trip.com",
+  "amimir.com",
+  "oyster.com",
+  "archdaily.com",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-05"
+}

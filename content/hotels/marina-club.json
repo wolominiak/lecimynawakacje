@@ -1,0 +1,132 @@
+{
+ "id": 31229,
+ "slug": "marina-club",
+ "name": "Marina Club",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Lagos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/marina-club-teren-hotelu-1626634193-570-428.jpg",
+ "city": "Lagos",
+ "intro": [
+  "Marina Club to obiekt typu resort i aparthotel położony w portugalskim regionie Algarve, w malowniczej miejscowości Lagos. Hotel znajduje się w dzielnicy São Gonçalo de Lagos, tuż przy nowoczesnej przystani jachtowej Marina de Lagos.",
+  "Kompleks oferuje łącznie 133 pokoje i apartamenty z aneksami kuchennymi, co zapewnia niezależność podczas pobytu. Jest to propozycja polecana głównie dla par, rodzin oraz osób szukających spokojnej atmosfery blisko miejskiej infrastruktury i pól golfowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy przystani jachtowej, około 1,5 do 2 kilometrów od historycznego centrum miasteczka Lagos. Do szerokiej, piaszczystej plaży Meia Praia jest około 1 kilometr, co oznacza spacer trwający 10-15 minut. Plaża jest ogólnodostępna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są standardowe studia oraz przestronne apartamenty z jedną, dwiema lub trzema sypialniami. Każda jednostka mieszkalna posiada klimatyzację, balkon, telewizor z płaskim ekranem, łazienkę oraz aneks kuchenny wyposażony w lodówkę, czajnik i przybory kuchenne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar przy basenie. Hotel nie prowadzi sprzedaży w formule All Inclusive, a pakiety zazwyczaj opierają się na śniadaniach lub wyżywieniu własnym dzięki obecności aneksów kuchennych w pokojach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu zewnętrznego oraz krytego basenu znajdującego się w strefie spa. Obiekt nie posiada aquaparku, zjeżdżalni ani animacji, a wstęp do strefy spa i siłowni jest dodatkowo płatny."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel nie dysponuje dedykowanym mini klubem dla najmłodszych gości. Z myślą o dzieciach przygotowano natomiast plac zabaw na terenie obiektu."
+  }
+ ],
+ "pros": [
+  "Przestronne pokoje i apartamenty z aneksami kuchennymi",
+  "Spokojna atmosfera w okolicy przystani jachtowej",
+  "Bliskość stacji kolejowej i historycznego centrum Lagos",
+  "Dobre warunki dla fanów golfu"
+ ],
+ "cons": [
+  "Konieczność spaceru na plażę oddaloną o około 1 km",
+  "Brak formuły All Inclusive",
+  "Dodatkowe opłaty za korzystanie ze strefy spa i krytego basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Meia Praia znajduje się w odległości około 1 km od hotelu, co wymaga 10-15 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe międzynarodowe lotnisko znajduje się w Faro i jest oddalone o około 80 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, hotel nie oferuje formuły All Inclusive. Pakiety obejmują najczęściej śniadania lub wyżywienie własne."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Marina de Lagos, Lote 20, 8600-315 Lagos, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 80,
+ "airportName": "Faro",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Restauracja",
+  "Bar przy basenie",
+  "Strefa spa",
+  "Siłownia",
+  "Plac zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "São Gonçalo de Lagos / Marina de Lagos",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "fani golfu"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standardowe studia",
+  "Apartamenty z 1 sypialnią (T1)",
+  "Apartamenty z 2 sypialniami (T2)",
+  "Apartamenty z 3 sypialniami (T3)"
+ ],
+ "rooms": 133,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.1116956,
+  "lon": -8.6726408,
+  "src": "osm"
+ },
+ "sources": [
+  "marinaclub.pt",
+  "mapcarta.com",
+  "google.com.ng",
+  "booking.com",
+  "travelweekly.com",
+  "hotellagos.net",
+  "choosethemoon.com",
+  "azoresgetaways.com"
+ ],
+ "updated": "2026-12-05"
+}

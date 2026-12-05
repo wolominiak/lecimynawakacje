@@ -1,0 +1,130 @@
+{
+ "id": 33543,
+ "slug": "jupiter-marina",
+ "name": "Jupiter Marina",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Portimao"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/jupiter-marina-obiekt-845378085-570-428.jpg",
+ "city": "Portimao",
+ "intro": [
+  "Jupiter Marina to czterogwiazdkowy hotel zlokalizowany w Portimao, w portugalskim regionie Algarve. Obiekt powstał w budynku dawnej przetwórni rybnej i został zaprojektowany w modnym stylu boho chic, oferując swoim gościom 150 pokoi i suit.",
+  "Hotel jest przeznaczony wyłącznie dla osób dorosłych powyżej 16. roku życia, co zapewnia kameralną i spokojną atmosferę. To doskonały wybór dla par oraz osób szukających relaksu w pobliżu nadrzecznej promenady i atrakcji turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 100 metrów od nadrzecznej promenady nad rzeką Arade oraz w niedalekiej odległości od przystani jachtowej i ścisłego centrum Portimão. Słynna, piaszczysta i publiczna plaża Praia da Rocha oddalona jest o około 1 kilometr. Dla gości przygotowano bezpłatny transport busem na plażę oraz opcje pikników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 150 pokoi i suit w kategoriach takich jak Classic, Superior oraz Deluxe, z których część oferuje widok na rzekę. Każdy pokój wyposażony jest w klimatyzację, telewizor ze Smart TV, sejf, minibar, zestaw do parzenia kawy i herbaty, bezpłatne Wi-Fi, łazienkę z suszarką oraz prywatny balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Facho, serwująca dania kuchni lokalnej i międzynarodowej, a także bar przy basenie na dachu oraz kawiarnia. Hotel nie oferuje klasycznego systemu All Inclusive, a najpopularniejszymi formami wyżywienia są śniadania lub śniadania z obiadokolacją, przy czym napoje do obiadokolacji à la carte nie są wliczone w cenę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Główną atrakcją jest basen infinity na dachu z widokiem na rzekę Arade, przy którym znajduje się bar. Do dyspozycji gości jest także całodobowa siłownia oraz strefa Soul SPA z basenem krytym, sauną, jacuzzi i gabinetami zabiegowymi. Z uwagi na profil adults only, w obiekcie nie ma animacji, zjeżdżalni ani udogodnień dla dzieci."
+  }
+ ],
+ "pros": [
+  "Basen infinity na dachu z widokiem",
+  "Kameralna atmosfera tylko dla dorosłych",
+  "Urokliwy design w stylu boho chic",
+  "Bogate śniadania w formie bufetu",
+  "Bezpłatny bus na plażę"
+ ],
+ "cons": [
+  "Odległość od plaży wynosi około 1 km",
+  "Dodatkowo płatny parking i strefa spa",
+  "Brak formuły All Inclusive",
+  "Obiadokolacje nie zawierają napojów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża Praia da Rocha znajduje się około 1 km od hotelu. Obiekt zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko w Faro jest oddalone o około 67 do 72 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych powyżej 16. roku życia."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Estrada da Rocha 2, 8500-804 Portimão",
+ "adultsOnly": true,
+ "airportKm": 70,
+ "airportName": "Faro",
+ "amenities": [
+  "basen infinity na dachu",
+  "basen kryty",
+  "spa",
+  "siłownia 24h",
+  "Wi-Fi",
+  "restauracja",
+  "bary",
+  "bus na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Praia da Rocha",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pory",
+  "dorośli",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic z klimatyzacją, balkonem i Wi-Fi",
+  "Superior z klimatyzacją, balkonem i Wi-Fi",
+  "Deluxe z widokiem i wyposażeniem standardowym",
+  "Suity z dodatkową przestrzenią"
+ ],
+ "rooms": 150,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.1286224,
+  "lon": -8.5338559,
+  "src": "osm"
+ },
+ "sources": [
+  "jupitermarinahotel.com",
+  "booking.com",
+  "naturehotels.org",
+  "britishairways.com",
+  "rickytravel.com",
+  "azoresgetaways.com",
+  "google.com.ng",
+  "jupiterhotelgroup.com"
+ ],
+ "updated": "2026-12-05"
+}

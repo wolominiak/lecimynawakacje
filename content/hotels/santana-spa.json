@@ -1,0 +1,136 @@
+{
+ "id": 264780,
+ "slug": "santana-spa",
+ "name": "Santana & Spa",
+ "country": "portugalia",
+ "place": [
+  "Portugalia"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001455003-570-428.jpg",
+ "city": "Vila do Conde",
+ "intro": [
+  "Santana & Spa to czterogwiazdkowy hotel położony w malowniczej miejscowości Vila do Conde w Portugalii. Obiekt usytuowany jest na wzniesieniu Monte Santana, skąd roztacza się ładny widok na rzekę Ave i okolicę. To kameralne miejsce oferujące 75 pokoi, które dobrze sprawdzi się na spokojny wypoczynek.",
+  "Hotel jest polecany przede wszystkim dla par, osób szukających wyciszenia oraz pielgrzymów wędrujących Szlakiem św. Jakuba. Połączenie strefy wellness oraz bliskości centrum miasta sprawia, że stanowi dobrą bazę wypadową do zwiedzania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 1 km od ścisłego centrum Vila do Conde oraz 20 km od lotniska w Porto. Najbliższe piaszczyste plaže, takie jak Praia Atlântica, znajdują się w odległości od 1,7 km do 3 km od obiektu. Plaża w tym rejonie jest ogólnodostępna, a nie prywatna hotelowa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W głównym budynku hotelowym znajduje się 75 pokoi w wersjach Single, Double, Twin oraz Suite, z których część posiada balkony lub tarasy z widokiem na rzekę. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, minibar oraz prywatną łazienkę. Wybrane pokoje dysponują także zestawem do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są trzy małe baseny na dachu z tarasami słonecznymi, czynne w sezonie od maja do października. Na terenie strefy spa znajduje się również duży, podgrzewany basen kryty. Obiekt nie posiada zjeżdżalni, aquaparku ani programu animacyjnego."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja Santa Clara, która serwuje dania kuchni portugalskiej, oraz bar. Hotel nie funkcjonuje w formule masowego All Inclusive, a standardowe rezerwacje obejmują zazwyczaj śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Spa i sport",
+   "text": "Strefa wellness oferuje saunę, jacuzzi, łaźnię turecką oraz gabinet zabiegów i masaży. Goście mogą korzystać także z sali fitness z widokiem na rzekę. Wstęp do wewnętrznej strefy spa dozwolony jest dla osób od 12. roku życia."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na rzekę i klasztor ze wzgórza",
+  "Relaksująca strefa spa z krytym basenem i jacuzzi",
+  "Bliskość ścisłego centrum Vila do Conde",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Widoczne ślady zużycia i starsze wnętrza wymagające odświeżenia",
+  "Oddalenie od plaży (od 1,7 km do 3 km)",
+  "Brak formuły All Inclusive",
+  "Brak animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Piaszczyste plaże oddalone są o około 1,7 km do 3 km od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Porto wynosi około 20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji, a wstęp do wewnętrznej strefy spa dozwolony jest od 12. roku życia."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Ile basenów znajduje się w hotelu?",
+   "a": "Hotel oferuje trzy małe baseny na dachu czynne sezonowo oraz jeden duży basen kryty w strefie spa."
+  }
+ ],
+ "address": "Monte Santana, 4480-188 Azurara / Vila do Conde, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Porto",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Sauna",
+  "Jacuzzi",
+  "Basen kryty",
+  "Baseny na dachu",
+  "Siłownia",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Azurara",
+ "bars": 1,
+ "beachDistanceM": 1700,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "pielgrzymi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Single",
+  "Double",
+  "Twin",
+  "Suite"
+ ],
+ "rooms": 75,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.2137631,
+  "lon": -8.6142814,
+  "src": "osm"
+ },
+ "sources": [
+  "santanahotel.pt",
+  "google.com",
+  "booking.com",
+  "google.pt",
+  "hotelsantana.com",
+  "hotels.com",
+  "trivago.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-05"
+}

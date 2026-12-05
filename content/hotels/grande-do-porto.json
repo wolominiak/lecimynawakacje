@@ -1,0 +1,127 @@
+{
+ "id": 30241,
+ "slug": "grande-do-porto",
+ "name": "Grande do Porto",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Porto"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/grande-do-porto-obiekt-845376776-570-428.jpg",
+ "city": "Porto",
+ "intro": [
+  "Hotel Grande do Porto to obiekt z 1880 roku o charakterze historycznym, zlokalizowany w samym sercu Porto, w dzielnicy Santo Ildefonso przy strefie pieszej Rua de Santa Catarina. Oferuje 94 pokoje mieszczące się w jednym zabytkowym budynku z wiktoriańską fasadą.",
+  "Obiekt jest polecany dla par, turystów nastawionych na zwiedzanie miasta oraz miłośników historycznej architektury. Hotel nie posiada udogodnień typowo plażowych czy rekreacyjnych, takich jak baseny czy animacje, lecz zapewnia komfortową bazę wypadową w centrum."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym historycznym centrum Porto przy popularnym deptaku Rua de Santa Catarina. Najbliższe lotnisko Francisco Sá Carneiro oddalone jest o około 15 kilometrów. Obiekt leży z dala od plaży i oceanu, w strefie miejskiej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 94 pokoi w typach Standard, Classic oraz Family. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD z kanałami satelitarnymi, minibar, sejf oraz biurko. Łazienki posiadają wannę lub prysznic, suszarkę do włosów oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja à la carte D. Pedro II serwująca dania kuchni portugalskiej oraz bar Windsor. Oferta wyżywienia obejmuje zazwyczaj śniadania w formie bufetu. Obiekt nie posiada formuły all inclusive."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "W obiekcie mieści się całodobowa sala fitness oraz sala masażu i zabiegów. Hotel nie dysponuje basenami, aquaparkiem, mini klubem ani animacjami. Na terenie całego budynku można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum przy deptaku",
+  "Wyjątkowy historyczny klimat i wiktoriańska fasada",
+  "Pomocny i życzliwy personel",
+  "Dostęp do całodobowej sali fitness"
+ ],
+ "cons": [
+  "Mniejszy metraż pokoi i kompaktowe łazienki",
+  "Twardsze materace i poduszki",
+  "Brak basenu oraz strefy wellness z prawdziwego zdarzenia",
+  "Brak plaży i udogodnień nadmorskich w pobliżu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży w historycznym centrum miasta, z dala od wybrzeża. W okolicy nie ma plaży hotelowej."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Francisco Sá Carneiro w Porto jest oddalone o około 15 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi i oferuje pokoje rodzinne, jednak nie posiada mini klubu, animacji ani brodzików."
+  }
+ ],
+ "address": "Rua de Santa Catarina 197, 4000-450 Porto",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Lotnisko Francisco Sá Carneiro",
+ "amenities": [
+  "Wi-Fi",
+  "Sala fitness",
+  "Sala masażu",
+  "Restauracja",
+  "Bar",
+  "Całodobowa recepcja",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Santo Ildefonso",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto",
+  "miłośnicy historycznej architektury",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1880,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Classic (Twin/Triple/Double)",
+  "Family"
+ ],
+ "rooms": 94,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.148027,
+  "lon": -8.6070405,
+  "src": "osm"
+ },
+ "sources": [
+  "historichotelsthenandnow.com",
+  "guestreservations.com",
+  "hotelporto.net",
+  "portugalgetaways.com",
+  "toursgonewild.com",
+  "trivago.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-05"
+}

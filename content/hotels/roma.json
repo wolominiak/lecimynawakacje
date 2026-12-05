@@ -1,0 +1,117 @@
+{
+ "id": 13142,
+ "slug": "roma",
+ "name": "Roma",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/roma-pokoj-1464760455-570-428.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Hotel Roma to obiekt o charakterze miejskim położony w stolicy Portugalii, Lizbonie, w dzielnicy Alvalade przy alei Avenida de Roma. Obiekt funkcjonuje od kilkudziesięciu lat i oferuje ponad 260 pokoi w jednym głównym budynku.",
+  "Hotel jest skierowany głównie do turystów nastawionych na zwiedzanie miasta oraz osób podróżujących w celach służbowych. Dzięki bliskości stacji metra stanowi dobrą bazę wypadową do odkrywania uroków regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w środku lądu, w granicach miasta Lizbona, co oznacza brak bezpośredniej bliskości plaż oceanicznych. Najbliższe plaże całego regionu są oddalone o kilkanaście lub kilkadziesiąt kilometrów i nie mają charakteru plaż hotelowych. Obiekt jest usytuowany około 2 do 5 km od portu lotniczego Humberto Delgado w Lizbonie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano ponad 260 pokoi zlokalizowanych w jednym budynku. W ofercie znajdują się pokoje standardowe jedno-, dwu- i trzyosobowe oraz apartamenty typu Junior Suite. Wszystkie pomieszczenia wyposażone są w klimatyzację, łazienkę oraz standardowe umeblowanie miejskie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar, które obsługują gości. Wyżywienie oferowane jest najczęściej w formie śniadań. Hotel nie posiada w swojej ofercie pakietu All Inclusive."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt nie posiada infrastruktury typowo resortowej, takiej jak baseny, aquapark, strefa dla dzieci, mini klub czy animacje. Jest to typowy hotel miejski polecany osobom, które szukają bazy noclegowej do zwiedzania miasta lub przyjeżdżają w celach biznesowych."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko stacji metra i komunikacji miejskiej",
+  "Pomocna obsługa hotelowa",
+  "Dostępne bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Miejski zgiełk w okolicy",
+  "Standard pamiętający wcześniejsze lata",
+  "Brak basenów i udogodnień resortowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży w centrum miasta, z dala od oceanu. Najbliższe plaże w regionie Lizbony są oddalone o kilkanaście lub kilkadziesiąt kilometrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy w Lizbonie jest oddalony o około 2 do 5 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji, ponieważ ma charakter typowo miejski."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, goście mogą korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Av. de Roma 33, 1749-074 Lisboa",
+ "adultsOnly": false,
+ "airportKm": 3.5,
+ "airportName": "Lotnisko Humberto Delgado w Lizbonie",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Alvalade",
+ "bars": 1,
+ "beachDistanceM": 15000,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "zwiedzanie miasta",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe jedno-, dwu- i trzyosobowe z klimatyzacją, łazienką i umeblowaniem miejskim",
+  "Apartamenty Junior Suite z klimatyzacją i łazienką"
+ ],
+ "rooms": 263,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 51.5252312,
+  "lon": -0.1263096,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelroma.pt",
+  "google.com",
+  "travelweekly.com",
+  "google.pt",
+  "businesstravelnews.com"
+ ],
+ "updated": "2026-12-05"
+}

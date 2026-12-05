@@ -1,0 +1,134 @@
+{
+ "id": 31695,
+ "slug": "the-vine",
+ "name": "The Vine",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/the-vine-basen-620572706-570-428.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Hotel The Vine to obiekt o charakterze butikowym, położony w centrum Funchal na Maderze. Nowoczesny budynek z 2008 roku wyróżnia się autorskim projektem architektonicznym i wnętrzami zaprojektowanymi przez znanych twórców.",
+  "Obiekt jest dedykowany głównie parom, dorosłym oraz osobom szukającym miejskiego wypoczynku połączonego ze zwiedzaniem i relaksem w spa, z zalecanym wiekiem dla dzieci od 9 lat."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym sercu Funchal przy ulicy Rua dos Aranhas 27-A. Obiekt jest oddalony o około 20 km od portu lotniczego na Maderze. Hotel nie posiada bezpośredniego dostępu do plaży ani własnej strefy plażowej, a najbliższe kąpieliska i marina znajdują się w odległości spaceru."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 79 pokoi w kilku standardach, takich jak pokoje Superior, Deluxe, Junior Suites oraz Design Suites. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor, minibar, sejf, zestaw do parzenia kawy i herbaty oraz szlafroki."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja gourmet Uva z widokiem panoramicznym, a także bar na dachu Pool Bar oraz Lobby Lounge. W ofertach nie ma tradycyjnej formuły All Inclusive, najczęściej dostępne są śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu infinity na dachu, który jest podgrzewany, oraz z basenu z hydromasażem. Hotel oferuje również luksusowe Vine Spa o powierzchni około 800 m2 z zabiegami winoterapii i hydroterapii, a także siłownię, saunę i łaźnie parowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel nie posiada dedykowanej strefy dla dzieci, miniklubu, animacji, zjeżdżalni ani aquaparku. Ze względu na butikowy i spokojny charakter obiektu, obowiązują tu ograniczenia wiekowe i zaleca się pobyt z dziećmi od 9 roku życia."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum Funchal",
+  "Wspaniały basen infinity na dachu z widokiem",
+  "Wysoka estetyka wnętrz i świetna kuchnia",
+  "Luksusowe spa z bogatą ofertą zabiegów"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak własnego terenu zielonego i ogrodu",
+  "Wyższe ceny usług i noclegów",
+  "Minimalistyczne sterowanie oświetleniem w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel mieści się w centrum miasta i nie ma bezpośredniego dostępu do plaży. Najbliższe nadmorskie kąpieliska oraz marina oddalone są o kilkadziesiąt do kilkuset metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego Madera do hotelu wynosi około 20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami. Do dyspozycji jest jeden basen infinity na dachu oraz basen z hydromasażem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest typowym obiektem rodzinnym. Brak tu animacji, miniklubu czy udogodnień dla najmłodszych, a pobyt zalecany jest dla dzieci od 9 lat."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, w hotelu można korzystać z bezpłatnego bezprzewodowego dostępu do internetu."
+  }
+ ],
+ "address": "Rua dos Aranhas 27-A, 9000-044 Funchal, Madera, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Port Lotniczy Madera",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Spa",
+  "Siłownia",
+  "Sauna",
+  "Restauracja",
+  "Bar",
+  "Windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "centrum Funchal",
+ "bars": 2,
+ "beachDistanceM": 500,
+ "beachType": "brak plaży bezpośrednio przy hotelu",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "zwiedzanie",
+  "relaks"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2008,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior (z widokiem na atrium lub miasto)",
+  "Deluxe",
+  "Junior Suites",
+  "Design Suites"
+ ],
+ "rooms": 79,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.6476276,
+  "lon": -16.9135173,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelthevine.com",
+  "google.pt",
+  "madeira-islandshotels.com",
+  "oyster.com",
+  "winetourismportugal.com",
+  "designertravel.co.uk",
+  "thehotelguru.com",
+  "a-spa.com"
+ ],
+ "updated": "2026-12-05"
+}

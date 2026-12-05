@@ -1,0 +1,125 @@
+{
+ "id": 10866,
+ "slug": "sol-e-mar",
+ "name": "Sol E Mar",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/sol-e-mar-plaza-obiekt-845328633-570-428.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Hotel Sol E Mar zlokalizowany jest w regionie Algarve w Portugalii, bezpośrednio w ścisłym centrum starego miasta w Albufeirze. Obiekt usytuowany jest nad samym brzegiem morza, co zapewnia bezpośredni dostęp do piaszczystej plaży oraz bliskość licznych miejskich atrakcji.",
+  "Jest to kameralny, starszy obiekt o charakterze Adults Only, przeznaczony wyłącznie dla dorosłych gości szukających wypoczynku bez dzieci. Hotel sprawdzi się dla par oraz osób ceniących bliskość życia nocnego i restauracji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży w sercu starego miasta w Albufeirze, tuż przy piaszczystej plaży Praia dos Pescadores / Praia do Túnel. Z budynku można zejść na piasek i promenadę bezpośrednio, między innymi za pomocą windy. Plaża jest publiczna i nie posiada prywatnej, dedykowanej strefy z leżakami należącej do hotelu. Odległość do lotniska w Faro wynosi około 30 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 68-74 pokoi zlokalizowanych w pięciopiętrowym budynku głównym. Wszystkie pokoje standardowe oraz suity posiadają prywatny balkon lub taras oraz widok na ocean. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, lodówkę, sejf oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działają dwie restauracje, w tym restauracja główna Sunrise serwująca dania w formie bufetu oraz restauracja à la carte Sunset. Goście mogą również korzystać z baru koktajlowego, baru przy tarasie oraz kawiarni. W ofercie obiektu nie ma klasycznej formuły All Inclusive, a najpopularniejsze opcje wyżywienia to śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada basenu zewnętrznego ani aquaparku, jednak goście mają do dyspozycji tarasy słoneczne oraz jeden kryty basen z widokiem na ocean. W obiekcie nie ma tradycyjnego centrum SPA ani siłowni. Wieczorami organizowana jest okazjonalna muzyka na żywo."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja w centrum starego miasta",
+  "Bezpośrednie sąsiedztwo piaszczystej plaży z dostępem windą",
+  "Pokoje z widokiem na ocean i prywatnym balkonem",
+  "Hotel przeznaczony wyłącznie dla dorosłych"
+ ],
+ "cons": [
+  "Starszy wystrój niektórych wnętrz i części wspólnych",
+  "Brak basenu zewnętrznego na terenie obiektu",
+  "Hałas z tętniącego życia nocnego w sezonie letnim",
+  "Brak prywatnej strefy plażowej i oferty All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, na którą można zjechać windą prosto z budynku."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Faro wynosi około 30 km, co daje około 30 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Obiekt nie posiada aquaparku ani basenu zewnętrznego, ale oferuje jeden basen kryty z widokiem na ocean."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel działa w formule Adults Only i jest przeznaczony wyłącznie dla osób dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Rua José Bernardino de Sousa, 8200-146 Albufeira, Portugalia",
+ "adultsOnly": true,
+ "airportKm": 30,
+ "airportName": "Lotnisko Faro",
+ "amenities": [
+  "Wi-Fi",
+  "basen kryty",
+  "tarasy słoneczne",
+  "windy",
+  "restauracja à la carte",
+  "bar koktajlowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare miasto, śródmieście",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "miłośników życia miejskiego"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1965,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 1988,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe z widokiem na ocean, balkonem i klimatyzacją",
+  "suity z widokiem na ocean, balkonem i lodówką"
+ ],
+ "rooms": 71,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0869355,
+  "lon": -8.2526066,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "mapcarta.com",
+  "oyster.com",
+  "baratahotels.com",
+  "hrs.com",
+  "guestreservations.com",
+  "travelweekly.com",
+  "travelocity.com"
+ ],
+ "updated": "2026-12-05"
+}

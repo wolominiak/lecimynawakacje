@@ -1,0 +1,122 @@
+{
+ "id": "x:portugalia:cerro mar atlantico",
+ "slug": "cerro-mar-atlantico",
+ "name": "Cerro Mar Atlantico",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/algarve/albufeira/cerro-mar-atlantico/7962/72dbe8518be52ca1e6dbf11b0bfd0e43_2-244.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Hotel Cerro Mar Atlantico położony jest w Portugalii, w regionie Algarve, na wzgórzu Cerro Malpique tuż obok historycznego centrum Albufeiry. Obiekt ma charakter rozległego aparthotelu zbudowanego w tradycyjnym stylu, oferującego apartamenty z aneksami kuchennymi.",
+  "Obiekt polecany jest przede wszystkim parom oraz rodzinom szukającym niezależności podczas urlopu i bliskości miejskich atrakcji, a także osobom ceniącym piękne widoki na ocean i okolicę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się na wzgórzu tuż obok Starego Miasta w Albufeirze, kilka minut spacerem od głównego placu. Odległość do publicznej, piaszczystej plaży wynosi około 500 do 900 metrów. Ze względu na położenie na wzniesieniu, droga powrotna z plaży prowadzi pod górę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 150 do 180 pokoi typu studio oraz apartamentów z jedną lub dwiema sypialniami i salonem. Każdy pokój wyposażony jest w klimatyzację, łazienkę, telewizor, sejf, balkon lub taras oraz aneks kuchenny z lodówką, kuchenką i naczyniami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna Monte Verde z widokiem na ocean oraz kilka barów, w tym bary przy basenach. Hotel najczęściej oferowany jest bez wyżywienia, ze śniadaniami lub w opcji z dwoma posiłkami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z kilku basenów zewnętrznych, krytego basenu podgrzewanego sezonowo oraz basenu dla dzieci. Na terenie obiektu działa również strefa spa z sauną i łaźnią parową, siłwnia oraz zewnętrzny kort tenisowy."
+  }
+ ],
+ "pros": [
+  "Wspaniałe panoramiczne widoki na ocean i miasto",
+  "Świetna lokalizacja blisko Starego Miasta",
+  "Duże i dobrze wyposażone apartamenty z balkonami",
+  "Miła obsługa i czystość na terenie obiektu"
+ ],
+ "cons": [
+  "Usytuowanie na stromym wzgórzu utrudniające powrót z plaży",
+  "Rozległa struktura obiektu",
+  "Dodatkowo płatny parking",
+  "Hałas w szczycie sezonu z uwagi na bliskość centrum"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 500 do 900 metrów, a droga powrotna prowadzi pod górę ze względu na położenie na wzgórzu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższym lotniskiem jest port lotniczny Faro, oddalony o około 40 do 45 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada dużego aquaparku ze zjeżdżalniami, ale oferuje kilka basenów zewnętrznych oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel chętnie odwiedzają rodziny z dziećmi, choć nie posiada on rozbudowanych, całodziennych animacji ani zorganizowanego mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi dostępne jest głównie w ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "Rua António Aleixo, 8200-091 Albufeira, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 42.5,
+ "airportName": "Port lotniczy Faro",
+ "amenities": [
+  "baseny zewnętrzne",
+  "basen kryty",
+  "restauracja",
+  "bary",
+  "spa",
+  "siłwnia",
+  "kort tenisowy",
+  "Wi-Fi w miejscach publicznych"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Wzgórze Cerro Malpique",
+ "bars": 3,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "szukający niezależności"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym",
+  "Apartament z jedną sypialnią i salonem",
+  "Apartament z dwiema sypialniami i salonem"
+ ],
+ "rooms": 165,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0910791,
+  "lon": -8.2518282,
+  "src": "osm"
+ },
+ "sources": [
+  "cerromar.com.pt",
+  "visitportugal.com"
+ ],
+ "updated": "2026-12-05"
+}

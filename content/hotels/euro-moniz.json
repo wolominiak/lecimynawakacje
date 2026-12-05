@@ -1,0 +1,126 @@
+{
+ "id": 25511,
+ "slug": "euro-moniz",
+ "name": "Euro Moniz",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Madera"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/euro-moniz-budynek-glowny-209493-570-428.jpg",
+ "city": "Porto Moniz",
+ "intro": [
+  "Hotel Euro Moniz to kameralny, trzygwiazdkowy obiekt położony w północno-zachodniej części Madery, w malowniczym miasteczku Porto Moniz. Został otwarty w 2001 roku i odnowiony w 2025 roku, oferując zakwaterowanie w budynku liczącym 5 pięter i łącznie 33 pokoje.",
+  "Obiekt znajduje się w sąsiedztwie słynnych naturalnych basenów wulkanicznych oraz tras pieszych w rezerwacie Laurisilva. Jest polecany przede wszystkim dla par, osób szukających spokoju oraz miłośników turystyki pieszej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się przy ulicy Rua dos Alfarrobeiras 4 w ścisłym centrum miasteczka Porto Moniz, zaledwie kilka minut spacerem od lokalnych sklepów i restauracji. Odległość do znanych naturalnych basenów lawowych wynosi od 100 do 350 metrów. W okolicy nie ma tradycyjnej piaszczystej plaży hotelowej, ponieważ wybrzeże ma charakter klifowy, a kąpiel odbywa się w naturalnych basenach z betonowymi i skalnymi platformami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 33 pokoi w kilku typach, w tym pokoje Twin z widokiem na góry lub na morze (z balkonem lub bez) oraz bardziejprzestrzenne Junior Suite. Na wyposażenie pokoi składa się klimatyzacja, telewizor z płaskim ekranem i kanałami kablowymi, sejf oraz łazienka z prysznicem lub wanną i suszarką do włosów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu do dyspozycji gości jest 1 kryty, podgrzewany basen z jacuzzi i whirlpool. Hotel nie dysponuje zewnętrznymi basenami, zjeżdżalniami ani aquaparkiem. Strefa relaksu obejmuje również płatną strefę spa z sauną, łaźnią parową oraz ofertą masaży."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje salę śniadaniową, w której serwowane są posiłki w formie bufetu, a także bar lub koktajl bar i salon klubowy. W hotelu nie ma formuły All Inclusive, a najczęstsze pakiety obejmują śniadania lub śniadania z obiadokolacjami."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko naturalnych basenow wulkanicznych i centrum",
+  "Kameralna atmosfera i czystosc w obiekcie",
+  "Kryty, podgrzewany basen z jacuzzi",
+  "Pomocny personel i smaczne sniadania",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak tradycyjnej piaszczystej plazy",
+  "Brak basenow zewnetrznych, aquaparku i animacji",
+  "Brak lodowek w niektórych pokojach",
+  "Brak tradycyjnej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel jest zlokalizowany ok. 100 - 350 metrów od słynnych naturalnych basenów lawowych w Porto Moniz. W okolicy nie ma klasycznej piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość z hotelu do lotniska Cristiano Ronaldo na Maderze wynosi około 60 - 66 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu dla dzieci, animacji ani zewnętrznych basenów, dlatego jest polecany głównie parom, osobom szukającym spokoju i miłośnikom wędrówek."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Rua dos Alfarrobeiras 4, 9270-095 Porto Moniz, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 63,
+ "airportName": "Cristiano Ronaldo Airport",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen kryty podgrzewany",
+  "Jacuzzi",
+  "Sauna",
+  "Łaźnia parowa",
+  "Sala śniadaniowa",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Porto Moniz",
+ "bars": 1,
+ "beachDistanceM": 225,
+ "beachType": "klifowa i naturalne baseny skalne",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "miłośnicy pieszych wędrówek"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2001,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2025,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje Twin z widokiem na góry lub morze, z balkonem lub bez",
+  "Junior Suite"
+ ],
+ "rooms": 33,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.8671013,
+  "lon": -17.1689827,
+  "src": "osm"
+ },
+ "sources": [
+  "hoteleuromoniz.com",
+  "google.ca",
+  "jet2holidays.com",
+  "reserving.com",
+  "expedia.com",
+  "azoresgetaways.com",
+  "kayak.co.uk",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

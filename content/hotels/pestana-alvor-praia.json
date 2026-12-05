@@ -1,0 +1,122 @@
+{
+ "id": 10834,
+ "slug": "pestana-alvor-praia",
+ "name": "Pestana Alvor Praia",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Praia de Alvor"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/pestana-alvor-praia-obiekt-basen-plaza-845256133-570-428.jpg",
+ "city": "Alvor",
+ "intro": [
+  "Pestana Alvor Praia to pięciogwiazdkowy hotel położony w portugalskim regionie Algarve, w miejscowości Alvor, w dzielnicy Prainha. Obiekt usytuowany jest na malowniczym klifie bezpośrednio nad piaszczystą plażą Praia dos Três Irmãos, oferując kaskadową architekturę i rozległy teren z ogrodami.",
+  "Hotel jest polecany zarówno dla par szukających spokojnego wypoczynku, jak i dla rodzin z dziećmi. Dzięki swojej lokalizacji stanowi dobrą bazę wypadową do zwiedzania okolicy oraz korzystania z uroków wybrzeża Atlantyku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży na klifie bezpośrednio przy piaszczystej plaży Praia dos Três Irmãos. Goście mogą zjechać na plażę bezpośrednio z terenu hotelu za pomocą panoramicznej windy. Odległość do międzynarodowego lotniska w Faro wynosi około 74-77 km, do centrum Alvor jest około 1 km, a do Portimão około 5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się ponad 200 pokoi w budynku głównym, który został gruntownie odnowiony w 2016 roku. Dostępne są typy pokoi takie jak Deluxe, Superior oraz Suite z widokiem na ogród lub ocean. Standardowe wyposażenie obejmuje klimatyzację, łazienkę, telewizję, sejf, minibar, telefon oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działają restauracja główna Almofariz oraz restauracja a la carte SUL - Southern Flavours. Do dyspozycji gości są również dwa bary: Ocean Bar przy basenie oraz Bar D. Henrique wewnątrz budynku. W zależności od oferty dostępne są wyżywienie ze śniadaniami, śniadania i obiadokolacje lub All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny z widokiem na ocean, kryty basen w strefie spa oraz brodzik dla dzieci. Hotel nie posiada zjeżdżalni ani aquaparku. Centrum spa oferuje saunę, łaźnię turecką, jacuzzi oraz masaže, a dla aktywnych przygotowano siłownię i kort tenisowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik, plac zabaw, minigolf oraz sezonowy miniklub działający między innymi od czerwca do września. Rozległy teren hotelowy sprzyja rodzinnym spacerom."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na ocean z klifu",
+  "Bezpośredni zjazd panoramiczną windą na plażę",
+  "Bliskość urokliwego miasteczka Alvor",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Starsza infrastruktura w niektórych zakamarkach budynku",
+  "Wyższe ceny w sezonie turystycznym",
+  "Leżaki i parasole na publicznej plaży dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio na klifie nad plażą, a na sam dół można zjechać windą z terenu obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do międzynarodowego lotniska w Faro wynosi około 74-77 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast basen zewnętrzny, kryty basen oraz brodzik."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, plac zabaw, minigolf oraz sezonowy miniklub."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Praia de Alvor, 8500-802 Alvor, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 75.5,
+ "airportName": "Lotnisko Faro",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "kort tenisowy",
+  "restauracja a la carte",
+  "winda na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Prainha",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1967,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje typu Deluxe",
+  "pokoje typu Superior",
+  "pokoje typu Suite z widokiem na ogród lub ocean"
+ ],
+ "rooms": 210,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.1209095,
+  "lon": -8.5799701,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-05"
+}

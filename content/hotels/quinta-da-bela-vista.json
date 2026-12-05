@@ -1,0 +1,123 @@
+{
+ "id": 31231,
+ "slug": "quinta-da-bela-vista",
+ "name": "Quinta Da Bela Vista",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/quinta-da-bela-vista-basen-obiekt-1807210244-570-428.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Quinta Da Bela Vista to pięciogwiazdkowy hotel mieszczący się w zabytkowej rezydencji z 1844 roku, położony w dzielnicy São Martinho w mieście Funchal na Maderzie. Obiekt otoczony jest rozległym, parkowo-botanicznym ogrodem i oferuje panoramiczne widoki na zatokę Funchal.",
+  "Kameralny obiekt z 89 pokojami skupia się na spokojnym wypoczynku w otoczeniu natury. Hotel nie jest przeznaczony wyłącznie dla dorosłych, jednak ze względu na brak udogodnień dla najmłodszych polecany jest przede wszystkim parom i osobom szukającym ciszy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się na stromym wzgórzu, około 2 do 2,5 km od centrum Funchal oraz 16 do 20 km od lotniska im. Cristiano Ronaldo. Najbliższe kąpieliska morskie i plaża oddalone są o około 2-3 km, a sam obiekt nie posiada własnej plaży. Dla wygody gości hotel zapewnia bezpłatny bus kursujący do centrum miasta."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 89 pokoi w różnych wariantach, takich jak pokoje jednoosobowe, Standard, Superior, Deluxe z balkonem, Junior Suite oraz Penthouse. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor satelitarny, minibar, sejf, łazienkę z suszarką oraz bezpłatne Wi-Fi. Większość pokoi posiada balkon lub taras z widokiem na ogród, góry lub ocean."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracja główna i à la carte w budynku Manor House, restauracja z barami pianistycznymi oraz bar przy basenie Casinha dos Prazeres. Hotel nie oferuje formuły All Inclusive, a standardowe pakiety wyżywienia obejmują śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego dużego, podgrzewanego basenu zewnętrznego oraz bezpłatnego Wi-Fi na terenie całego obiektu. Zaplecze rekreacyjne obejmuje siłownię, zewnętrzny kort tenisowy oraz strefę spa z jacuzzi, sauną i gabinetem masażu na zamówienie."
+  }
+ ],
+ "pros": [
+  "Przepiękne i zadbane ogrody botaniczne",
+  "Wspaniałe widoki na zatokę Funchal",
+  "Miła i pomocna obsługa",
+  "Bezpłatny bus do centrum miasta"
+ ],
+ "cons": [
+  "Wystrój niektórych wnętrz trąci myszką i wymaga odświeżenia",
+  "Położenie na stromym wzgórzu z dala od plaży",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaża i najbliższe kąpieliska morskie są oddalone o około 2-3 km od hotelu i nie są to plaże prywatne."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczny Madera w Funchal znajduje się w odległości około 16-20 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani stref dla dzieci, dlatego nie jest to typowy obiekt rodzinny."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Caminho do Avista Navios 4, 9000-129 Funchal",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Port lotniczy Madera im. Cristiano Ronaldo",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "podgrzewany basen",
+  "siłownia",
+  "spa",
+  "sauna",
+  "jacuzzi",
+  "kort tenisowy",
+  "restauracja",
+  "bar",
+  "bus do centrum"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "São Martinho",
+ "bars": 2,
+ "beachDistanceM": 2500,
+ "beachType": "brak danych",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1844,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2007,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje jednoosobowe (Single/Superior Single)",
+  "pokoje Standard/Garden View",
+  "pokoje Superior/Deluxe z balkonem",
+  "Junior Suite",
+  "Panoramic Junior Suite",
+  "Penthouse"
+ ],
+ "rooms": 89,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.647607,
+  "lon": -16.9359914,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-05"
+}
