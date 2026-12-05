@@ -1,0 +1,127 @@
+{
+ "id": 23465,
+ "slug": "eden-resort",
+ "name": "Eden Resort",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/eden-resort-pokoj-167718-570-428.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Eden Resort to czterogwiazdkowy kompleks położony w malowniczej miejscowości Albufeira w regionie Algarve w Portugalii. Obiekt zajmuje rozległy teren o powierzchni jedenastu hektarów i składa się z niskich apartamentów, domków oraz willi.",
+  "Hotel ma charakter rodzinny i oferuje bogatą infrastrukturę rekreacyjną oraz apartamentową formę wypoczynku. Jest polecany przede wszystkim rodzinom z dziećmi oraz osobom poszukującym spokojnego otoczenia z dala od miejskiego zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Albufeiri, około 1,5 do 2 kilometrów od ścisłego centrum oraz Starego Miasta. Najbliższa piaszczysta plaża oddalona jest o około 2 do 2,5 kilometra. Dla gości organizowana jest bezpłatna usługa transportowa busem, ponieważ plaża jest ogólnodostępna, a leżaki i ręczniki są zazwyczaj dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 190 do 196 jednostkami mieszkalnymi w formie apartamentów Suite z jedną lub dwiema sypialniami oraz willi. Wszystkie pokoje wyposażone są w klimatyzację, telewizor LCD, w pełni wyposażony aneks kuchenny z lodówką, łazienkę z suszarką, sejf oraz balkon lub taras. Wybrane wille posiadają także prywatne baseny."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu, restauracja a la carte oraz kilka barów, w tym bar przy basenie. Formuła All Inclusive obejmuje główne posiłki w formie bufetu, wybrane przekąski, lokalne napoje bezalkoholowe i alkoholowe oraz lody w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się trzy baseny zewnętrzne, w tym strefa tylko dla dorosłych, oraz basen kryty podgrzewany sezonowo. Goście mogą korzystać z centrum spa z sauną i łaźnią parową, wielofunkcyjnego boiska sportowego oraz dzienne i wieczorne programy animacyjne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wodną strefę atrakcji Aqua Fun Park oraz Splash Park. Na terenie hotelu działa również mini klub przeznaczony dla dzieci w wieku od 4 do 11 lat, czynny w sezonie."
+  }
+ ],
+ "pros": [
+  "Rozległy i zadbany teren o powierzchni 11 hektarów",
+  "Bogata infrastruktura i atrakcje dla dzieci",
+  "Bezpłatny transport busem na plażę",
+  "Dobrze wyposażone apartamenty z aneksami kuchennymi"
+ ],
+ "cons": [
+  "Dość duża odległość od plaży i centrum wymagająca transportu",
+  "Leżaki i ręczniki plażowe są zazwyczaj dodatkowo płatne",
+  "Głośna atmosfera wokół basenów w sezonie letnim"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Najbliższa piaszczysta plaża oddalona jest o około 2-2,5 km, ale hotel zapewnia bezpłatny transport bus."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko w Faro znajduje się w odległości około 35 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie dla dzieci?",
+   "a": "Tak, na terenie obiektu znajduje się wodna strefa atrakcji dla dzieci Aqua Fun Park oraz Splash Park."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla rodzin z dziećmi?",
+   "a": "Tak, hotel ma profil typowo rodzinny i oferuje mini klub, baseny dedykowane rodzinom oraz strefy wodne."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Loteamento da Quinta da Bolota, Lote 2, 8200-314 Albufeira, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Lotnisko w Faro",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Basen kryty",
+  "Baseny zewnętrzne",
+  "Boisko wielofunkcyjne",
+  "Bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Vale de Santa Maria / Quinta da Bolota",
+ "bars": 3,
+ "beachDistanceM": 2250,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "wypoczynek w formule apartamentowej"
+ ],
+ "gym": null,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2010,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Apartamenty typu Suite z 1 lub 2 sypialniami z aneksem kuchennym",
+  "Wille V2 i V3, wybrane z prywatnym basenem"
+ ],
+ "rooms": 193,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.1021862,
+  "lon": -8.2612252,
+  "src": "osm"
+ },
+ "sources": [
+  "edenresort.pt",
+  "oyster.com",
+  "hotelsalgarve.net",
+  "mapcarta.com",
+  "hotels.com",
+  "edenvillasapartments.com",
+  "trip.com",
+  "hotelsalbufeira365.com"
+ ],
+ "updated": "2026-12-05"
+}

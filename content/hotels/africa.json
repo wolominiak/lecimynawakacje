@@ -1,0 +1,122 @@
+{
+ "id": 7688,
+ "slug": "africa",
+ "name": "Africa",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Rodos"
+ ],
+ "stars": 2,
+ "photo": "/no-index/hotel/africa-obiekt-budynek-glowny-teren-hotelu-997472072-570-428.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Hotel Africa znajduje się w Grecji na wyspie Rodos, w centralno-zachodniej części miasta Rodos przy ulicy Alexandrou Diakou. Obiekt ma charakter miejski i mieści się w 5-piętrowym budynku z windą, oferując 76 pokoi.",
+  "Ten budżetowy hotel jest polecany przede wszystkim dla par oraz osób, które szukają dogodnej bazy wypadowej do zwiedzania Starego Miasta i podróżowania po wyspie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest usytuowany w ścisłym centrum miasta Rodos, zaledwie kilkaset metrów od murów Starego Miasta i portu Mandraki. Od publicznej, piaszczysto-żwirowej plaży Akti Kanari dzieli go dystans około 60 do 100 metrów. Na plaży leżaki oraz parasole są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jedno-, dwu- i trzyosobowe. Każdy z nich został wyposażony w balkon, indywidualnie sterowaną klimatyzację, łazienkę z prysznicem i suszarką do włosów. W pokojach znajduje się także telewizor satelitarny, lodówka oraz telefon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt dysponuje salą śniadaniową oraz barem lub kawiarnią serwującą napoje i przekąski. Oferty biur podróży obejmują zazwyczaj śniadania w formie bufetu typu BB. W hotelu nie ma opcji All Inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Na terenie miejskiego, zwartego obiektu nie ma basenu, zjeżdżalni, aquaparku ani zaplecza do sportów. Hotel nie posiada również siłowni, mini klubu, animacji czy klasycznej strefy spa. Goście mogą korzystać z bezpłatnego Wi-Fi w miejscach ogólnodostępnych."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i Starego Miasta",
+  "Pomocna obsługa",
+  "Utrzymana czystość w obiekcie",
+  "Bliskość portu Mandraki i bazy komunikacyjnej"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Skromne śniadania",
+  "Hałas z ulicy wynikający z miejskiego położenia",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży Akti Kanari wynosi około 60 do 100 metrów."
+  },
+  {
+   "q": "Jak daleko znajduje się lotnisko?",
+   "a": "Port lotniczny Rodos oddalony jest o około 15 do 17 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada zaplecza dla dzieci, animacji ani mini klubu, dlatego jest skierowany głównie do dorosłych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "ul. Alexandrou Diakou 63, 851 00 Rodos",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Port lotniczy Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "Winda",
+  "Bar",
+  "Sala śniadaniowa",
+  "Indywidualna klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica centralna/zachodnia część miasta",
+ "bars": 1,
+ "beachDistanceM": 80,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "podróż budżetowa"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój jednoosobowy z balkonem, klimatyzacją, łazienką, TV, lodówką i telefonem",
+  "Pokój dwuosobowy z balkonem, klimatyzacją, łazienką, TV, lodówką i telefonem",
+  "Pokój trzyosobowy z balkonem, klimatyzacją, łazienką, TV, lodówką i telefonem"
+ ],
+ "rooms": 76,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4495433,
+  "lon": 28.2167571,
+  "src": "osm"
+ },
+ "sources": [
+  "rodos-hotels.com",
+  "travelyalla.com",
+  "grhotels.gr",
+  "onthebeach.ie",
+  "tripmasters.com",
+  "travel-rhodes.com"
+ ],
+ "updated": "2026-12-05"
+}

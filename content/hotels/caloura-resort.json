@@ -1,0 +1,123 @@
+{
+ "id": 25509,
+ "slug": "caloura-resort",
+ "name": "Caloura Resort",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Azory"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001582347-570-428.jpg",
+ "city": "Água de Pau",
+ "intro": [
+  "Caloura Resort to czterogwiazdkowy hotel położony na wyspie São Miguel w archipelagu Azorów, w malowniczej miejscowości Água de Pau. Obiekt usytuowany jest bezpośrednio nad Oceanem Atlantyckim, w otoczeniu chronionego rezerwatu przyrody na stromym klifie.",
+  "Hotel oferuje spokojną atmosferę i wspaniałe widoki na ocean, co czyni go idealnym wyborem dla par, miłośników przyrody, trekkingu oraz osób szukających wyciszenia z dala od zgiełku miast."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży nad samym oceanem w sąsiedztwie rezerwatu przyrody, około 21-22 km od lotniska w Ponta Delgada. Goście mają bezpośredni dostęp do oceanu i wulkanicznych basenów naturalnych zejściem ze skał lub pomostu. Publiczna, piaszczysta plaża Baixa d'Areia znajduje się w odległości około 6 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 80 przestronnych pokoi, w tym wersje typu Classic z widokiem na morze, Superior, pokoje rodzinne oraz suity. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon lub taras z widokiem na ocean, telewizor, sejf, minilodówkę, zestaw do parzenia kawy i herbaty oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu znajduje się restauracja serwująca dania w formie bufetu oraz a la carte z opcjami wegetariańskimi, a także bar przy basenie. Standardowe oferty obejmują najczęściej śniadania lub częściowe wyżywienie, a hotel nie posiada klasycznej formy All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden odkryty basen zewnętrzny z widokiem na ocean, otoczony leżakami. Miłośnicy aktywnego wypoczynku mogą korzystać z siłwni, sauny oraz kortu tenisowego, a także zamówić masaże. Obiekt nie posiada zjeżdżalni, aquaparku, mini klubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na ocean ze wszystkich pokoi",
+  "Unikalne otoczenie wulkaniczne i bliskość przyrody",
+  "Spokojna atmosfera sprzyjająca relaksowi",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Oddalenie od głównych miast i sklepów, przez co wymagane jest wypożyczenie samochodu",
+  "Duża liczba schodów i położenie na pochyłym terenie",
+  "Brak formuły All Inclusive oraz brak animacji i zjeżdżalni dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Do piaszczystej plaży publicznej Baixa d'Areia jest około 6 minut spacerem. Hotel posiada także bezpośredni dostęp do oceanu i wulkanicznych basenów naturalnych."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Międzynarodowe lotnisko w Ponta Delgada oddalone jest o około 21-22 km, co stanowi dojazd w granicach 20-25 minut samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości jest jeden odkryty basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny, jednak ze względu na brak animacji, mini klubu oraz dużą liczbę schodów na pochyłym terenie jest polecany głównie dorosłym i parom szukającym ciszy."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Rua do Jubileu 27, 9560-206 Água de Pau",
+ "adultsOnly": false,
+ "airportKm": 22,
+ "airportName": "Lotnisko Ponta Delgada",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Sauna",
+  "Kort tenisowy",
+  "Masaże",
+  "Parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Caloura",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta oraz wulkaniczne baseny naturalne",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "osoby szukające ciszy i spokoju",
+  "miłośników trekkingu i nurkowania"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic z widokiem na morze",
+  "Superior z widokiem na morze",
+  "Pokoje rodzinne",
+  "Suity"
+ ],
+ "rooms": 80,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7147016,
+  "lon": -25.5149506,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.py",
+  "azores.com",
+  "booking.com",
+  "comejoinmyjourney.com",
+  "mapcarta.com",
+  "visit-azores.info"
+ ],
+ "updated": "2026-12-05"
+}

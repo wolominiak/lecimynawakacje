@@ -1,0 +1,123 @@
+{
+ "id": 21457,
+ "slug": "athena",
+ "name": "Athena",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Rodos"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/athena-obiekt-1492801594-570-428.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Hotel Athena znajduje się w Grecji, w ścisłym centrum miasta Rodos, w pobliżu portu Mandraki oraz historycznego Starego Miasta. Obiekt oferuje 124 pokoje zlokalizowane w jednym głównym budynku wielokondygnacyjnym z windami.",
+  "Obiekt jest polecany głównie dla par oraz osób, które szukają wygodnej bazy wypadowej do zwiedzania wyspy i zabytków pieszo. To miejski hotel o standardzie 3 gwiazdek, który sprawdzi się podczas aktywnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 50 do 150 metrów od znanej miejskiej plaży Elli. Jest to plaża piaszczysto-żwirowa, publiczna, na której leżaki i parasole są dostępne za dodatkową opłatą. Międzynarodowy port lotniczony w Rodos oddalony jest o około 14 do 17 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe jedno-, dwu- i trzyosobowe wyposażone w klimatyzację, łazienkę z wanną lub prysznicem, suszarkę do włosów, telewizję satelitarną, telefon, lodówkę oraz balkon w większości pokoi. Korzystanie z sejfu wiąże się z dodatkową opłatą. Warto pamiętać, że część pomieszczeń przeszła renowację, a inne mają starsze wyposażenie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, która serwuje codzienne śniadania w formie bufetu amerykańskiego. Do dyspozycji gości jest również bar przy basenie oferujący napoje oraz przekąski. Standardowa oferta w biurach podróży obejmuje głównie sam ily posiłki w formule ze śniadaniami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu słodkowodnego z ograniczoną przestrzenią wokół niego. Hotel nie posiada krytych basenów, podgrzewanej wody, zjeżdżalni ani aquaparku. Na miejscu nie ma również profesjonalnego centrum SPA, siłowni, animacji czy mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja blisko plaży i Starego Miasta",
+  "Miła i pomocna obsługa",
+  "Utrzymany porządek i czystość w obiekcie",
+  "Dogodna baza wypadowa do zwiedzania"
+ ],
+ "cons": [
+  "Zróżnicowany standard pokoi, część wymaga odświeżenia",
+  "Głośniej pracująca instalacja w starszych łazienkach",
+  "Wolno działające windy w godzinach szczytu",
+  "Ograniczona przestrzeń wokół basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Hotel dzieli od miejskiej plaży Elli zaledwie około 50-150 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczony im. Diagorasa w Rodos znajduje się w odległości około 14-17 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani animacji, ale jest dobrym wyborem na zwiedzanie miasta."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Bezpłatne Wi-Fi jest dostępne w ogólnodostępnych przestrzeniach hotelowych."
+  }
+ ],
+ "address": "ul. Leontos Georgiou 27 (27th G. Leontos Street), 851 00 Rodos",
+ "adultsOnly": false,
+ "airportKm": 15.5,
+ "airportName": "Port lotniczy Rodos",
+ "amenities": [
+  "Wi-Fi w miejscach publicznych",
+  "Windy",
+  "Bar przy basenie",
+  "Basen zewnętrzny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "pobliże portu Mandraki",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "aktywnie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój standardowy jednoosobowy",
+  "Pokój standardowy dwuosobowy",
+  "Pokój standardowy trzyosobowy"
+ ],
+ "rooms": 124,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 51.5159914,
+  "lon": -0.1718148,
+  "src": "osm"
+ },
+ "sources": [
+  "xo.gr",
+  "skyscanner.net",
+  "tui.pl",
+  "google.gr",
+  "myhotels.sa",
+  "trivago.pl",
+  "reserve-online.net",
+  "fly.pl"
+ ],
+ "updated": "2026-12-05"
+}

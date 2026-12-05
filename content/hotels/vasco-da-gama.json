@@ -1,0 +1,128 @@
+{
+ "id": 4323,
+ "slug": "vasco-da-gama",
+ "name": "Vasco Da Gama",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Monte Gordo"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/vasco-da-gama-basen-1461048975-570-428.jpg",
+ "city": "Monte Gordo",
+ "intro": [
+  "Hotel Vasco Da Gama to trzykwiazdkowy obiekt położony w portugalskim regionie Algarve, bezpośrednio przy piaszczystej plaży w miejscowości Monte Gordo. Obiekt mieści się w jednym głównym budynku otwartym w latach 60. XX wieku i oferuje 186 pokoi z widokiem na ląd lub ocean. To propozycja o tradycyjnym charakterze, usytuowana około kilometra od ścisłego centrum miasta.",
+  "Obiekt jest polecany głównie parom szukającym spokojnego wypoczynku oraz starszym podróżnym. Dzięki bezpośredniemu sąsiedztwu szerokiej plaży z wydmami oraz podstawowemu zapleczu rekreacyjnemu, hotel zapewnia warunki do wypoczynku nad oceanem bez miejskiego zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży publicznej z charakterystycznymi wydmami, na którą wychodzi się bezpośrednio z terenu hotelu. Plaża nie jest prywatna, a korzystanie z leżaków i parasoli wiąże się zazwyczaj z dodatkową opłatą. Odległość do ścisłego centrum Monte Gordo wynosi około 1 kilometra, natomiast międzynarodowe lotnisko w Faro oddalone jest o około 60 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W 186 pokojach dwuosobowych, z których roztacza się widok na ląd lub ocean, na gości czeka podstawowe wyposażenie. Każdy pokój posiada klimatyzację, łazienkę z wanną lub prysznicem, telewizor z płaskim ekranem, sejf oraz minibar lub lodówkę. Do dyspozycji jest także prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne obejmuje restaurację główną serwującą posiłki w formie bufetu, restaurację lub snack bar przy plaży oraz bar przy basenie. Standardowe oferty turystyczne najczęściej uwzględniają wyżywienie typu śniadania lub śniadania z obiadokolacją. Obiekt nie prowadzi klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny oraz brodzik dla najmłodszych, jednak brak informacji o podgrzewaniu wody lub basenie krytym. Goście mogą korzystać ze strefy fitness, sali masażu, dwóch kortów tenisowych oraz minigolfa. Wieczorami organizowane są okazjonalne programy rozrywkowe oraz muzyka na żywo, a na terenie całego obiektu działa darmowe Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy szerokiej piaszczystej plaży",
+  "Bliskość ścisłego centrum Monte Gordo",
+  "Miła obsługa i smaczne śniadania",
+  "Udogodnienia sportowe, takie jak korty tenisowe i minigolf"
+ ],
+ "cons": [
+  "Starsze, przestarzałe wnętrza i armatura wymagające modernizacji",
+  "Mniejsze rozmiary pokoi",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Brak klasycznej oferty All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży publicznej, z bezpośrednim wyjściem z terenu obiektu."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Faro wynosi około 60 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt dysponuje basenem zewnętrznym oraz brodzikiem dla dzieci, ale nie posiada aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel oferuje brodzik oraz plac zabaw dla dzieci, jednak ze względu na swój profil i opinie jest polecany głównie parom i starszym podróżnym szukającym spokoju."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Av. Infante D. Henrique 1, 8900-412 Monte Gordo",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Lotnisko Faro",
+ "amenities": [
+  "basen zewnętrzny",
+  "brodzik dla dzieci",
+  "restauracja bufetowa",
+  "bary",
+  "strefa fitness",
+  "korty tenisowe",
+  "minigolf",
+  "strefa masażu",
+  "plac zabaw",
+  "darmowe Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Algarve",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "starsze osoby",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1960,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje dwuosobowe z widokiem na ląd lub ocean, wyposażone w klimatyzację, łazienkę z wanną lub prysznicem, telewizor z płaskim ekranem, sejf, minibar lub lodówkę oraz balkon lub taras"
+ ],
+ "rooms": 186,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 15.3731432,
+  "lon": 73.833213,
+  "src": "osm"
+ },
+ "sources": [
+  "bookafly.com",
+  "thomascook.com",
+  "vascodagamahotel.com",
+  "oyster.com",
+  "sunshine.co.uk",
+  "billabook.com",
+  "guestreservations.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,117 @@
+{
+ "id": 31241,
+ "slug": "summer-beach",
+ "name": "Summer Beach",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Georgioupolis"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/summer-beach-teren-hotelu-1504769073-570-428.jpg",
+ "city": "Georgioupolis",
+ "intro": [
+  "Hotel Summer Beach położony jest w miejscowości Georgioupolis w regionie Apokoronas na północno-zachodniej Krecie w Grecji. Obiekt znajduje się w pobliżu zatoki Almyros oraz centrum malowniczej wioski, co zapewnia dogodny dostęp do lokalnych atrakcji.",
+  "Jest to kameralny obiekt o spokojnym charakterze, polecany szczególnie dla par oraz osób poszukujących wypoczynku blisko urokliwej greckiej miejscowości. Hotel przyjmuje rodziny z dziećmi, choć oferuje ograniczoną infrastrukturę rekreacyjną."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel oddalony jest od piaszczystej plaży Georgioupolis Beach o około 150-200 metrów, co pozwala na dojście w zaledwie 2 minuty spacerem. Plaża jest publiczna, a leżaki i ręczniki plażowe dostępne są za dodatkową opłatą. Najbliższe międzynarodowe lotnisko w Chanii znajduje się w odległości około 34-47 km od obiektu."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się odświeżone pokoje oraz nowo wyremontowane suity, w tym pokoje dwuosobowe Superior Standard, pokoje rodzinne Superior Family oraz suity Premium i Premium Seaside. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z suszarką do włosów i ręcznikami, sejf oraz balkon lub taras z widokiem na morze, góry lub ogród."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa główna restauracja Neorio, w której serwowane są śniadania w formie bufetu oraz kolacje oparte na kuchni greckiej i międzynarodowej. Do dyspozycji gości jest również bar przy basenie czynny w ciągu dnia. Dostępne pakiety żywieniowe obejmują zazwyczaj śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest sezonowy odkryty basen zewnętrzny z tarasem słonecznym oraz strefa spa oferująca zabiegi pielęgnacyjne, saunę, jacuzzi i kryty basen w obiekcie powiązanym. Obiekt nie posiada dużego aquaparku ani profesjonalnej, dużej siłowni. Na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Świetna, centralna lokalizacja blisko plaży i centrum Georgioupolis",
+  "Miła obsługa i wysoka dbałość o czystość",
+  "Odświeżone pokoje i nowo wyremontowane suity",
+  "Kameralna i spokojna atmosfera"
+ ],
+ "cons": [
+  "Dodatkowo płatne leżaki na plaży",
+  "Brak dużego aquaparku i zjeżdżalni",
+  "Ograniczone zaplecze rekreacyjne i brak rozbudowanych animacji dla dzieci",
+  "Brak profesjonalnej, dużej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 150-200 metrów, co zajmuje około 2 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko w Chanii znajduje się w odległości około 34-47 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny, jednak posiada skromną infrastrukturę dla najmłodszych i brak w nim rozbudowanych międzynarodowych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Georgioupoli, Apokoronas, 73007 Chania, Grecja",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Chania (CHQ)",
+ "amenities": [
+  "Basen odkryty",
+  "Spa",
+  "Sauna",
+  "Jacuzzi",
+  "Wi-Fi",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Apokoronas",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Superior Standard Room)",
+  "Pokoje rodzinne (Superior Family Room)",
+  "Suity (Premium Suite, Premium Seaside Suite)"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3602888,
+  "lon": 24.2617837,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-05"
+}
