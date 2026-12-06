@@ -1,0 +1,124 @@
+{
+ "id": "x:czarnogora:riva",
+ "slug": "riva",
+ "name": "Riva",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Petrovac na Moru"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/petrovac-na-moru/riva-pl/83e6e99edb991a2c5cbc0.jpg",
+ "city": "Petrovac na Moru",
+ "intro": [
+  "Hotel Riva znajduje się w miejscowości Petrovac na Moru w Czarnogórze i leży bezpośrednio przy nadmorskiej promenadzie, tuż obok głównej plaży miejskiej. Jest to kameralny, nowoczesny obiekt o miejskim i boutique charakterze, który oferuje zakwaterowanie w jednym głównym budynku.",
+  "Obiekt jest dedykowany przede wszystkim dla par oraz osób, które cenią sobie eleganckie wnętrza, bliskość morza oraz spokój. Z uwagi na swoją lokalizację i standard, hotel chętnie odwiedzają także rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest zaledwie kilka kroków, około 5 metrów, od głównej plaży miejskiej Petrovac Beach. Plaża ma charakter piaszczysto-żwirowy i jest publiczna, jednak na jej terenie wyznaczono dedykowaną strefę dla gości hotelowych z leżakami i parasolami. Odległość do ścisłego centrum miejscowości wynosi od 100 do 350 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje kilkudziesięcioma starannie zaprojektowanymi jednostkami, w tym pokojami dwuosobowymi oraz apartamentami z widokiem na morze, góry lub atrium. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD, minibar, sejf, czajnik elektryczny oraz bezpłatne Wi-Fi. Standardem w większości pokoi jest także balkon oraz łazienka z prysznicem, suszarką, szlafrokami i kapciami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja Riva z tarasem widokowym na morze oraz bar połączony z winiarnią. Oferta wyżywienia obejmuje zazwyczaj śniadania lub wariant z dwoma posiłkami, czyli śniadania i obiadokolacje. Restauracja specjalizuje się w daniach kuchni śródziemnomorskiej, potrawach rybnych oraz lokalnych winach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada dużego zewnętrznego basenu rekreacyjnego ani infrastruktury wodnej takiej jak zjeżdżalnie czy aquapark. Na terenie obiektu nie ma również klasycznej, dużej siłowni, a oferta rekreacyjna skupia się wokół pobliskiej plaży i spacerów promenadą."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja tuż przy plaży i nadmorskiej promenadzie",
+  "Wysoki poziom czystości w całym obiekcie",
+  "Bardzo miła i pomocna obsługa",
+  "Smaczne posiłki serwowane w restauracji z widokiem na morze"
+ ],
+ "cons": [
+  "Brak własnego basenu na terenie hotelu",
+  "Leżaki na plaży są dodatkowo płatne dla gości",
+  "Brak siłowni i rozbudowanego zaplecza spa",
+  "Brak klasycznej oferty All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, zaledwie około 5 metrów od głównego wyjścia na promenadę i plażę Petrovac Beach."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczny Tivat, oddalony o około 29-30 km w linii prostej (drogowo około 38-40 km)."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie dysponuje zewnętrznym basenem rekreacyjnym ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel chętnie odwiedzają rodziny z dziećmi, choć nie posiada on dedykowanego mini klubu, animacji ani placu zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Obala bb, 85300 Petrovac, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 38,
+ "airportName": "Tivat Airport",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "restauracja",
+  "bar",
+  "taras"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "promenada",
+ "bars": 1,
+ "beachDistanceM": 5,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin) z klimatyzacją, TV, minibar, sejf, czajnik i balkon",
+  "Apartamenty z widokiem na morze, góry lub atrium"
+ ],
+ "rooms": 36,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 52.0274059,
+  "lon": 4.3614468,
+  "src": "osm"
+ },
+ "sources": [
+  "thomascook.com",
+  "google.com",
+  "trip.com",
+  "hotels.com",
+  "ayconhotels.com",
+  "planetofhotels.com",
+  "hotels-budva.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

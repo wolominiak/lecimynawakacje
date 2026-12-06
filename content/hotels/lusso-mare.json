@@ -1,0 +1,125 @@
+{
+ "id": "x:czarnogora:lusso mare",
+ "slug": "lusso-mare",
+ "name": "Lusso Mare",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Bečiči"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/becici/lusso-mare-pl/9516/149a60d66a1265a4ff5f9-244.jpg",
+ "city": "Bečići",
+ "intro": [
+  "Hotel Lusso Mare to nowoczesny, siedmiokondygnacyjny obiekt o kameralnym charakterze, położony w Czarnogórze w miejscowości Bečići. Budynek znajduje się w dzielnicy mieszkalnej wznoszącej się powyżej głównej drogi, w pobliżu zatoki Adriatyku. Obiekt został otwarty wiosną 2019 roku i oferuje swoim gościom około 30 komfortowych pokoi.",
+  "Obiekt dedykowany jest przede wszystkim dla par oraz osób szukających spokojniejszego wypoczynku blisko morza. Hotel nie posiada rozbudowanej infrastruktury rekreacyjnej dla dzieci, takiej jak mini klub czy animacje, jednak przyjmuje rodziny z dziećmi. Ze względu na swoją specyfikację sprawdza się jako baza wypadowa do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w miejscowości Bečići, około 3 km od centrum Budvy oraz 1,5 do 2 km od lokalnego centrum. Najbliższa piaszczysto-żwirowa plaża oddalona jest o około 300 metrów, a spacer do niej zajmuje pieszo około 7-9 minut. Plaża jest ogólnodostępna, a leżaki, parasole oraz ręczniki plażowe są zazwyczaj dodatkowo płatne. Odległość do portu lotniczego w Tivacie wynosi około 23-24 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 30 pokoi, w tym pokoje dwuosobowe typu Double lub Twin, suity oraz apartamenty z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, sejf, minibar, czajnik elektryczny, biurko oraz dźwiękoszczelne okna. Pokoje posiadają prywatną łazienkę z prysznicem, suszarką do włosów i bezpłatnym zestawem kosmetyków oraz balkon lub taras z widokiem na morze lub góry."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne składa się z restauracji głównej posiadającej taras na dachu z widokiem na morze oraz z baru lub kawiarni. Hotel oferuje wyżywienie w formacie ze śniadaniami lub śniadaniami i obiadokolacjami. Obiekt nie dysponuje klasyczną formułą All Inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Hotel nie posiada basenów zewnętrznych ani krytych, zjeżdżalni, aquaparku, siłowni ani klasycznego centrum SPA. Goście mogą jednak korzystać z bezpłatnego Wi-Fi dostępnego na terenie całego obiektu. Do dyspozycji jest także miły i pomocny personel dbający o wysoką czystość."
+  }
+ ],
+ "pros": [
+  "Niezwykle miły, pomocny i gościnny personel",
+  "Wysoki poziom czystości w całym obiekcie",
+  "Smaczne śniadania i piękne widoki z tarasu na dachu",
+  "Nowoczesne pokoje z balkonami i bezpłatnym Wi-Fi"
+ ],
+ "cons": [
+  "Brak basenu oraz strefy SPA",
+  "Ograniczona liczba miejsc parkingowych przy hotelu",
+  "Plaża jest ogólnodostępna z płatnym serwisem plażowym",
+  "Zmienna ocena dań serwowanych poza śniadaniami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 300 metrów od hotelu, a dojście pieszo zajmuje około 7-9 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Tivat oddalony o około 23-24 km, a czas dojazdu samochodem wynosi 30-40 minut."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie dysponuje basenami, zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy obiekt posiada formułę All Inclusive?",
+   "a": "Nie, hotel oferuje wyżywienie wyłącznie w formule ze śniadaniami lub śniadaniami i obiadokolacjami."
+  }
+ ],
+ "address": "Alekse Šantića 27, 85310 Bečići",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja z tarasem na dachu",
+  "Bar/kawiarnia",
+  "Windę",
+  "Balkony w pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica mieszkalna wznosząca się powyżej głównej drogi",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojniejszego wypoczynku",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Double/Twin)",
+  "suity",
+  "apartamenty z jedną sypialnią"
+ ],
+ "rooms": 30,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2844144,
+  "lon": 18.8612699,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hotelsmontenegro.me",
+  "travelmyth.co.uk",
+  "lussomare.me",
+  "visit.guide",
+  "jet2holidays.com",
+  "ayconhotels.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

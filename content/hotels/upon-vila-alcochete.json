@@ -1,0 +1,122 @@
+{
+ "id": "x:portugalia:upon vila alcochete",
+ "slug": "upon-vila-alcochete",
+ "name": "Upon Vila Alcochete",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Setubal i okolice"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/setubal-a-okoli/setubal-a-okoli/upon-vila-alcochete/458442d2b3091b1064c81.jpg",
+ "city": "Alcochete",
+ "intro": [
+  "Hotel Upon Vila Alcochete to nowoczesny obiekt zlokalizowany w miejscowości Alcochete, w dzielnicy Samouco, bezpośrednio nad malowniczym estuarium rzeki Tag. Hotel został otwarty w 2023 roku i oferuje gościom 89 komfortowych pokoi urządzonych w nowoczesnym stylu.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku blisko natury, z dogodnym dojazdem do stolicy Portugalii. Dzięki swojemu kameralnemu charakterowi i lokalizacji stanowi dobrą bazę wypadową do zwiedzania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i otoczenie",
+   "text": "Hotel znajduje się w miejscowości Alcochete, w odległości około 29 km od lotniska w Lizbonie. Obiekt leży blisko lub w pieszej odległości od centralnej części miasteczka, nad samymi wodami estuarium rzeki Tag, oferując ładne widoki na Lizbonę oraz zachody słońca. W pobliżu nie ma jednak typowej szerokiej plaży morskiej ani prywatnego zaplecza plażowego hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 89 pokoi, w tym pokoje standardowe oraz z widokiem na rzekę. Każde pomieszczenie jest wyposażone w klimatyzację, telewizor LCD z telewizją kablową, minibar, ekspres do kawy, sejf, bezpłatne Wi-Fi oraz balkon w wybranych opcjach zakwaterowania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen zewnętrzny usytuowany na dachu, z którego roztacza się widok na okolicę. Hotel dysponuje również siłownią dla osób dbających o aktywność fizyczną. W recepcji można zorganizować dodatkowe aktywności, takie jak jazda konna czy spływy kajakowe."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja oraz bar na dachu, a także kawiarnia. Standardową opcją wyżywienia są śniadania, a hotel nie oferuje pakietu All Inclusive."
+  }
+ ],
+ "pros": [
+  "Nowoczesny styl i czystość w całym obiekcie",
+  "Basen na dachu z pięknym widokiem na estuarium",
+  "Pomocny personel",
+  "Dogodny dojazd do Lizbony"
+ ],
+ "cons": [
+  "Brak typowej plaży morskiej i prywatnego zaplecza plażowego",
+  "Ograniczona dostępność leżaków przy basenie",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest nad estuarium rzeki Tag i nie posiada tradycyjnej plaży morskiej bezpośrednio przy obiekcie. W okolicy znajdują się tereny nadwodne typu Praia dos Moinhos, jednak hotel nie oferuje prywatnej plaży ani leżaków."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od najbliższego lotniska w Lizbonie wynosi około 29 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani zjeżdżalni, dlatego jest skierowany głównie do par i osób dorosłych szukających spokoju."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Avenida D. Manuel I 465, 2890-014 Alcochete, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 29,
+ "airportName": "Humberto Delgado Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Basen zewnętrzny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Samouco",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "rzeczna / nadwodna",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2023,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Room",
+  "Standard with View",
+  "Superior River View"
+ ],
+ "rooms": 89,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7501279,
+  "lon": -8.9676263,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "guestreservations.com",
+  "super.com",
+  "google.com.ng",
+  "stayupon.com",
+  "issuu.com",
+  "expedia.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-06"
+}

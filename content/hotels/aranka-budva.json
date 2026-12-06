@@ -1,0 +1,119 @@
+{
+ "id": "x:czarnogora:aranka budva",
+ "slug": "aranka-budva",
+ "name": "Aranka Budva",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/budva/aranka-budva/474bfd8e75f6061883f57.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Aranka Budva to kameralny, butikowy obiekt rodzinny zlokalizowany w centralnej części Budvy w Czarnogórze. Hotel został otwarty w 2026 roku i oferuje 18 nowoczesnych pokoi, stanowiąc doskonałą bazę wypadową w sercu kurortu.",
+  "Obiekt jest polecany dla par, rodzin oraz podróżnych organizujących wyjazd na własną rękę, którzy cenią bliskość plaży i miejskiego życia. Ze względu na swój charakter i brak typowych udogodnień kurortowych, skierowany jest do osób szukających kameralnej atmosfery blisko atrakcji miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej części Budvy, w pobliżu plaży Slovenska Plaža oraz plaży Greco. Odległość do najbliższej piaszczysto-żwirowej plaży miejskiej wynosi około 50 metrów. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej dodatkowo płatne. W promieniu od 100 do 400 metrów od obiektu znajdują się liczne sklepy i restauracje."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 18 pokoi różnych typów, w tym Standard Double Room o powierzchni około 22 m² z widokiem na miasto, Deluxe Double/Twin Room with Sea View mający około 24 m² z widokiem na morze oraz Family Room o powierzchni około 30 m² z widokiem na miasto. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, suszarkę do włosów, kapcie, płatny minibar, zestaw do parzenia kawy i herbaty, łazienkę z prysznicem oraz balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu do dyspozycji gości są restauracja główna oraz bar. Oferty wyżywienia bazują zazwyczaj na śniadaniach serwowanych w formie bufetu. W obiekcie nie obowiązuje formuła All Inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "W całym obiekcie goście mogą korzystać z bezpłatnego WiFi. Hotel nie posiada basenów, zjeżdżalni, aquaparku, strefy SPA ani siłowni. W ofercie brak również animacji oraz mini klubu dla dzieci, jednak na życzenie dostępne jest łóżeczko dziecięce."
+  }
+ ],
+ "pros": [
+  "Nowy obiekt otwarty w 2026 roku",
+  "Doskonała lokalizacja blisko plaży i centrum",
+  "Kameralna, przytulna atmosfera i tylko 18 pokoi",
+  "Bezpłatne WiFi w całym obiekcie"
+ ],
+ "cons": [
+  "Brak basenu oraz udogodnień rekreacyjnych",
+  "Plaża jest miejska i płatna, nienależąca do hotelu",
+  "Brak formuły All Inclusive",
+  "Miejski charakter okolicy może generować hałas w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 50 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe lotnisko to Tivat oddalone o około 21 km, a lotnisko w Podgoricy znajduje się w odległości około 65 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i na życzenie udostępnia łóżeczko, choć nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne WiFi?",
+   "a": "Tak, WiFi jest bezpłatne w całym obiekcie."
+  }
+ ],
+ "address": "Budva, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Restauracja",
+  "Bar",
+  "Winda",
+  "Balkon w pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica centralna",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "podróżni na własną rękę"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2026,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double Room (ok. 22 m², widok na miasto)",
+  "Deluxe Double/Twin Room with Sea View (ok. 24 m², widok na morze)",
+  "Family Room (ok. 30 m², widok na miasto)"
+ ],
+ "rooms": 18,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.284706,
+  "lon": 18.840705,
+  "src": "web"
+ },
+ "sources": [
+  "prometheus-travel.com",
+  "arankabudva.com"
+ ],
+ "updated": "2026-12-06"
+}

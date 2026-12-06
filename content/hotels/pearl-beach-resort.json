@@ -1,0 +1,131 @@
+{
+ "id": 37395,
+ "slug": "pearl-beach-resort",
+ "name": "Pearl Beach Resort",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Canj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/pearl-beach-resort-obiekt-1517948111-570-428.jpg",
+ "city": "Čanj",
+ "intro": [
+  "Pearl Beach Resort znajduje się w malowniczej zatoce pomiędzy Petrovacem a Bar na Riwierze Czarnogórskiej w Czarnogórze. Kompleks położony jest na rozległym terenie o powierzchni ponad 10 hektarów, bezpośrednio przy piaszczystej plaży.",
+  "Obiekt ma charakter rodzinny i oferuje bogatą infrastrukturę rekreacyjną oraz programy animacyjne. Jest to miejsce polecane zarówno dla rodzin z dziećmi, jak i dla par szukających wypoczynku nad morzem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży, w odległości około 100 do 150 metrów w zależności od zakwaterowania w danym budynku. Plaża jest piaszczysta, z drobnym piaskiem o perłowym odcieniu, i jest częściowo wydzielona dla gości hotelowych. Na miejscu dostępne są bezpłatne leżaki i parasole."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 163 do 170 jednostkami mieszkalnymi mieszczącymi się w budynku głównym oraz w rozproszonych na zielonym terenie anksach, bungalowach i apartamentach. Pokoje standardowe, rodzinne oraz apartamenty wyposażone są w klimatyzację, łazienkę z prysznicem, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty oraz balkon lub taras. Obiekt był gruntownie odnawiany w 2020 roku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest restauracja główna, restauracja a la carte oraz kilka barów, w tym bary przy basenach, bar na plaży i bar w lobby. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen ze strefą dla dzieci. Goście mogą korzystać z centrum spa i wellness, całodobowej siłowni, a także z boiska do siatkówki plażowej, mini-piłki nożnej, tenisa stołowego oraz rzutków."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik przy basenie, plac zabaw oraz mini klub. W ofercie hotelu znajdują się również dzienne i wieczorne programy animacyjne dedykowane dzieciom."
+  }
+ ],
+ "pros": [
+  "Piekne polozenie w zielonej zatoce",
+  "Piaszczysta plaza z bezpłatnymi lezakami i parasolami",
+  "Rozległy, zielony teren kompleksu",
+  "Bogate zaplecze sportowe i animacyjne"
+ ],
+ "cons": [
+  "Tloku w restauracji głównej w szczycie sezonu",
+  "Chwilami niedostateczna czystosc w niektórych zakamarkach",
+  "Zróżnicowana odległość budynków od plazy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje sie od plazy?",
+   "a": "Hotel położony jest bezpośrednio przy plaży, a odległość do wody wynosi około 100-150 metrów w zależności od konkretnego budynku na rozległym terenie."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Podgorica wynosi około 40 km, a czas dojazdu to mniej więcej 1 godzina."
+  },
+  {
+   "q": "Czy w hotelu znajduje sie aquapark?",
+   "a": "Nie, obiekt nie posiada oficjalnego aquaparku ani zjeżdżalni wodnych, jest natomiast basen odkryty ze strefą dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma charakter rodzinny i oferuje brodzik, plac zabaw, mini klub oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Čanj bb, 85357 Čanj",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Port lotniczy Podgorica (TGD)",
+ "amenities": [
+  "Basen odkryty",
+  "Spa i wellness",
+  "Siłownia",
+  "Bezpłatne Wi-Fi",
+  "Plac zabaw",
+  "Mini klub",
+  "Animacje",
+  "Restauracja a la carte",
+  "Bar przy plaży"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "malownicza zatoka pomiędzy Petrovacem a Bar",
+ "bars": 4,
+ "beachDistanceM": 125,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2020,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe",
+  "apartamenty",
+  "pokoje rodzinne"
+ ],
+ "rooms": 166,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.9039079,
+  "lon": 19.2623551,
+  "src": "osm"
+ },
+ "sources": [
+  "ticati.com",
+  "pearlbeachresort.me",
+  "google.com",
+  "rtours.me",
+  "booking.com",
+  "hotelsmontenegro.me",
+  "holiwise.com",
+  "orbitz.com"
+ ],
+ "updated": "2026-12-06"
+}

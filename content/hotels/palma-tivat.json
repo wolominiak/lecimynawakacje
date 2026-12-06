@@ -1,0 +1,129 @@
+{
+ "id": 7459,
+ "slug": "palma-tivat",
+ "name": "Palma (Tivat)",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Tivat"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001396186-570-428.jpg",
+ "city": "Tivat",
+ "intro": [
+  "Hotel Palma znajduje się w miejscowości Tivat na Riwiera Czarnogórska, bezpośrednio przy nadmorskiej promenadzie nad malowniczą Zatoką Kotorską. Obiekt usytuowany jest w ścisłym centrum miasta, w sąsiedztwie mariny Porto Montenegro, co zapewnia łatwy dostęp do miejskiej infrastruktury i atrakcji regionu.",
+  "Ten czterogwiazdkowy hotel mieści się w jednym piętrowym budynku i oferuje ponad 100 pokoi po generalnym remoncie ukończonym w 2016 roku. Obiekt jest szczególnie polecany dla par oraz osób szukających spokojnego wypoczynku w pobliżu morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy brzegu morza, zaledwie około 5 metrów od promenady. Goście mają do dyspozycji prywatną plażę betonowo-żwirową z platformą, na której znajdują się bezpłatne leżaki i parasole. Odległość od najbliższego lotniska w Tivat wynosi około 4 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano od 113 do 116 jednostek mieszkalnych w typach Standard, Superior oraz Suites. Wiele pokoi oferuje balkony oraz bezpośredni widok na Zatokę Tivat i wyspę Sveti Marko. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor satelitarny, minibar, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz restauracja a la carte o nazwie Marzamin. Goście mogą również korzystać z baru w lobby oraz lounge baru usytuowanego na tarasie. Najpopularniejsze formy wyżywienia to śniadania oraz śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Sport, spa i rekreacja",
+   "text": "W strefie spa znajduje się kryty basen hydromasażowy, sauna fińska, łaźnia parowa oraz gabinety masażu. Dla aktywnych przygotowano nowoczesną siłownię. Hotel nie prowadzi zorganizowanych animacji oraz nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiektywnie jest to dobra propozycja dla par i dorosłych podróżnych ceniących bliskość centrum oraz morza. Hotel nie jest obiektem tylko dla dorosłych, jednak ze względu na brak animacji, mini klubu i zjeżdżalni nie jest dedykowany rodzinom z dziećmi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w ścisłym centrum Tivatu i blisko mariny",
+  "Prywatna plaża z bezpłatnymi leżakami tuż przy hotelu",
+  "Obiekt po generalnym remoncie w 2016 roku",
+  "Piękne widoki na Zatokę Kotorską z wielu pokoi"
+ ],
+ "cons": [
+  "Część pokoi standardowych jest mniejsza i nie posiada balkonów",
+  "Brak czajnika w pokojach",
+  "Brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy brzegu morza, zaledwie około 5 metrów od prywatnej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Tivat wynosi około 4 kilometry."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani zorganizowanych animacji, dlatego lepiej sprawdzi się dla par."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  }
+ ],
+ "address": "Šetalište Kapetana Iva Vizina 8, 85320 Tivat",
+ "adultsOnly": false,
+ "airportKm": 4,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Prywatna plaża",
+  "Restauracja a la carte",
+  "Bar w lobby",
+  "Lounge bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Kotorska",
+ "bars": 2,
+ "beachDistanceM": 5,
+ "beachType": "betonowo-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "osoby szukające wypoczynku blisko miejskiej infrastruktury"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2016,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Junior Suite"
+ ],
+ "rooms": 115,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4280958,
+  "lon": 18.6992933,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "seemice.com",
+  "booking.com",
+  "hotelpalma.me",
+  "trip.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "x:portugalia:saccharum",
+ "slug": "saccharum",
+ "name": "Saccharum",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Calheta"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/calheta/saccharum-pl/1884/74ba5388a52559fcd3c5cec78042b83e_hotel-244.jpg",
+ "city": "Calheta",
+ "intro": [
+  "Hotel Saccharum położony jest w miejscowości Calheta na Maderze, w dzielnicy Arco da Calheta, bezpośrednio przy porcie jachtowym oraz nadmorskiej promenadzie. Obiekt usytuowany jest w malowniczym miejscu, gdzie nowoczesny gmach wciśnięty jest między ocean a strome góry.",
+  "Kompleks charakteryzuje się nowoczesnym designem inspirowanym tradycją trzciny cukrowej i jest dedykowany przede wszystkim parom, miłośnikom oryginalnej architektury oraz osobom szukającym bazy wypadowej do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży około 48-50 km od lotniska w Santa Cruz oraz blisko portu jachtowego i promenady. Do ścisłego centrum Calheta można dojść spacerem w około 10-15 minut. Publiczna, sztuczna plaża z piaskiem spiezonym z Afryki oddalona jest o około 500-900 metrów od hotelu. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się blisko 244 pokoi i suit o różnym typie, takich jak Courtyard Room, Side Ocean Room oraz Ocean Room z widokiem na ocean. Każdy pokój wyposażony jest w klimatyzację, balkon lub patio, telewizor, sejf, minibar, bezpłatne Wi-Fi oraz łazienkę z suszarką i szlafrokami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji łącznie 3 baseny, w tym 2 zewnętrzne ze spektakularnym basenem infinity na dachu oraz 1 basen kryty i podgrzewany. Na terenie obiektu działa luksusowe spa oferujące saunę, jacuzzi i zabiegi, a także nowoczesna siłownia. W hotelu nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie kompleksu działają restauracje główne i a la carte, takie jak Alambique czy Engenho, oraz kilka barów, w tym bar przy basenie i na dachu. Dostępne są warianty ze śniadaniami oraz HB, natomiast pakiety All Inclusive pojawiają się rzadziej w ofertach biur podróży."
+  }
+ ],
+ "pros": [
+  "Nowoczesny, unikalny design wnętrz",
+  "Basen infinity na dachu z widokiem na ocean",
+  "Wysoki standard czystości i profesjonalna obsługa",
+  "Dobra baza wypadowa na zachodnią Maderę"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca kilkuminutowego spaceru",
+  "Zachodnie wybrzeże bywa wietrzne i mniej słoneczne",
+  "Dodatkowe opłaty za usługi w strefie wellness i na plaży",
+  "Ograniczona dostępność pakietów All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 500-900 metrów od obiektu, a dojście na pieszo zajmuje 5-10 minut."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Port lotniczny na Maderze oddalony jest o około 48-50 km, a transfer samochodem trwa zazwyczaj 45-55 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, do dyspozycji są jedynie tradycyjne baseny zewnętrznę i kryte."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Rua da Serra d’Água nr 1, 9370-087 Calheta",
+ "adultsOnly": false,
+ "airportKm": 49,
+ "airportName": "Cristiano Ronaldo Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen infinity",
+  "Basen kryty",
+  "Restauracja",
+  "Bar",
+  "Parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Arco da Calheta",
+ "bars": 3,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "miłośnicy designu",
+  "piesze wędrówki"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2013,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Courtyard Room",
+  "Side Ocean Room",
+  "Ocean Room / suity"
+ ],
+ "rooms": 244,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.7172553,
+  "lon": -17.1679051,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelplanner.com",
+  "google.pt",
+  "michelin.com",
+  "google.com",
+  "resorthotel.me",
+  "madeira-islandshotels.com",
+  "travelocity.com",
+  "hotel-madeira.net"
+ ],
+ "updated": "2026-12-06"
+}

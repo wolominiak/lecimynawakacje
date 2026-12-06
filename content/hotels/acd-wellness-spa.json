@@ -1,0 +1,131 @@
+{
+ "id": 32883,
+ "slug": "acd-wellness-spa",
+ "name": "ACD Wellness & Spa",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Herceg Novi"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001430263-570-428.jpg",
+ "city": "Herceg Novi",
+ "intro": [
+  "Hotel ACD Wellness & Spa położony jest w Czarnogórze, w miejscowości Herceg Novi, w dzielnicy Meljine. Obiekt znajduje się bezpośrednio nad malowniczą Zatoką Kotorską, oferując dogodne warunki do spokojnego wypoczynku.",
+  "Ten nowoczesny obiekt o miejskim charakterze polecany jest parom, osobom podróżującym samochodem oraz rodzinom z dziećmi, które szukają komfortowej bazy wypadowej w tej części riwiery."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio nad Zatoką Kotorską, w odległości zaledwie kilkudziesięciu metrów od wody. Najbliższa plaża jest publiczna, żwirowo-kamienista. Odległość do historycznego centrum Herceg Novi wynosi około 1,7 do 2,8 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe, w tym typu comfort, oraz przestronniejsze pokoje rodzinne. Każdy pokój jest klimatyzowany i wyposażony w telewizor z płaskim ekranem, minibark, sejf, łazienkę z prysznicem oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja serwująca dania kuchni lokalnej i śródziemnomorskiej. Do dyspozycji gości są również bar przy basenie oraz winiarnia. Dostępne standardowe opcje wyżywienia obejmują śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny usytuowany na dachu, gdzie znajduje się także taras słoneczny. Strefa spa obejmuje saunę, łaźnię turecką i gabinety masażu, a dla aktywnych przygotowano siłownię. Hotel nie prowadzi rozbudowanych animacji."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych bezpłatny mini klub. Dostępne są także większe pokoje rodzinne."
+  }
+ ],
+ "pros": [
+  "Czystość i miła obsługa",
+  "Basen na dachu z ładnymi widokami",
+  "Wygodny parking i bliskość sklepów",
+  "Darmowe Wi-Fi w całym obiekcie"
+ ],
+ "cons": [
+  "Położenie na obrzeżach miasta - dojazd do centrum zajmuje dłuższą chwilę",
+  "Czasem zgłaszane ograniczenia w dostępności strefy spa",
+  "Plaża jest publiczna, żwirowo-kamienista"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się zaledwie kilkadziesiąt metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Tivat oddalone jest o około 21 km, a port lotniczy Dubrownik w Chorwacji o około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest basen zewnętrzny na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i oferuje bezpłatny mini klub dla dzieci oraz pokoje rodzinne."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Narodnog fronta 91, 85348 Herceg Novi",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "spa",
+  "sauna",
+  "łaźnia turecka",
+  "siłownia",
+  "parking",
+  "mini klub"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Meljine",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby podróżujące samochodem"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "pokoje dwuosobowe typu comfort",
+  "pokoje rodzinne"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4555394,
+  "lon": 18.5622685,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "lastminute.com",
+  "hrs.com",
+  "geoview.info",
+  "booking.com",
+  "hoteles.com",
+  "trip.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-06"
+}

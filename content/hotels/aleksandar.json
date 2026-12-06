@@ -1,0 +1,130 @@
+{
+ "id": 7321,
+ "slug": "aleksandar",
+ "name": "Aleksandar",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001399927-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Aleksandar leży w Czarnogórze, w popularnej miejscowości Budva, w dzielnicy Velji Vinogradi. Obiekt o charakterze śródziemnomorskim składa się z czterech niskich budynków otoczonych zielenią i znajduje się blisko wybrzeża oraz infrastruktury miejskiej.",
+  "Kompleks jest przystosowany do wypoczynku zarówno rodzin z dziećmi, jak i par. Oferuje spokojną atmosferę, zaplecze rekreacyjne oraz dogodne położenie w pobliżu znanej plaży Slovenska plaža."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 200 do 350 metrów od publicznej, piaszczysto-żwirowej plaży Slovenska plaža, do której można dojść w kilka minut. Odległość do ścisłego centrum Budvy wynosi około 1 do 1,3 km, co pozwala na dotarcie do starego miasta w około 15 do 20 minut spacerem. Najbliższy port lotniczy w Tivat znajduje się w odległości około 22 do 27 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 187 pokojami rozmieszczonymi w czterech willach. Goście mają do dyspozycji pokoje standardowe dwuosobowe z możliwością dostawki, pokoje rodzinne oraz apartamenty z sypialnią i salonem. Standardowe wyposażenie obejmuje klimatyzację, balkon, łazienkę z prysznicem, telewizor, sejf, czajnik elektryczny, lodówkę oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen sezonowy z wodą morską oraz bar przy basenie. Dla gości przygotowano także salę fitness, kort tenisowy oraz mini centrum wellness ze strefą spa, sauną i jacuzzi. Hotel nie posiada aquaparku ani krytego basenu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano osobnym brodzik, plac zabaw oraz mini klub. W sezonie organizowane są również dedykowane programy animacyjne dla dzieci. Obiekt jest w pełni przystosowany do przyjmowania rodzin z dziećmi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje główną restaurację bufetową oraz bary, w tym bar przy basenie. W standardowych ofertach biur podróży dostępne jest wyżywienie w formule ze śniadaniami lub śniadaniami i obiadokolacjami. Obiekt nie posiada w stałej ofercie klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży i promenady",
+  "Otoczenie zieleni i niska zabudowa",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Dobre zaplecze dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Brak formuły All Inclusive w stałej ofercie",
+  "Ograniczona liczba miejsc parkingowych w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Slovenska plaža znajduje się w odległości około 200 do 350 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Tivat, oddalony o około 22 do 27 km, a czas dojazdu wynosi od 30 do 50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje brodzik, plac zabaw, mini klub oraz sezonowe animacje dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "ul. Veljka Vlahovića 1, Budva",
+ "adultsOnly": false,
+ "airportKm": 24.5,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Siłownia",
+  "Kort tenisowy",
+  "Restauracja",
+  "Bary",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Velji Vinogradi",
+ "bars": 2,
+ "beachDistanceM": 275,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.15,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1989,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe dwuosobowe z klimatyzacją, balkonem i łazienką",
+  "Pokoje rodzinne",
+  "Apartamenty z sypialnią i salonem"
+ ],
+ "rooms": 187,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.9843835,
+  "lon": 21.4262323,
+  "src": "osm"
+ },
+ "sources": [
+  "waze.com",
+  "hotelbudva.net",
+  "planetofhotels.com",
+  "reserving.com",
+  "hgbudvanskarivijera.com",
+  "trip.com",
+  "booking.com",
+  "google.rs"
+ ],
+ "updated": "2026-12-06"
+}

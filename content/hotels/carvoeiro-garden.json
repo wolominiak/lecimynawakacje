@@ -1,0 +1,136 @@
+{
+ "id": "x:portugalia:carvoeiro garden",
+ "slug": "carvoeiro-garden",
+ "name": "Carvoeiro Garden",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Algarve",
+  "Carvoeiro"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/algarve/carvoeiro/carvoeiro-garden-pl/9442/32e_amtspt0084_580608-244.jpg",
+ "city": "Carvoeiro",
+ "intro": [
+  "Carvoeiro Garden to czterogwiazdkowy obiekt zlokalizowany w regionie Algarve, w malowniczej miejscowości Carvoeiro w Portugalii. Hotel położony jest w spokojnej dzielnicy Mato Serrão, na wzniesieniu otoczonym zielenią.",
+  "Obiekt o kameralnym charakterze oferuje 61 jednostek mieszkalnych. Jest to odpowiednie miejsce dla par oraz rodzin z dziećmi, które poszukują spokojniejszego wypoczynku z opcją samodzielnego przygotowywania posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 600-800 metrów od centrum miejscowości Carvoeiro. Piaszczysta plaża miejska Praia do Carvoeiro oddalona jest o 1,2-1,4 km, co oznacza około 12-15 minut spacerem. Plaża ma charakter publiczny i jest otoczona klifami, a leżaki oraz ręczniki są na niej dodatkowo płatne. Należy pamiętać, że obiekt leży na wzniesieniu, więc powrót z plaży lub centrum prowadzi pod górę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 61 jednostek mieszkalnych rozmieszczonych na 4 kondygnacjach. W ofercie znajdują się studia typu Deluxe oraz apartamenty z jedną lub dwiema sypialniami. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę, balkon lub patio o powierzchni powyżej 15 m2, sejf, telewizor oraz aneks kuchenny z lodówką, mikrofalówką, płytą grzewczą i zestawem do parzenia kawy lub herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca dania kuchni lokalnej i europejskiej, a także bar typu lounge oraz kawiarnia. Hotel nie posiada klasycznej oferty All Inclusive. Pobyty rezerwowane są w formułach bez wyżywienia, ze śniadaniami lub z wykorzystaniem własnego aneksu kuchennego w pokojach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego odkrytego basenu zewnętrznego. Dla aktywnych przygotowano siłownię oraz salę fitness. Na terenie obiektu działa darmowe Wi-Fi dostępne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzieloną sekcję basenową w formie brodzika oraz plac zabaw. Hotel nie posiada zorganizowanego miniklubu ani rozbudowanych programów animacyjnych."
+  }
+ ],
+ "pros": [
+  "Przestrzenne i czyste pokoje z aneksami kuchennymi",
+  "Spokojna okolica z dala od miejskiego zgiełku",
+  "Darmowe Wi-Fi w pokojach i obszarach wspólnych",
+  "Miły i pomocny personel"
+ ],
+ "cons": [
+  "Usytuowanie na stromym wzniesieniu wymagające podejścia",
+  "Odległość od plaży wynosząca ponad kilometr",
+  "Miejscami starsze elementy wystroju wymagające odświeżenia",
+  "Brak klasycznej oferty All Inclusive oraz zorganizowanych animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża miejska Praia do Carvoeiro oddalona jest o około 1,2-1,4 km, co zajmuje około 12-15 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Port lotniczy Faro oddalony jest o około 64 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich brodzik oraz plac zabaw, choć brak tu miniklubu i animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pokojach oraz w pomieszczeniach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, obiekt nie prowadzi standardowej oferty All Inclusive w klasycznym formacie."
+  }
+ ],
+ "address": "Mato Serrão - Praia do Carvoeiro, 8400-527 Carvoeiro, Portugal",
+ "adultsOnly": false,
+ "airportKm": 64,
+ "airportName": "Port lotniczy Faro",
+ "amenities": [
+  "basen odkryty",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "kawiarnia",
+  "plac zabaw",
+  "Wi-Fi",
+  "aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mato Serrão",
+ "bars": 1,
+ "beachDistanceM": 1300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "klienci szukający spokojniejszego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Studio",
+  "1 Bedroom Apartment",
+  "Family Apartment"
+ ],
+ "rooms": 61,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.1042502,
+  "lon": -8.4690172,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.com",
+  "travelodeal.co.uk",
+  "guestreservations.com",
+  "gschotels.com",
+  "expedia.co.uk",
+  "trip.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

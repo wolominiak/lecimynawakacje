@@ -1,0 +1,123 @@
+{
+ "id": 44944,
+ "slug": "diplomat",
+ "name": "Diplomat",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/diplomat-obiekt-gory-basen-1627745327-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Diplomat to kameralny i nowoczesny obiekt otwarty wiosną 2023 roku, położony w spokojniejszej okolicy Budvy w Czarnogórze. Budynek oferuje kilkadziesiąt pokoi i apartamentów urządzonych w wysokim standardzie estetycznym.",
+  "Obiekt stanowi dobrą bazę wypadową dla par oraz osób szukających spokojnego wypoczynku, a także dla turystów planujących zwiedzanie okolicy. Hotel akceptuje rodziny z dziećmi, choć nie posiada dedykowanych animacji ani rozbudowanego zaplecza dziecięcego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 1,5 do 2 kilometrów od ścisłego centrum Budvy, do którego można dojść pieszo w około 20 minut. Odległość do publicznej, piaszczysto-żwirowej plaży Slovenska Plaža wynosi około 600 do 700 metrów, co zajmuje około 6-10 minut spacerem. Plaża nie jest prywatna i brak jest informacji o bezpłatnych leżakach w cenie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe typu Economy lub Standard oraz przestronne apartamenty Junior Suite i Deluxe. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor z płaskim ekranem, minibar, sejf, bezpłatne Wi-Fi, zestaw do parzenia kawy i herbaty, łazienkę z prysznicem oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest niewielki, sezonowy basen odkryty umieszczony na dachu budynku, skąd roztacza się widok na okolice. Obiekt nie dysponuje krytym basenem, basenem podgrzewanym, zjeżdżalniami ani parkiem wodnym. Na terenie hotelu nie ma również profesjonalnej siłowni ani rozbudowanej strefy spa."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej oraz bar. Hotel nie oferuje formuły All Inclusive, a dostępne pyszne posiłki opierają się głównie na śniadaniach w formie bufetu lub opcji ze śniadaniami i obiadokolacjami."
+  }
+ ],
+ "pros": [
+  "Wysoki standard czystości i nowoczesny wystrój wnętrz",
+  "Basen na dachu z ładnym widokiem",
+  "Bardzo miła i pomocna obsługa",
+  "Kameralna atmosfera"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca kilkuminutowego spaceru",
+  "Położenie przy ruchliwszej drodze miejskiej w niektórych segmentach",
+  "Brak formuły All Inclusive",
+  "Brak strefy spa i siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Slovenska Plaža oddalona jest o około 600-700 metrów, co stanowi spacer trwający 6-10 minut."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego w Tivcie wynosi około 17-18 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada dedykowanego miniklubu ani zorganizowanych animacji."
+  }
+ ],
+ "address": "Kanjosa Macedonovica bb, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Tivat Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Restauracja",
+  "Bar",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Budva",
+ "bars": 1,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2023,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Economy/Standard)",
+  "Apartamenty Junior Suite",
+  "Apartamenty Deluxe"
+ ],
+ "rooms": 21,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2904912,
+  "lon": 18.8510857,
+  "src": "osm"
+ },
+ "sources": [
+  "ayconhotels.com",
+  "rtours.me",
+  "hoteldiplomat.me",
+  "planetofhotels.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

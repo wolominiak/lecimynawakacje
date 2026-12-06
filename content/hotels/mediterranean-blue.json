@@ -1,0 +1,128 @@
+{
+ "id": 30358,
+ "slug": "mediterranean-blue",
+ "name": "Mediterranean Blue",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Korfu",
+  "Kavos"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/mediterranean-blue-basen-1337658589-570-428.jpg",
+ "city": "Kavos",
+ "intro": [
+  "Hotel Mediterranean Blue położony jest w miejscowości Kavos w południowej części wyspy Korfu w Grecji, dokładnie w spokojniejszej dzielnicy Asprokavos. Obiekt leży w pobliżu lokalnej plaży, a jednocześnie niedaleko centrum rozrywkowego miasteczka, co zapewnia dogodną lokalizację na wypoczynek.",
+  "Ten kameralny, budżetowy obiekt oferuje około 50-57 pokoi rozlokowanych w budynku głównym oraz budynkach aneksowych. Hotel charakteryzuje się przyjazną atmosferą i jest polecany dla par, grup znajomych oraz mniej wymagających rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się zaledwie około 50 metrów od piaszczystej plaży Asprokavos, natomiast do głównej plaży w Kavos można dojść w czasie od 10 do 20 minut spacerem. Plaże są ogólnodostępne z łagodnym wejściem do morza, a leżaki i parasole są dostępne za dodatkową opłatą. Odległość do międzynarodowego lotniska na Korfu wynosi około 46-48 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje typu Economy Studio, Standard Double oraz Family Rooms z osobnymi sypialniami. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon lub taras, lodówkę, telewizor, bezpłatne Wi-Fi oraz łazienkę z prysznicem lub wanną i suszarką do włosów. Obiekt składa się z budynku głównego oraz aneksów, a budynki nie posiadają windy."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki, bar przy basenie oraz snack-bar. Hotel oferuje różne warianty wyżywienia, w tym śniadania, śniadania i obiadokolacje, pełne wyżywienie oraz formułę All Inclusive, której zakres może być ograniczony do wyznaczonych godzin i lokalnych napojów. Na miejscu można spróbować m.in. smacznych śniadań i kolacji tematycznych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny sezonowe, które są czynne od maja do października. Dla gości przygotowano również wydzieloną sekcję lub brodzik dla dzieci oraz strefę z leżakami. W ofercie usług dodatkowych znajdują się wybrane zabiegi kosmetyczne i masaże, a także sporadyczne wieczory tematyczne, takie jak wieczór grecki."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży Asprokavos oddalonej o około 50 metrów",
+  "Miła i pomocna obsługa dbająca o czystość",
+  "Przyjemna i zadbana strefa basenowa",
+  "Spokojniejsza lokalizacja na uboczu blisko centrum Kavos",
+  "Dobre posiłki w ramach wyżywienia"
+ ],
+ "cons": [
+  "Twarde materace w łóżkach",
+  "Starszy typ infrastruktury wymagający miejscami odświeżenia",
+  "Mały metraż niektórych pokoi ekonomicznych",
+  "Obecność owadów w strefie gastronomicznej",
+  "Brak windy w budynkach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do najbliższej plaży Asprokavos jest zaledwie około 50 metrów. Do głównej plaży w Kavos można dojść w 10 do 20 minut spacerem."
+  },
+  {
+   "q": "Jaką odległość dzieli hotel od lotniska?",
+   "a": "Międzynarodowe lotnisko na Korfu oddalone jest od hotelu o około 46-48 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik dla dzieci, jednak nie posiada dedykowanego mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu oraz w pokojach."
+  }
+ ],
+ "address": "Asprokavos, Kavos, Korfu, 49080",
+ "adultsOnly": false,
+ "airportKm": 47,
+ "airportName": "Lotnisko Korfu",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny odkryte",
+  "Restauracja",
+  "Bary",
+  "Spa i masaże",
+  "Klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Asprokavos",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Economy Studio",
+  "Standard / Classic Double",
+  "Family Rooms z osobnymi sypialniami"
+ ],
+ "rooms": 53,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.8900132,
+  "lon": 30.6955613,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelplanner.com",
+  "mediterraneanbluehotel.com",
+  "booking.com",
+  "google.com",
+  "hotelscorfuisland.com",
+  "trip.com",
+  "hotels.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-06"
+}
