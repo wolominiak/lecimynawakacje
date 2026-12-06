@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:la era park",
+ "slug": "la-era-park",
+ "name": "La Era Park",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/la-era-park/9268/a54fcce305fd9d043c7a0-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel La Era Park to dwugwiazdkowy obiekt położony w hiszpańskim Benidormie na Costa Blanca. Znajduje się w dzielnicy centralnej, w pobliżu parku L'Aigüera i budynku ratusza.",
+  "Obiekt ma charakter budżetowy i oferuje zakwaterowanie w apartamentach z aneksem kuchennym. Jest polecany głównie parom oraz rodzinom szukającym niezależnego pobytu blisko miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum Benidormu, około 50-60 km od lotniska w Alicante. Do ogólnodostępnych, piaszczystych plaż miejskich Poniente lub Levante można dojść w czasie 5-10 minut spacerem. Leżaki i parasole na plaży są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 72 apartamentami umieszczonymi w 18-piętrowym budynku otwartym w 1992 roku i odnowionym w 2009 roku. Każdy pokój składa się z jednej sypialni oraz salonu z rozkładaną sofą, a na wyposażeniu znajduje się klimatyzacja, łazienka, balkon, telewizor, płatny sejf oraz aneks kuchenny z lodówką i mikrofalówką."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen sezonowy, otwarty między innymi od marca do listopada. W obiekcie nie ma basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Hotel nie posiada również strefy spa, siłowni, dedykowanego mini klubu ani animacji."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się bar przy basenie z przekąskami i napojami oraz kawiarnia i przestrzeń śniadaniowa. Formuła All Inclusive zazwyczaj nie jest dostępna, a oferty opierają się głównie na braku wyżywienia lub na samych śniadaniach."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko centrum i atrakcji",
+  "Duże balkony z widokami na morze lub miasto",
+  "Aneks kuchenny w każdym apartamencie",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Starsze, wymagające odświeżenia wnętrza",
+  "Brak wyżywienia w standardzie",
+  "Płatne dodatkowo WiFi oraz sejf",
+  "Brak basenu krytego i udogodnień dla dzieci takich jak animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na piaszczystą plażę zajmuje około 5-10 minut spacerem, co daje dystans około 400-700 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Alicante wynosi około 50-60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu znajduje się tylko jeden zewnętrzny basen sezonowy bez zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest wybierany przez rodziny szukające budżetowego pobytu, jednak nie posiada dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest WiFi?",
+   "a": "Tak, w obiekcie dostępne jest bezpłatne lub płatne WiFi."
+  }
+ ],
+ "address": "Calle Verano 8, 03501 Benidorm",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Alicante",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Bar przy basenie",
+  "Aneks kuchenny w pokojach",
+  "Klimatyzacja",
+  "Winda",
+  "WiFi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Costa Blanca",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowe wakacje"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1992,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartament z jedną sypialnią i salonem"
+ ],
+ "rooms": 72,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5403708,
+  "lon": -0.1275237,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "erapark.com",
+  "britishairways.com",
+  "hotel-rez.com",
+  "amimagazine.global",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

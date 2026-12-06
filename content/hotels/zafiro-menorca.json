@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:zafiro menorca",
+ "slug": "zafiro-menorca",
+ "name": "Zafiro Menorca",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Minorka"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/menorca/cala-n-bosch/zafiro-menorca/8064/9d17fa51d3d21ea69549d-244.jpg",
+ "city": "Cala'n Bosch",
+ "intro": [
+  "Zafiro Menorca to czterogwiazdkowy hotel położony w miejscowości Cala'n Bosch na Minorce, w dzielnicy Cap d'Artrutx. Obiekt składa się z niskich, dwupiętrowych budynków apartamentowych otoczonych ogrodami i oferuje kameralną, rodzinną atmosferę.",
+  "Hotel jest mocno nastawiony na rodziny z dziećmi oraz grupy wielogeneracyjne, które cenią sobie przestronne apartamenty z aneksami kuchennymi oraz bogate zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 900 do 1000 metrów od publicznej, piaszczystej plaży, a dojście piesze zajmuje około 10 do 15 minut. Odległość od lotniska w Mahón wynosi około 52 do 54 km, a transfer trwa ponad godzinę. Do centrum Cala'n Bosch jest około 800 do 1000 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje ponad 160 przestronnymi apartamentami, takimi jak One Bedroom Suite, Garden Suite z prywatnym ogródkiem czy Swim-Up Suite z bezpośrednim wyjściem na basen. Każdy pokój posiada sypialnię, salon, łazienkę, klimatyzację oraz aneks kuchenny z lodówką i mikrofalówką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mają do dyspozycji główną restaurację bufetową Caprice z kuchnią międzynarodową, bar przekąskowy przy basenie oraz bar typu swim-up. Dostępna jest formuła All Inclusive, która obejmuje posiłki w formie bufetu, lokalne napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się kilka basenów zewnętrznych, w tym basen typu splash ze statkiem pirackim i zjeżdżalniami dla dzieci, oraz basen kryty w strefie wellness. Do dyspozycji gości jest także siłownia, sauna, kort wielofunkcyjny i bogaty program animacyjny."
+  }
+ ],
+ "pros": [
+  "Świetne baseny i atrakcje dla dzieci",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Smaczne i urozmaicone posiłki",
+  "Bardzo pomocny i miły personel"
+ ],
+ "cons": [
+  "Długi czas dojazdu z lotniska",
+  "Konieczność spaceru na plażę",
+  "Plaża nie jest prywatna i leżaki są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 900-1000 metrów od hotelu, a dojście piesze zajmuje 10-15 minut."
+  },
+  {
+   "q": "Ile trwa transfer z lotniska?",
+   "a": "Odległość od lotniska w Mahón wynosi około 52-54 km, a transfer trwa zazwyczaj od 50 do 80 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie dla dzieci?",
+   "a": "Tak, hotel dysponuje basenem typu splash ze statkiem pirackim i zjeżdżalniami dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest mocno nastawiony na rodziny z dziećmi i oferuje mini klub, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Carrer Llevant s/n, 07760 Cala'n Bosch, Ciutadella de Menorca",
+ "adultsOnly": false,
+ "airportKm": 53,
+ "airportName": "Mahón",
+ "amenities": [
+  "Wi-Fi",
+  "strefa SPA",
+  "siłownia",
+  "basen kryty",
+  "boisko wielofunkcyjne",
+  "recepcja 24h"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Cap d'Artrutx",
+ "bars": 2,
+ "beachDistanceM": 950,
+ "beachType": "piaszczysta",
+ "centerKm": 0.9,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "grupy wielogeneracyjne"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "One Bedroom Suite z sypialnią, salonem i aneksem kuchennym",
+  "Garden Suite z prywatnym ogródkiem i hamakiem",
+  "Swim-Up Suite z bezpośrednim wyjściem na współdzielony basen"
+ ],
+ "rooms": 169,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9263953,
+  "lon": 3.8269849,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "britishairways.com",
+  "google.com",
+  "planmytour.co.uk",
+  "menorca-hoteles.com",
+  "tillytravels.com",
+  "tui.co.uk",
+  "hotels-menorca.com"
+ ],
+ "updated": "2026-12-06"
+}

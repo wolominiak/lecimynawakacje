@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:cartago nova by alegria",
+ "slug": "cartago-nova-by-alegria",
+ "name": "Cartago Nova By Alegria",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Santa Susanna"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/stsusanna/cartago-nova-by-alegria/ae7b96bc951f7c048f61e2df38043fc1_9.jpg",
+ "city": "Santa Susanna",
+ "intro": [
+  "Hotel Cartago Nova By Alegria położony jest na pograniczu miejscowości Santa Susanna i Malgrat de Mar na hiszpańskim wybrzeżu Costa Brava. Obiekt znajduje się przy nadmorskiej promenadzie i oferuje budżetowy wypoczynek blisko morza.",
+  "Jest to obiekt w starszym stylu, idealny dla mniej wymagających klientów, par oraz rodzin z dziećmi, które szukają niedrogiego zakwaterowania w pobliżu plaży i stacji kolejowej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy promenadzie Passeig Marítim, około 1-2 km od ścisłego centrum miejscowości. Odległość od publicznej, piaszczystej plaży z domieszką żwirku wynosi około 100-200 metrów, a dojście prowadzi m.in. przez przejście podziemne pod linią kolejową. Wejście do wody jest dość strome, a leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt posiada ponad 200 pokoi w starszym budynku z lat 80., który w kolejnych latach przechodził częściowe odnowienia. Pokoje standardowe wyposażone są w klimatyzację, łazienkę z wanną lub prysznicem, telewizor, sejf za dopłatą oraz balkon lub taras. W niektórych pokojach WiFi może być płatne dodatkowo."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz bar przy basenie i w lobby. Dostępna jest formuła All Inclusive, która obejmuje posiłki bufetowe oraz wybrane lokalne napoje i przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zewnętrzny, przy którym znajduje się bar. Hotel nie dysponuje krytym ani podgrzewanym basenem, zjeżdżalniami ani aquaparkiem. W sezonie organizowane są podstawowe animacje, takie jak muzyka czy zajęcia aqua fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel akceptuje rodziny z dziećmi i w sezonie letnim organizuje dla najmłodszych mini klub. Obiekt przyjmuje również zwierzęta domowe."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży oddalonej o zaledwie 100-200 metrów",
+  "Smaczne posiłki z bufetu w ramach All Inclusive",
+  "Bliskość stacji kolejowej ułatwiająca dojazd do Barcelony",
+  "Miły personel"
+ ],
+ "cons": [
+  "Starszy standard budownictwa z lat 80.",
+  "Strome wejście do wody na plaży",
+  "Płatne dodatkowo udogodnienia, takie jak sejf czy WiFi w pokojach",
+  "Głośniejsze otoczenie w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się około 100-200 metrów od hotelu, a dojście do niej prowadzi przez przejście podziemne."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe jest lotnisko Girona-Costa Brava oddalone o około 30-35 km, a port lotniczy w Barcelonie znajduje się w odległości około 75-80 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest jeden basen odkryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt akceptuje rodziny z dziećmi i w sezonie organizuje dla nich mini klub."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne bezpłatne WiFi?",
+   "a": "Bezpłatne WiFi jest dostępne w wyznaczonych obszarach ogólnodostępnych, natomiast w pokojach może być płatne dodatkowo."
+  }
+ ],
+ "address": "Passeig Marítim 92, 08380 Malgrat de Mar / Santa Susanna, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Port lotniczy Girona-Costa Brava",
+ "amenities": [
+  "Restauracja bufetowa",
+  "Bar przy basenie",
+  "Basen odkryty",
+  "Mini klub",
+  "WiFi w miejscach publicznych",
+  "Windy",
+  "Akceptacja zwierząt"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava / Costa de Barcelona",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta z domieszką żwirku",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "mniej wymagający klienci",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1980,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój standardowy z klimatyzacją, łazienką z prysznicem lub wanną, telewizorem, płatnym sejfem oraz balkonem lub tarasem"
+ ],
+ "rooms": 214,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6425,
+  "lon": 2.735,
+  "src": "web"
+ },
+ "sources": [
+  "alegria-hotels.com",
+  "wakacje.pl",
+  "travelweekly.com",
+  "booking.com",
+  "trivago.com",
+  "r.pl",
+  "h-rez.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

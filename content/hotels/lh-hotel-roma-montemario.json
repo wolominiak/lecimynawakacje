@@ -1,0 +1,126 @@
+{
+ "id": "x:wlochy:lh hotel roma montemario",
+ "slug": "lh-hotel-roma-montemario",
+ "name": "Lh Hotel Roma Montemario",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Rzym i okolice",
+  "Rzym"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/rim/rim/lh-hotel-roma-montemario/7242/43deab748bbb29262b16659b20c7a989_27960437-244.jpg",
+ "city": "Rzym",
+ "intro": [
+  "Lh Hotel Roma Montemario to czterogwiazdkowy obiekt położony w Rzymie, w spokojnej zielonej okolicy z lasem sosnowym. Hotel dysponuje około 103-104 pokojami i otoczony jest naturą, co zapewnia wytchnienie po dniu pełnym wrażeń w mieście.",
+  "Obiekt jest polecany głównie na city break oraz dla turystów szukających dogodnej bazy wypadowej do zwiedzania włoskiej stolicy. Hotel przyjmuje rodziny z dziećmi i oferuje zaplecze rekreacyjne, w tym odkryty basen sezonowy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się we Włoszech, w Rzymie, w dzielnicy Montemario pod adresem Via degli Scolopi 31. Obiekt leży w głębi lądu, z dala od wybrzeża morskiego, w spokojnej okolicy otoczonej zielenią. Odległość do ścisłego historycznego centrum Rzymu wynosi około 5-10 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje około 103-104 pokojami wyposażonymi w klimatyzację oraz prywatną łazienkę z wanną lub prysznicem i suszarką do włosów. W każdym pokoju znajduje się także telewizor, biurko, minibar oraz bezpłatne przybory toaletowe. Wnętrza mogą nosić znamiona upływu czasu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar. Oferty wyżywienia bazują najczęściej na śniadaniach, a hotel nie posiada klasycznej formuły All Inclusive. Goście w opiniach chwalą smaczne poranne posiłki."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen sezonowy z tarasem słonecznym. Dla miłośników aktywnego wypoczynku przygotowano korty tenisowe, korty do padla oraz strefę fitness i siłownię. Obiekt zapewnia także bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica i otoczenie zieleni",
+  "Smaczne śniadania",
+  "Miła obsługa",
+  "Dostępny parking"
+ ],
+ "cons": [
+  "Spora odległość od ścisłego centrum wymagająca dojazdu",
+  "Starsze wnętrza",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest w głębi lądu, w stolicy, z dala od wybrzeża morskiego."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Obiekt jest oddalony o ok. 26-36 km od lotniska Rzym-Fiumicino oraz ok. 40 km od lotniska Rzym-Ciampino."
+  },
+  {
+   "q": "Czy w hotelu jest internet?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel nie jest obiektem typu adults only i przyjmuje rodziny z dziećmi."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się siłownia?",
+   "a": "Tak, goście mogą korzystać ze strefy fitness i siłowni, a także kortów tenisowych i do padla."
+  }
+ ],
+ "address": "Via degli Scolopi 31, 00136 Rzym",
+ "adultsOnly": false,
+ "airportKm": 31,
+ "airportName": "Rzym-Fiumicino",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "Korty tenisowe",
+  "Korty do padla",
+  "Parking",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Montemario",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 7.5,
+ "goodFor": [
+  "city break",
+  "zwiedzanie",
+  "pāra",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój klimatyzowany z łazienką (wanna lub prysznic), telewizorem, biurkiem, minibarem i suszarką do włosów."
+ ],
+ "rooms": 103,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 41.928,
+  "lon": 12.439,
+  "src": "web"
+ },
+ "sources": [
+  "mapy.com",
+  "guestreservations.com",
+  "wakacje.pl",
+  "trivago.pl",
+  "travelweekly.com",
+  "trivago.co.uk",
+  "kayak.pl",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

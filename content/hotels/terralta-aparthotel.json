@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:terralta aparthotel",
+ "slug": "terralta-aparthotel",
+ "name": "Terralta Aparthotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/terralta-aparthotel-pl/9816/89e_entrada_principal-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Terralta Aparthotel to trwaly obiekt położony w spokojnej, mieszkaniowej dzielnicy hiszpańskiego Benidormu na Costa Blanca. Hotel oferuje kameralny i rodzinny charakter z dala od wielkomiejskiego zgiełku.",
+  "Obiekt jest dedykowany przede wszystkim rodzinom z dziećmi oraz parom, które szukają spokojniejszego wypoczynku w komfortowych apartamentach z aneksem kuchennym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w spokojnej okolicy Benidormu, około 1 km od piaszczystej i publicznej plaży Poniente, do której można dojść w około 15 minut spacerem. Centrum miasta oraz stare miasto oddalone są o około 1-1,5 km. Należy pamiętać, że obiekt usytuowany jest na wzniesieniu, więc powrót z plaży lub centrum wiąże się z podejściem pod górę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 160 apartamentami z 1 lub 2 sypialniami oraz salonem z rozkładanymi sofami, które mieszczą się w budynkach z windami. W każdym pokoju znajduje się aneks kuchenny z lodówką, płytą grzewczą, mikrofalówką, toasterem i czajnikiem, a także klimatyzacja, telewizor satelitarny, łazienka z suszarką oraz umeblowany balkon. Sejf w pokoju dostępny jest za dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest duży odkryty basen w stylu laguny, który posiada jacuzzi, wodospady oraz zjeżdżalnię wodną. Na terenie obiektu znajduje się również kryty basen, który jest podgrzewany w miesiącach zimowych. Dla miłośników aktywności przygotowano siłownię oraz łaźnię parową."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest bardzo dobrze przygotowany na pobyt najmłodszych gości. Oferuje on bezpieczny plac zabaw, pokój gier oraz salę gier elektronicznych. W sezonie letnim, od połowy czerwca do końca sierpnia, działa miniklub dla dzieci oraz specjalny program animacyjny dla rodzin."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu działa restauracja bufetowa serwująca między innymi zmienne kolacje tematyczne oraz bar przekąskowy i bar przy basenie. Goście mogą korzystać z różnych wariantów wyżywienia, takich jak śniadania, pakiety z posiłkami i napojami lub opcje z własnym wyżywieniem przygotowywanym w apartamencie."
+  }
+ ],
+ "pros": [
+  "Czystość terenu i pokoi",
+  "Ładny basen w stylu laguny",
+  "Spokojna lokalizacja z dala od zgiełku",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Usytuowanie na wzniesieniu",
+  "Podstawowe wyposażenie apartamentów",
+  "Dodatkowe opłaty za sejf"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się około 1 km od piaszczystej plaży Poniente, co stanowi spacer trwający około 15 minut."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Najbliższe lotnisko w Alicante (ALC) oddalone jest o około 58-64 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "W hotelu znajduje się duży odkryty basen w stylu laguny z jacuzzi, wodospadami, brodzikiem dla dzieci oraz zjeżdżalnią wodną."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje m.in. plac zabaw, pokój gier, brodzik, zjeżdżalnię oraz miniklub w sezonie letnim."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach i apartamentach."
+  }
+ ],
+ "address": "Av. Nicaragua, 44, 03502 Benidorm, Alicante, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 61,
+ "airportName": "Port lotniczy w Alicante",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "Zjeżdżalnia wodna",
+  "Jacuzzi",
+  "Siłownia",
+  "Łaźnia parowa",
+  "Plac zabaw",
+  "Miniklub",
+  "Restauracja bufetowa",
+  "Bar przy basenie",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Dzielnica mieszkaniowa, blisko plaży Poniente",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 1.25,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament z 1 sypialnią i salonem",
+  "Apartament z 2 sypialniami i salonem"
+ ],
+ "rooms": 160,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5436541,
+  "lon": -0.1420468,
+  "src": "osm"
+ },
+ "sources": [
+  "apartamentos-terralta.com",
+  "booking.com",
+  "google.com",
+  "easemytrip.com",
+  "h-rez.com",
+  "top10matkatarjoukset.com",
+  "haystravel.co.uk",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-06"
+}

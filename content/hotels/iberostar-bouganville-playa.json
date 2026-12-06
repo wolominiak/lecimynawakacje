@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:iberostar bouganville playa",
+ "slug": "iberostar-bouganville-playa",
+ "name": "Iberostar Bouganville Playa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/iberostar-bouganville-playa/_bouganville_playa__1-png.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Iberostar Bouganville Playa to czterogwiazdkowy hotel położony w miejscowości Costa Adeje na Teneryfie. Obiekt znajduje się w dzielnicy San Eugenio, bezpośrednio przy nadmorskiej promenadzie i blisko piaszczystej plaży Playa del Bobo.",
+  "Hotel oferuje ponad 400 pokoi w wielopiętrowym budynku głównym. Jest dedykowany zarówno rodzinom z dziećmi, jak i parom szukającym aktywnego wypoczynku w pobliżu miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży ok. 150-200 m od publicznej, piaszczystej plaży Playa del Bobo, do której dochodzi się promenadą. Odległość od lotniska Teneryfa Południe wynosi ok. 18-20 km, a do centrum miejscowości jest ok. 5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje ponad 400 pokojami w jednym wielopiętrowym budynku. W ofercie znajdują się pokoje dwuosobowe, rodzinne, łączone oraz standard Star Prestige. Każdy pokój posiada klimatyzację, łazienkę z suszarką, telewizor, sejf, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główny serwująca kuchnię lokalną i międzynarodową z elementami show cooking. Do dyspozycji gości są również bary, w tym bar przy basenie. Dostępna jest między innymi opcja wyżywienia All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym basen podgrzewany zimą oraz strefa ze zjeżdżalniami i mini aquaparkiem dla dzieci. Hotel oferuje siłownię, salon spa, masaże oraz bogaty program animacyjny i zajęcia sportowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano baseny ze zjeżdżalniami i mini aquapark oraz miniklub Star Camp. Na miejscu prowadzone są także dedykowane animacje dla dzieci."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i promenady",
+  "Dobre zaplecze dla dzieci ze zjeżdżalniami i miniklubem",
+  "Urozmaicone posiłki z elementami show cooking",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Długi czas oczekiwania na windy w szczycie sezonu",
+  "Płatne leżaki i parasole na plaży",
+  "Okresowe problemy z hałasem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Playa del Bobo znajduje się w odległości ok. 150-200 m od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Teneryfa Południe (TFS) jest oddalony o ok. 18-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark dla dzieci?",
+   "a": "Tak, hotel posiada baseny ze zjeżdżalniami i mini aquapark dedykowany dzieciom."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany głównie rodzinom z dziećmi ze względu na miniklub, animacje i baseny."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Av. Eugenio Dominguez Alfonso, 23, 38660 Costa Adeje, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Port lotniczy Teneryfa Południe",
+ "amenities": [
+  "Wi-Fi",
+  "baseny zewnętrzne",
+  "zjeżdżalnie",
+  "mini aquapark",
+  "siłownia",
+  "spa",
+  "miniklub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "San Eugenio",
+ "bars": null,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "pokoje rodzinne",
+  "pokoje łączone",
+  "pokoje Star Prestige"
+ ],
+ "rooms": 400,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0743339,
+  "lon": -16.7324604,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "iberostar.com",
+  "guestreservations.com",
+  "hrs.com",
+  "trip.com",
+  "expedia.com",
+  "ihg.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

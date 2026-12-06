@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:servatur hartaguna",
+ "slug": "servatur-hartaguna",
+ "name": "Servatur Hartaguna",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Portoryko"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/puerto-rico/servatur-hartaguna-pl/3320/c3e80bc8079a320352d27667bcbceca4_12-244.jpg",
+ "city": "Puerto Rico",
+ "intro": [
+  "Servatur Hartaguna to hotel zlokalizowany na Gran Canarii w miejscowości Puerto Rico. Obiekt usytuowany jest na zboczu wzgórza, dzięki czemu roztaczają się z niego panoramiczne widoki na ocean oraz dolinę.",
+  "Jest to kameralny obiekt przeznaczony wyłącznie dla osób dorosłych (Adults Only, od 18 lat), który oferuje 61 pokoi. Hotel skierowany jest przede wszystkim do par oraz osób szukających spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 500 metrów od centrum miejscowości Puerto Rico i lokalnych centrów handlowych. Publiczna, piaszczysta plaża Playa de Puerto Rico znajduje się w odległości 900-1200 metrów od obiektu. Droga powrotna z plaży prowadzi pod górę stromym zboczem i po schodach. Odległość do lotniska w Las Palmas wynosi około 48-49 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 61 pokojami po ostatnim remoncie w 2022 roku. W ofercie znajdują się studia oraz apartamenty, w tym wersje Premium z jacuzzi na balkonie. Każdy pokój wyposażony jest w łazienkę z prysznicem, klimatyzację, telewizor, balkon lub taras oraz aneks kuchenny z lodówką, mikrofalówką i ekspresem do kawy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 odkryty basen zewnętrzny, który znajduje się na tarasie słonecznym z widokiem na ocean. W obiekcie nie ma animacji, zjeżdżalni, aquaparku ani rozbudowanego centrum SPA czy siłwni. Hotel stawia na spokojny relaks bez dzieci."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa bar przy basenie oraz snack bar serwujący napoje i przekąski. Obiekt nie posiada klasycznej formuły All Inclusive, a zakwaterowanie dostępne jest zazwyczaj bez wyżywienia lub ze śniadaniami i wybranymi opcjami."
+  }
+ ],
+ "pros": [
+  "Rewelacyjne panoramiczne widoki na ocean i dolinę",
+  "Nowoczesny wystrój po remoncie w 2022 roku",
+  "Kameralny charakter i formuła tylko dla dorosłych",
+  "Darmowe Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Strome podejście i duża liczba schodów w drodze powrotnej z plaży",
+  "Brak klasycznej formuły All Inclusive",
+  "Brak basenów krytych, siłowni oraz centrum SPA"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża oddalona jest o około 900-1200 metrów od hotelu. Droga powrotna wymaga pokonania stromego zbocza i schodów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko w Las Palmas na Gran Canarii znajduje się około 48-49 km od hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, Servatur Hartaguna to hotel przeznaczony wyłącznie dla osób dorosłych (Adults Only, od 18 roku życia)."
+  },
+  {
+   "q": "Czy w hotelu jest dostępna sieć Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie znajduje się 1 odkryty basen zewnętrzny, natomiast brak tu zjeżdżalni czy aquaparku."
+  }
+ ],
+ "address": "Av. de la Cornisa, 16, 35130 Puerto Rico de Gran Canaria, Las Palmas",
+ "adultsOnly": true,
+ "airportKm": 48.5,
+ "airportName": "Lotnisko w Las Palmas (Gran Canaria - LPA)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Windy",
+  "Aneks kuchenny w pokojach",
+  "Jacuzzi w wybranych pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "zbocze wzgórza nad doliną",
+ "bars": 1,
+ "beachDistanceM": 1050,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2022,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studio",
+  "Apartamenty",
+  "Apartamenty Premium z jacuzzi na balkonie"
+ ],
+ "rooms": 61,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7885,
+  "lon": -15.7127,
+  "src": "web"
+ },
+ "sources": [
+  "trip.com",
+  "servatur.com",
+  "wego.qa",
+  "spies.dk",
+  "inspiredluxuryescapes.com",
+  "expedia.ie",
+  "tui.fi",
+  "hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

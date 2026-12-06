@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:ght tossa park aparthotel",
+ "slug": "ght-tossa-park-aparthotel",
+ "name": "Ght Tossa Park Aparthotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Tossa de Mar"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/tossa-de-mar/ght-tossa-park-aparthotel-pl/3103/rthotel-tossa-park-11-244.jpg",
+ "city": "Tossa de Mar",
+ "intro": [
+  "Ght Tossa Park Aparthotel to trzygwiazdkowy obiekt położony w spokojnej dzielnicy mieszkaniowej Tossa de Mar na hiszpańskim wybrzeżu Costa Brava, niedaleko historycznego centrum miasta. Hotel znajduje się w budynku liczącym 5 kondygnacji, który otoczony jest ogrodem i przeszedł większy remont w 2018 roku.",
+  "Obiekt oferuje 79 pokoi w formie studiów oraz apartamentów z aneksami kuchennymi, dzięki czemu stanowi odpowiedni wybór dla rodzin z dziećmi oraz par poszukujących spokojnego wypoczynku z opcją samodzielnego przygotowywania posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w spokojnej okolicy, około 650 metrów od centrum Tossa de Mar oraz 41-45 kilometrów od lotniska w Gironie. Publiczna piaszczysta plaża Platja Gran oddalona jest od obiektu o około 1 kilometr, co oznacza dziesięciominutowy spacer. Leżaki oraz ręczniki na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 79 jednostek mieszkalnych typu studio oraz apartament z jedną sypialnią. Każdy pokój posiada klimatyzację, telewizor satelitarny, bezpłatne Wi-Fi, łazienkę z bidetem i suszarką, balkon lub taras oraz sejf płatny dodatkowo. Praktycznym udogodnieniem jest aneks kuchenny wyposażony w lodówkę, mikrofalówkę oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa baseny, w tym jeden sezonowy zewnętrzny bez podgrzewanej wody oraz jeden kryty. Hotel nie posiada aquaparku ani zjeżdżalni wodnych, a zaplecze sportowe obejmuje tenis stołowy, rzutki, bilard oraz grę w petanque lub badminton. W obiekcie działa także kawiarnia oraz snack bar."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano wydzieloną część basenową oraz mały plac zabaw. Hotel nie prowadzi rozbudowanych animacji ani nie oferuje profesjonalnego mini klubu na swoim terenie."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica blisko centrum historycznego",
+  "Dobrze wyposażone aneksy kuchenne w pokojach",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Czystość i miła obsługa"
+ ],
+ "cons": [
+  "Około 1 km do plaży",
+  "Słaba izolacja akustyczna pokoi",
+  "Brak własnej restauracji bufetowej na miejscu przy wyborze wyżywienia",
+  "Skromne zaplecze rekreacyjne bez siłowni i spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 1 kilometr, co zajmuje w przybliżeniu 10 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczny Girona-Costa Brava, oddalony o około 41 do 45 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje wydzieloną część basenową oraz mały plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "C/ Victor Català, 17, 17320 Tossa de Mar (Girona), Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 43,
+ "airportName": "Lotnisko Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen kryty",
+  "snack bar",
+  "plac zabaw",
+  "aneks kuchenny",
+  "winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "spokojna dzielnica mieszkaniowa",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.65,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 0,
+ "roomTypes": [
+  "studio z aneksem kuchennym",
+  "apartament z jedną sypialnią i aneksem kuchennym"
+ ],
+ "rooms": 79,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7225,
+  "lon": 2.9328,
+  "src": "web"
+ },
+ "sources": [
+  "thomascook.com",
+  "travelistica.ae",
+  "ghthotels.com",
+  "onthebeach.ie",
+  "hrs.com",
+  "kayak.com",
+  "booking.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-06"
+}

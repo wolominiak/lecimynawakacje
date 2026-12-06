@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:nissia apartments and suites",
+ "slug": "nissia-apartments-suites",
+ "name": "Nissia Apartments & Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Kamari"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/kamari/nissia-apartments-a-suites/f87200a194e88c33e333e2d622b01512_1-244.jpg",
+ "city": "Kamari",
+ "intro": [
+  "Nissia Apartments & Suites to kameralny kompleks w typowo cykladzkim stylu, położony bezpośrednio przy nadmorskiej promenadzie i plaży w miejscowości Kamari na wyspie Santorini. Obiekt oferuje spokojną atmosferę i składa się z niskich budynków z niewielką liczbą pokoi.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób szukających wypoczynku blisko morza, lokalnych tawern i sklepów. Znajduje się w dogodnej odległości od lotniska i stolicy wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy publicznej, piaszczysto-żwirowej plaży z czarnym wulkanicznym piaskiem, zaledwie 0 metrów od obiektu. Dla gości przygotowano wydzieloną część plaży z bezpłatnymi leżakami i parasolami. Odległość do portu lotniczego wynosi około 3 km, a do stolice wyspy Fira jest około 7-8 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się tradycyjne studia, apartamenty z salonem oraz dwupoziomowe maisonette. Standardowe wyposażenie obejmuje klimatyzację, aneks kuchenny z lodówką i płytą grzewczą, łazienkę z prysznicem, telewizor, sejf oraz balkon lub taras. Cały kompleks liczy od 15 do 20 pokoi i apartamentów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen sezonowy oraz wanna z hydromasażem. W obiekcie nie ma aquaparku, zjeżdżalni, animacji ani miniklubu dla dzieci. Na życzenie dostępne są masaże w pokoju, natomiast hotel nie posiada klasycznego centrum SPA ani profesjonalnej siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje bar przy basenie oraz snack bar. W ofertach dostępne są śniadania, które często są serwowane gościom indywidualnie. Hotel nie oferuje formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy plaży i promenadzie",
+  "Bardzo miły i pomocny personel",
+  "Kameralna atmosfera i czystość w obiekcie",
+  "Bezpłatne leżaki i parasole na plaży"
+ ],
+ "cons": [
+  "Słyszalny hałas przelatujących samolotów z pobliskiego lotniska",
+  "Brak formuły All Inclusive",
+  "Brak profesjonalnej siłowni i centrum SPA"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, w odległości 0 metrów."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość from portu lotniczego na Santorini wynosi około 3 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, goście mają zapewniony bezpłatny dostęp do sieci Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem wyłącznie dla dorosłych."
+  }
+ ],
+ "address": "Kamari, Santorini, 84700, Grecja",
+ "adultsOnly": false,
+ "airportKm": 3,
+ "airportName": "Santorini International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Wanna z hydromasażem",
+  "Aneks kuchenny w pokojach",
+  "Plażowe leżaki i parasole"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kamari",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "tradycyjne studia",
+  "apartamenty z salonem",
+  "dwupoziomowe maisonette"
+ ],
+ "rooms": 18,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3784611,
+  "lon": 25.4863081,
+  "src": "web"
+ },
+ "sources": [
+  "mapy.com",
+  "trivago.com",
+  "nissiasantorini.com",
+  "britishairways.com",
+  "kayak.com",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

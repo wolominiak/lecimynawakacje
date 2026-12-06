@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:hl suite nardos",
+ "slug": "hl-suite-nardos",
+ "name": "Hl Suite Nardos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/hl-suite-nardos-pl/2584/l-suites-nardos-hotel-244.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Hl Suite Nardos to kameralny, odnowiony obiekt położony w turystycznej miejscowości Playa del Inglés na Gran Canarii. Hotel znajduje się w bliskim sąsiedztwie centrum oraz słynnych wydm Maspalomas.",
+  "Obiekt działa w formule przeznaczonej wyłącznie dla dorosłych gości, oferując spokojną atmosferę idealną dla par i osób szukających wypoczynku w pobliżu miejskiej infrastruktury i plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej części Playa del Inglés, w pobliżu centrów handlowych Yumbo i Cita. Odległość od szerokiej, piaszczystej i publicznej plaży wynosi około 100-200 metrów. Na plaży leżaki oraz parasole są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się przestronne apartamenty typu Junior Suite. Wybrane opcje wyposażone są w prywatne jacuzzi lub aneksy kuchenne z lodówką i czajnikiem. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf, minibar, ekspres do kawy oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja bufetowa, restauracja tematyczna oraz bary. Część zaplecza gastronomicznego współdzielona jest z sąsiednim, połączonym obiektem tej samej sieci. Dostępne opcje wyżywienia to śniadania i obiadokolacje lub All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenu zewnętrznego, basenu krytego oraz jacuzzi znajdującego się m.in. na tarasie dachowym z widokiem na ocean i wydmy. W obiekcie nie ma aquaparku ani zjeżdżalni. Hotel jest wyłączony z animacji."
+  },
+  {
+   "title": "Wellness, sport i internet",
+   "text": "Na terenie hotelu działa strefa spa z sauną, łaźnią turecką oraz siłownia. Obiekt zapewnia bezpłatne Wi-Fi na całym terenie. Kameralny charakter uzupełnia profesjonalna obsługa."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i centrum",
+  "Kameralna atmosfera i obiekt tylko dla dorosłych",
+  "Taras dachowy z jacuzzi i widokiem na ocean",
+  "Przestronne apartamenty typu Junior Suite",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak własnego dużego terenu spacerowego z uwagi na miejskie położenie",
+  "Plaża jest publiczna, a leżaki i parasole są płatne",
+  "Brak atrakcji i udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do szerokiej, piaszczystej plaży Playa del Inglés wynosi około 100-200 metrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port Lotniczy Gran Canaria oddalony jest o około 26-28 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, obiekt jest przeznaczony wyłącznie dla dorosłych i nie posiada strefy ani atrakcji dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Av. de Gran Canaria, 3, 35100 Playa del Inglés, Las Palmas, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 27,
+ "airportName": "Port Lotniczy Gran Canaria",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Jacuzzi",
+  "Strefa spa",
+  "Sauna",
+  "Łaźnia turecka",
+  "Siłownia",
+  "Wi-Fi",
+  "Taras dachowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": null,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Junior Suite - przestronny apartament z klimatyzacją, telewizorem, sejfem, minibarem, ekspresem do kawy i łazienką z prysznicem",
+  "Junior Suite z prywatnym jacuzzi - wybrana opcja apartamentu"
+ ],
+ "rooms": 25,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7554,
+  "lon": -15.5684,
+  "src": "web"
+ },
+ "sources": [
+  "trivago.com",
+  "trip.com",
+  "gran-canaria-airport.com",
+  "booking.com",
+  "hoteleslopez.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-06"
+}

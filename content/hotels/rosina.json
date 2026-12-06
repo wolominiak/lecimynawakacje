@@ -1,0 +1,130 @@
+{
+ "id": "x:chorwacja:rosina",
+ "slug": "rosina",
+ "name": "Rosina",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Środkowa Dalmacja",
+  "Riwiera Makarska"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-stredni/makarska-rivijera/rosina/61_ahrspufn2e_1076576.JPG",
+ "city": "Makarska",
+ "intro": [
+  "Hotel Rosina to kameralny obiekt położony w zachodniej części Makarskiej, w dzielnicy Zelenka. Obiekt oferuje gościom spokojną atmosferę i dogodną bazę wypadową do zwiedzania Chorwacji.",
+  "Miejsce to jest polecane przede wszystkim dla par oraz osób poszukujących wypoczynku w mniejszym obiekcie blisko wybrzeża. Hotel zapewnia komfortowe warunki pobytu z widokiem na morze oraz pobliskie góry Biokovo."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w zachodniej dzielnicy Zelenka przy ulicy Vukovarskiej. Do publicznej żwirowej i kamienistej plaży jest około 150 do 200 metrów, co zajmuje około 5 do 7 minut spacerem. Do ścisłego centrum Makarskiej i portu można dojść w około 20 minut malowniczą nadmorską promenadą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, trzyosobowe oraz suity. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, telefon, sejf, minibar, biurko oraz łazienkę z suszarką do włosów. Standardem są również prywatne balkony z widokiem na morze lub góry Biokovo."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej, posiadająca taras widokowy na wyspy Brač i Hvar, a także bar. Obiekt nie oferuje masowego systemu all inclusive, a w ofertach dominują śniadania lub wyżywienie w formule HB obejmujące śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu nie ma dużego zewnętrznego aquaparku ani rozbudowanej strefy basenowej. W pobliżu hotelu znajduje się natomiast siłownia, zaplecze spa i wellness oraz korty tenisowe. Bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel nie jest obiektem przeznaczonym wyłącznie dla dorosłych, jednak ze względu na swój kameralny charakter i brak animacji czy mini klubu dla dzieci jest chętnie wybierany przez pary. Stanowi dobrą bazę wypadową na wycieczki po regionie."
+  }
+ ],
+ "pros": [
+  "Spokojniejsza zachodnia dzielnica blisko plaży",
+  "Ładne widoki z balkonów i tarasu restauracyjnego",
+  "Przyjemna obsługa i wysoka czystość",
+  "Bezpłatny parking i garaż podziemny",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Ograniczone zaplecze rekreacyjne bez dużego basenu i animacji",
+  "Brak dedykowanego mini klubu oraz zjeżdżalni dla dzieci",
+  "Kompaktowe łazienki w niektórych pokojach",
+  "Plaża jest publiczna, a leżaki i parasole są płatne dodatkowo"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od hotelu, co stanowi około 5-7 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to port lotniczy Brac oddalony o około 27 km w linii prostej, natomiast lotnisko w Split znajduje się w odległości około 70-80 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma dużego zewnętrznego aquaparku ani rozbudowanej strefy basenowej."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu, placu zabaw ani zorganizowanych animacji dla dzieci, przez co jest polecany głównie dla par."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Vukovarska 38, 21300 Makarska, Chorwacja",
+ "adultsOnly": false,
+ "airportKm": 27,
+ "airportName": "Port lotniczy Brac",
+ "amenities": [
+  "Wi-Fi",
+  "Parking naziemny",
+  "Garaż podziemny",
+  "Restauracja",
+  "Bar",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zelenka",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "aktywnie zwiedzający"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (double)",
+  "Pokoje trzyosobowe (triple)",
+  "Suity"
+ ],
+ "rooms": 22,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 45.1819664,
+  "lon": 7.5382753,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "travelweekly.com",
+  "hotelmakarska.net",
+  "travelmaniac.org",
+  "hotel-rosina.com",
+  "trip.com",
+  "zenhotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "x:cypr:cosmelenia hotel apartments",
+ "slug": "cosmelenia-hotel-apartments",
+ "name": "Cosmelenia Hotel Apartments",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Limassol i Larnaka",
+  "Ayia Napa"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/kypr/jizni-kypr/ayia-napa/cosmelenia-hotel-apartments-pl/rior-studio-v7170509.jpg",
+ "city": "Ayia Napa",
+ "intro": [
+  "Cosmelenia Hotel Apartments to kameralny, rodzinny aparthotel o standardzie 3 gwiazdek, położony w miejscowości Ayia Napa na Cyprze, przy Nissi Avenue 140. Obiekt znajduje się w pobliżu znanych plaż Makronissos i Landa oraz niedaleko parku wodnego WaterWorld.",
+  "Hotel oferuje zakwaterowanie w studiach i apartamentach z aneksami kuchennymi, co czyni go dobrym wyborem dla par, grup znajomych oraz osób szukających spokojniejszego wypoczynku w przystępnej cenie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 800 metrów od publicznej, piaszczystej plaży Makronissos i Landa. Do centrum Ayia Napa oraz placu klubowego jest kilka kilometrów, co zajmuje około 10 minut jazdy samochodem lub autobusem. Odległość od międzynarodowego lotniska w Larnace wynosi około 38-45 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie dostępne są standardowe studia, studia typu superior oraz apartamenty z jedną sypialnią, a także pokoje przystosowane dla osób z niepełnosprawnościami. Każde pomieszczenie wyposażone jest w aneks kuchenny z lodówką i przyborami, łazienkę oraz balkon lub taras. Klimatyzacja w pokojach jest dodatkowo płatna, a w budynku nie ma wind."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen sezonowy oraz bar przy basenie serwujący przekąski i napoje. W ofercie znajdują się również okazjonalne wieczory z muzyką na żywo lub karaoke. Hotel nie posiada siłowni, profesjonalnego SPA, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje możliwość samodzielnego przygotowywania posiłków w aneksach kuchennych. Na terenie hotelu działa restauracja oraz bar przy basenie, które podają śniadania, przekąski i dania kuchni lokalnej."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Czystość i spokojna atmosfera",
+  "Bliskość plaży i parku wodnego",
+  "Przystępna cena z opcją własnego wyżywienia"
+ ],
+ "cons": [
+  "Skromniejsze wyposażenie pokoi",
+  "Brak wind w budynku",
+  "Dodatkowe opłaty za klimatyzację i sejf",
+  "Odległość od plaży około 800 metrów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do piaszczystej plaży jest około 800 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Larnace wynosi około 38-45 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku, ale w pobliżu znajduje się park wodny WaterWorld."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada wydzielony brodzik dla dzieci, jednak nie ma mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach hotelu."
+  }
+ ],
+ "address": "Nissi Avenue 140, Ayia Napa",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Lotnisko Larnaka",
+ "amenities": [
+  "basen odkryty",
+  "restauracja",
+  "bar przy basenie",
+  "Wi-Fi w wyznaczonych strefach",
+  "pokoje dla niepełnosprawnych"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Makronissos / Landa",
+ "bars": 1,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "osoby szukające spokojnego wypoczynku w przystępnej cenie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "standardowe studia",
+  "studia typu superior",
+  "apartamenty z jedną sypialnią",
+  "pokoje przystosowane dla osób z niepełnosprawnościami"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 34.98751,
+  "lon": 33.94859,
+  "src": "web"
+ },
+ "sources": [
+  "yandex.com",
+  "mapcarta.com",
+  "thomascook.com",
+  "lastminute.com",
+  "trip.com",
+  "chaf.com.cy",
+  "easyjet.com",
+  "onthebeach.co.uk"
+ ],
+ "updated": "2026-12-06"
+}

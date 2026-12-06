@@ -1,0 +1,131 @@
+{
+ "id": "x:egipt:fantazia marsa alam",
+ "slug": "fantazia-marsa-alam",
+ "name": "Fantazia Marsa Alam",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Marsa Alam"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-marsa-alam/marsa-alam/fantazia-marsa-alam/antazia-resort-186275.jpg",
+ "city": "Marsa Alam",
+ "intro": [
+  "Fantazia Marsa Alam to czterogwiazdkowy hotel położony w południowej części egipskiego wybrzeża Morza Czerwonego, w pobliżu Parku Narodowego Wadi el Gemal. Obiekt otoczony jest rozległym terenem i oferuje bezpośredni dostęp do prywatnej piaszczystej plaży z rafą koralową.",
+  "Hotel jest polecany dla rodzin z dziećmi, par oraz miłośników nurkowania i snorkellingu. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, lecz łączy strefy rodzinne z wydzielonymi przestrzeniami typu adults-only."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w regionie Marsa Alam, około 85-91 km od międzynarodowego lotniska oraz 24 km od centrum miejscowości. Przy obiekcie zlokalizowana jest prywatna, piaszczysta plaża o długości około 600 metrów z naturalnymi lagunami i łagodnym wejściem do wody. Na plaży goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 475 do 562 pokoi rozmieszczonych w trzykondygnacyjnych budynkach. W ofercie znajdują się pokoje typu Standard, Superior, Diamond/Deluxe oraz suity rodzinne. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor LCD, sejf, minibar, czajnik elektryczny oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracje główne, restauracje a la carte oraz kilka barów, w tym bar przekąskowy czynny całą dobę. Formuła All Inclusive obejmuje posiłki w formie bufetu, lokalne napoje bezalkoholowe i alkoholowe oraz przekąski. Oferta gastronomiczna obejmuje różnorodne dania serwowane w kilku miejscach na terenie resortu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są trzy odkryte baseny główne oraz aquapark z zjeżdżalniami. Hotel zapewnia bogate zaplecze sportowo-rekreacyjne, w tym siłownię, kort tenisowy, centrum SPA, saunę, masaże oraz ofertę sportów wodnych i nurkowania. Na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowane baseny, miniklub oraz plac zabaw. W ciągu dnia i wieczorami organizowane są animacje dla dzieci i dorosłych. Infrastruktura resortu jest w pełni przystosowana do potrzeb rodzin podróżujących z dziećmi."
+  }
+ ],
+ "pros": [
+  "Prywatna piaszczysta plaża o długości 600 m z rafą koralową",
+  "Bogate zaplecze dla dzieci z aquaparkiem i miniklubem",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Urozmaicona infrastruktura sportowa i rekreacyjna, w tym centrum SPA"
+ ],
+ "cons": [
+  "Duża odległość od lotniska (ok. 85-91 km)",
+  "Sporadyczne uwagi dotyczące organizacji serwisu",
+  "Znaczna odległość od centrum miejscowości (ok. 24 km)"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży o długości ok. 600 m."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Marsa Alam wynosi ok. 85-91 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu dostępny jest aquapark z licznymi zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel oferuje miniklub, plac zabaw, baseny dla dzieci oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "South, Marsa Alam, Red Sea 84721, Egipt",
+ "adultsOnly": false,
+ "airportKm": 88,
+ "airportName": "Port lotniczy Marsa Alam",
+ "amenities": [
+  "Wi-Fi",
+  "baseny",
+  "aquapark",
+  "SPA",
+  "siłownia",
+  "kort tenisowy",
+  "miniklub",
+  "restauracje a la carte"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Wadi el Gemal",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 24,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "miłośnicy snorkellingu i nurkowania"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2008,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2024,
+ "restaurants": null,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Diamond/Deluxe",
+  "suity rodzinne"
+ ],
+ "rooms": 518,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 24.8695931,
+  "lon": 34.9843043,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "1atravel.rs",
+  "mapy.com",
+  "onesystem.online",
+  "wikimapia.org",
+  "google.com.ng",
+  "kayak.com"
+ ],
+ "updated": "2026-12-06"
+}

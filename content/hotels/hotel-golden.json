@@ -1,0 +1,124 @@
+{
+ "id": "x:wlochy:hotel golden",
+ "slug": "hotel-golden",
+ "name": "Hotel Golden",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/neapol/hotel-golden/ce426fa23d115d3fe29b2.jpg",
+ "city": "Neapol",
+ "intro": [
+  "Hotel Golden to kameralny obiekt o standardzie 3 gwiazdek, położony we Włoszech w regionie Kampania. Hotel znajduje się w samym sercu historycznego centrum Neapolu, w dzielnicy Plebiscito przy ulicy Via dei Fiorentini.",
+  "Obiekt oferuje kilkanaście pokoi i jest przeznaczony głównie dla par oraz turystów, którzy planują intensywne zwiedzanie miasta i odkrywanie lokalnej kultury. Ze względu na swoją miejską lokalizację nie posiada typowej infrastruktury kurortowej ani udogodnień dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel usytuowany jest w ścisłym centrum miejskim Neapolu, zaledwie kilkadziesiąt metrów od stacji metra Toledo. Obiekt nie dysponuje własną plażą i leży z dala od typowej infrastruktury plażowej nadmorskich kurortów. Najbliższe lotnisko w Neapolu oddalone jest o około 6 do 7 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W kameralnym budynku miejskim znajduje się kilkanaście jednostek mieszkalnych. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD z kanałami satelitarnymi, minibar, sejf oraz zestaw do parzenia kawy i herbaty. Do dyspozycji gości jest także prywatna łazienka z węzłem sanitarnym."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie oferuje formuły all inclusive. Goście mogą korzystać z hotelowego baru oraz śniadań, które podawane są w formie bufetu lub dostarczane bezpośrednio do pokoju."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Na terenie hotelu dostępne jest bezpłatne Wi-Fi oraz wybrane udogodnienia relaksacyjne w strefie wellness, takie jak wanna z hydromasażem lub sauna. W obiekcie nie ma basenów, aquaparku, animacji ani strefy rekreacyjnej dla dzieci."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel dedykowany jest osobom dorosłym oraz parom szukającym bazy wypadowej do zwiedzania Neapolu. Obiekt nie posiada statusu miejsca tylko dla dorosłych, jednak brak udogodnień dla najmłodszych sprawia, że nie jest przystosowany dla rodzin z dziećmi."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja w Neapolu",
+  "Bliskość stacji metra Toledo",
+  "Pomocna obsługa",
+  "Darmowe Wi-Fi w obiekcie"
+ ],
+ "cons": [
+  "Niewielka powierzchnia niektórych pokoi i łazienek",
+  "Brak tradycyjnej, dużej sali śniadaniowej",
+  "Brak własnej plaży i basenów",
+  "Brak udogodnień dla rodzin z dziećmi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel znajduje się w ścisłym centrum miejskim Neapolu i nie posiada własnej plaży ani zaplecza plażowego."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Najbliższy port lotniczy w Neapolu oddalony jest od obiektu o około 6-7 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie dysponuje basenami, zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Obiekt nie posiada infrastruktury dla dzieci, miniklubu ani animacji, dlatego jest polecany głównie parom i turystom nastawionym na zwiedzanie."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, w hotelu można korzystać z bezpłatnego Internetu Wi-Fi."
+  }
+ ],
+ "address": "Via dei Fiorentini 51, 80133 Neapol, Włochy",
+ "adultsOnly": false,
+ "airportKm": 6.5,
+ "airportName": "Port lotniczy Neapol-Capodichino",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Minibar",
+  "Sejf",
+  "Zestaw do kawy i herbaty",
+  "Jacuzzi lub sauna"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Plebiscito",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "brak plaży",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie miasta"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokój standardowy z klimatyzacją, telewizorem LCD, minibarem, sejfem, zestawem do parzenia kawy/herbaty oraz łazienką"
+ ],
+ "rooms": 12,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.8423464,
+  "lon": 14.2509475,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "hotelnaples.net",
+  "trivago.com",
+  "hotelsnaples.net",
+  "hotels-in-campania.com",
+  "dayuse.com"
+ ],
+ "updated": "2026-12-06"
+}

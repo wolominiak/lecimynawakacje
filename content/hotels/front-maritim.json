@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:front maritim",
+ "slug": "front-maritim",
+ "name": "Front Maritim",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/front-maritim-pl/1224/63cb7a844a6b0124b8c0113c0ef5cf44_fachadahfm14-244.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "Hotel Front Maritim położony jest w Hiszpanii, w Barcelonie, w spokojniejszej dzielnicy Sant Martí, w pobliżu plaży Nova Mar Bella. Obiektywnie to nowoczesny i funkcjonalny hotel miejski otwarty w 2001 roku, oferujący 177 pokoi rozlokowanych na 7 kondygnacjach.",
+  "Obiekt jest dedykowany głównie parom, turystom zwiedzającym miasto oraz gościom biznesowym ze względu na bliskość centrum kongresowego. Hotel nie posiada basenów ani animacji, dlatego skupia się na funkcji noclegowej i wypoczynkowej po dniu spędzonym na zwiedzaniu lub pracy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy Paseo de García Fária, zaledwie około 100 metrów od publicznej, piaszczystej plaży Nova Mar Bella. Plaża nie jest prywatna, a leżaki i ręczniki plażowe zazwyczaj nie są wliczone w cenę. Dojazd do historycznego centrum Barcelony ułatwiają pobliskie stacje metra oraz autobusy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 177 funkcjonalnych pokoi jedno- i dwuosobowych. W każdym z nich znajduje się klimatyzacja, telewizor z płaskim ekranem, biurko, sejf, minibar oraz łazienka z suszarką do włosów. Goście mogą bezpłatnie korzystać z Wi-Fi na terenie całego obiektu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja Forum, która specjalizuje się w daniach kuchni śródziemnomorskiej, oraz bar lounge. Standardowe oferty zazwyczaj nie zawierają formuły all inclusive i opierają się na śniadaniach w formie bufetu lub pobytach bez wyżywienia."
+  },
+  {
+   "title": "Wellness i rekreacja",
+   "text": "Hotel oferuje strefę relaksu z sauną oraz turecką łaźnią parową. Dla osób dbających o formę dostępna jest również mała siłownia. Obiekt nie dysponuje basenami, zjeżdżalniami, aquaparkiem ani zapleczem animacyjnym."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży Nova Mar Bella",
+  "Spokojniejsza okolica w porównaniu do ścisłego centrum",
+  "Dobre połączenia komunikacyjne z centrum miasta",
+  "Darmowe Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Pokoje bywają stosunkowo małe",
+  "Brak basenu i strefy rekreacyjnej",
+  "Dość duża odległość piechotą do głównych atrakcji ścisłego centrum",
+  "Plaża jest publiczna i brak wliczonych leżaków w cenę"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się około 100 metrów od publicznej, piaszczystej plaży Nova Mar Bella."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Barcelonie?",
+   "a": "Odległość z lotniska Barcelona-El Prat wynosi około 20-25 km, a dojazd samochodem zajmuje 25-32 minuty."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu ani animacji dla dzieci, przez co lepiej sprawdza się dla par i osób podróżujących biznesowo."
+  }
+ ],
+ "address": "Paseo de García Fária 69-71, 08019 Barcelona",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Barcelona-El Prat",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Sauna",
+  "Łaźnia parowa",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sant Martí",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "goście biznesowi",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2001,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe i dwuosobowe z klimatyzacją, Wi-Fi, sejfem i minibarem"
+ ],
+ "rooms": 177,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.4037749,
+  "lon": 2.2138028,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "guestreservations.com",
+  "trip.com",
+  "impt.io",
+  "booking.com",
+  "travelweekly.com",
+  "hotels.com",
+  "hotelsone.com"
+ ],
+ "updated": "2026-12-06"
+}

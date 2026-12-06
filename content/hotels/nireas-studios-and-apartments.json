@@ -1,0 +1,132 @@
+{
+ "id": "x:grecja:nireas studios and apartments",
+ "slug": "nireas-studios-and-apartments",
+ "name": "Nireas Studios And Apartments",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Acharavi"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/acharavi/nireas-studios-and-apartments/14e6c625681dab59ce7fc.jpg",
+ "city": "Acharavi",
+ "intro": [
+  "Hotel Nireas Studios And Apartments położony jest w miejscowości Acharavi na północnym Korfu w Grecji. Obiekt oferuje kameralny charakter i składa się z kompleksu niskich budynków otoczonych ogrodem.",
+  "Miejsce to jest polecane dla par, rodzin oraz osób szukających spokojnego wypoczynku z możliwością samodzielnego przygotowywania posiłków w bliskości plaży i centrum."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w odległości około 100 do 300 metrów od plaży, co pozwala na dotarcie do niej w kilka minut spacerem. Plaża jest publiczna, piaszczysto-żwirowo-kamienista, a leżaki oraz parasole są na niej płatne. Odległość od centrum Acharavi wynosi około 150 do 650 metrów, co zapewnia bliskość lokalnych sklepów. Międzynarodowy port lotniczy Korfu oddalony jest o około 35 do 38 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 24 do 26 pokojami mieszczącymi się w niskich, jedno- lub dwupiętrowych budynkach. W ofercie znajdują się studia, apartamenty z jedną lub dwiema sypialniami oraz apartamenty typu superior i maisonette. Każdy pokój wyposażony jest w aneks kuchenny z lodówką, czajnikiem, mikrofalówką i płytą grzewczą, łazienkę z prysznicem, telewizor satelitarny, sejf oraz balkon lub patio z widokiem na ogród. Klimatyzacja jest indywidualnie regulowana i może wiązać się z dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden duży odkryty basen, często określany jako o wymiarach olimpijskich, oraz wydzielony brodzik dla dzieci. Na terenie obiektu nie ma zjeżdżalni, aquaparku, krytych basenów ani animacji. Z dostępnych rozrywek oferowany jest płatny stół do bilarda. Hotel nie posiada strefy spa ani siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu znajduje się główny bar oraz bar przekąskowy przy basenie. Oferty pobytu najczęściej obejmują śniadania kontynentalne lub pobyt bez wyżywienia, dzięki aneksom kuchennym w pokojach. Obiekt nie posiada w swojej ofercie formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży i centrum miasteczka",
+  "Spokojna i zielona okolica",
+  "Duży basen odkryty",
+  "Pokoje z aneksem kuchennym"
+ ],
+ "cons": [
+  "Skromniejsze i starsze wyposażenie pokoi",
+  "Dodatkowe opłaty za klimatyzację",
+  "Brak formuły All Inclusive",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 100-300 metrów od obiektu, co oznacza kilka minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Port lotniczy Korfu oddalony jest o około 35-38 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i posiada wydzielony brodzik dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach lub miejscach ogólnodostępnych według części ofert."
+  },
+  {
+   "q": "Czy dostępne jest wyżywienie All Inclusive?",
+   "a": "Nie, hotel nie oferuje formuły All Inclusive; dostępne są śniadania kontynentalne lub pobyt bez wyżywienia."
+  }
+ ],
+ "address": "Road 6, 49081 Acharavi",
+ "adultsOnly": false,
+ "airportKm": 36.5,
+ "airportName": "Port lotniczy Korfu (CFU)",
+ "amenities": [
+  "basen odkryty",
+  "brodzik dla dzieci",
+  "bar",
+  "bar przekąskowy",
+  "ogród",
+  "Wi-Fi",
+  "bilard",
+  "aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Thinali",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-żwirowo-kamienista",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "rodziny",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "studia",
+  "apartamenty z 1 lub 2 sypialniami",
+  "apartamenty typu superior/maisonette"
+ ],
+ "rooms": 25,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.790583,
+  "lon": 19.817361,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "agoda.com",
+  "expedia.com",
+  "google.gr",
+  "thomascook.com",
+  "trivago.com",
+  "corfugreecehotels.com",
+  "hotelscorfuisland.com"
+ ],
+ "updated": "2026-12-06"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "x:grecja:iliada beach",
+ "slug": "iliada-beach",
+ "name": "Iliada Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Gouvia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/gouvia/iliada-beach/8904/8059e7cd648d391cac67866f2e33cfad_1-244.jpg",
+ "city": "Gouvia",
+ "intro": [
+  "Iliada Beach to kameralny, prowadzony przez rodzinę hotel zlokalizowany w miejscowości Gouvia na wschodnim wybrzeżu Korfu. Obiekt usytuowany jest bezpośrednio przy plaży i otoczony jest bujnym ogrodem z kwiatami oraz drzewami cytrusowymi.",
+  "Hotel oferuje 54 pokoje rozmieszczone w dwóch budynkach. Ze względu na swoją spokojną atmosferę i położenie tuż obok morza oraz lokalnej mariny, obiekt jest chętnie wybierany przez pary oraz osoby szukające wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży w miejscowości Gouvia, około 7.5 do 9 km na północ od miasta Korfu i tamtejszego lotniska. Publiczna plaża piaszczysto-żwirowa znajduje się zaledwie około 100 metrów od obiektu, przedzielona lokalną alejką. Centrum miejscowości Gouvia oraz lokalna marina oddalone są o krótki spacer."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 54 pokoi ulokowanych w dwóch budynkach. W ofercie znajdują się pokoje dwuosobowe Twin/Double, pokoje typu Superior oraz pokoje Pontiglio z możliwością dostawki. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja à la carte przy plaży, serwująca dania kuchni greckiej, śródziemnomorskiej oraz lokalne specjały z Korfu. Do dyspozycji gości jest także nadmorski bar oferujący napoje i koktajle. Hotel zapewnia wyżywienie w formule śniadań i obiadokolacji, przy czym napoje do kolacji są dodatkowo płatne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel wyróżnia się kameralnym charakterem i posiada skromniejsze zaplecze rekreacyjne. Na terenie obiektu nie ma basenu, zjeżdżalni, aquaparku, spa ani siłowni. Goście mogą jednak korzystać z bezpłatnego Wi-Fi oraz urokliwego ogrodu."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy plaży i blisko centrum",
+  "Kameralna atmosfera i urokliwy ogród",
+  "Bardzo miła obsługa",
+  "Smaczne posiłki w restauracji à la carte"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Brak formuły All Inclusive",
+  "Skromne zaplecze rekreacyjne bez animacji i mini klubu",
+  "Napoje do obiadokolacji są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Plaża znajduje się zaledwie około 100 metrów od obiektu, przedzielona lokalną alejką."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowy Port Lotniczy Korfu oddalony jest o około 7.5 do 9 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, na terenie hotelu nie ma basenu ani zjeżdżalni i aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, w obiekcie dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel ma charakter rodzinny, jednak nie posiada animacji ani mini klubu dla dzieci."
+  }
+ ],
+ "address": "Gouvia Beach, 49100 Korfu, Grecja",
+ "adultsOnly": false,
+ "airportKm": 8.25,
+ "airportName": "Międzynarodowy Port Lotniczy Korfu im. Joannisa Kapodistriasa",
+ "amenities": [
+  "Wi-Fi",
+  "restauracja",
+  "bar",
+  "ogród",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Gouvia",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "osoby szukające wypoczynku blisko plaży"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1982,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Twin/Double)",
+  "pokoje typu Superior",
+  "pokoje typu Pontiglio z możliwością dostawki"
+ ],
+ "rooms": 54,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.6533002,
+  "lon": 19.8435076,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-06"
+}

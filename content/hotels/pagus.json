@@ -1,0 +1,130 @@
+{
+ "id": "x:chorwacja:pagus",
+ "slug": "pagus",
+ "name": "Pagus",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Kvarner",
+  "Pag"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/kvarner/pag/pagus/500f8f5409573a47edb80.jpg",
+ "city": "Pag",
+ "intro": [
+  "Hotel Pagus położony jest w miejscowości Pag na wyspie Pag w regionie Kvarner/Dalmiacja Północna. Obiekt znajduje się w dzielnicy nadmorskiej, tuż przy historycznym centrum miasta i bezpośrednio przy morzu.",
+  "Obiekt oferuje 116 pokoi w wielopiętrowym budynku głównym. Posiada profil rodzinny i jest polecany zarówno dla rodzin z dziećmi, jak i dla par szukających spokojnego wypoczynku blisko miasteczka."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy hotelowej promenadzie, w odległości kilkuminutowego spaceru od ścisłego centrum historycznego miasteczka Pag. Tuż za pasem promenady znajduje się publiczna plaża żwirowo-kamienista. Leżaki i parasole na plaży są dodatkowo płatne, a ręczniki plażowe należy zabrać we własnym zakresie lub skorzystać z opcji za opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 116 pokojami w typach standardowych oraz rodzinnych i superior, z widokiem na park lub stronę morską i zatokę. Standardowe wyposażenie obejmuje klimatyzację, prywatną łazienkę z wanną lub prysznicem i suszarką do włosów, telewizję satelitarną, minibar, sejf oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, restauracja a la carte Catena oraz bar z tarasem słonecznym. Formuła All Inclusive obejmuje trzy główne posiłki bufetowe, popołudniową kawę lub herbatę ze snackami oraz wybrane lokalne napoje bezalkoholowe i alkoholowe w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kryty basen ze słodką wodą, basen odkryty ze słodką wodą oraz mały brodzik dla dzieci. Obiekt nie posiada dużego aquaparku ze zjeżdżalniami. Na terenie hotelu znajduje się także duże centrum Wellness i Spa Cissa o powierzchni ponad 1000 metrów kwadratowych z saunami, jacuzzi, prysznicami wrażeń i gabinetami masażu oraz studio fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel oferuje profil rodzinny, w ramach którego dla najmłodszych przygotowano mały brodzik ze słodką wodą. W sezonie dostępne są podstawowe animacje, mini klub oraz dedykowany pokój zabaw dla dzieci."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy morzu",
+  "Bliskość historycznego centrum miasta",
+  "Piękne widoki na zatokę",
+  "Smaczne posiłki",
+  "Dobrze oceniane zaplecze spa"
+ ],
+ "cons": [
+  "Starsze, miejscami wymagające modernizacji wnętrza i łazienki",
+  "Płatny parking",
+  "Tłoczno w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się bezpośrednio przy hotelu, tuż za pasem promenady."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Zadarze wynosi około 50 do 63 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku ze zjeżdżalniami, oferuje natomiast basen odkryty, kryty oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil rodzinny i oferuje m.in. brodzik, mini klub, pokój zabaw oraz podstawowe animacje w sezonie."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Šetalište Ante Starčevića 1, 23250 Pag, Chorwacja",
+ "adultsOnly": false,
+ "airportKm": 56.5,
+ "airportName": "Zadar",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Basen odkryty",
+  "Restauracja a la carte",
+  "Bar",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "dzielnica nadmorska przy historycznym centrum",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0.3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe z widokiem na park lub stronę morską",
+  "pokoje rodzinne i superior z widokiem na park lub zatokę"
+ ],
+ "rooms": 116,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 44.4485576,
+  "lon": 15.0524439,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "youtube.com",
+  "utazom.com",
+  "google.com",
+  "apartmentspag.com",
+  "easemytrip.com",
+  "skyscanner.com",
+  "rudanhotels.com"
+ ],
+ "updated": "2026-12-06"
+}

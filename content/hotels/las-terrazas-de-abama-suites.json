@@ -1,0 +1,134 @@
+{
+ "id": "x:hiszpania:las terrazas de abama suites",
+ "slug": "las-terrazas-de-abama-suites",
+ "name": "Las Terrazas De Abama Suites",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Guia de Isora"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/guia-de-isora/las-terrazas-de-abama-suites/2655/f4a3_hotel_exterior_2-244.JPG",
+ "city": "Guia de Isora",
+ "intro": [
+  "Las Terrazas De Abama Suites to pięciogwiazdkowy kompleks położony na południowo-zachodnim wybrzeżu Teneryfy w miejscowości Guia de Isora. Obiekt znajduje się na terenie prestiżowego resortu Abama, otoczony zadbanymi ogrodami i polem golfowym.",
+  "Hotel oferuje nowoczesne zakwaterowanie w apartamentach o wysokim standardzie i jest przeznaczony zarówno dla par, jak i dla rodzin z dziećmi oraz miłośników golfa."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel znajduje się około 2 km od piaszczystej plaży Abama, do której można dojechać bezpłatnym busem hotelowym w kilka minut. Odległość do najbliższego lotniska Tenerife South wynosi 32 km, a do centrum Guia de Isora jest około 4,7 km. Plaża w zatoce jest piaszczysta i oferuje dostęp do leżaków oraz parasoli."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada 151 przestronnych apartamentów typu suite z 1, 2, 3 lub 4 sypialniami. Każdy pokój wyposażony jest w klimatyzację, Smart TV, w pełni wyposażoną kuchnię ze zmywarką i ekspresem do kawy oraz bardzo duży prywatny taras lub ogród. Wybrane apartamenty posiadają również prywatne jacuzzi na tarasie."
+  },
+  {
+   "title": "Wyzywienie i restauracje",
+   "text": "Na terenie resortu działają restauracje, w tym Melvin by Martin Berasategui oraz Tagara, a także bar przy basenie i gastro bar. Oferta wyżywienia obejmuje śniadania lub połowę wyżywienia. Goście mogą korzystać z lokali serwujących kuchnię wysokiej jakości."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 podgrzewane baseny typu infinity, w tym jeden z brodzikiem dla dzieci. Na terenie obiektu znajduje się centrum wellness i spa, całodobowa siłownia, korty do tenisa i padla oraz pole golfowe Abama. Hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik przy jednym z basenów oraz płatny klub dla dzieci Abama Kids Camp o powierzchni 2000 m2, skierowany do dzieci w wieku od 4 do 14 lat. Obiekt jest odpowiedni na pobyt z rodziną."
+  }
+ ],
+ "pros": [
+  "Bardzo przestronne i nowoczesne apartamenty z w pełni wyposażoną kuchnią",
+  "Wysoki standard obsługi oraz znakomite zaplecze kulinarne",
+  "Trzy podgrzewane baseny typu infinity",
+  "Duży płatny klub dla dzieci w wieku 4-14 lat",
+  "Dostęp do pola golfowego i kortów do tenisa oraz padla"
+ ],
+ "cons": [
+  "Konieczność dojazdu bezpłatnym busem na plażę oddaloną o 2 km",
+  "Wyższa półka cenowa",
+  "Brak aquaparku i zjeżdżalni wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Abama znajduje się około 2 km od hotelu. Na miejsce można dojechać w kilka minut bezpłatnym busem hotelowym."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z lotniska Tenerife South (TFS) do hotelu wynosi około 32 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przystosowany dla rodzin. Oferuje brodzik, przestronne apartamenty oraz płatny klub dla dzieci Abama Kids Camp."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Calle Pino Ojeda 4, 38687 Guia de Isora",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Tenerife South",
+ "amenities": [
+  "baseny infinity",
+  "podgrzewane baseny",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "korty do padla",
+  "pole golfowe",
+  "restauracje",
+  "bary",
+  "klub dla dzieci",
+  "Wi-Fi",
+  "bus na plażę"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Abama Resort",
+ "bars": 2,
+ "beachDistanceM": 2000,
+ "beachType": "piaszczysta",
+ "centerKm": 4.7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "miłośnicy golfa"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2015,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Apartamenty suite z 1, 2, 3 lub 4 sypialniami z klimatyzacją, Smart TV, kuchnią i tarasem"
+ ],
+ "rooms": 151,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.1690539,
+  "lon": -16.7903602,
+  "src": "osm"
+ },
+ "sources": [
+  "abamahotels.com",
+  "britishairways.com",
+  "mapcarta.com",
+  "google.com",
+  "tinytravelship.com",
+  "trip.com",
+  "hotels.com",
+  "discerningcollection.com"
+ ],
+ "updated": "2026-12-06"
+}

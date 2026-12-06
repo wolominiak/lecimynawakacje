@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:caybeach princess",
+ "slug": "caybeach-princess",
+ "name": "Caybeach Princess",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Sonnenland"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/sonnenland/caybeach-princess-pl-sonnenland-11/7fbc_piscinas-2-copia-244.jpg",
+ "city": "San Bartolomé de Tirajana",
+ "intro": [
+  "Caybeach Princess to trzygwiazdkowy kompleks bungalowów położony w spokojnej dzielnicy Sonnenland na Gran Canarii, w miejscowości San Bartolomé de Tirajana. Obiekt otoczony jest ogrodami z palmami i oferuje zakwaterowanie w niskich budynkach, co zapewnia kameralną atmosferę z dala od zgiełku.",
+  "Hotel jest polecany głównie rodzinom z dziećmi oraz parom, które szukają spokojniejszego wypoczynku w formie bungalowów z aneksem kuchennym. Dzięki ofercie basenów, miniklubu i animacji oraz bliskości słynnych wydm Maspalomas, stanowi dobrą bazę wypadową do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Sonnenland, około 2,5 do 3 km od publicznej plaży Maspalomas, która słynie z wydm z drobnym, złotym piaskiem. Dla gości przygotowano bezpłatny bus dowożący na plażę. Leżaki i ręczniki na plaży są dodatkowo płatne, a odległość od lotniska Gran Canaria wynosi około 33 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks składa się ze 137 pokoi mieszczących się w niskich bungalowach. Dostępne są bungalowy jedno- lub dwupokojowe w wersjach Classic, Large oraz Premium. Każdy z nich posiada salon, prywatną łazienkę, umeblowany taras, aneks kuchenny z lodówką, naczyniami i mikrofalówką, a także klimatyzację i telewizor."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny, w tym jeden duży oraz basen dla dzieci, które są podgrzewane w sezonie zimowym. Goście mogą korzystać z kortu sportowego przeznaczonego m.in. do siatkówki lub tenisa. W wyznaczonych miejscach ogólnodostępnych dostępne jest bezpłatne WiFi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiektywnie przyjazny rodzinom hotel oferuje strefę dla dzieci obejmującą brodzik oraz plac zabaw. Najmłodsi mogą korzystać z miniklubu oraz przygotowanych przez obsługę animacji. Formuła bungalowów ułatwia również wygodny pobyt z dziećmi."
+  }
+ ],
+ "pros": [
+  "duży i czysty basen",
+  "mnóstwo zieleni wokół bungalowów",
+  "przestronne domki z prywatnymi tarasami",
+  "bezpłatny bus na plażę"
+ ],
+ "cons": [
+  "oddalenie od plaży wymagające transportu",
+  "monotonne lub skromniejsze jedzenie",
+  "płatne leżaki i ręczniki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Maspalomas znajduje się w odległości około 2,5-3 km od hotelu, który zapewnia swoim gościom bezpłatny bus."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska Gran Canaria wynosi około 33 km, a transfer trwa zazwyczaj 25-30 minut."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom z dziećmi i oferuje brodzik, plac zabaw, miniklub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w wyznaczonych miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy w pokojach znajduje się aneks kuchenny?",
+   "a": "Tak, bungalowy są wyposażone w aneks kuchenny z lodówką, naczyniami i mikrofalówką."
+  }
+ ],
+ "address": "Av. Touroperador Thomson Holidays 4, 35100 Maspalomas",
+ "adultsOnly": false,
+ "airportKm": 33,
+ "airportName": "Gran Canaria",
+ "amenities": [
+  "Wi-Fi w miejscach publicznych",
+  "basen odkryty",
+  "basen podgrzewany",
+  "kort sportowy",
+  "plac zabaw",
+  "aneks kuchenny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Sonnenland",
+ "bars": 1,
+ "beachDistanceM": 2500,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "bungalowy 1- lub 2-pokojowe (Classic, Large, Premium) z salonem, łazienką, tarasem i aneksem kuchennym"
+ ],
+ "rooms": 137,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7562668,
+  "lon": -15.5988883,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "caybeach.com",
+  "trip.com",
+  "seetheworldwiththekids.com",
+  "besthotelsgrancanaria.com",
+  "guestreservations.com",
+  "grancanaria-hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

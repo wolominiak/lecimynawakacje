@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:blue sea hotel corfu",
+ "slug": "blue-sea-hotel-corfu",
+ "name": "Blue Sea Hotel Corfu",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Agios Georgios"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/agios-georgios/blue-sea-hotel-corfu-pl/3915/b13cf5d7219d40602285863e251a2234_dsc_5858-227.jpg",
+ "city": "Agios Georgios",
+ "intro": [
+  "Blue Sea Hotel Corfu to kameralny, trzygwiazdkowy obiekt położony w miejscowości Agios Georgios na greckiej wyspie Korfu. Hotel składa się z budynku głównego otoczonego ogrodem i oferuje spokojną, rodzinną atmosferę z dala od zgiełku.",
+  "Obiekt jest chętnie wybierany przez pary oraz rodziny z dziećmi, które szukają relaksu w malowniczej okolicy. Bliskość piaszczystej plaży oraz lokalnych udogodnień czyni go dobrą bazą wypadową do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 100 metrów od szerokiej, piaszczystej plaży, do której można dojść w kilka minut spacerem. W pobliżu leży także znana plaża Issos. Plaże są publiczne, a leżaki i parasole są dostępne za dodatkową opłatą. Odległość do centrum miejscowości wynosi od 100 do 500 metrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości oddano około 40-44 pokoje, w tym warianty jednoosobowe, dwusosobowe oraz rodzinne. Każdy pokój posiada indywidualnie sterowaną klimatyzację, bezpłatne Wi-Fi, telewizor z płaskim ekranem, minilodówkę, sejf oraz balkon lub taras. W łazienkach znajduje się wanna lub prysznic oraz suszarka do włosów."
+  },
+  {
+   "title": "Wyżywienie i gastronomia",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca dania kuchni greckiej i włoskiej oraz bar przy basenie. W zależności od wybranej oferty biur podróży, goście mogą wykupić śniadania lub śniadania i obiadokolacje. Ze względu na kameralny charakter hotelu, klasyczna formuła all inclusive nie jest dostępna."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu z wydzieloną sekcją dla dzieci. Obiekt nie posiada profesjonalnego centrum SPA, siłowni, zjeżdżalni ani aquaparku. Na miejscu oferowane są płatne masaże, a ze względu na spokojny profil hotelu animacje są bardzo skromne lub nie występują."
+  }
+ ],
+ "pros": [
+  "Bliskie sąsiedztwo piaszczystej plaży",
+  "Miła, rodzinna obsługa i kameralna atmosfera",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Spokojna okolica w otoczeniu zieleni"
+ ],
+ "cons": [
+  "Brak bogatej infrastruktury sportowej i siłowni",
+  "Brak aquaparku i zjeżdżalni dla dzieci",
+  "Płatne leżaki i parasole na plaży",
+  "Skromniejsze wyposażenie w pokojach starszego typu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel oddalony jest od piaszczystej plaży o około 100 metrów, co zajmuje około 7-8 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Korfu wynosi około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy obiekt jest przystosowany dla dzieci?",
+   "a": "Hotel jest przyjazny rodzinom i posiada basen z sekcją dla najmłodszych, jednak nie ma tu dedykowanego mini klubu ani placu zabaw z bogatym zapleczem animacyjnym."
+  }
+ ],
+ "address": "Agios Georgios Argirades, 490 80",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Port lotniczy Korfu im. Ioannisa Kapodistriasa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agios Georgios (South/Argirades)",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1976,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwusosobowe",
+  "pokoje rodzinne"
+ ],
+ "rooms": 42,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.4260426,
+  "lon": 19.9511579,
+  "src": "osm"
+ },
+ "sources": [
+  "travelyalla.com",
+  "bluesea-hotel.com",
+  "mapcarta.com",
+  "meridiani.bg",
+  "booking.com",
+  "hotels-corfu.com",
+  "grhotels.gr",
+  "blueseahotelcorfu.com"
+ ],
+ "updated": "2026-12-06"
+}

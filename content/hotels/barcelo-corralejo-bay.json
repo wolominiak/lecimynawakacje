@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:barcelo corralejo bay",
+ "slug": "barcelo-corralejo-bay",
+ "name": "Barcelo Corralejo Bay",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Coralejo"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/corralejo/barcelo-corralejo-bay-pl/4155/38_imageconverter-php-244.jpg",
+ "city": "Corralejo",
+ "intro": [
+  "Barcelo Corralejo Bay to czterogwiazdkowy hotel położony w miejscowości Corralejo na Fuerteventurze w Hiszpanii. Obiekt znajduje się przy Avenida Corralejo Grandes Playas 12, w odległości krótkiego spaceru od sklepów, restauracji i lokali w centralnej części miejscowości.",
+  "Hotel ma charakter przeznaczony wyłącznie dla dorosłych i sprawdzi się dla par oraz osób szukających spokojnego wypoczynku bez dzieci. Oferuje 241 pokoi rozmieszczonych na czterech piętrach w zwartej zabudowie hotelowej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel oddalony jest o około 36 do 40 kilometrów od portu lotniczego Fuerteventura. Publiczna, piaszczysta plaża La Galera lub Corralejo znajduje się w odległości około 80 metrów od obiektu. Leżaki oraz ręczniki na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje główna restauracja bufetowa Tindaya, bar przy basenie oraz bar w lobby. Dostępna opcja All Inclusive obejmuje między innymi śniadania, obiady, kolacje oraz wybrane napoje i przekąski serwowane w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji trzy odkryte baseny, z których jeden jest podgrzewany przez cały rok. Obiekt nie posiada zjeżdżalni ani aquaparku. Do dyspozycji jest natomiast rozbudowane centrum spa o powierzchni około 900 metrów kwadratowych z basenem relaksacyjnym, sauną i zabiegami, a także w pełni wyposażona siłownia."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje 241 pokoi w budynkach o czterech piętrach. Wśród dostępnych typów pokoi znajdują się pokoje dwuosobowe, Superior, Deluxe oraz Junior Suite. Standardowe wyposażenie obejmuje klimatyzację, bezpłatne Wi-Fi, telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty, sejf, łazienkę z prysznicem oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży i centrum miejscowosci",
+  "Rozbudowane centrum spa i siłownia",
+  "Formuła tylko dla dorosłych zapewniająca spokój",
+  "Smaczne jedzenie i miła obsługa"
+ ],
+ "cons": [
+  "Płatne leżaki i ręczniki na publicznej plaży",
+  "Brak widoków z niektórych pokoi",
+  "Dodatkowo płatny parking",
+  "Brak basenów krytych poza strefą spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 80 metrów od obiektu."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Port lotniczy Fuerteventura oddalony jest o około 36 do 40 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel jest obiektem przeznaczonym wyłącznie dla dorosłych (Adults Only) i nie posiada strefy dla dzieci ani miniklubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenida Corralejo Grandes Playas 12, Corralejo, Fuerteventura",
+ "adultsOnly": true,
+ "airportKm": 38,
+ "airportName": "Port lotniczy Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny odkryte",
+  "Basen podgrzewany",
+  "Restauracja bufetowa",
+  "Bary",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Corralejo",
+ "bars": 2,
+ "beachDistanceM": 80,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2013,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje Superior",
+  "Pokoje Deluxe",
+  "Junior Suite"
+ ],
+ "rooms": 241,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.7321974,
+  "lon": -13.8679913,
+  "src": "osm"
+ },
+ "sources": [
+  "tripmasters.com",
+  "dorint.com",
+  "barcelo.com",
+  "travelweekly.com",
+  "booking.com",
+  "youtube.com",
+  "google.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-06"
+}

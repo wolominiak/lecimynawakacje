@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:ambassador playa ii",
+ "slug": "ambassador-playa-ii",
+ "name": "Ambassador Playa Ii",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/ambassador-playa-ii-pl/6319/3965a0b3461f84fb5798e-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Ambassador Playa Ii to duży, wielopiętrowy hotel położony w hiszpańskim Benidormie, w popularnej dzielnicy Rincon de Loix. Obiekt znajduje się niedaleko plaży Levante oraz licznych pubów i klubów, co nadaje mu typowo rozrywkowy charakter.",
+  "Hotel jest chętnie wybierany przez pary, grupy znajomych oraz osoby szukające aktywnego wypoczynku i bliskości życia nocnego. Nie jest to jednak obiekt kameralny, a w sezonie okolica bywa głośna."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się przy ulicy Calle Gerona, około 300-400 metrów od publicznej, piaszczystej plaży Levante, do której można dojść w 5-6 minut. Plaża nie jest prywatna, a leżaki i parasole są płatne. Obiekt oddalony jest o około 55-60 km od lotniska w Alicante, a do ścisłego centrum Benidormu jest około 1,5-2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W budynku znajduje się około 200 pokoi dwuosobowych z możliwością dostawki, z widokiem na basen lub miasto. Wnętrza są regularnie odświeżane. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf, czajnik, umeblowany balkon lub taras oraz prywatną łazienkę z wanną lub prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Posiłki serwowane są w restauracji głównej w formie bufetu z elementami gotowania pokazowego. Dostępne opcje wyżywienia obejmują śniadania, połówkę wyżywienia oraz formułę All Inclusive. Na terenie obiektu działa kilka barów, w tym bar przy basenie oraz lounge bar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji odkryty basen zewnętrzny, kryty basen podgrzewany oraz mały brodzik dla dzieci, natomiast obiekt nie posiada aquaparku ani zjeżdżalni. W ofercie rekreacyjnej znajduje się centrum spa z sauną i masażami, siłownia oraz program animacyjny i wieczorne show z muzyką na żywo."
+  }
+ ],
+ "pros": [
+  "Bardzo wysoki poziom czystości",
+  "Smaczne i urozmaicone posiłki w formie bufetu",
+  "Miła i pomocna obsługa",
+  "Świetna lokalizacja blisko plaży i pubów"
+ ],
+ "cons": [
+  "Hałaśliwa okolica w sezonie",
+  "Brak kameralnej atmosfery",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się około 300-400 metrów od plaży Levante, co zajmuje około 5-6 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska w Alicante wynosi około 55-60 km, a transfer trwa 40-50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada basen zewnętrzny, kryty basen podgrzewany oraz brodzik, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada mały brodzik, jednak ze względu na rozrywkowy charakter i hałaśliwą okolicę jest częściej wybierany przez dorosłych, pary i grupy znajomych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Gerona 39-41, 03503 Benidorm, Alicante, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 57.5,
+ "airportName": "Alicante",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bary",
+  "Klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Rincon de Loix",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "osoby szukające rozrywki"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe z możliwością dostawki i widokiem na basen lub miasto"
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.53733,
+  "lon": -0.11608,
+  "src": "web"
+ },
+ "sources": [
+  "hotelsone.com",
+  "mapcarta.com",
+  "onbenidorm.com",
+  "oyster.com",
+  "google.com.ng",
+  "yandex.ru",
+  "h-rez.com",
+  "benidorm-hotels.org"
+ ],
+ "updated": "2026-12-06"
+}

@@ -1,0 +1,134 @@
+{
+ "id": "x:hiszpania:golden taurus aquapark resort",
+ "slug": "golden-taurus-aquapark-resort",
+ "name": "Golden Taurus Aquapark Resort",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Pineda de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/pineda-de-mar/golden-taurus-aquapark-resort-pl/4330/n_taurus_acuatic__014-244.jpg",
+ "city": "Pineda de Mar",
+ "intro": [
+  "Golden Taurus Aquapark Resort to czterogwiazdkowy hotel położony w miejscowości Pineda de Mar na słonecznym wybrzeżu Costa Brava w Hiszpanii. Obiekt mieści się w dużym, siedmiokondygnacyjnym budynku zlokalizowanym naprzeciwko plaży, od której dzieli go jedynie ulica oraz promenada.",
+  "Ten rodzinny ośrodek oferuje bogate zaplecze rekreacyjne z aquaparkiem, licznymi basenami oraz programem animacyjnym. Jest to doskonały wybór dla rodzin z dziećmi oraz par, które szukają aktywnego wypoczynku w pobliżu morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Galvany, około 1 do 2 kilometrów od centrum Pineda de Mar. Wygodną zaletą jest bliskość piaszczystej, miejskiej plaży oddalonej o zaledwie 50-150 metrów. Plaża nie jest prywatna, a leżaki i parasole są dostępne za dodatkową opłatą. Najbliższe lotnisko w Gironie znajduje się około 35 kilometrów od obiektu."
+  },
+  {
+   "title": "Baseny i aquapark",
+   "text": "Na terenie obiektu znajduje się nowoczesny aquapark ze zjeżdżalniami wodnymi, który zapewnia rozrywkę dla całej rodziny. Do dyspozycji gości są cztery baseny zewnętrzne, dwa brodziki dla najmłodszych oraz kryty basen z jacuzzi. W chłodniejszych okresach kryty basen bywa częściowo podgrzewany."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 488 pokojami różnego typu, w tym opcjami jedno-, dwu-, trzy-, czteroosobowymi oraz pokojami rodzinnymi. W ofercie znajdują się także nowoczesne warianty Swim-Up z bezpośrednim dostępem do basenu. Każde pomieszczenie posiada klimatyzację, łazienkę z suszarką, telewizor oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Główna restauracja bufetowa serwuje dania kuchni międzynarodowej z elementami show cooking. Na terenie ośrodka działa kilka barów, w tym bary przy basenach oraz strefy typu Sunset Bar. Goście mogą korzystać z formuły All Inclusive obejmującej posiłki, przekąski oraz wybrane napoje."
+  },
+  {
+   "title": "Dla dzieci i sport",
+   "text": "Dla najmłodszych przygotowano mini klub Goldy Club, plac zabaw oraz dedykowaną strefę. Miłośnicy aktywności fizycznej mogą korzystać z siłowni, boisk do siatkówki i koszykówki, minigolfa oraz tenisa stołowego. Całości dopełnia centrum spa oferujące zabiegi relaksacyjne i masaże."
+  }
+ ],
+ "pros": [
+  "Świetny aquapark i liczne baseny",
+  "Bliskość plaży i nadmorskiej promenady",
+  "Urozmaicone posiłki i bogata formuła All Inclusive",
+  "Bogate zaplecze dla dzieci i animacje"
+ ],
+ "cons": [
+  "Duże tłumy w szczycie sezonu",
+  "Płatne leżaki i parasole na plaży",
+  "Dodatkowe opłaty za niektóre usługi, np. sejf"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 50-150 metrów od hotelu. Wystarczy przejść przez ulicę i promenadę."
+  },
+  {
+   "q": "Jakie lotnisko jest najbliżej hotelu?",
+   "a": "Najbliższym portem lotniczym jest lotnisko Girona-Costa Brava oddalone o około 32-35 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu działa aquapark ze zjeżdżalniami wodnymi dla gości."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt oferuje mini klub, brodziki, plac zabaw oraz program animacyjny dla całej rodziny."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Passeig Marítim 33, 08397 Pineda de Mar, Barcelona",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Aquapark",
+  "Wi-Fi",
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Spa i wellness",
+  "Siłownia",
+  "Mini klub",
+  "Restauracja bufetowa",
+  "Bary",
+  "Udogodnienia sportowe"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Galvany",
+ "bars": 3,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1963,
+ "pools": 5,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Standard",
+  "Pokoje Pool View",
+  "Family Confort Suite",
+  "Pokoje Swim-Up"
+ ],
+ "rooms": 488,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.620286,
+  "lon": 2.682979,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "catalunya.com",
+  "goldenhotels.com",
+  "trivago.com",
+  "trip.com",
+  "momondo.com",
+  "h-rez.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

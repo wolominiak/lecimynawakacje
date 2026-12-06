@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:whala beach",
+ "slug": "whala-beach",
+ "name": "Whala! Beach",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "El Arenal"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/el-arenal/whala-beach-pl/3144/0dff4b441c86c95ed4020e0b6316e04d_30657429-244.jpg",
+ "city": "El Arenal",
+ "intro": [
+  "Whala! Beach to miejski, wielopiętrowy hotel położony w miejscowości El Arenal na Majorce, tuż przy promenadzie i porcie jachtowym. Obiekt oferuje kilkaset pokoi i apartamentów oraz dogodną bazę wypadową w okolicy Playa de Palma.",
+  "Obiekt jest chętnie wybierany przez pary, grupy znajomych oraz osoby szukające rozrywki, bliskości plaży i lokalnych atrakcji. Hotel nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje gości w różnym wieku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej części El Arenal, bezpośrednio przy promenadzie i porcie jachtowym Arenal Marina. Szeroka, piaszczysta plaża znajduje się zaledwie kilkadziesiąt metrów od budynku, a dojście do niej zajmuje od 1 do 5 minut spacerem przez ulicę. Plaża jest publiczna, a leżaki i parasole są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano kilka basenów zewnętrznych, w tym basen na dachu z tarasem słonecznym, barem oraz widokiem na zatokę. Na terenie obiektu nie ma zjeżdżalni ani aquaparku, jednak w pobliżu znajduje się park wodny Aqualand El Arenal. Hotel dysponuje również wybranymi udogodnieniami relaksacyjnymi i strefą spa z basenem krytym."
+  },
+  {
+   "title": "Pokoje i wyżywienie",
+   "text": "Hotel oferuje pokoje jednoosobowe, dwuosobowe, studia oraz apartamenty z aneksami kuchennymi, z których część posiada widok na morze. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z suszarką do włosów, telewizor satelitarny oraz balkon lub taras. Na miejscu działa restauracja główna serwująca posiłki w formie bufetu oraz bary, w tym bar przy basenie i na dachu, z opcją All Inclusive."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany dla par, grup znajomych oraz osób ceniących bliskość morza i rozrywkowy charakter okolicy. Ze względu na lokalizację w tętniącym życiem rejonie, w sezonie należy liczyć się z hałasem dobiegającym z ulicy. Hotel nie akceptuje zwierząt."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży i porcie",
+  "Basen i taras na dachu z widokiem na zatokę",
+  "Pomocna obsługa i czyste pokoje",
+  "Bliskość sklepów, barów i restauracji"
+ ],
+ "cons": [
+  "Położenie w bardzo głośnej okolicy imprezowej",
+  "Ograniczona przepustowość wind w godzinach szczytu",
+  "Brak własnego parkingu",
+  "Plaża jest publiczna, leżaki płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości zaledwie kilkudziesięciu metrów od hotelu, a dojście do niej zajmuje około 1-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska w Palma de Mallorca wynosi około 8-11 km, a dojazd samochodem zajmuje w przybliżeniu 10 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Na terenie hotelu nie ma aquaparku ani zjeżdżalni, jednak w pobliżu mieści się park wodny Aqualand El Arenal."
+  },
+  {
+   "q": "Czy hotel ma dostęp do internetu?",
+   "a": "Tak, w hotelu dostępne jest Wi-Fi w wyznaczonych strefach ogólnodostępnych lub pokojach."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only i mogą w nim przebywać goście w różnym wieku."
+  }
+ ],
+ "address": "Av. Miramar, 1, 07600 S'Arenal, Illes Balears",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Palma de Mallorca (PMI)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen na dachu",
+  "Spa",
+  "Basen kryty",
+  "Restauracja",
+  "Bary",
+  "Windy"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Playa de Palma",
+ "bars": 3,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "osoby szukające rozrywki"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (z opcją widoku na morze)",
+  "Studia",
+  "Apartamenty z aneksami kuchennymi"
+ ],
+ "rooms": 360,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.502633,
+  "lon": 2.7520923,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "booking.com",
+  "hmhotels.com",
+  "google.co.uk",
+  "trivago.com",
+  "google.es",
+  "hotelmallorca.org",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-06"
+}
