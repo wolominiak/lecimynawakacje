@@ -1,0 +1,126 @@
+{
+ "id": 265998,
+ "slug": "indigo",
+ "name": "Indigo",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/indigo-obiekt-1786183802-570-428.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Hotel Indigo położony jest w Portugalii w regionie Algarve, a dokładniej w ścisłym centrum Albufeiry na Starym Mieście, niedaleko plaży Peneco. Obiekt funkcjonuje w formule tylko dla dorosłych (adults-only), co zapewnia kameralną i spokojną atmosferę dla par oraz osób dorosłych.",
+  "W pełni wyremontowany obiekt oferuje nowoczesny design oraz zaplecze rekreacyjne obejmujące basen na dachu i strefę spa. Dzięki centralnej lokalizacji stanowi dobrą bazę wypadową do odkrywania uroków okolicy oraz korzystania z miejskich rozrywek."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Albufeiry na Starym Mieście, około 44 kilometrów od lotniska w Faro. Publiczna, piaszczysta plaża oddalona jest od obiektu o około 200 do 300 metrów, co pozwala na dotarcie do niej w zaledwie 2 minuty spacerem. Leżaki oraz ręczniki plażowe są dostępne na plaży za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano łącznie 80 pokoi w jednym głównym budynku, w tym 71 pokoi standardowych oraz 9 suit. Dostępne są opcje z widokiem na miasto lub ulicę, a wybrane pokoje posiadają balkon. Każdy pokój wyposażony jest w klimatyzację, telewizor Smart TV, ekspres do kawy Nespresso, sejf oraz łazienkę z prysznicem lub wanną i suszarką."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna oraz bar przy basenie. Standardowa oferta obejmuje śniadania podawane w formie bufetu, które w swoim asortymencie zawierają także opcję win musujących. Obiekt nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Goście mogą korzystać z zewnętrznego basenu typu rooftop z widokiem na miasto oraz przylegającego baru. W strefie Genki Spa znajduje się kryty basen podgrzewany, łaźnia turecka, hydromasaż oraz jacuzzi. Do dyspozycji aktywnych gości oddano również siłownię, a w wybrane dni w sezonie organizowane są muzyczne sety z DJ-em."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w ścisłym centrum Starego Miasta",
+  "Niewielka odległość od piaszczystej plaży",
+  "Basen na dachu z widokiem na miasto",
+  "Smaczne śniadania w formie bufetu z winem musującym",
+  "Obiekt wyłącznie dla dorosłych zapewniający spokój"
+ ],
+ "cons": [
+  "Hałas z ulicy i pobliskich klubów nocnych",
+  "Brak klasycznej formuły All Inclusive",
+  "Leżaki na plaży dodatkowo płatne",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 200 - 300 metrów od obiektu, co zajmuje około 2 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest na najbliższe lotnisko?",
+   "a": "Odległość od najbliższego lotniska w Faro (FAO) wynosi około 44 kilometry."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (adults-only) i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości jest basen zewnętrzny na dachu oraz kryty basen w strefie spa."
+  }
+ ],
+ "address": "Rua Joaquim Pedro Samora 2, 8200-145 Albufeira",
+ "adultsOnly": true,
+ "airportKm": 44,
+ "airportName": "Faro",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Kryty basen podgrzewany",
+  "Spa",
+  "Siłownia",
+  "Bar przy basenie"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Stare Miasto / plaża Peneco",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "osoby szukające rozrywki w mieście"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z widokiem na miasto lub ulicę (opcjonalnie z balkonem)",
+  "suity z widokiem na miasto lub ulicę (opcjonalnie z balkonem)"
+ ],
+ "rooms": 80,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0881009,
+  "lon": -8.2516215,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.com",
+  "albufeiraahotel.com",
+  "rickytravel.com",
+  "booking.com",
+  "hotels-in-albufeira.com",
+  "visitalgarve.pt",
+  "ihg.com",
+  "portugalgetaways.com"
+ ],
+ "updated": "2026-12-06"
+}

@@ -1,0 +1,123 @@
+{
+ "id": 42575,
+ "slug": "vip-executive-zurique",
+ "name": "VIP Executive Zurique",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001695544-570-428.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Hotel VIP Executive Zurique położony jest w Lizbonie, w dynamicznej dzielnicy finansowo-biznesowej w pobliżu Campo Pequeno. Ten piętnastopiętrowy obiekt o profilu miejskim dysponuje 252 pokojami i funkcjonuje od 1990 roku.",
+  "Obiekt jest dobrze skomunikowany z historycznym centrum miasta dzięki bliskości stacji metra i pociągu Entrecampos. Hotel polecany jest głównie turystom zwiedzającym miasto oraz osobom podróżującym służbowo."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel znajduje się w centrum Lizbony, w dzielnicy finansowo-biznesowej przy ulicy Rua Ivone Silva. Dojazd samochodem z międzynarodowego lotniska w Lizbonie zajmuje około 10-15 minut. Obiekt leży w pobliżu stacji metra i kolei, co ułatwia przemieszczanie się po mieście. Ze względu na miejski charakter hotelu, w okolicy nie ma plaż."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 252 pokoje rozmieszczone w wielokondygnacyjnym budynku z 1990 roku. W ofercie znajdują się pokoje standardowe oraz typu twin i executive. Każdy z nich wyposażony jest w klimatyzację, telewizor satelitarny, sejf, biurko oraz łazienkę z wanną lub prysznicem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja O Infante, która serwuje dania kuchni portugalskiej oraz międzynarodowej. Do dyspozycji gości jest również bar lub kawiarnia pod nazwą Scotch Bar. W obiekcie nie ma formuły All Inclusive, a dostępne wyżywienie obejmuje śniadania lub opcję HB."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego. Hotel nie posiada aquaparku, animacji ani mini klubu dla dzieci. Na miejscu nie ma również dedykowanego spa ani pełnego zaplecza fitness z siłownią."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko stacji metra i pociągu Entrecampos",
+  "Bliskość historycznego centrum Lizbony",
+  "Darmowe Wi-Fi na terenie obiektu",
+  "Utrzymany porządek i czystość w pokojach"
+ ],
+ "cons": [
+  "Starsze lub wymagające odświeżenia łazienki",
+  "Brak bezpośredniego sąsiedztwa plaży",
+  "Brak rozbudowanej infrastruktury resortowej, takiej jak spa czy siłownia",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel ma profil miejski i leży w centrum Lizbony, co oznacza brak bezpośredniego sąsiedztwa plaż."
+  },
+  {
+   "q": "Ile czasu zajmuje dojazd z lotniska?",
+   "a": "Dojazd samochodem z międzynarodowego lotniska w Lizbonie trwa około 10-15 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku, oferuje natomiast jeden zewnętrzny basen sezonowy."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest obiektem tylko dla dorosłych i przyjmuje rodziny z dziećmi, choć nie posiada dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, hotel zapewnia gościom bezpłatne połączenie Wi-Fi."
+  }
+ ],
+ "address": "Rua Ivone Silva, nr 18, 1050-124 Lizbona, Portugalia",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Aeroporto de Lisboa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Campo Pequeno",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "osoby podróżujące służbowo",
+  "turyści zwiedzający miasto",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, telewizorem, sejfem, biurkiem i łazienką",
+  "Pokoje typu twin/executive z pełnym podstawowym wyposażeniem"
+ ],
+ "rooms": 252,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7430126,
+  "lon": -9.1501805,
+  "src": "osm"
+ },
+ "sources": [
+  "e-gds.com",
+  "vipzuriquehotel.com",
+  "viphotels.com",
+  "guestreservations.com",
+  "travelweekly.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

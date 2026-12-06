@@ -1,0 +1,123 @@
+{
+ "id": 80487,
+ "slug": "do-colegio",
+ "name": "Do Colegio",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Azory",
+  "Ponta Delgada"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001441696-570-428.jpg",
+ "city": "Ponta Delgada",
+ "intro": [
+  "Hotel Do Colegio znajduje się w historycznym centrum Ponta Delgady na wyspie São Miguel w Portugalii. Ten butikowy obiekt mieści się w odnowionym XIX-wiecznym budynku dawnej szkoły.",
+  "Obiekt jest przeznaczony głównie dla par oraz turystów nastawionych na zwiedzanie Azorów i odkrywanie miasta. Hotel nie jest obiektem tylko dla dorosłych i przyjmuje również rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w samym historycznym centrum, około 1 km od głównego placu i portu. Do najbliższych publicznych, piaszczystych plaż, takich jak Praia do Pópulo, można dojechać samochodem w około 15 minut. Obiekt nie dysponuje własną plażą ani bezpłatnymi leżakami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 59 pokojach rozmieszczonych w historycznym budynku dostępne są typy Standard, Superior, Family oraz Suity. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, bidet, telewizor, minibar, sejf, biurko oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja serwująca śniadania w formie bufetu oraz dania kuchni lokalnej i azjatyckiej. Do dyspozycji gości jest także bar przy basenie. W standardowej ofercie nie ma formuły all inclusive i najczęściej dostępne są same śniadania lub opcja z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na wewnętrznym dziedzińcu znajduje się jeden odkryty basen zintegrowany z baren typu swim-up. W hotelu nie ma basenów krytych, podgrzewanych, aquaparku ani zjeżdżalni. Strefa spa jest obecnie nieczynna, a obiekt nie posiada w pełni wyposażonej siłowni."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum blisko zabytków i restauracji",
+  "Unikalny historyczny wystrój dawnej szkoły i konserwatorium",
+  "Smaczne śniadania z lokalnymi produktami",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Ograniczony garaż podziemny wymagający wjazdu windą samochodową",
+  "Brak własnej plaży oraz strefy spa",
+  "Potencjalne hałasy z ulicy lub sąsiednich pokoi wynikające z konstrukcji budynku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do najbliższych publicznych plaż, takich jak Praia do Pópulo, jest około 15 minut jazdy samochodem."
+  },
+  {
+   "q": "Jak daleko znajduje się najbliższe lotnisko?",
+   "a": "Odległość od Portu Lotniczego im. Jana Pawła II w Ponta Delgada wynosi około 3,4 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni, dostępny jest tylko jeden odkryty basen na dziedzińcu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i oferuje pokoje rodzinne, choć nie posiada mini klubu, animacji ani specjalnej strefy dla dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua Carvalho Araújo 39, 9500-040 Ponta Delgada",
+ "adultsOnly": false,
+ "airportKm": 3.4,
+ "airportName": "Port Lotniczy im. Jana Pawła II w Ponta Delgada",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Restauracja",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ponta Delgada",
+ "bars": 1,
+ "beachDistanceM": 15000,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "turyści nastawieni na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2017,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Family",
+  "Suity (Charamba, Bela Aurora)"
+ ],
+ "rooms": 59,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.742248,
+  "lon": -25.6697238,
+  "src": "osm"
+ },
+ "sources": [
+  "hoteldocolegio.pt",
+  "mapcarta.com",
+  "travelmaniac.org",
+  "azoresgetaways.com",
+  "trivago.com",
+  "easemytrip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-06"
+}

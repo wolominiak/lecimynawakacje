@@ -1,0 +1,122 @@
+{
+ "id": 42629,
+ "slug": "principe-lizbona",
+ "name": "Principe (Lizbona)",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/principe-lizbona-pokoj-1496566289-570-428.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Principe to miejski hotel 3* położony w ścisłym centrum biznesowo-kulturalnym Lizbony, w dzielnicy Avenidas Novas. Obiekt znajduje się w pobliżu placu Marquês de Pombal, parku Edwarda VII oraz Fundacji Calouste Gulbenkian, tuż przy stacji metra São Sebastião.",
+  "Hotel mieści się w nowoczesnym budynku i oferuje około 70-72 pokoje. Jest to obiekt przeznaczony przede wszystkim dla turystów intensywnie zwiedzających miasto oraz osób podróżujących w celach służbowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Lizbony, co ułatwia zwiedzanie miasta i korzystanie z transportu publicznego. Najbliższa stacja metra São Sebastião jest usytuowana tuż obok obiektu, a do historycznego centrum można dotrzeć w kilka minut. Najbliższe lotnisko Lizbona-Portela oddalone jest o około 5 do 7 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 70-72 pokojami, w tym pokojami jednoosobowymi, dwuosobowymi typu standard lub twin, pokojami rodzinnymi oraz suitami. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor, sejf, minibar oraz czajnik elektryczny z zestawem do parzenia kawy i herbaty. W łazienkach znajduje się prysznic lub wanna, suszarka oraz zestaw kosmetyków, a wybrane pokoje posiadają balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Oferta gastronomiczna hotelu ogranicza się do codziennych śniadań w formie bufetu serwowanych w sali śniadaniowej. Na terenie obiektu do dyspozycji gości jest również bar w lobby. Hotel nie posiada restauracji z obiadami czy kolacjami oraz nie oferuje formuły all inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Jako typowy obiekt miejski, hotel nie posiada basenów, aquaparku, strefy spa, wellness ani siłowni. Goście mogą korzystać z bezpłatnego Wi-Fi dostępnego w całym budynku. W obiekcie nie prowadzi się także animacji ani nie ma zorganizowanej strefy dla dzieci."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy stacji metra",
+  "Pomocny personel i czystość",
+  "Smaczne śniadania w formie bufetu",
+  "Bezpłatne Wi-Fi w całym budynku"
+ ],
+ "cons": [
+  "Brak basenu i strefy rekreacyjnej",
+  "Mniejsze rozmiary niektórych pokoi standardowych",
+  "Potencjalny hałas od przelatujących samolotów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży w ścisłym centrum miejskim z dala od oceanu, a najbliższe plaże regionu są oddalone o kilkanaście lub kilkadziesiąt kilometrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Najbliższe lotnisko Lizbona-Portela znajduje się około 5 do 7 km od hotelu, a dojazd zajmuje około 15-20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel jest obiektem miejskim i nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień rekreacyjnych, miniklubu ani strefy dla dzieci, ale oferuje pokoje rodzinne."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, w całym budynku dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Avenida Duque de Ávila 201, 1050-082 Lizbona",
+ "adultsOnly": false,
+ "airportKm": 6,
+ "airportName": "port lotniczy Lizbona-Portela",
+ "amenities": [
+  "Wi-Fi",
+  "klimatyzacja",
+  "sejfy w pokojach",
+  "minibar",
+  "windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Avenidas Novas",
+ "bars": 1,
+ "beachDistanceM": 15000,
+ "beachType": "brak plaży w pobliżu",
+ "centerKm": 0,
+ "goodFor": [
+  "zwiedzanie miasta",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe standard/twin",
+  "pokoje rodzinne",
+  "suity"
+ ],
+ "rooms": 71,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": -12.149117,
+  "lon": -44.9949725,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelprincipelisboa.com",
+  "lisbon-hotel.org",
+  "agoda.com",
+  "trivago.com",
+  "booking.com",
+  "lisbonahotel.com"
+ ],
+ "updated": "2026-12-06"
+}

@@ -1,0 +1,129 @@
+{
+ "id": 264714,
+ "slug": "eurostars-cascais",
+ "name": "Eurostars Cascais",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Wybrzeże Lizbońskie",
+  "Cascais"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001612152-570-428.jpg",
+ "city": "Cascais",
+ "intro": [
+  "Hotel Eurostars Cascais to nowoczesny obiekt o czterogwiazdkowym standardzie, położony w malowniczej miejscowości Cascais na Wybrzeżu Lizbońskim w Portugalii. Obiekt znajduje się w pobliżu znanej formacji skalnej Boca do Inferno i oferuje swoim gościom spokojną atmosferę oraz piękne widoki.",
+  "Hotel charakteryzuje się zwartą zabudową z jednym budynkiem głównym i posiada około 98 do 101 pokoi. Jest to propozycja polecana przede wszystkim dla par oraz osób szukających bazy do zwiedzania okolicy i wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 1,5 do 2 kilometrów od ścisłego centrum Cascais oraz publicznych, piaszczystych plaż, takich jak Praia da Ribeira czy Praia da Rainha. Obiekt nie dysponuje prywatną plażą, a leżaki i ręczniki plażowe nie są dostępne w standardzie. Międzynarodowe lotnisko w Lizbonie oddalone jest o około 35 do 40 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Standard, Double/Twin, Triple oraz Junior Suite. Większość z nich posiada prywatne balkony oraz widok na miasto lub Ocean Atlantycki. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z suszarką, sejf oraz minibar."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i portugalskiej oraz bar przy basenie. W ofercie nie ma formuły All Inclusive, a posiłki są dostępne zazwyczaj w opcji ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego typu infinity. Do dyspozycji jest również strefa fitness z siłownią oraz możliwość skorzystania z masaży i zabiegów wellness. Hotel nie posiada podgrzewanych basenów wewnętrznych, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel akceptuje rodziny z dziećmi, jednak nie jest to obiekt typowo rodzinny. Na miejscu nie ma miniklubu, placu zabaw ani żadnych animacji dla najmłodszych gości."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na ocean",
+  "Wysoka czystość i jakość obsługi",
+  "Smaczne śniadania",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Dość duża odległość do plaż i ścisłego centrum",
+  "Brak urozmaiconego zaplecza rekreacyjnego dla dzieci",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaże oddalone są o około 1,5 do 2 kilometrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Lizbonie?",
+   "a": "Międzynarodowe lotnisko w Lizbonie znajduje się w odległości około 35 do 40 kilometrów od hotelu."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, ale nie posiada zaplecza dla najmłodszych, takiego jak miniklub czy animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Travessa da República 35-35A, 2750-475 Cascais",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Aeroporto de Lisboa",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "masaże",
+  "bar przy basenie",
+  "basen infinity"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Boca do Inferno",
+ "bars": 1,
+ "beachDistanceM": 2000,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Double/Twin",
+  "Triple",
+  "Junior Suite"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.6956295,
+  "lon": -9.4361307,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "trivago.com",
+  "travelweekly.com",
+  "google.com.ng",
+  "hotelcascais.net",
+  "booking.com",
+  "gohotels.com",
+  "hotelplanner.com"
+ ],
+ "updated": "2026-12-06"
+}

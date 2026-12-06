@@ -1,0 +1,122 @@
+{
+ "id": 19545,
+ "slug": "vip-grand-lisboa",
+ "name": "Vip Grand Lisboa",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001612351-570-428.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Vip Grand Lisboa to pięciogwiazdkowy hotel o charakterze miejskim, położony w Lizbonie przy Avenida 5 de Outubro, w rejonie Campo Pequeno. Obiekt znajduje się pomiędzy historycznym centrum a nową dzielnicą finansową miasta, w otoczeniu stacji metra oraz linii komunikacji miejskiej.",
+  "Hotel jest polecany głównie turystom nastawionym na zwiedzanie stolicy Portugalii, parom oraz klientom biznesowym. Dzięki dogodnej lokalizacji stanowi dobrą bazę wypadową do odkrywania uroków miasta, oferując nowoczesny design oraz przestronne wnętrza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel mieści się w śródmieściu Lizbony, z dala od wybrzeża oceanicznego, przez co w pobliżu nie ma plaży. Obiekt usytuowany jest w odległości około 5-7 km od międzynarodowego lotniska w Lizbonie. W bliskim sąsiedztwie znajduje się stacja metra oraz plac Campo Pequeno."
+  },
+  {
+   "title": "Budynek i pokoje",
+   "text": "Obiekt otwarto w 2007 roku w przekształconym budynku dawnej telewizji RTP. Składa się z części parterowej oraz 12-piętrowej wieży, mieszcząc łącznie 295 pokoi, w tym 31 suit. Do dyspozycji gości są pokoje standardowe oraz suity wyposażone w klimatyzację, telewizor, sejf, minibar, biurko oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna Cenário oraz bar Press Club Bar. Obiekt nie funkcjonuje w formule All Inclusive, a standardowe oferty opierają się na śniadaniach lub wyżywieniu częściowym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen sezonowy, czynny zazwyczaj od maja do września. Hotel nie posiada krytego basenu, zjeżdżalni, aquaparku ani animacji. Strefa SPA oraz salon fryzjerski bywają okresowo nieczynne."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko metra i komunikacji miejskiej",
+  "Przestronne pokoje i nowoczesny design",
+  "Bliskość ścisłego centrum Lizbony",
+  "Darmowe Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak plaży w pobliżu z uwagi na miejski charakter",
+  "Ograniczona infrastruktura rekreacyjna bez zaplecza resortowego",
+  "Okresowe przerwy w działaniu strefy SPA",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel mieści się w śródmieściu Lizbony, z dala od wybrzeża oceanicznego i w pobliżu nie ma plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Lizbonie wynosi około 5-7 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, a na zewnątrz znajduje się tylko jeden basen sezonowy."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i oferuje m.in. łóżeczka lub opiekę na życzenie, jednak nie ma mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu dostępna jest bezpłatna sieć Wi-Fi."
+  }
+ ],
+ "address": "Avenida 5 de Outubro 197, 1050-055 Lizbona, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 6,
+ "airportName": "Aeroporto de Lisboa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "SPA",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Avenidas Novas / Campo Pequeno",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 3,
+ "goodFor": [
+  "zwiedzanie miasta",
+  "pary",
+  "klienci biznesowi",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2007,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (Twin/Double) z klimatyzacją, telewizorem, sejfem, minibarem, biurkiem, łazienką z suszarką i Wi-Fi",
+  "Suity z pełnym wyposażeniem"
+ ],
+ "rooms": 295,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.742306,
+  "lon": -9.1494679,
+  "src": "osm"
+ },
+ "sources": [
+  "e-gds.com",
+  "mapy.com",
+  "joaotiagoaguiar.com",
+  "vipgrandlisboahotel.com"
+ ],
+ "updated": "2026-12-06"
+}

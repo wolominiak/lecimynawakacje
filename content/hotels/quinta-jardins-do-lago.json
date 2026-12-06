@@ -1,0 +1,129 @@
+{
+ "id": 36700,
+ "slug": "quinta-jardins-do-lago",
+ "name": "Quinta Jardins do Lago",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/quinta-jardins-do-lago-basen-teren-hotelu-obiekt-1762781682-570-428.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Hotel Quinta Jardins do Lago mieści się w XVIII-wiecznej rezydencji usytuowanej na wzgórzu w dzielnicy Sao Pedro w Funchal na Maderze. Obiekt oferuje widoki na zatokę Funchal oraz Ocean Atlantycki i rozciąga się na terenie subtropikalnego ogrodu botanicznego.",
+  "Obiektywnie jest to kameralne miejsce o spokojnym charakterze, dysponujące około 40-42 pokojami. Hotel polecany jest głównie dla par, miłośników natury oraz osób poszukujących wypoczynku w zacisznym otoczeniu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na wzniesieniu w odległości około 1 km od ścisłego centrum Funchal, oferując regularny, bezpłatny transport busem do miasta. Odległość do najbliższej popularnej plaży Praia Formosa wynosi około 7 km. Obiekt oddalony jest od portu lotniczego na Maderze o około 15-20 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Deluxe Garden Room, Premium Garden Room, Heritage Junior Suite oraz suity luksusowe. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor z kanałami satelitarnymi, zestaw do parzenia kawy i herbaty, minibar, sejf, łazienkę oraz balkon lub taras z widokiem na ogród i ocean."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna serwująca śniadania oraz dania w formule a la carte, a także bar przy basenie. Hotel nie działa w formule All Inclusive, a dostępne oferty zazwyczaj obejmują śniadania lub opcje ze śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego i podgrzewanego basenu czynnego przez cały rok. Do dyspozycji jest również centrum spa z łaźnią turecką, jacuzzi i solarium, a także sala fitness, stół do bilarda oraz sprzęt do tenisa stołowego. W obiekcie nie ma animacji ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Unikalny, zabytkowy charakter XVIII-wiecznej rezydencji",
+  "Rozległy, subtropikalny ogród botaniczny",
+  "Bardzo wysoka jakość obsługi i spokój",
+  "Bezpłatny transport busem do centrum miasta"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Położenie na stromym wzgórzu",
+  "Brak formuły All Inclusive oraz animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższa popularna plaża, Praia Formosa, oddalona jest od hotelu o około 7 km."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Port lotniczy w Santa Cruz znajduje się w odległości około 15-20 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter kameralny i spokojny, nie posiada mini klubu ani animacji dla dzieci i jest preferowany głównie przez dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua Dr. João Lemos Gomes 29, 9000-208 Funchal",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Port lotniczy Funchal",
+ "amenities": [
+  "Wi-Fi",
+  "basen podgrzewany",
+  "spa",
+  "jacuzzi",
+  "łaźnia parowa",
+  "sala fitness",
+  "restauracja",
+  "bar",
+  "bus do centrum",
+  "ogród botaniczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "São Pedro",
+ "bars": 1,
+ "beachDistanceM": 7000,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "miłośnicy natury",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Garden Room z klimatyzacją, minibarem i balkonem",
+  "Premium Garden Room z widokiem na ogród",
+  "Heritage Junior Suite z zestawem do parzenia kawy i herbaty",
+  "Suity luksusowe z łazienką i tarasem"
+ ],
+ "rooms": 41,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.655965,
+  "lon": -16.9184634,
+  "src": "osm"
+ },
+ "sources": [
+  "jardinsdolago.com",
+  "funchalehotel.com",
+  "michelin.com",
+  "google.pt",
+  "h-rez.com",
+  "goodhotelguide.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-06"
+}

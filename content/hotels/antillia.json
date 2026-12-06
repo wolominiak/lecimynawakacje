@@ -1,0 +1,125 @@
+{
+ "id": 80266,
+ "slug": "antillia",
+ "name": "Antillia",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Azory",
+  "Ponta Delgada"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/antillia-budynek-glowny-1762788958-570-428.jpg",
+ "city": "Ponta Delgada",
+ "intro": [
+  "Hotel Antillia to czterogwiazdkowy obiekt położony w Ponta Delgada na wyspie São Miguel w archipelagu Azorów. Nowoczesny kompleks budynków znajduje się w dzielnicy São Pedro, zaledwie kilka minut spacerem od zatoki oraz portu jachtowego.",
+  "Obiekt stanowi dogodną bazę wypadową dla par, osób podróżujących samodzielnie oraz rodzin z dziećmi, które planują zwiedzanie wyspy. Oferuje zarówno pokoje dwuosobowe, jak i przestronne apartamenty z aneksami kuchennymi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 800-1100 metrów od ścisłego centrum historycznego oraz portu w Ponta Delgada. Do najbliższych miejskich kąpielisk i obszarów nadmorskich jest około 1,5 do 2 km. W okolicy nie ma typowej plaży kurortowej, a wybrzeże ma charakter miejski i klifowy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji pokoje typu Double lub Twin oraz apartamenty z częścią wypoczynkową. Wszystkie wyposażone są w klimatyzację, telewizję kablową, sejf, minibar, zestaw do parzenia kawy i herbaty oraz łazienkę. Apartamenty posiadają dodatkowo aneks kuchenny z mikrofalówką i płytą grzewczą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen na tarasie z leżakami oraz kryty basen podgrzewany. Do dyspozycji gości jest również strefa SPA oferująca masaże, jacuzzi, saunę i łaźnię turecką, a także siłownia. W hotelu nie ma zjeżdżalni, aquaparku ani zorganizowanych animacji."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje bar przy basenie oraz salon barowy. W obiekcie nie ma formuły All Inclusive, a standardowe oferty obejmują śniadania kontynentalne lub bufetowe. Część pokoi posiada aneksy kuchenne umożliwiające samodzielne przygotowywanie posiłków."
+  }
+ ],
+ "pros": [
+  "Bardzo dobra lokalizacja umożliwiająca zwiedzanie Ponta Delgada pieszo",
+  "Dostęp do krytego i odkrytego basenu",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Pomocny personel i czystość w obiekcie"
+ ],
+ "cons": [
+  "Odległość od najbliższych miejskich kąpielisk wynosi 1,5-2 km",
+  "W niektórych pokojach materace i poduszki są dość twarde",
+  "Płatny i miejscami ciasny parking podziemny",
+  "Skomplikowany układ wind na wyższych piętrach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do najbliższych miejskich kąpielisk i obszarów nadmorskich jest około 1,5 do 2 km. Hotel nie leży przy typowej plaży kurortowej i nie posiada serwisu plażowego."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego im. Jana Pawła II w Ponta Delgada wynosi około 7 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych. Do dyspozycji gości są dwa baseny: odkryty i kryty podgrzewany."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest odpowiedni dla rodzin szukających bazy wypadowej, jednak nie posiada rozbudowanego mini klubu ani zorganizowanych animacji dla dzieci. Na terenie obiektu dostępny jest zewnętrzny plac zabaw oraz pokój gier."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua do Peru 105, 9500-340 Ponta Delgada",
+ "adultsOnly": false,
+ "airportKm": 7,
+ "airportName": "Port lotniczy im. Jana Pawła II w Ponta Delgada",
+ "amenities": [
+  "basen odkryty",
+  "basen kryty",
+  "SPA",
+  "siłownia",
+  "Wi-Fi",
+  "plac zabaw",
+  "pokój gier",
+  "parking podziemny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "São Pedro",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "miejska",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby podróżujące samodzielnie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "pools": 2,
+ "privateBeach": false,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin) z klimatyzacją, TV, minibarem i łazienką",
+  "Apartamenty 1- lub 2-pokojowe z częścią wypoczynkową i aneksami kuchennymi"
+ ],
+ "rooms": 73,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7430916,
+  "lon": -25.6607047,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "expedia.com",
+  "mapy.com",
+  "trivago.com",
+  "ciproturhotelgroup.com",
+  "sembo.com",
+  "britishairways.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-06"
+}

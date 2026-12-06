@@ -1,0 +1,125 @@
+{
+ "id": 25355,
+ "slug": "malia-holidays",
+ "name": "Malia Holidays",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Malia"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/malia-holidays-basen-1202034152-570-428.jpg",
+ "city": "Malia",
+ "intro": [
+  "Malia Holidays to kameralny, prowadzony przez tę samą rodzinę hotel zlokalizowany w miejscowości Malia na greckiej Creta. Obiekt otoczony jest ogrodem i charakteryzuje się tradycyjnym klimatem nawiązującym do lat 80. XX wieku. Znajduje się w odległości kilkuset metrów od centrum miasteczka.",
+  "Hotel jest polecany dla par oraz osób poszukujących spokojnego, budżetowego wypoczynku. Obiekt oferuje podstawowe zaplecze i nie jest przeznaczony wyłącznie dla dorosłych, choć brak tu typowych udogodnień dla najmłodszych, takich jak animacje czy aquapark."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 800 metrów od publicznej, piaszczystej plaży w Malii. Odległość tę pokonuje się na piechotę. Leżaki oraz ręczniki plażowe na miejscu są płatne dodatkowo. Obiekt oddalony jest o około 32 km od portu lotniczego w Heraklionie, a do ścisłego centrum Malii jest zaledwie 200-300 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe dwuosobowe lub twin, pokoje typu superior, a także pokoje rodzinne i suity. Ich wyposażenie obejmuje klimatyzację, małą lodówkę, łazienkę z suszarką do włosów oraz balkon lub taras. Stylistyka pokoi nawiązuje do lat 80. z kamiennymi podłogami i drewnianymi elementami."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna oraz bar przy basenie. W podstawowych ofertach najczęściej dostępne są śniadania w formie angielskiego bufetu z regionalnymi elementami kreteńskimi lub opcje bez wyżywienia. Dostępność pełnego pakietu All Inclusive zależy od sezonu oraz oferty konkretnego biura podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden duży basen zewnętrzny o nieregularnym kształcie wraz z tarasem słonecznym. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. W strefie ogólnodostępnej znajduje się salon z telewizorem satelitarnym i kominkiem oraz stół do bilarda."
+  }
+ ],
+ "pros": [
+  "Miła, rodzinna atmosfera",
+  "Czysty basen zewnętrzny",
+  "Bliskość centrum miasteczka",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Konieczność dojścia na plażę na piechotę",
+  "Skromniejsze i starsze wyposażenie pokoi",
+  "Brak profesjonalnego SPA oraz siłowni",
+  "Brak animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży w Malii wynosi około 800 metrów."
+  },
+  {
+   "q": "Jak daleko jest od najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Heraklionie wynosi około 32 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest przystosowany dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, ale jest odpowiedni na spokojny pobyt."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Mathaiou Zachariadi 4, 70007 Malia",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Port Lotniczy im. Nikosa Kazantzakisa",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "bar przy basenie",
+  "bilard",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Malia",
+ "bars": 1,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 0.25,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "budżetowe podróże"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1980,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe (dwuosobowe/twin)",
+  "pokoje typu superior",
+  "pokoje rodzinne",
+  "suity"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.2835528,
+  "lon": 25.4610275,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "trip.com",
+  "planetofhotels.com",
+  "momondo.com",
+  "adorehotels.com",
+  "maliaholidays.gr",
+  "kayak.com"
+ ],
+ "updated": "2026-12-06"
+}

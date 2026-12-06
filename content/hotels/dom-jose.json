@@ -1,0 +1,124 @@
+{
+ "id": 261055,
+ "slug": "dom-jose",
+ "name": "Dom Jose",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Quarteira"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/dom-jose-basen-obiekt-1764838454-570-428.jpg",
+ "city": "Quarteira",
+ "intro": [
+  "Hotel Dom Jose leży w Portugalii, w regionie Algarve, bezpośrednio przy nadmorskiej promenadzie i piaszczystej plaży w miejscowości Quarteira. Obiekt mieści się w jednym głównym budynku i dysponuje 154 pokojami, oferując spokojną bazę wypadową nad ocean.",
+  "Obiekt nie jest typowym kurortem all inclusive ani hotelem wyłącznie dla dorosłych, choć ze względu na swój charakter i brak szerokiego zaplecza dla dzieci, najchętniej wybierany jest przez pary oraz osoby dorosłe szukające wypoczynku blisko morza i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej plaży miejskiej, od której dzieli go jedynie nadmorski deptak. W sezonie letnim na plaży wydzielana jest prywatna strefa plażowa, gdzie leżaki i parasole są dodatkowo płatne. Obiekt oddalony jest o około 300-400 metrów od ścisłego centrum miejscowości Quarteira."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 154 pokoi w głównym budynku, podzielonych na typy Double, Twin oraz Superior, z widokiem na miasto lub ocean. Każdy pokój wyposażony jest w klimatyzację, telewizor LED, sejf cyfrowy, minibar, zestaw do parzenia kawy i herbaty oraz bezpłatne Wi-Fi. Łazienki posiadają prysznic lub wannę oraz suszarkę do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna z widokiem na morze, serwująca posiłki w formie bufetu, oraz bary, w tym bar przy basenie i bar salonowy. W ofertach dostępne są śniadania oraz wyżywienie typu HB lub FB. Hotel nie posiada rozbudowanej, klasycznej formuły all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu z widokiem na ocean, przy którym znajduje się drewniany taras słoneczny. W obiekcie przygotowano także strefę relaksu z masażami, siłownię oraz wypożyczalnię rowerów. Hotel nie dysponuje aquaparkiem ani zjeżdżalniami, nie prowadzi też rozbudowanych animacji."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja bezpośrednio przy plaży i promenadzie",
+  "Wspaniałe widoki na ocean z pokoi i restauracji",
+  "Czystość i bardzo miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Mała strefa basenowa z ograniczoną liczbą leżaków",
+  "Brak zaplecza rekreacyjnego i animacji dla dzieci",
+  "Potencjalny hałas z korytarzy lub okolicy",
+  "Dodatkowo płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, od której oddziela go jedynie nadmorski deptak."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od najbliższego lotniska w Faro wynosi około 22-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani zaplecza dla dzieci, dlatego nie jest to obiekt typowo rodzinny."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu i w pokojach."
+  }
+ ],
+ "address": "Avenida Infante Sagres 143, 8125-157 Quarteira",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Faro Airport",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "strefa relaksu",
+  "wypożyczalnia rowerów",
+  "bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Algarve",
+ "bars": 2,
+ "beachDistanceM": 10,
+ "beachType": "piaszczysta",
+ "centerKm": 0.35,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2025,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double",
+  "Twin",
+  "Superior (z widokiem na miasto lub ocean)"
+ ],
+ "rooms": 154,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0663185,
+  "lon": -8.0998285,
+  "src": "osm"
+ },
+ "sources": [
+  "google.ca",
+  "visit-loule.pt",
+  "booking.com",
+  "trivago.ie",
+  "youtube.com",
+  "travelweekly.com",
+  "britishairways.com",
+  "travelweekly-asia.com"
+ ],
+ "updated": "2026-12-06"
+}
