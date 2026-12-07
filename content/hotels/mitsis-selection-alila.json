@@ -1,0 +1,131 @@
+{
+ "id": 24093,
+ "slug": "mitsis-selection-alila",
+ "name": "Mitsis Selection Alila",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Rodos",
+  "Faliraki"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/mitsis-selection-alila-obiekt-1504845372-570-428.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Mitsis Selection Alila to luksusowy hotel pięciogwiazdkowy położony na wyspie Rodos, w miejscowości Faliraki, w spokojnej okolicy Ammoudes tuż przy samej plaży.",
+  "Obiekt o nowoczesnej architekturze oferuje formułę Ultra All Inclusive i jest chętnie wybierany zarówno przez rodziny z dziećmi, jak i przez pary szukające wypoczynku na wysokim poziomie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio przy piaszczysto-żwirowej plaży odznaczonej Błękitną Flagą, gdzie goście mają do dyspozycji bezpłatne leżaki, parasole oraz ręczniki plażowe. Obiekt leży około 20 km od międzynarodowego lotniska na Rodos, 4 km od centrum Faliraki oraz 8 km od miasta Rodos. Lokalizacja na uboczu zapewnia spokój, jednak wymaga dojazdu do większych centrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest ponad 300 komfortowo urządzonych pokoi dwuosobowych, rodzinnych oraz suit, z których część posiada prywatne jacuzzi lub dostęp do basenu. Każdy pokój wyposażony jest w klimatyzację, telewizor, zestaw do parzenia kawy i herbaty, minibar, sejf, łazienkę oraz balkon lub taras z widokiem na morze lub góry."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła Ultra All Inclusive 24h obejmuje bogatą ofertę gastronomiczną w restauracji głównej oraz kilku restauracjach tematycznych a la carte, takich jak grecka, włoska czy azjatycka. Na terenie obiektu działa także wiele barów, w tym bar przy plaży, bar przy basenie, winiarnia oraz szampaniarnia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się kompleks basenowy ze słodką wodą, w tym baseny odkryte, basen kryty oraz zjeżdżalnia wodna. Miłośnicy aktywnego wypoczynku mogą korzystać z nowoczesnej siłowni, kortów tenisowych oraz sportów wodnych na plaży. Dla relaksu przygotowano centrum spa oferujące zabiegi, saunę i hammam."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje szereg udogodnień dla najmłodszych gości. Na terenie hotelu znajduje się brodzik, plac zabaw, mini klub oraz profesjonalne animacje organizowane dla dzieci i dorosłych."
+  }
+ ],
+ "pros": [
+  "Bogata oferta gastronomiczna i duży wybór restauracji tematycznych",
+  "Bezpośredni dostęp do plaży wyróżnionej Błękitną Flagą",
+  "Zadbane baseny ze zjeżdżalnią i udogodnienia dla rodzin z dziećmi",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Ograniczenia w liczbie bezpłatnych wizyt w restauracjach a la carte z wymogiem rezerwacji",
+  "Położenie na uboczu wymagające dojazdu do centrum Faliraki lub miasta Rodos",
+  "Dodatkowe opłaty za wybrane zabiegi w spa i korzystanie z krytego basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy samej plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Hotel posiada kompleks basenowy ze słodką wodą oraz zjeżdżalnię wodną."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje brodzik, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Faliraki, 85105 Rodos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Międzynarodowy port lotniczy na Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "basen kryty",
+  "baseny odkryte",
+  "zjeżdżalnia wodna",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "parking",
+  "winda"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Ammoudes",
+ "bars": 5,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 4,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "ppar y"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 5,
+ "roomTypes": [
+  "pokoje 2-osobowe z możliwością dostawki",
+  "pokoje rodzinne",
+  "suity z prywatnym jacuzzi lub dostępem do basenu"
+ ],
+ "rooms": 313,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3419289,
+  "lon": 28.2027089,
+  "src": "web"
+ },
+ "sources": [
+  "gtp.gr",
+  "mapcarta.com",
+  "hotelscombined.com",
+  "grhotels.gr",
+  "mapy.com",
+  "mitsis.com",
+  "all-inclusive-guide.com",
+  "hotelplanner.com"
+ ],
+ "updated": "2026-12-07"
+}

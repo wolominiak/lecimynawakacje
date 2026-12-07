@@ -1,0 +1,122 @@
+{
+ "id": 44375,
+ "slug": "saint-sophia",
+ "name": "Saint Sophia",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Stambuł"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001423832-570-428.jpg",
+ "city": "Stambuł",
+ "intro": [
+  "Hotel Saint Sophia to obiekt o standardzie 4 gwiazdek, zlokalizowany w Turcji, w historycznej dzielnicy Sultanahmet w Stambule. Obiekt mieści się w odnowionej XIX-wiecznej kamienicy butikowej i oferuje zaledwie 25-26 pokoi.",
+  "Hotel ma charakter typowo miejski i jest dedykowany głównie dla par oraz turystów nastawionych na zwiedzanie zabytków, ze względu na bliskie sąsiedztwo głównych atrakcji miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel położony jest w ścisłym centrum historycznym Stambułu, tuż obok Hagia Sophia i głównych zabytków. Odległość od najbliższych lotnisk wynosi około 14 do 30 kilometrów. Obiekt nie posiada dostępu do morza, plaży ani zatoki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Superior oraz Deluxe. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, sejf, zestaw do parzenia kawy i herbaty oraz łazienkę z suszarką do włosów. Wybrane pokoje oferują widok na dziedziniec lub Hagia Sophia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca śniadania oraz dania kuchni tureckiej, a także bar lub kawiarnia. W obiekcie nie obowiązuje formuła All Inclusive, a podstawową opcją wyżywienia są śniadania."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Hotel nie posiada basenów, aquaparku, strefy spa ani siłowni. Na terenie całego obiektu goście mogą korzystać z bezpłatnego dostępu do sieci Wi-Fi. Obiekt nie prowadzi również animacji ani zajęć dla dzieci."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja obok Hagia Sophia",
+  "Pomocny i miły personel",
+  "Smaczne śniadania",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Hałas z ulicy od tramwajów i minaretów",
+  "Brak bezpośredniego dojazdu samochodem",
+  "Brak basenu i strefy spa",
+  "Brak plaży w pobliżu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel znajduje się w ścisłym centrum Stambułu, z dala od wybrzeża. Brak jest plaży hotelowej."
+  },
+  {
+   "q": "Czy hotel posiada basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenów ani zjeżdżalni."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi działa w ogólnodostępnych przestrzeniach oraz w pokojach."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji, jest polecany głównie dla par."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość wynosi w przybliżeniu 14-30 km, w zależności od wybranego portu lotniczego w Stambule."
+  }
+ ],
+ "address": "Alemdar Cad. No:2 Sultanahmet, Stambuł",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Port Lotniczy Stambuł",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Sejf",
+  "Minibar",
+  "Zestaw do kawy i herbaty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sultanahmet (Fatih)",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1999,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2013,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior (Twin/Double)",
+  "Deluxe (Double)"
+ ],
+ "rooms": 25,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.6195597,
+  "lon": 7.0754586,
+  "src": "osm"
+ },
+ "sources": [
+  "theluxuryeditor.com",
+  "guestreservations.com",
+  "istanbul-turkeyhotels.com",
+  "h-rez.com",
+  "trip.com",
+  "travelweekly.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-07"
+}

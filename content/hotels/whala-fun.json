@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:whala fun",
+ "slug": "whala-fun",
+ "name": "Whala!Fun",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "El Arenal"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/el-arenal/whalafun-pl/6405/01bdddb13c3148e318f33f837e1db996_3a6a0502-244.jpg",
+ "city": "El Arenal",
+ "intro": [
+  "Hotel Whala!Fun położony jest w miejscowości El Arenal na Majorce, w dzielnicy Playa de Palma. Obiekt znajduje się w drugiej linii zabudowy, w sąsiedztwie portu jachtowego Club Nàutic S'Arenal, zaledwie kilkaset metrów od centrum.",
+  "Ten dziewięciokondygnacyjny obiekt oferuje 112 pokoi i charakteryzuje się miejskim, swobodnym klimatem. Ze względu na swój profil i brak infrastruktury dziecięcej, jest on polecany przede wszystkim parom oraz grupom znajomych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w drugiej linii zabudowy w El Arenal na Majorce, około 5 do 10 kilometrów od lotniska w Palmie. Szeroka, piaszczysta plaża Playa de Palma oddalona jest o 100 do 200 metrów od budynku. Jest to plaża publiczna, na której leżaki i parasole są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 112 pokoi w dziewięciokondygnacyjnym budynku z windami. W ofercie znajdują się m.in. pokoje typu Economy, Double/Twin oraz Junior Suite. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor, małą lodówkę, balkon lub taras oraz płatny sejf."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny, w tym basen główny oraz basen typu rooftop na dachu budynku. Przy basenie na dachu ulokowany jest taras słoneczny i Sky Bar z widokiem na okolicę. Hotel nie posiada basenów krytych, zjeżdżalni ani siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z głównej restauracji serwującej posiłki w formie bufetu oraz z barów, takich jak Sky Bar czy snack bar przy basenie. Dostępna w wybranych ofertach formuła All Inclusive obejmuje posiłki bufetowe, przekąski oraz wybrane lokalne napoje."
+  }
+ ],
+ "pros": [
+  "Świetny basen na dachu z widokiem na zatokę",
+  "Bliskie położenie plaży oraz portu jachtowego",
+  "Uprzejmy personel i utrzymany porządek",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Małe rozmiary niektórych pokoi",
+  "Wolno działające windy w budynku",
+  "Płatne leżaki na plaży oraz dodatkowe opłaty za sejf",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100 do 200 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska w Palmie de Mallorca wynosi około 5 do 10 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada stref dla dzieci ani mini klubu, przez co wybierany jest głównie przez dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer Terral 23, 07600 s'Arenal",
+ "adultsOnly": false,
+ "airportKm": 7.5,
+ "airportName": "Aeropuerto de Palma de Mallorca - Son Sant Joan",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "basen na dachu",
+  "restauracja",
+  "bary",
+  "windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de Palma",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "aktywny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje Economy",
+  "pokoje Double/Twin",
+  "Junior Suite"
+ ],
+ "rooms": 112,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5002045,
+  "lon": 2.7525619,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "hmhotels.com",
+  "thomascook.com",
+  "hotelston.com",
+  "expedia.com",
+  "hotelesasequibles.es",
+  "trivago.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-07"
+}

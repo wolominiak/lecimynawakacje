@@ -1,0 +1,136 @@
+{
+ "id": 24477,
+ "slug": "thb-flora",
+ "name": "THB Flora",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Lanzarote",
+  "Puerto del Carmen"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001459403-570-428.jpg",
+ "city": "Puerto del Carmen",
+ "intro": [
+  "THB Flora to trzykondygnacyjny kompleks hotelowy położony na wzniesieniu w miejscowości Puerto del Carmen na Lanzarote. Obiekt składa się z dwóch części połączonych tunelem pod ulicą i otoczony jest rozległym terenem z ogrodami.",
+  "Hotel ma charakter rodzinny i jest polecany dla rodzin z dziećmi oraz par szukających wypoczynku. Oferuje opcję All Inclusive oraz dobrze wyposażone zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 500 do 800 metrów od centrum Puerto del Carmen i starego portu oraz około 10 do 12 kilometrów od międzynarodowego lotniska na Lanzarote. Do ogólnodostępnej plaży jest około 800 do 900 metrów, a leżaki i parasole są na niej płatne. Dla wygody gości hotel organizuje bezpłatny bus kursujący na plażę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 205 pokojach, na które składają się studia, apartamenty z jedną lub dwiema sypialniami oraz suity junior, zapewniono klimatyzację i telewizor satelitarny. Pokoje posiadają łazienkę z suszarką do włosów oraz balkon lub taras. Większość typów pokoi dysponuje również aneksem kuchennym z lodówką, mikrofalówką i czajnikiem."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna z bufetem i pokazami kulinarnymi oraz bar przy basenie i snack bar. Formuła All Inclusive obejmuje codzienne śniadania, obiady i kolacje w formie bufetu. W wyznaczonych godzinach dostępne są także przekąski oraz lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji dwa odkryte baseny ze słodką wodą oraz strefę spa z sauną, łaźnią turecką i masażami. Do dyspozycji jest również mała siłownia, bilard, tenis stołowy i rzutki. Na terenie całego obiektu działa bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano osobny basen, plac zabaw oraz mini klub dla dzieci w wieku od 4 do 12 lat. Hotel zapewnia także dzienne i wieczorne programy animacyjne, w tym pokazy i tańce."
+  }
+ ],
+ "pros": [
+  "Zadbane baseny",
+  "Miła obsługa",
+  "Smaczne posiłki w formie bufetu",
+  "Dobrze wyposażone aneksy kuchenne w pokojach",
+  "Bezpłatny bus na plażę"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu wymagające wchodzenia pod górę",
+  "Plaża oddalona o kilkaset metrów",
+  "Miejscami widoczne ślady upływu czasu",
+  "Płatne leżaki i parasole na plaży",
+  "Płatny sejf w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 800 do 900 metrów od hotelu. Dla gości kursuje bezpłatny bus hotelowy."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska na Lanzarote wynosi około 10 do 12 kilometrów."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil rodzinny i oferuje mini klub, plac zabaw, basen dla dzieci oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel posiada strefę spa?",
+   "a": "Tak, w hotelu znajduje się strefa spa z sauną, łaźnią turecką i masażami."
+  }
+ ],
+ "address": "Calle Reina Sofía 25, 35510 Puerto del Carmen, Las Palmas, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Lanzarote Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Bus na plażę",
+  "Plac zabaw",
+  "Mini klub",
+  "Restauracja",
+  "Bar",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Puerto del Carmen",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1987,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym, łazienką, klimatyzacją i telewizorem",
+  "Apartament z jedną lub dwiema sypialniami i aneksem kuchennym",
+  "Suit junior"
+ ],
+ "rooms": 205,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.9249289,
+  "lon": -13.674957,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "travelweekly.com",
+  "oyster.com",
+  "britishairways.com",
+  "dnatatravel.com",
+  "reserving.com",
+  "thbhotels.com",
+  "budgettravel.ie"
+ ],
+ "updated": "2026-12-07"
+}

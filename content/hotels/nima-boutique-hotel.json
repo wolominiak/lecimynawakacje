@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:nima boutique hotel",
+ "slug": "nima-boutique-hotel",
+ "name": "Nima Boutique Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Kavros"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/kavros/nima-boutique-hotel/308666a7e1e893b5ba2e5.jpg",
+ "city": "Kavros",
+ "intro": [
+  "Nima Boutique Hotel to nowoczesny, kameralny obiekt o charakterze butikowym, położony w miejscowości Kavros na Kretie w Grecji. Hotel oferuje zaledwie 24 pokoje, co zapewnia spokojną i prywatną atmosferę podczas wypoczynku.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych (Adults Only). Stanowi idealny wybór dla par oraz osób szukających relaksu z dala od dużych, zatłoczonych kurortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w regionie Chania, około 3,5 km od centrum miejscowości Kavros. Publiczna, piaszczysta plaža oddalona jest o około 300-500 metrów, co wymaga kilkuminutowego spaceru. Odległość od międzynarodowego lotniska w Chanii wynosi około 45-48 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, suity typu split-level oraz pokoje z dostępem do basenu dzielonego lub prywatnego. Każdy pokój wyposażony jest w klimatyzację, Smart TV, sejf, zestaw do kawy i herbaty, lodówkę oraz suszarkę do włosów. Standardem jest także prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja oraz bar przy basenie. W ofertach najczęściej dostępne są śniadania lub opcje ze śniadaniem. Ze względu na butikowy charakter obiektu, hotel nie posiada klasycznego programu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu sezonowego oraz bezpłatnej siłowni. Na zamówienie dostępne są również usługi masażu. W hotelu nie ma animacji ani udogodnień dla dzieci."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoka czystość",
+  "Kameralna atmosfera dla dorosłych",
+  "Bardzo dobre śniadania i miła obsługa",
+  "Pokoje z dostępem do basenu"
+ ],
+ "cons": [
+  "Odległość od plaży (ok. 300-500 m)",
+  "Konieczność spaceru lub dojazdu do centrum Kavros",
+  "Brak formuły All Inclusive",
+  "Brak animacji i rozrywek"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-500 metrów od hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, Nima Boutique Hotel to obiekt przeznaczony wyłącznie dla osób dorosłych (Adults Only)."
+  },
+  {
+   "q": "Czy w hotelu jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  },
+  {
+   "q": "Jaka jest odległość do najbliższego lotniska?",
+   "a": "Odległość do lotniska w Chanii wynosi około 45-48 km, a do lotniska w Heraklionie około 90 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani animacji."
+  }
+ ],
+ "address": "Kavros Georgioupolis Chanion, 73007 Chania, Grecja",
+ "adultsOnly": true,
+ "airportKm": 48,
+ "airportName": "Lotnisko w Chanii (CHQ)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Parking",
+  "Masaże na zamówienie",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kavros / Georgioupolis",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Suity (w tym split-level)",
+  "Pokoje z dostępem do basenu dzielonego lub prywatnego"
+ ],
+ "rooms": 24,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "reserve-online.net",
+  "boutique-hotel.gr",
+  "cretetophotels.com",
+  "com-crete-hotels.com",
+  "planetofhotels.com",
+  "nimaboutiquehotel.com",
+  "booking.com",
+  "trivago.co.uk"
+ ],
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:panoramica",
+ "slug": "panoramica",
+ "name": "Panoramica",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/panoramica-pl/3305/a6a650de3cb599a17f791d6778c48f18_1-244.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel Panoramica położony jest w Hiszpanii na Teneryfie, w miejscowości Costa Adeje, a dokładnie w dzielnicy Torviscas Alto przy ulicy Calle Baleares 17. Obiekt mieści się w jednym sześciopiętrowym budynku o charakterze apartamentowym, otwartym w 2010 roku i liczącym około 90 pokoi.",
+  "Hotel jest polecany dla par oraz osób, które szukają spokojniejszego wypoczynku z dala od zgiełku. Ze względu na swoje położenie i charakter nie jest przeznaczony wyłącznie dla dorosłych, jednak nie posiada dedykowanych atrakcji typowych dla rodzin z dziećmi, takich jak mini klub czy aquapark."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się około 2 do 2,6 km od centrum Costa Adeje oraz 18 do 23 km od lotniska Teneryfa Południe. Najbliższa publiczna, piaszczysta plaża oddalona jest o około 2-2,5 km, co zajmuje około 10 minut jazdy samochodem lub autobusem. Plaża nie jest prywatna, a leżaki i ręczniki są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 90 apartamentów z jedną, dwiema lub trzema sypialniami. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z lodówką, łazienkę oraz telewizor. Standardowym uzupełnieniem każdego apartamentu jest balkon lub taras oferujący widok na ocean lub okolicę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się zewnętrzny basen główny, który jest podgrzewany w sezonie zimowym, oraz przylegający do niego brodzik dla dzieci. Goście mogą również korzystać z jacuzzi z widokiem panoramicznym. Do dyspozycji na solarium jest stół do ping-ponga oraz bilard."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Hotel oferuje wyżywienie we własnym zakresie lub wybrane pakiety posiłków, takie jak śniadania czy all inclusive, w zależności od aktualnej oferty. Na terenie obiektu działa bar przy basenie serwujący przekąski i napoje. Goście mogą bezpłatnie korzystać z Wi-Fi w ogólnodostępnych miejscach."
+  }
+ ],
+ "pros": [
+  "Przestronne apartamenty z aneksem kuchennym",
+  "Piękne widoki panoramiczne na ocean",
+  "Spokojna okolica z dala od zgiełku",
+  "Zewnętrzny basen na dachu podgrzewany zimą"
+ ],
+ "cons": [
+  "Położenie na bardzo stromym wzgórzu",
+  "Daleko do plaży pieszo i brak bezpośredniego dostępu",
+  "Brak klasycznej siłowni, spa oraz animacji",
+  "Brak aquaparku i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 2-2,5 km od obiektu, co wymaga około 10 minut jazdy samochodem lub autobusem."
+  },
+  {
+   "q": "Czy hotel posiada własną plażę?",
+   "a": "Nie, plaża jest publiczna i piaszczysta, a leżaki oraz ręczniki na niej są płatne."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska Teneryfa Południe wynosi około 18-23 km."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach w obiekcie."
+  },
+  {
+   "q": "Czy hotel posiada basen ze zjeżdżalniami lub aquapark?",
+   "a": "Nie, hotel nie ma aquaparku ani zjeżdżalni, oferuje natomiast zewnętrzny basen na dachu oraz brodzik dla dzieci."
+  }
+ ],
+ "address": "Calle Baleares, 17, 38670 Adeje",
+ "adultsOnly": false,
+ "airportKm": 20.5,
+ "airportName": "Teneryfa Południe",
+ "amenities": [
+  "Basen na dachu",
+  "Brodzik dla dzieci",
+  "Jacuzzi panoramiczne",
+  "Bar przy basenie",
+  "Aneks kuchenny w pokoju",
+  "Bilard",
+  "Stół do ping-ponga"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Torviscas Alto",
+ "bars": 1,
+ "beachDistanceM": 2250,
+ "beachType": "piaszczysta",
+ "centerKm": 2.3,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2010,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartamenty z 1 sypialnią z aneksem kuchennym i łazienką",
+  "Apartamenty z 2 sypialniami z aneksem kuchennym i łazienką",
+  "Apartamenty z 3 sypialniami z aneksem kuchennym i łazienką"
+ ],
+ "rooms": 90,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 45.5945645,
+  "lon": 10.5107367,
+  "src": "osm"
+ },
+ "sources": [
+  "knhoteles.com",
+  "tui.co.uk",
+  "kayak.com",
+  "google.com.ng",
+  "travelocity.com",
+  "travelyalla.com",
+  "toptenerifehotels.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-07"
+}

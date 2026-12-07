@@ -1,0 +1,132 @@
+{
+ "id": "x:turcja:calido maris",
+ "slug": "calido-maris",
+ "name": "Calido Maris",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Riwiera Turecka",
+  "Cenger"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/turecko/turecka-riviera/cenger/calido-maris-turecko/ea96a_dji_0723__copy_-252.jpg",
+ "city": "Cenger",
+ "intro": [
+  "Hotel Calido Maris położony jest w miejscowości Cenger na Riwierze Tureckiej, około 75 kilometrów od lotniska w Antalyi. Obiekt charakteryzuje się nowoczesną architekturą i oferuje gościom wypoczynek w urozmaiconej formule Ultra All Inclusive.",
+  "Obiekt ma profil rodzinny i doskonale sprawdza się jako miejsce na wakacje dla rodzin z dziećmi oraz par. Na terenie hotelu znajduje się aquapark, kompleks basenów oraz zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Cenger Mevkii, około 21 kilometrów od Manavgat oraz 20-25 kilometrów od Side. Prywatna, piaszczysto-żwirowa plaża oddalona jest od obiektu o około 100-150 metrów, a dojście do niej prowadzi przez przejście podziemne pod drogą. Na plaży goście mogą bezpłatnie korzystać z leżaków, parasoli, materaców oraz dedykowanego baru."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W otwartym w 2016 roku budynku znajduje się około 426 nowocześnie urządionych pokoi, w tym pokoje standardowe, rodzinne z osobnymi sypialniami oraz suity. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor, sejf, minibar, telefon oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Obiekt funkcjonuje w formule Ultra All Inclusive, która często dostępna jest całodobowo. Do dyspozycji gości oddano restaurację główną, restauracje a la carte oraz kilka barów, w tym bary zlokalizowane przy basenie oraz na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się kompleks kilku basenów zewnętrznych, basen kryty oraz aquapark z kilkoma zjeżdżalniami wodnymi. Dla miłośników aktywnego wypoczynku przygotowano centrum SPA z sauną, łaźnią turecką i jacuzzi, a także siłownię oraz korty i boiska do siatkówki plażowej."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel oferuje bogate zaplecze dla najmłodszych gości, w tym miniklub dla dzieci w wieku 4-12 lat, brodziki oraz wodny plac zabaw. Czas urozmaicają animacje przygotowywane przez zespół hotelowy."
+  }
+ ],
+ "pros": [
+  "Urozmaicone atrakcje wodne i aquapark",
+  "Ładny i zadbany teren hotelowy",
+  "Przestronne i nowocześnie urządzone pokoje",
+  "Smaczne jedzenie i formuła Ultra All Inclusive"
+ ],
+ "cons": [
+  "Konieczność przejścia na plażę przez tunel pod drogą",
+  "Sporna odległość od dużych miast takich jak Side czy Alanya",
+  "Spory dystans do najbliższego lotniska w Antalyi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-150 metrów od hotelu, a przejście do niej odbywa się tunelem pod drogą."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Najbliższe lotnisko w Antalyi oddalone jest od hotelu o około 75 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, obiekt dysponuje aquaparkiem wyposażonym w zjeżdżalnie wodne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil rodzinny i oferuje miniklub, brodziki, wodny plac zabaw oraz animacje dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach ogólnodostępnych hotelu."
+  }
+ ],
+ "address": "Çenger Mahallesi, Çenger Mücavir Sokak No:274/1, 07600 Manavgat/Antalya",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Antalya",
+ "amenities": [
+  "Wi-Fi",
+  "basen kryty",
+  "baseny zewnętrzne",
+  "aquapark",
+  "SPA",
+  "sauna",
+  "łaźnia turecka",
+  "jacuzzi",
+  "siłownia",
+  "miniklub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Çenger Mevkii",
+ "bars": null,
+ "beachDistanceM": 125,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 22.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2016,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne",
+  "suity"
+ ],
+ "rooms": 426,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.6833887,
+  "lon": 31.6163341,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "expedia.com",
+  "booking.com",
+  "wakacje.pl",
+  "calidomaris.com",
+  "kompastour.com",
+  "travelplanet.pl",
+  "fibula.rs"
+ ],
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:bluesea montevista hawai",
+ "slug": "bluesea-montevista-hawai",
+ "name": "Bluesea Montevista Hawai",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/bluesea-montevista-hawai/0f4e173200dbafde857d4d2da7ca8971_1-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel Bluesea Montevista Hawai położony jest w miejscowości Lloret de Mar na Costa Brava w Hiszpanii. Obiekt znajduje się blisko głównej plaży oraz centrum miasta, oferując dogodne warunki do aktywnego wypoczynku.",
+  "Kompleks składa się z dwóch połączonych budynków i jest przeznaczony dla par, grup znajomych oraz rodzin z dziećmi, które szukają budżetowego zakwaterowania w pobliżu lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej lub północnej części Lloret de Mar, około 5 minut spacerem od ścisłego centrum i strefy handlowo rozrywkowej. Do głównej publicznej plaży miejskiej można dojść w 5 do 7 minut, pokonując dystans około 500-600 metrów. Należy pamiętać, że powrót z plaży prowadzi pod górę po stromym podejściu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się ponad 400 pokoi, w tym pokoje jednoosobowe oraz dwuosobowe z możliwością dostawki. Każde pomieszczenie posiada klimatyzację, łazienkę z wanną lub prysznicem i suszarką do włosów, telewizor, telefon oraz balkon lub taras. Sejf w pokoju jest dodatkowo płatny."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest główna restauracja bufetowa serwująca dania kuchni międzynarodowej i lokalnej z pokazami gotowania na żywo. Na terenie obiektu funkcjonują także dwa bary przy basenie. Formuła All Inclusive obejmuje posiłki w formie bufetu, przekąski oraz wybrane lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się 2 odkryte baseny ze słodką wodą oraz taras słoneczny wyposażony w leżaki, których liczba w szczycie sezonu bywa ograniczona. Goście mogą korzystać z podstawowej siłowni, pokoju gier ze stołem do tenisa stołowego i bilardem, boiska do gry w bule oraz programu animacyjnego."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik dla dzieci oraz zewnętrzny plac zabaw. W wyznaczonych terminach dla gości organizowany jest program animacyjny."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena pobytu",
+  "Dobra lokalizacja blisko plaży i centrum",
+  "Smaczne posiłki bufetowe",
+  "Miły personel"
+ ],
+ "cons": [
+  "Usytuowanie na wzniesieniu wymagające podejścia pod górę",
+  "Słaba izolacja akustyczna w pokojach",
+  "Ograniczona przestrzeń wokół basenów w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do głównej plaży miejskiej w Lloret de Mar jest około 500-600 metrów, co zajmuje 5-7 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Girona-Costa Brava, oddalone o około 30 km. Lotnisko w Barcelonie znajduje się około 90 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku. Do dyspozycji gości są 2 odkryte baseny ze słodką wodą oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik, plac zabaw oraz animacje w wyznaczonych terminach."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Avinguda de la Roca Grossa, 5, 17310 Lloret de Mar, Girona",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "baseny odkryte",
+  "siłownia",
+  "Wi-Fi",
+  "pokój gier",
+  "plac zabaw",
+  "windy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Dzielnica centralna/północna",
+ "bars": 2,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (Double/Twin) z możliwością dostawki"
+ ],
+ "rooms": 400,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7046352,
+  "lon": 2.8550268,
+  "src": "osm"
+ },
+ "sources": [
+  "trip.com",
+  "youtube.com",
+  "trivago.com",
+  "onthebeach.co.uk",
+  "holidaygems.co.uk",
+  "trivago.co.uk",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-07"
+}

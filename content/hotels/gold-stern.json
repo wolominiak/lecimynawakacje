@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:gold stern",
+ "slug": "gold-stern",
+ "name": "Gold Stern",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/olympiaki-akti/gold-stern/3161bbca038cbd609c0b4.JPG",
+ "city": "Paralia Katerinis",
+ "intro": [
+  "Hotel Gold Stern zlokalizowany jest w miejscowości Paralia Katerinis na Riwierze Olimpijskiej w Grecji. Obiekt leży w centrum kurortu, tuż przy głównej ulicy handlowej oraz w pobliżu kościoła sw. Fotini. Najbliższe lotnisko w Salonikach oddalone jest o okolo 43 do 70 kilometrow.",
+  "Ten kameralny, prowadzony rodzinnie obiekt charakteryzuje sie spokojna atmosfera i oferuje zaledwie kilkanaście pokoi w jednym budynku. Hotel skierowany jest przede wszystkim do par oraz osób szukajacych budżetowego wypoczynku blisko plaży i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Plożenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum turystycznym, blisko sklepów i restauracji. Do szerokiej, piaszczystej plaży wyróżnionej Błękitną Flagą jest około 70 do 200 metrów. Plaża ma charakter publiczny, a leżaki i parasole są płatne, zazwyczaj dostępne przy zamówieniu napoju w barze."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 16-17 pokoi standardowych w wersjach jedno-, dwu- i trzyosobowych. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, mini lodówkę, sejf oraz łazienkę z prysznicem. Standardem są także duże prywatne balkony oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje wyżywienie w formie śniadań serwowanych w sali śniadaniowej jako bufet. Na miejscu działa również kawiarnia i bar z tarasem, gdzie można zamówić napoje oraz przekąski. Standardowa oferta biur podróży bazuje na opcji ze śniadaniami."
+  },
+  {
+   "title": "Rekreacja i infrastruktura",
+   "text": "Hotel nie posiada basenu, aquaparku, strefy spa ani siłowni. Na terenie obiektu nie prowadzi się również animacji dla dorosłych czy dzieci. Ze względu na brak zaplecza rekreacyjnego cała oferta opiera się na bazie noclegowej i dogodnej lokalizacji."
+  }
+ ],
+ "pros": [
+  "Bardzo dobra czystosc w calym obiekcie",
+  "Gościnna i pomocna obsługa",
+  "Świetna lokalizacja blisko plaży i centrum",
+  "Dobre śniadania i darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Brak basenu i strefy rekreacyjnej",
+  "Brak prywatnej strefy na plaży",
+  "Skromna infrastruktura na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do szerokiej, piaszczystej plaży wynosi około 70 do 200 metrów."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Najbliższe lotnisko w Salonikach oddalone jest o około 43-70 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie posiada basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnego zaplecza dla najmłodszych, takiego jak mini klub czy plac zabaw."
+  },
+  {
+   "q": "Czy w pokojach jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "ul. Vasileos Konstantinou 7, 601 00 Paralia Katerinis, Grecja",
+ "adultsOnly": false,
+ "airportKm": 43,
+ "airportName": "Lotnisko w Salonikach (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Sejf",
+  "Mini lodówka",
+  "Bar z tarasem"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paralia Katerinis",
+ "bars": 1,
+ "beachDistanceM": 70,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "klienci budżetowi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Single - pokój jednoosobowy z klimatyzacją, TV, lodówką, sejfem, łazienką i balkonem",
+  "Standard Double - pokój dwuosobowy z klimatyzacją, TV, lodówką, sejfem, łazienką i balkonem",
+  "Standard Triple - pokój trzyosobowy z klimatyzacją, TV, lodówką, sejfem, łazienką i balkonem"
+ ],
+ "rooms": 17,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.2685664,
+  "lon": 22.596346,
+  "src": "osm"
+ },
+ "sources": [
+  "gold-stern.gr",
+  "trivago.com",
+  "google.gr",
+  "travelplanet.pl",
+  "trip.com",
+  "reserve-online.net",
+  "expedia.com",
+  "r.pl"
+ ],
+ "updated": "2026-12-07"
+}

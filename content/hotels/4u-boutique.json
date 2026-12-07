@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:4u boutique",
+ "slug": "4u-boutique",
+ "name": "4U Boutique",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Metamorphosi"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/metamorfosi/4u-boutique-pl/7265aadd3d1fe91ea7740.jpg",
+ "city": "Metamorfosi",
+ "intro": [
+  "4U Boutique to kameralny, trzygwiazdkowy hotel położony w miejscowości Metamorfosi na półwyspie Sithonia, będącym częścią greckiego regionu Chalkidiki. Obiekt znajduje się w ścisłym centrum nadmorskiej wsi, co zapewnia łatwy dostęp do lokalnych udogodnień i spokojną atmosferę.",
+  "Hotel oferuje nowoczesne wnętrza i dysponuje kilkunastoma jednostkami mieszkalnymi w jednym budynku z windą. Jest to propozycja polecana przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku z dala od dużych kurortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w sercu miejscowości Metamorfosi na półwyspie Sithonia. Publiczna plaża piaszczysto-żwirowa oddalona jest o około 150 metrów, a dojście do niej zajmuje pieszo od 5 do 9 minut. Plaża nie jest prywatna i należy do przestrzeni publicznej."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są Junior Suites o powierzchni około 27 metrów kwadratowych oraz większe Suites mające około 32 metrów kwadratowych. Każdy pokój wyposażony jest w klimatyzację, balkon lub taras, łazienkę z prysznicem, suszarką, szlafrokami i kapciami. W pokojach znajduje się także telewizor płaskoekranowy, sejf, lodówka oraz zestaw do parzenia kawy i herbaty wraz z ekspresem do kawy espresso."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Aigaio, która serwuje śniadania oraz dania kuchni greckiej i śródziemnomorskiej. Do dyspozycji gości jest również bar przy basenie. Standardowe oferty obejmują zazwyczaj pobyt ze śniadaniami, ponieważ hotel nie posiada w swojej ofercie pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu lub basenu typu plunge pool. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Na terenie obiektu nie ma także rozbudowanej strefy SPA, siłowni, mini klubu dla dzieci oraz animacji."
+  }
+ ],
+ "pros": [
+  "Nowoczesny wystrój i czystość w całym obiekcie",
+  "Kameralna atmosfera sprzyjająca ciszy i relaksowi",
+  "Bliskie położenie w centrum miejscowości Metamorfosi",
+  "Bezpłatne Wi-Fi dostępne na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak własnej plaży hotelowej z bezpłatnym serwisem",
+  "Brak rozbudowanego zaplecza rekreacyjnego, w tym siłowni i SPA",
+  "Brak formuły All Inclusive w ofercie gastronomicznej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 150 metrów od hotelu, a dojście pieszo zajmuje od 5 do 9 minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Hotel oddalony jest o około 85 km od międzynarodowego lotniska w Salonikach (SKG)."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatny dostęp do internetu?",
+   "a": "Tak, na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada mini klubu, animacji ani rozbudowanej infrastruktury dziecięcej, dlatego polecany jest głównie parom i osobom szukającym ciszy."
+  }
+ ],
+ "address": "Metamorfosi, 63088",
+ "adultsOnly": false,
+ "airportKm": 85,
+ "airportName": "Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "windy",
+  "sejf w pokoju",
+  "zestaw do kawy i herbaty",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sithonia",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające ciszy"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suites (ok. 27 m2) z klimatyzacją, balkonem lub tarasem, łazienką z prysznicem, suszarką, szlafrokami i kapciami, TV, sejfem, lodówką oraz zestawem do kawy i herbaty z ekspresem espresso",
+  "Suites (ok. 32 m2) z klimatyzacją, balkonem lub tarasem, łazienką z prysznicem, suszarką, szlafrokami i kapciami, TV, sejfem, lodówką oraz zestawem do kawy i herbaty z ekspresem espresso"
+ ],
+ "rooms": 25,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 11.2879999,
+  "lon": -85.9009024,
+  "src": "osm"
+ },
+ "sources": [
+  "4-you.gr",
+  "agoda.com",
+  "skytravel.jp",
+  "grecia365.it",
+  "etabooking.net",
+  "hotelschalkidiki.com",
+  "olympicholidays.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-07"
+}

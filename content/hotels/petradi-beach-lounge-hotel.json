@@ -1,0 +1,127 @@
+{
+ "id": "x:grecja:petradi beach lounge hotel",
+ "slug": "petradi-beach-lounge-hotel",
+ "name": "Petradi Beach Lounge Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Rethymnon"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/rethymno/petradi-beach-lounge-hotel/40c78103682e2a6196de9f398bf0b14c_2-244.jpg",
+ "city": "Rethymnon",
+ "intro": [
+  "Petradi Beach Lounge Hotel to kameralny obiekt typu boutique i aparthotel zlokalizowany na greckiej Krecie, w malowniczym regionie Rethymnon. Obiekt znajduje się bezpośrednio przy publicznej plaży oraz głównej ulicy wjazdowej, oferując bliskość nadmorskiej promenady.",
+  "Ten 3-gwiazdkowy hotel w pełni odnowiono w 2023 roku. Jest on nastawiony na spokojny wypoczynek i polecany przede wszystkim dla par oraz osób szukających kameralnej atmosfery blisko miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Koubes, tuż przy piaszczysto-żwirowej plaży wyróżnionej Błękitną Flagą, oddalonej o zaledwie 10-20 metrów od obiektu. Od ścisłego centrum oraz urokliwego Starego Miasta w Rethymnonie dzieli go odległość około 1,5 km. W pobliżu przebiega ruchliwa główna ulica wjazdowa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 40 odnowionych pokoi w budynku głównym. Oferowane są pokoje dwuosobowe o powierzchni około 17 mkw oraz przestronniejsze, dwupoziomowe apartamenty rodzinne typu maisonette mające około 30 mkw. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor LCD, sejf, balkon oraz w wybranych opcjach aneks kuchenny z lodówką i płytą grzewczą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 zewnętrzny basen dla dorosłych oraz wydzielona, mała część przeznaczona dla dzieci. Hotel nie posiada zjeżdżalni, aquaparku, animacji ani mini klubu, ponieważ stawia na ciszę i relaks. Dla chętnych dostępne są masaże na życzenie za dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna z widokiem na morze oraz bar przy basenie i plaży. W ofercie standardowej dostępne są śniadania lub opcja ze śniadaniami i obiadokolacjami. Klasyczna formuła All Inclusive nie jest zazwyczaj dostępna w standardowych pakietach biur podróży."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczysto-żwirowej plaży",
+  "Całkowicie odnowiony obiekt",
+  "Kameralna atmosfera i miła obsługa",
+  "Niedaleko do Starego Miasta w Rethymnonie",
+  "Ładne widoki na morze i fort"
+ ],
+ "cons": [
+  "Ruchliwa i głośna ulica tuż obok hotelu",
+  "Dłuższy spacer do historycznego centrum",
+  "Brak formuły All Inclusive",
+  "Brak animacji i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się tuż przy hotelu, w odległości około 10-20 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Hotel oddalony jest o około 62 km od lotniska w Heraklionie oraz o około 70 km od lotniska w Chanii."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel oferuje małą część basenową dla dzieci oraz apartamenty rodzinne, jednak nie posiada animacji ani mini klubu i jest nastawiony głównie na spokojny wypoczynek."
+  }
+ ],
+ "address": "Stamathioudaki 79, 741 00 Rethymno",
+ "adultsOnly": false,
+ "airportKm": 62,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Masaże",
+  "Sejf",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Koubes",
+ "bars": 1,
+ "beachDistanceM": 15,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic Double (ok. 17 mkw)",
+  "Apartamenty rodzinne typu maisonette (ok. 30 mkw)"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3638812,
+  "lon": 24.456888,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "grhotels.gr",
+  "hotelbrain.com",
+  "olympicholidays.com",
+  "easemytrip.com",
+  "mapy.com",
+  "booking.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-07"
+}

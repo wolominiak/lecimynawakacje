@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:contessina suites and spa",
+ "slug": "contessina-suites-spa",
+ "name": "Contessina Suites & Spa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Tsilivi"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/tsilivi/contessina-suites-a-spa-pl/8923/25e7adaf927bc95eeff13c69d5ae3411_1-244.jpg",
+ "city": "Tsilivi",
+ "intro": [
+  "Contessina Suites & Spa to kameralny, nowoczesny hotel o charakterze butikowym, położony w miejscowości Tsilivi na wyspie Zakintos w Grecji. Obiekt składa się z niskiej zabudowy i oferuje łącznie 64 ekskluzywne suity przeznaczone wyłącznie dla osób dorosłych.",
+  "Hotel jest skierowany przede wszystkim do par oraz osób poszukujących spokojnego, luksusowego wypoczynku we dwoje. Znajduje się w pobliżu głównej promenady z restauracjami i sklepami, niedaleko zachodniego krańca plaży Tsilivi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt jest zlokalizowany w miejscowości Tsilivi na Zakintosie, około 350 metrów od centrum i w pobliżu głównej promenady. Odległość od publicznej, piaszczystej plaży Tsilivi wynosi około 100-250 metrów, co odpowiada kilku minutom spaceru. Plaża nie jest własnością hotelu, a leżaki i parasole są dostępne za dodatkową opłatą. Odległość od lotniska wynosi około 9-10 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 64 ekskluzywnych suit, w tym suity na wyższych piętrach z jacuzzi na tarasie, suity z dostępem do wspólnego basenu oraz suity na parterze z prywatnym basenem. Wszystkie pokoje wyposażone są w klimatyzację, telewizor smart TV, sejf, ekspres do kawy lub czajnik, minibar, lodówkę oraz łazienkę z prysznicem. Każdy pokój posiada także umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje, w tym restauracja główna serwująca śniadania i dania kuchni greckiej oraz śródziemnomorskiej, a także restauracja fine-dining na dachu. Do dyspozycji gości jest również bar przy basenie oraz snack bar. W standardowej ofercie dostępne są śniadania lub pakiety ze śniadaniami i obiadokolacjami, bez klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na zewnątrz znajdują się odkryte baseny ze słodką wodą oraz taras słoneczny. Hotel dysponuje również nowoczesnym centrum spa Kamara Spa z krytym basenem przypominającym grotę, sauną i łaźnią parową. Goście mogą korzystać także z siłowni i strefy fitness. Obiekt nie posiada zjeżdżalni, aquaparku ani animacji."
+  }
+ ],
+ "pros": [
+  "Kameralny, butikowy charakter i wysoki standard",
+  "Nowoczesne suity, niektóre z prywatnym basenem lub jacuzzi",
+  "Uprzejmy i profesjonalny personel",
+  "Nowoczesne centrum spa z basenem relaksacyjnym",
+  "Bliskość głównej promenady i restauracji w Tsilivi"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia przy plaży (konieczność spaceru 100-250 m)",
+  "Płatne leżaki i parasole na plaży",
+  "Brak formuły All Inclusive",
+  "Wyższe ceny pobytu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-250 metrów od obiektu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska na Zakintosie wynosi około 9-10 km, czyli około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla osób dorosłych (Adults Only) i nie posiada strefy ani animacji dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatny dostęp do sieci Wi-Fi jest dostępny na terenie całego obiektu."
+  }
+ ],
+ "address": "Tsilivi, Planos, Zakynthos 291 00, Grecja",
+ "adultsOnly": true,
+ "airportKm": 10,
+ "airportName": "Lotnisko Zakintos",
+ "amenities": [
+  "Basen odkryty",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Basen kryty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tsilivi",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.35,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "luksusowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Upper Floor Suites / Junior Suites (wybrane z prywatnym jacuzzi)",
+  "Shared Pool Suites (z dostępem do wspólnego basenu)",
+  "Private Pool Suites (z prywatnym basenem na parterze)"
+ ],
+ "rooms": 64,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.817,
+  "lon": 20.875,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "britishairways.com",
+  "michelin.com",
+  "mrandmrssmith.com",
+  "hotels.com",
+  "guestreservations.com",
+  "expedia.com",
+  "contessinacollection.com"
+ ],
+ "updated": "2026-12-07"
+}

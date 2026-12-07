@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:las gondolas",
+ "slug": "las-gondolas",
+ "name": "Las Gondolas",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/las-gondolas/5708/016745bfe11c94ce3da33-244.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Hotel Las Gondolas leży w miejscowości Playa del Inglés na Gran Canarii, w hiszpańskiej prowincji. Obiekt usytuowany jest blisko promenady oraz wydm Maspalomas, w tętniącym życiem centrum turystycznym.",
+  "Ten budżetowy aparthotel ma charakter skromnego obiektu dwugwiazdkowego z aneksem kuchennym w pokojach. Jest polecany dla par, grup znajomych oraz rodzin z dziećmi szukających samodzielnego zakwaterowania."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się około 500 metrów od centrum Playa del Inglés i około 30 km od portu lotniczego Gran Canaria. Odległość do szerokiej, publicznej plaży z jasnym piaskiem wynosi około 200 do 300 metrów. Plaża nie jest prywatna, a leżaki oraz parasole są na niej dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Goście mają do dyspozycji apartamenty z jedną lub dwiema sypialniami. Każdy pokój wyposażony jest w salon, balkon lub taras, łazienkę oraz aneks kuchenny z lodówką, kuchenką, mikrofalówką, czajnikiem lub ekspresem do kawy oraz przyborami kuchennymi. W pokojach znajduje się także telewizor z płaskim ekranem i sejf."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny, który bywa opisywany jako basen na dachu z tarasem słonecznym oferującym ładne widoki. Hotel nie posiada aquaparku, zjeżdżalni, profesjonalnego centrum SPA ani siłowni. W okolicy można jednak skorzystać z zewnętrznych atrakcji, takich jak nurkowanie czy pole golfowe."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekty funkcjonuje w formule z własnym wyżywieniem dzięki aneksom kuchennym w apartamentach. Formuła All Inclusive nie jest standardowo oferowana w tym miejscu. W najbliższym sąsiedztwie hotelu znajduje się jednak wiele barów i restauracji."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja blisko plaży i sklepów",
+  "Pokoje z aneksem kuchennym umożliwiające własne wyżywienie",
+  "Ładne widoki z tarasu słonecznego i basenu na dachu",
+  "Dobre miejsce na budżetowy wypoczynek"
+ ],
+ "cons": [
+  "Skromne standardy wyposażenia wynikające z kategorii 2*",
+  "Hałas związany z położeniem w centrum rozrywkowym",
+  "Brak formuły All Inclusive",
+  "Brak udogodnień takich jak siłownia, SPA czy animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200-300 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Gran Canaria wynosi około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami, posiada natomiast basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest chętnie odwiedzany przez rodziny, choć nie posiada dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi dla gości."
+  }
+ ],
+ "address": "Avenida Alféreces Provisionales 7, 35100 San Bartolomé de Tirajana",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Taras słoneczny",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": null,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi",
+  "podróżni budżetowi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Apartamenty z 1 lub 2 sypialniami, salonem, aneksem kuchennym i łazienką"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7565148,
+  "lon": -15.569707,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "youtube.com",
+  "lasgondolas.es",
+  "mapcarta.com",
+  "conad.it",
+  "booking.com",
+  "thomascook.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-07"
+}

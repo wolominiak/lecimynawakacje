@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:hm ayron park",
+ "slug": "hm-ayron-park",
+ "name": "Hm Ayron Park",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "El Arenal"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/el-arenal/hm-ayron-park-pl/2256/1dcfaaea161e6f8052473fcf1fb12d7f_3a6a2001-244.jpg",
+ "city": "El Arenal",
+ "intro": [
+  "Hm Ayron Park to nowoczesny hotel położony w miejscowości El Arenal na Majorce, w odległości krótkiego spaceru od szerokiej, piaszczystej plaży Playa de Palma.",
+  "Obiekt jest przeznaczony wyłącznie dla dorosłych i stanowi dobrą propozycję dla par oraz osób szukających wypoczynku blisko plaży oraz lokalnego życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w hiszpańskim kurortem El Arenal na Majorce, zaledwie 50-200 metrów od szerokiej, publicznej plaży o drobnym piasku. W pobliżu zlokalizowane są liczne sklepy, bary oraz centrum kurortu dostępne w zasięgu krótkiego spaceru. Dojazd z lotniska w Palma de Mallorca zajmuje około 10-12 minut."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest łącznie 6 basenów, w tym baseny zewnętrzne, baseny na dachu z widokiem na morze oraz kryty basen w strefie spa. Na terenie obiektu działa nowoczesne centrum spa wyposażone w saunę, łaźnię parową, solarium i gabbyzety masażu. Dla aktywnych przygotowano siłownię oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu z kuchnią śródziemnomorską i międzynarodową oraz wieczorami tematycznymi. Goście mogą korzystać z baru przy basenie oraz z baru na dachu. Oferta wyżywienia obejmuje najczęściej śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje pokoje dwuosobowe oraz suity, w tym wybrane z jacuzzi. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem, suszarkę do włosów, bezpłatne Wi-Fi, minilodówkę, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i sklepów",
+  "Bardzo czyste i nowoczesne wnętrza",
+  "Piękne widoki z tarasu na dachu",
+  "Urozmaicone posiłki"
+ ],
+ "cons": [
+  "Mniejszy metraż niektórych standardowych pokoi",
+  "Wyższe ceny w sezonie",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel znajduje się około 50-200 metrów od piaszczystej plaży Playa de Palma."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z lotniska w Palma de Mallorca wynosi około 5 km, co daje około 10-12 minut jazdy."
+  },
+  {
+   "q": "Czy hotel ma aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych, a minimalny wiek gości to zazwyczaj 18 lat."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Calle Trasimeno, 7, 07600 Playa de Palma (Baleary)",
+ "adultsOnly": true,
+ "airportKm": 5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Rooftop bar",
+  "Sauna"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de Palma",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "znajomi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 6,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Suity (wybrane z jacuzzi)"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5104144,
+  "lon": 2.7514686,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "hmhotels.com",
+  "booking.com",
+  "hotels-of-mallorca.com",
+  "hotelmallorca.org",
+  "agoda.com",
+  "google.com",
+  "thetaiwantimes.com"
+ ],
+ "updated": "2026-12-07"
+}

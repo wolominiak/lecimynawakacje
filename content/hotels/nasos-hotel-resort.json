@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:nasos hotel and resort",
+ "slug": "nasos-hotel-resort",
+ "name": "Nasos Hotel & Resort",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Mesongi i Moraitika"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/mesongi-a-moraitika/nasos-hotel-a-resort-pl/76a0b9ff84989c030bf030a48a8ec2eb_1.jpg",
+ "city": "Moraitika",
+ "intro": [
+  "Nasos Hotel & Resort znajduje się w miejscowości Moraitika na wyspie Korfu w Grecji, w pobliżu granicy z Messonghi. Ten kameralny obiekt otoczony jest zadbanym ogrodem o powierzchni około 4000 m2 i oferuje wypoczynek w spokojnej atmosferze.",
+  "Hotel jest polecany głównie dla par oraz rodzin z dziećmi, które szukają budżetowego i spokojnego miejsca na wakacje blisko lokalnej infrastruktury miasteczka."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 200 do 300 metrów od publicznej, piaszczysto-żwirowej plaży, do której dochodzi się ulicą. Leżaki i parasole na plaży są dostępne za dodatkową opłatą. Odległość od centrum Moraitika wynosi około 200 metrów, a do lotniska na Korfu jest około 19 do 20 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje pokoje zlokalizowane w głównym, kilkupoziomowym budynku z windą, wyremontowane w 2018 roku. W każdym pokoju znajduje się klimatyzacja, bezpłatne Wi-Fi, sejf, telewizor satelitarny, mała lodówka, łazienka z prysznicem i suszarką oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej dania kuchni greckiej i międzynarodowej w formie bufetu z tarasem. Na terenie obiektu działają także bar główny oraz bar przy basenie oferujący przekąski. Dostępne formy wyżywienia to śniadania, śniadania i obiadokolacje oraz all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden główny basen zewnętrzny ze słodką wodą oraz strefa z jacuzzi. Dla urozmaicenia pobytu przygotowano stół do bilarda i tenisa stołowego, a także okazjonalne wieczory tematyczne z muzyką na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzielony mały brodzik oraz plac zabaw. W wybranym czasie organizowany jest także okazjonalny mini klub i animacje."
+  }
+ ],
+ "pros": [
+  "Bliskość centrum miasteczka i plaży",
+  "Zadbane otoczenie z ogrodami",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Powtarzalność posiłków w formie bufetu",
+  "Dodatkowe opłaty za leżaki na plaży",
+  "Brak profesjonalnej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 200 do 300 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość do międzynarodowego lotniska na Korfu wynosi około 19-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, dostępny jest jeden główny basen i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i oferuje brodzik, plac zabaw oraz okazjonalny mini klub."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Moraitika 490 84, Grecja",
+ "adultsOnly": false,
+ "airportKm": 19.5,
+ "airportName": "Lotnisko Korfu",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Jacuzzi",
+  "Restauracja",
+  "Bary",
+  "Winda",
+  "Ogród"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Moraitika i Messonghi",
+ "bars": 2,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1993,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje z klimatyzacją, Wi-Fi, sejfem, telewizorem, lodówką, łazienką i balkonem lub tarasem."
+ ],
+ "rooms": 69,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.4795,
+  "lon": 19.927,
+  "src": "web"
+ },
+ "sources": [
+  "google.gr",
+  "coral.ge",
+  "onthebeach.ie",
+  "trip.com",
+  "adorehotels.com",
+  "travelocity.com",
+  "admiral.travel",
+  "nasoshotel.com"
+ ],
+ "updated": "2026-12-07"
+}

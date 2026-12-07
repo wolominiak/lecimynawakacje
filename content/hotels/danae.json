@@ -1,0 +1,117 @@
+{
+ "id": "x:grecja:danae",
+ "slug": "danae",
+ "name": "Danae",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Faliraki"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/faliraki/danae-pl/2563/af5a20_danae-hotel-08-227.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Hotel Danae to obiekt o standardzie 3 gwiazdek położony w miejscowości Faliraki na greckiej wyspie Rodos, w malowniczej dzielnicy Kathara Bay przy ulicy Apollonos Street. Obiekt oferuje kameralny charakter i stanowi dogodną bazę wypadową do zwiedzania okolicy, łącząc bliskość centrum oraz urokliwego wybrzeża.",
+  "Hotel jest odpowiedni dla osób szukających spokojnego wypoczynku w pobliżu lokalnych atrakcji, a także dla miłośników aktywniejszego spędzania czasu dzięki dostępnym udogodnieniom rekreacyjnym na miejscu. Odpowiada podróżnym ceniącym samodzielność i bliskość miejskiej infrastruktury Faliraki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Kathara Bay, około 10 minut spacerem od ścisłego centrum Faliraki. Publiczna plaża w rejonie zatoki Kathara oddalona jest od obiektu o około 500 metrów. Odległość od międzynarodowego lotniska w Rodos wynosi w przybliżeniu 13-18 kilometrów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu do dyspozycji gości jest odkryty basen otoczony ogrodem. Dla osób preferujących aktywny wypoczynek przygotowano kort tenisowy oraz mini golf. Na terenie hotelu działa również spa oferujące zabiegi relaksacyjne."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "W obiekcie serwowane są codzienne śniadania, w tym śniadania kontynentalne. Do dyspozycji gości na terenie hotelu pozostaje także bar lub lounge, gdzie można zamówić napoje."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Pokoje wyposażone są w prywatną łazienkę z prysznicem i suszarką do włosów oraz w klimatyzację sterowaną indywidualnie. Większość pokoi posiada balkon, a w standardowym wyposażeniu znajduje się także sejf, lodówka, telefon, telewizor oraz radio."
+  }
+ ],
+ "pros": [
+  "Bliskość centrum Faliraki (ok. 10 minut spacerem)",
+  "Odkryty basen i zadbany ogród",
+  "Zaplecze rekreacyjne z kortem tenisowym i mini golfem",
+  "Dostęp do spa oraz bezprzewodowego internetu"
+ ],
+ "cons": [
+  "Plaża oddalona o około 500 metrów",
+  "Plaża jest publiczna, brak prywatnego odcinka",
+  "Ograniczona oferta gastronomiczna w porównaniu do dużych kurortów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 500 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Rodos wynosi około 13-18 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen?",
+   "a": "Tak, na terenie obiektu dostępny jest odkryty basen."
+  },
+  {
+   "q": "Czy hotel oferuje internet?",
+   "a": "Tak, w obiekcie dostępny jest internet."
+  },
+  {
+   "q": "Jak daleko jest do centrum miejscowości?",
+   "a": "Do centrum Faliraki można dojść w około 10 minut spacerem."
+  }
+ ],
+ "address": "Apollonos Street, Faliraki, 85100, Grecja",
+ "adultsOnly": null,
+ "airportKm": 15.5,
+ "airportName": "Lotnisko Rodos",
+ "amenities": [
+  "Ogród",
+  "Kort tenisowy",
+  "Mini golf",
+  "Spa",
+  "Wi-Fi"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Kathara Bay",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "aktywnych turystów"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój standardowy z łazienką, klimatyzacją, balkonem, lodówką i telewizorem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3309877,
+  "lon": 28.2084296,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "directbooking.ro",
+  "rhodesislandhotels.com"
+ ],
+ "updated": "2026-12-07"
+}

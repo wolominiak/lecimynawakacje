@@ -1,0 +1,132 @@
+{
+ "id": "x:grecja:oasis skaleta",
+ "slug": "oasis-skaleta",
+ "name": "Oasis Skaleta",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Scaleta"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/scaleta/oasis-skaleta/7991/3dbe4c91c9ccfff9af8d2-244.jpg",
+ "city": "Scaleta",
+ "intro": [
+  "Hotel Oasis Skaleta to kameralny, prowadzony przez rodzinę obiekt o niskiej zabudowie, który oferuje około 31 pokoi. Znajduje się w miejscowości Skaleta na Krecie, położony na wzniesieniu z pięknym widokiem na Morze Kreteńskie.",
+  "Obiekt ma charakter budżetowy i zapewnia spokojną, rodzinną atmosferę. Jest polecany przede wszystkim parom oraz rodzinom z dziećmi, które szukają wypoczynku z dala od zgiełku większych kurortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy głównej ulicy w Skalecie, około 12-13 km od centrum Rethymno. Odległość do najbliższej piaszczystej plaży wynosi około 350 metrów, przy czym ze względu na położenie obiektu na wzniesieniu dojście tam i z powrotem zajmuje kilkanaście minut piechotą. Plaża jest ogólnodostępna, a leżaki oraz parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, kawiarnia oraz bar przy basenie. Goście mogą wybierać spośród ofert zawierających śniadania lub zdecydować się na formułę All Inclusive, która obejmuje podstawowe posiłki podawane w formie bufetu oraz napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest sezonowy odkryty basen zewnętrzny, idealny do odpoczynku w ciągu dnia. Hotel nie posiada dużego aquaparku ani zjeżdżalni wodnych. Brakuje tu również pełnowymiarowego centrum SPA oraz profesjonalnej siłowni, a z rekreacyjnych atrakcji dostępny jest m.in. bilard."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do przyjmowania rodzin z najmłodszymi. Przy basenie wydzielono bezpieczną, płytką strefę lub brodzik dla dzieci. Na terenie hotelu znajduje się także plac zabaw oraz wewnętrzny kącik i sala zabaw."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do wyboru są pokoje standardowe typu Double lub Twin oraz opcje o podwyższonym standardzie Superior, z których roztacza się widok na morze lub basen. Każdy pokój wyposażony jest w klimatyzację, telewizor, lodówkę, balkon lub taras oraz prywatną łazienkę z wanną lub prysznicem, suszarką do włosów i zestawem kosmetyków."
+  }
+ ],
+ "pros": [
+  "Niezwykle miła i pomocna obsługa tworząca rodzinną atmosferę",
+  "Ładne widoki na Morze Kreteńskie z wzniesienia",
+  "Czystość i dobre domowe jedzenie",
+  "Bezpłatne Wi-Fi w pokojach i pomieszczeniach ogólnodostępnych"
+ ],
+ "cons": [
+  "Skromne zaplecze rekreacyjne wynikające z kategorii 2*",
+  "Konieczność dojścia pod górę w drodze powrotnej z plaży",
+  "Podstawowy standard wyposażenia pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 350 metrów, a spacer w obie strony zajmuje kilkanaście minut ze względu na położenie hotelu na wzniesieniu."
+  },
+  {
+   "q": "Czy plaża przy hotelu jest prywatna?",
+   "a": "Nie, plaża w Skalecie jest ogólnodostępna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Hotel znajduje się około 65-70 km od międzynarodowego lotniska w Heraklionie oraz około 65 km od lotniska w Chanii."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje dużym aquaparkiem ani zjeżdżalniami wodnymi, posiada natomiast odkryty basen zewnętrzny i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik, plac zabaw oraz wewnętrzną salę zabaw dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "Skaleta, 74100 Rethymno, Grecja",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Heraklion (HER)",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Plac zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Skaleta, Rethymno",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 12,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (Double/Twin) z widokiem na morze lub basen",
+  "Pokoje o podwyższonym standardzie (Superior) z widokiem na morze lub basen"
+ ],
+ "rooms": 31,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3873627,
+  "lon": 24.6077974,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "adorehotels.com",
+  "oasis-hotel.org",
+  "expedia.com",
+  "booking.com",
+  "skytravel.jp",
+  "reserve-online.net",
+  "hotels.com"
+ ],
+ "updated": "2026-12-07"
+}
