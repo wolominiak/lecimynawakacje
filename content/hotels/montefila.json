@@ -1,0 +1,132 @@
+{
+ "id": 34742,
+ "slug": "montefila",
+ "name": "Montefila",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Ulcinj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/montefila-obiekt-basen-798830513-570-428.jpg",
+ "city": "Ulcinj",
+ "intro": [
+  "Hotel Montefila położony jest w miejscowości Ulcinj w Czarnogórze, w spokojnej okolicy dzielnicy Djerane przy Bulevar Teuta. Obiekt znajduje się około 3 km od centrum miasta oraz w sąsiedztwie słynnej Velika plaža.",
+  "Ten kameralny, czterogwiazdkowy obiekt oferuje 28 pokoi w jednym czterokondygnacyjnym budynku z windą. Hotel jest polecany dla par oraz rodzin szukających spokojniejszego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 3 km od centrum Ulcinj i 87 km od lotnisk w Podgoricy oraz Tivat. Do oddalonej o około 1,8 km publicznej Velika plaža goście mogą dojechać bezpłatnym busem organizowanym przez obiekt."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 28 pokoi, w tym opcje 2-, 3- i 4-osobowe oraz apartamenty. Każdy pokój wyposażony jest w klimatyzację, balkon, telewizor z płaskim ekranem, sejf, czajnik elektryczny, lodówkę oraz łazienkę z prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania oraz obiadokolacje lub dania z karty, a także bar przy basenie. W ofercie znajdują się głównie warianty ze śniadaniami lub z dwoma posiłkami (HB), bez klasycznego programu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego basenu zewnętrznego, zewnętrznej wanny z hydromasażem oraz tarasu słonecznego na dachu z leżakami i parasolami. W strefie wellness znajduje się kryty basen oraz sauna, a dla najmłodszych przygotowano plac zabaw."
+  }
+ ],
+ "pros": [
+  "Czystość i zadbany teren obiektu",
+  "Bardzo miła i pomocna obsługa",
+  "Smaczne i urozmaicone posiłki",
+  "Przyjemna strefa basenowa i sauna"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dojazdu",
+  "Położenie na uboczu względem ścisłego centrum",
+  "Brak klasycznej formuły All Inclusive",
+  "Brak animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,8 km od hotelu, a do dyspozycji gości jest bezpłatny bus organizowany przez obiekt."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portów lotniczych w Podgoricy oraz Tivat wynosi około 87 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, ale oferuje basen zewnętrzny, basen kryty oraz zewnętrzną wannę z hydromasażem."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany rodzinom szukającym spokoju oraz oferuje plac zabaw, jednak nie prowadzi animacji ani mini klubu."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Bulevar Teuta, Djerane / Velika plaža, 85360 Ulcinj, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 87,
+ "airportName": "Port lotniczy Podgorica / Port lotniczy Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Jacuzzi",
+  "Sauna",
+  "Spa",
+  "Wypożyczalnia rowerów",
+  "Wypożyczalnia samochodów",
+  "Bezpłatny bus na plażę",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Djerane / Velika plaža",
+ "bars": 1,
+ "beachDistanceM": 1800,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje dwuosobowe",
+  "Pokoje trzyosobowe",
+  "Pokoje czteroosobowe",
+  "Apartamenty"
+ ],
+ "rooms": 28,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.9294,
+  "lon": 19.2244,
+  "src": "web"
+ },
+ "sources": [
+  "montefila.com",
+  "planetofhotels.com",
+  "latitude.to",
+  "expedia.com",
+  "google.rs",
+  "kayak.com",
+  "guestreservations.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-07"
+}

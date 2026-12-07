@@ -1,0 +1,124 @@
+{
+ "id": 266601,
+ "slug": "fineso",
+ "name": "Fineso",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/fineso-obiekt-1789133732-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Fineso to kameralny obiekt typu garni położony w Czarnogórze, w miejscowości Budva, w dzielnicy Maini przy ulicy 3. jula 11. Obiekt mieści się w jednym budynku i oferuje 29 pokoi, co zapewnia spokojną atmosferę.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób, które szukają bazy wypadowej do zwiedzania okolicy i cenią sobie bliskość miejskiej infrastruktury oraz Starego Miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 1-1,5 km od ścisłego centrum oraz Starego Miasta w Budvie, co pozwala na dotarcie tam pieszo w kilkanaście minut. Najbliższa piaszczysto-żwirowa plaża Slovenska plaža oddalona jest o około 500-700 metrów. Jest to plaża miejska i ogólnodostępna, a leżaki oraz parasole są tam dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe oraz apartamenty, z których część posiada balkon lub patio. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, minibar, biurko oraz sejf. W łazience znajduje się prysznic, suszarka do włosów, a także szlafroki i kapcie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt dysponuje restauracją serwującą śniadania oraz wybrane posiłki, a także barem z tarasem. W stałej ofercie nie ma formuły All Inclusive, a najczęściej spotykane opcje to śniadania lub śniadania i obiadokolacje w formule HB."
+  },
+  {
+   "title": "Sport i rekreacja",
+   "text": "W hotelu nie ma basenu, zjeżdżalni, aquaparku, strefy dla dzieci, miniklubu ani animacji. Do dyspozycji gości jest natomiast mała sala fitness lub siłownia. Na terenie całego obiektu można korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Czystość w obiekcie",
+  "Smaczne śniadania",
+  "Spokojna okolica mimo bliskości centrum",
+  "Bezpłatny parking"
+ ],
+ "cons": [
+  "Brak basenu",
+  "Pieszy dystans do plaży",
+  "Ograniczona przestrzeń wokół budynku"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 500-700 metrów od hotelu, co zajmuje około 6-10 minut pieszo."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Tivat jest oddalony o około 22-23 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenu, aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt nie posiada udogodnień dla najmłodszych, takich jak strefa dla dzieci, miniklub czy animacje, i najchętniej wybierają go pary oraz dorośli podróżni."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "ul. 3. jula 11, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Mała sala fitness/siłownia",
+  "Bezpłatny parking",
+  "Bar z tarasem",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Maini",
+ "bars": 1,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.25,
+ "goodFor": [
+  "pary",
+  "dorośli podróżni",
+  "osoby szukające bazy wypadowej do zwiedzania"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "apartamenty z opcją balkonu lub patio"
+ ],
+ "rooms": 29,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2907056,
+  "lon": 18.843027,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelbudva.net",
+  "hoteles.com",
+  "geonames.org",
+  "booking.com",
+  "trip.com",
+  "hotels-budva.com",
+  "destinia.com",
+  "tripoffice.com"
+ ],
+ "updated": "2026-12-07"
+}

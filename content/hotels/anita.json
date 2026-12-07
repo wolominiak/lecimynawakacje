@@ -1,0 +1,125 @@
+{
+ "id": 261227,
+ "slug": "anita",
+ "name": "Anita",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Becici"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/anita-obiekt-1766216509-570-428.jpg",
+ "city": "Becici",
+ "intro": [
+  "Hotel Anita położony jest w miejscowości Becici na Riwierze Czarnogórskiej, przy głównej drodze nadmorskiej. Ten trzygwiazdkowy i kameralny obiekt oferuje kilkadziesiąt pokoi i apartamentów zlokalizowanych w jednym budynku głównym.",
+  "Obiekt stanowi dobrą bazę wypadową do zwiedzania i wypoczynku w spokojniejszej okolicy. Hotel polecany jest przede wszystkim dla par oraz osób szukających noclegu blisko morza i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Becici, około 2 - 2,5 km od centrum Budvy. Najbliższe lotnisko w Tivacie oddalone jest o ok. 19 km, a port lotniczy w Podgoricy o ok. 33 km. Do publicznej, piaszczysto-żwirowej plaży w Becici jest około 200 - 400 metrów, co zajmuje do 5 - 7 minut spacerem przez ulicę i przejście. Leżaki i parasole na plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, studia oraz apartamenty wieloosobowe, często z widokiem na morze. Wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem, sejf oraz balkon lub taras. W wybranych jednostkach dostępne są również aneksy kuchenne, czajnik, lodówka i płyta grzewcza."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni śródziemnomorskiej w formule à la carte lub bufetowej oraz bar w lobby. W ofercie nie ma formuły All Inclusive, a standardem jest wyżywienie wariantowe ze śniadaniami kontynentalnymi lub w formie bufetu albo opcja HB."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Hotel nie posiada klasycznego basenu zewnętrznego ani krytego. Na dachu budynku znajduje się natomiast taras słoneczny wyposażony w jacuzzi oraz sofy. Na ostatnim piętrze mieści się również strefa spa z widokiem na morze, w której znajduje się m.in. sauna, łaźnia turecka lub parowa oraz grota solna."
+  }
+ ],
+ "pros": [
+  "Niezwykle miła i pomocna obsługa",
+  "Wysoki poziom czystości",
+  "Dobra lokalizacja blisko plaży oraz sklepów",
+  "Kameralna strefa spa z widokiem na morze"
+ ],
+ "cons": [
+  "Słabszy zasięg lub prędkość Wi-Fi w niektórych pokojach",
+  "Hałas dochodzący z ruchliwej głównej drogi przy pokojach od frontu",
+  "Brak klasycznego basenu oraz brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 200 - 400 metrów, co zajmuje do 5 - 7 minut spacerem przez ulicę i przejście."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Tivat, oddalone o około 19 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt nie posiada mini klubu ani animacji dla dzieci, jest polecany głównie dla par i osób szukających bazy wypadowej."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu, choć w niektórych pokojach zasięg lub prędkość mogą być słabsze."
+  }
+ ],
+ "address": "Jadranski put bb, Bečići, Budva",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Jacuzzi",
+  "Sauna",
+  "Restauracja",
+  "Bar",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "studia",
+  "apartamenty wieloosobowe"
+ ],
+ "rooms": 30,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2827755,
+  "lon": 18.8663255,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelbudva.net",
+  "becici.net",
+  "prometheus-travel.com",
+  "booking.com",
+  "kayak.com",
+  "google.rs",
+  "trip.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-07"
+}

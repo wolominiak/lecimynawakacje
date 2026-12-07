@@ -1,0 +1,125 @@
+{
+ "id": 43712,
+ "slug": "katamare",
+ "name": "Katamare",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Becici"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001473649-570-428.jpg",
+ "city": "Becici",
+ "intro": [
+  "Hotel Katamare położony jest w miejscowości Becici na Riwierze Czarnogórskiej, tuż przy szerokiej plaży. Obiekt oferuje nowoczesny, wieżowy design i zapewnia wypoczynek w eleganckiej scenerii z widokiem na morze.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających nowoczesnego wypoczynku w pobliżu morza. Hotel nie jest przeznaczony wyłącznie dla dorosłych i nie posiada dedykowanych animacji ani aquaparku dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się tuż przy szerokiej plaży w Becici, oddalonej o zaledwie kilkanaście do kilkuset metrów od budynku. Plaża ma charakter piaszczysty i drobnożwirowy. Wybrane oferty zapewniają gościom dostęp do wydzielonej strefy plażowej z bezpłatnymi leżakami i parasolami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, superior, typu suite oraz ekskluzywne apartamenty z prywatnym basenem. Wszystkie pomieszczenia posiadają klimatyzację, łazienkę z prysznicem, telewizor, sejf, minibar, ekspres do kawy lub czajnik oraz szklane balkony z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i śródziemnomorskiej, gdzie śniadania podawane są w formie bufetu. Dostępne są opcje ze śniadaniami oraz z obiadokolacjami w formule HB. Goście mogą również korzystać z barów, w tym z baru na dachu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są baseny zewnętrzne, w tym basen na dachu oraz basen przy tarasie słonecznym, a także kryty basen w strefie spa. Obiekt oferuje strefę wellness z sauną i gabinetami masażu, siłownię oraz bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Wysoki standard czystości",
+  "Nowoczesny design",
+  "Doskonała obsługa",
+  "Bliskość plaży",
+  "Piękne widoki na morze z pokoi"
+ ],
+ "cons": [
+  "Hałas z pobliskich placów budowy w okolicy",
+  "Ograniczona przestrzeń w strefie spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się zaledwie kilka kroków od obiektu, w odległości około 100-300 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko znajduje się w Tivati i jest oddalone o około 21-22 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanych animacji dla dzieci ani aquaparku, a jego profil jest nastawiony głównie na pary i dorosłych szukających nowoczesnego wypoczynku."
+  }
+ ],
+ "address": "Becicka plaza bb, 85310 Becici",
+ "adultsOnly": false,
+ "airportKm": 22,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Bar na dachu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Becici",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 3.1,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje superior",
+  "Pokoje typu suite",
+  "Ekskluzywne apartamenty z prywatnym basenem"
+ ],
+ "rooms": 60,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2817002,
+  "lon": 18.8768973,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "google.rs",
+  "katamare.me",
+  "dyme.earth",
+  "loveholidays.com",
+  "planetofhotels.com",
+  "becici.net",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-07"
+}

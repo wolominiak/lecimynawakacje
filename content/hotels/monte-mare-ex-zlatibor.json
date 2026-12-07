@@ -1,0 +1,129 @@
+{
+ "id": 42082,
+ "slug": "monte-mare-ex-zlatibor",
+ "name": "Monte Mare (ex. Zlatibor)",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Canj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/monte-mare-ex-zlatibor-obiekt-basen-1435297142-570-428.jpg",
+ "city": "Canj",
+ "intro": [
+  "Hotel Monte Mare (ex. Zlatibor) znajduje się w Czarnogórze, w malowniczej miejscowości Canj na Riwierze Czarnogórskiej. Obiekt usytuowany jest w centrum kurortu, niedaleko zatoki Biserna Obala, oferując nowoczesne warunki po niedawnym otwarciu i przebudowie w 2023 roku.",
+  "Hotel ma charakter wypoczynkowy i jest chętnie wybierany zarówno przez pary, jak i przez rodziny z dziećmi. Dzięki dobrej lokalizacji oraz bogatemu zapleczu stanowi odpowiednią bazę wypadową do odkrywania uroków regionu."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel leży w centrum kurortu Canj, kilkaset metrów od ścisłego centrum miejscowości. Do piaszczysto-zwirowej plazy jest okolo 180-250 metrow spacerem. Goscie moga korzystac z wydzielonej czesci plazy z bezplatnymi lezakami i parasolami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje od 95 do 130 jednostek mieszkalnych w budynku glownym. Wszystkie pokoje i apartamenty wyposazone sa w klimatyzacje, telewizor, minilodowke, sejf, lazienke z prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wywizenie i restauracje",
+   "text": "Do dyspozycji gosci jest restauracja glowna serwujaca posilki w formie bufetu oraz trzy bary. Formuła All Inclusive obejmuje sniadania, obiady, kolacje, przekaski oraz lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduja sie dwa odkryte baseny, w tym wydzielona czesc dla dzieci. Goscie moga korzystac z centrum Spa & Wellness z sauna i laznia parowa oraz z silowni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z mysla o najmlodszych przygotowano basen, zewnetrzny plac zabaw oraz kryta sale zabaw. Hotel nie posiada natomiast aquaparku ze zjezdzalniami."
+  }
+ ],
+ "pros": [
+  "Nowoczesny standard po przebudowie w 2023 roku",
+  "Smaczne wyzywienie w formule All Inclusive",
+  "Bezplatne lezaki i parasole na wydzielonej plazy",
+  "Dobre zaplecze relaksacyjne ze spa i silownia"
+ ],
+ "cons": [
+  "Odleglosc od plazy wynoszaca kilkaset metrów",
+  "Mozliwy tlok w sezonie letnim w samym kurorcie Canj",
+  "Oplaty dodatkowe za niektore zabiegi w spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plazy?",
+   "a": "Plaża znajduje się w odległości około 180-250 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość do lotniska w Podgoricy wynosi ok. 40 km, a do lotniska w Tivacie ok. 48 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ze zjeżdzalniami, ale oferuje dwa odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje m.in. brodzik, plac zabaw oraz salę zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Canj, Riwiera Czarnogorska, Czarnogora",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Podgorica",
+ "amenities": [
+  "Basen odkryty",
+  "Basen dla dzieci",
+  "Spa & Wellness",
+  "Silownia",
+  "Plac zabaw",
+  "Sala zabaw",
+  "Wydzielona plaza",
+  "Wysokiej jakosci All Inclusive"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Riwiera Czarnogorska",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-zwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziecmi",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2023,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe i apartamenty z klimatyzacja, lazienka, TV, lodowka i balkonem"
+ ],
+ "rooms": 112,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.1614521,
+  "lon": 19.0042337,
+  "src": "osm"
+ },
+ "sources": [
+  "montemare.me",
+  "rtours.me",
+  "geoview.info",
+  "planatravel.rs",
+  "mapcarta.com",
+  "happytravelbn.com",
+  "zenhotels.com",
+  "bedroomvillas.com"
+ ],
+ "updated": "2026-12-07"
+}

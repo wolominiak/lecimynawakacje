@@ -1,0 +1,127 @@
+{
+ "id": 266727,
+ "slug": "forza-mare",
+ "name": "Forza Mare",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Kotor"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001424280-570-428.jpg",
+ "city": "Kotor",
+ "intro": [
+  "Forza Mare to kameralny, luksusowy hotel butikowy położony w Czarnogórze, bezpośrednio nad Zatoką Kotorską w miejscowości Kotor, w dzielnicy Dobrota. Obiekt mieści się w jednym głównym budynku o charakterze historyczno-śródziemnomorskim i oferuje kilkanaście indywidualnie zaprojektowanych pokoi z motywami z różnych zakątków świata.",
+  "Hotel jest polecany szczególnie dla par oraz osób szukających spokojnego, luksusowego wypoczynku i wysokiego standardu obsługi. Choć nie jest to obiekt typu tylko dla dorosłych, jego profil i brak animacji czy udogodnień dla dzieci sprawiają, że jest nastawiony głównie na klientów dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio nad Zatoką Kotorską w dzielnicy Dobrota, około 3,5 do 4 km od historycznego centrum Starego Miasta w Kotorze. Najbliższe lotnisko w Tivat oddalone jest o około 12-12,5 km. Obiekt dysponuje prywatną strefą plażową tuż przy brzegu z wejściem do wody głównie betonowo-kamiennym oraz z pomostu. Goście mogą korzystać z bezpłatnych leżaków, parasoli i ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się kilkanaście indywidualnie zaprojektowanych pokoi dwuosobowych w wariantach takich jak Standard Side View, Deluxe czy Executive Sea View. Wystrój wnętrz nawiązuje do różnych zakątków świata, w tym Afryki i Azji. Wyposażenie obejmuje klimatyzację, ogrzewanie podłogowe, telewizor z płaskim ekranem, minibar, zestaw do parzenia kawy i herbaty, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni lokalnej, śródziemnomorskiej i międzynarodowej oraz bar. Standardem w ofercie są śniadania w formie bufetu lub opcje ze śniadaniami i obiadokolacjami. Formuła All Inclusive nie występuje w standardowej ofercie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest niewielki zewnętrzny sezonowy basen, który jest podgrzewany. W obiekcie nie ma zjeżdżalni, aquaparku ani animacji. Dla miłośników relaksu przygotowano centrum spa i wellness z sauną, łaźnią turecką, jacuzzi oraz gabinetem masażu, a także małą salę fitness."
+  }
+ ],
+ "pros": [
+  "Wyjątkowo pomocny i życzliwy personel",
+  "Przepiękne widoki na Zatokę Kotorską",
+  "Pyszne jedzenie w restauracji",
+  "Wysoka czystość i spokojna atmosfera"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Ograniczone przestrzenie wokół basenu i plaży",
+  "Duża liczba schodów na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy brzegu zatoki i dysponuje prywatną strefą plażową tuż przy obiekcie."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko w Tivat oddalone jest o około 12-12,5 km, co stanowi około 20-25 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada animacji ani dedykowanego mini klubu dla dzieci, a jego profil jest nastawiony głównie na spokojny wypoczynek dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Kriva Ulica bb, Dobrota, 85330 Kotor",
+ "adultsOnly": false,
+ "airportKm": 12.25,
+ "airportName": "Tivat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Prywatna plaża",
+  "Leżaki i parasole",
+  "Spa i wellness",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Dobrota",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "betonowo-kamienna",
+ "centerKm": 3.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "klienci dorośli"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Side View",
+  "Deluxe",
+  "Executive Sea View"
+ ],
+ "rooms": 11,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4600777,
+  "lon": 18.7647515,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelsmontenegro.me",
+  "planetofhotels.com",
+  "hotelplanner.com",
+  "booking.com",
+  "kotorhotels.com",
+  "adriatours-ks.com",
+  "hotels-kotor.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-07"
+}

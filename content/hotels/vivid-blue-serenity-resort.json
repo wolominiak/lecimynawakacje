@@ -1,0 +1,124 @@
+{
+ "id": 42377,
+ "slug": "vivid-blue-serenity-resort",
+ "name": "Vivid Blue Serenity Resort",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Sveti Stefan"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/vivid-blue-serenity-resort-obiekt-1137096956-570-428.jpg",
+ "city": "Sveti Stefan",
+ "intro": [
+  "Vivid Blue Serenity Resort to nowoczesny, kameralny hotel butikowy położony w malowniczej miejscowości Reževići na Riwierze Czarnogórskiej, w pobliżu Sveti Stefan. Obiekt usytuowany jest na wzgórzu z widokiem na Adriatyk, co zapewnia spokojną atmosferę i otoczenie sprzyjające wypoczynkowi.",
+  "Hotel funkcjonuje jako obiekt tylko dla dorosłych i jest dedykowany przede wszystkim parom oraz osobom poszukującym ciszy, pięknych widoków oraz relaksu z dala od miejskiego zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży na wzgórzu pomiędzy plażami Crvena Glavica a Drobni Pijesak, około 1,5 do 2 km od wybrzeża. Dojście na piaszczysto-żwirowe plaże wymaga dojazdu samochodem lub taksówką. Najbliższe lotnisko w Tivat oddalone jest o około 31 km, a port lotniczy w Podgorici o 54 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są kameralne pokoje dwuosobowe typu Double oraz Deluxe, a także pokoje łączone. Każdy pokój wyposażony jest w klimatyzację, łóżko typu king-size, Smart TV, minibar, sejf oraz balkon lub taras z widokiem na morze lub basen."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen typu infinity z widokiem na morze, przy którym dostępne są leżaki i parasole. Do dyspozycji gości jest także strefa Aqua Blue Spa & Wellness oferująca masaże i hydroterapię oraz mała siłownia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa główna restauracja Olivine serwująca dania kuchni śródziemnomorskiej i międzynarodowej oraz bar. W ofercie dostępne są pakiety ze śniadaniami oraz warianty zawierające śniadania i obiadokolacje."
+  }
+ ],
+ "pros": [
+  "Przepiękne panoramiczne widoki na morze i zachody słońca",
+  "Spokojna i cicha atmosfera bez dzieci",
+  "Nowoczesne zaplecze spa i wellness",
+  "Bardzo miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Duża odległość od plaży wymagająca dojazdu",
+  "Oddalenie od sklepów i centrum, konieczność wynajęcia samochodu",
+  "Mała i skromnie wyposażona siłownia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,5 do 2 km od hotelu. Dojazd zajmuje kilka minut samochodem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to port lotniczy Tivat oddalony o około 31 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel jest obiektem typu tylko dla dorosłych (Adults Only) i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  }
+ ],
+ "address": "Reževići bb, 85315 Budva",
+ "adultsOnly": true,
+ "airportKm": 31,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Spa i wellness",
+  "Siłownia",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Reževići",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Room z balkonem i widokiem na morze lub basen",
+  "Pokoje Deluxe",
+  "Connecting Rooms"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2405948,
+  "lon": 18.9039086,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelsmontenegro.me",
+  "planetofhotels.com",
+  "expedia.com",
+  "travel-montenegro.webcam",
+  "hotels-budva.com",
+  "google.com",
+  "rome2rio.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-07"
+}

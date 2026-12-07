@@ -1,0 +1,121 @@
+{
+ "id": 36344,
+ "slug": "wgrand",
+ "name": "WGrand",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Petrovac"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/wgrand-budynek-glowny-843861606-570-428.jpg",
+ "city": "Petrovac",
+ "intro": [
+  "Hotel WGrand znajduje się w malowniczej miejscowości Petrovac na Moru, w dzielnicy Brezine, na Riwierze Czarnogórskiej. Ten kameralny, trzygwiazdkowy obiekt mieści się w jednym budynku i oferuje łącznie 50 pokoi. To propozycja dla osób poszukujących spokojnego wypoczynku w rozsądnej cenie.",
+  "Obiekt jest chętnie wybierany przez pary oraz podróżnych ceniących domową atmosferę, czystość i ładne widoki. Hotel nie posiada basenu ani rozbudowanej infrastruktury rekreacyjnej, stanowiąc dobrą bazę wypadową do odkrywania uroków okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 500 metrów od centrum miejscowości Petrovac. Do najbliższej plaży miejskiej (Gradska plaža) jest około 350 metrów, natomiast do popularnej plaży Lučice można dojść w około 10-15 minut. Obie plaże są piaszczysto-żwirowe i publiczne, a leżaki oraz parasole są na nich płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 50 pokoi umieszczonych w jednym budynku. Goście mają do dyspozycji pokoje typu Classic dla dwóch osób, pokoje trzyosobowe oraz studia, z których wiele posiada aneksy kuchenne. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem i suszarką, telewizor LCD, minilodówkę, sejf, bezpłatne Wi-Fi oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja usytuowana na ostatnim piętrze, dysponująca panoramicznym tarasem z widokiem na okolice. Serwowane są w niej dania kuchni lokalnej oraz owoce morza. Hotel nie oferuje formuły All Inclusive, a standardowe pakiety żywieniowe obejmują śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "Do dyspozycji gości jest lounge bar oraz darmowe Wi-Fi dostępne na terenie obiektu. Hotel nie posiada basenu, strefy SPA, siłowni, zjeżdżalni ani animacji. Na miejscu dostępny jest bezpłatny parking, jednak liczba miejsc jest ograniczona."
+  }
+ ],
+ "pros": [
+  "czystość w całym obiekcie",
+  "miła i pomocna obsługa",
+  "smaczne śniadania",
+  "ładne widoki z tarasu na dachu"
+ ],
+ "cons": [
+  "brak basenu",
+  "podejście pod górę w drodze powrotnej z plaży i centrum",
+  "ograniczona liczba miejsc na bezpłatnym parkingu",
+  "brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do plaży miejskiej jest około 350 metrów, a do plaży Lučice około 10-15 minut drogi piechotą."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska i odległości od nich?",
+   "a": "Najbliższe porty lotnicze to Tivat oddalony o około 35-40 km oraz Podgorica oddalona o około 45 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenu, aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada infrastruktury dziecięcej, takiej jak mini klub, animacje czy strefy zabaw, ale jest polecany osobom szukającym spokojnego wypoczynku."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, na terenie hotelu można korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "address": "Brezine bb, 85310 Petrovac na Moru",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "restauracja",
+  "lounge bar",
+  "taras panoramiczny",
+  "parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Brezine",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje Classic (Double/Twin)",
+  "pokoje trzyosobowe (Triple)",
+  "studia z aneksem kuchennym"
+ ],
+ "rooms": 50,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2036,
+  "lon": 18.9482,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "expedia.com",
+  "admiral.travel",
+  "wgrandpetrovac.me",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-07"
+}

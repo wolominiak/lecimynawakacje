@@ -1,0 +1,121 @@
+{
+ "id": 29402,
+ "slug": "budva",
+ "name": "Budva",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001428394-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Budva znajduje się w ścisłym centrum Budvy na Riwierze Czarnogórskiej, tuż przy nadmorskiej promenadzie i marinie. Obiekt oferuje nowoczesny standard i jest usytuowany w sercu miejskich atrakcji, w pobliżu Starego Miasta.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających wypoczynku blisko miejskiego życia. Hotel akceptuje rodziny z dziećmi, choć nie posiada typowo rodzinnych udogodnień takich jak animacje czy mini klub."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w samym sercu miejscowości Budva, przy nadmorskiej promenadzie i marinie. Najbliższa piaszczysta plaża Slovenska Plaža oddalona jest o zaledwie około 50 metrów. Jest to plaża publiczna, co oznacza brak wyodrębnionej strefy na wyłączność hotelu, a leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 81 pokoi zlokalizowanych w jednym nowoczesnym budynku głównym. W ofercie znajdują się pokoje dwuosobowe typu standard oraz pokoje rodzinne. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, sejf, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna z pokazami gotowania na żywo (live cooking), kawiarnia oraz bar przy basenie. Dostępne formy wyżywienia to zazwyczaj śniadania lub śniadania i obiadokolacje. Obiekt nie oferuje formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu sezonowego umieszczonego na dachu lub tarasie budynku. Hotelowe centrum spa oferuje saunę, masaże oraz zabiegi pielęgnacyjne. Do dyspozycji aktywnych podróżnych jest także siłownia."
+  }
+ ],
+ "pros": [
+  "Doskonała centralna lokalizacja tuż przy plaży i promenadzie",
+  "Nowoczesny wystrój całego obiektu",
+  "Odkryty basen na dachu z ładnym widokiem",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak własnej plaży hotelowej",
+  "Brak formuły All Inclusive w ofercie",
+  "Położenie w ruchliwym centrum może wiązać się z hałasem w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 50 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do lotniska w Tivacie wynosi około 21 km, a do lotniska w Podgoricy około 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi i oferuje pokoje rodzinne, jednak nie posiada dedykowanego mini klubu, animatorów ani specjalnych atrakcji najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Slovenska Obala bb, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen na dachu",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "ścisłe centrum",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku blisko miejskiego życia",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe (double/twin)",
+  "pokoje rodzinne"
+ ],
+ "rooms": 81,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2899119,
+  "lon": 18.8522527,
+  "src": "osm"
+ },
+ "sources": [
+  "montenegro.travel",
+  "globtourmontenegro.com",
+  "skytravel.jp",
+  "maptons.com",
+  "onthebeach.co.uk",
+  "easemytrip.us"
+ ],
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,131 @@
+{
+ "id": 41848,
+ "slug": "tate",
+ "name": "Tate",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001432809-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Tate to kameralny obiekt butikowy o standardzie 4 gwiazdek, położony w Czarnogórze w miejscowości Budva, w dzielnicy Velji Vinogradi przy ulicy Pančevačka 10. Obiekt został otwarty latem 2020 roku i oferuje nowoczesne, dźwiękoszczelne pokoje z balkonami.",
+  "Obiekty o takim charakterze najlepiej sprawdzają się na spokojny wypoczynek dla par oraz osób poszukujących kameralnej atmosfery blisko lokalnych atrakcji. Hotel nie posiada rozbudowanej infrastruktury animacyjnej ani formuły All Inclusive, skupiając się na wysokim komforcie i podstawowym relaksie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 300 do 450 metrów od publicznej plaży Slovenska plaža o charakterze piaszczysto-żwirowym. Do ścisłego centrum oraz zabytkowego Starego Miasta w Budvie można dojść w kilkanaście minut, pokonując dystans około 1,5 do 2 kilometrów. Najbliższe lotnisko w Tivat oddalone jest o około 20-22 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W kameralnym budynku znajduje się zaledwie 16 do 17 jednostek mieszkalnych, głównie pokoi dwuosobowych z możliwością dostawki, z których większość oferuje widok na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar, czajnik oraz łazienkę z prysznicem i suszarką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar, a oferta gastronomiczna bazuje głównie na śniadaniach w formie bufetu oraz opcjach ze śniadaniami i obiadokolacjami. W hotelu nie jest dostępna popularna formuła All Inclusive, jednak restauracja serwuje także wybrane dania kuchni lokalnej i międzynarodowej."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano kryty basen wewnętrzny oraz niewielką strefę relaksu. W budynku znajduje się także strefa spa z sauną i jacuzzi oraz siłownia dla osób dbających o formę."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekty tego typu są rekomendowane przede wszystkim dla par oraz dorosłych podróżnych szukających ciszy i wysokiej czystości. Ze względu na brak miniklubu, animacji i placu zabaw, oferta nie jest skierowana do rodzin z dziećmi oczekujących typowych rozrywek wakacyjnych."
+  }
+ ],
+ "pros": [
+  "nowoczesny wystrój i wysoka czystość w całym obiekcie",
+  "pomocna i miła obsługa hotelowa",
+  "strefa spa z sauną, jacuzzi oraz siłownia",
+  "kameralna atmosfera butikowego budynku"
+ ],
+ "cons": [
+  "konieczność dojścia do plaży oddalonej o kilkaset metrów",
+  "skromniejsza infrastruktura rekreacyjna na zewnątrz budynku",
+  "brak formuły All Inclusive oraz animacji",
+  "brak udogodnień i atrakcji dedykowanych dzieciom"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Slovenska plaža znajduje się w odległości około 300-450 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższe lotnisko znajduje się w Tivat i jest oddalone o około 20-22 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt oferuje bezpłatne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w całym obiekcie."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada miniklubu, animacji ani specjalnych atrakcji dla dzieci, przez co jest polecany głównie dorosłym i parom."
+  }
+ ],
+ "address": "ul. Pančevačka 10, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "kryty basen",
+  "spa",
+  "sauna",
+  "jacuzzi",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Velji Vinogradi",
+ "bars": 1,
+ "beachDistanceM": 375,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2020,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe z widokiem na morze i możliwością dostawki",
+  "wyższe kategorie pokoi"
+ ],
+ "rooms": 17,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": -22.5650317,
+  "lon": 17.0709177,
+  "src": "osm"
+ },
+ "sources": [
+  "hoteltate.me",
+  "hotels-budva.com",
+  "geoview.info",
+  "booking.com",
+  "montenegro.travel",
+  "wanderlog.com",
+  "expedia.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-07"
+}

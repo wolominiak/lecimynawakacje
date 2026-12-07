@@ -1,0 +1,123 @@
+{
+ "id": 62081,
+ "slug": "ponta-nova-hotel",
+ "name": "Ponta Nova Hotel",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Rafajlovici"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ponta-nova-hotel-teren-hotelu-plaza-basen-1552152046-570-428.jpg",
+ "city": "Rafajlovići",
+ "intro": [
+  "Ponta Nova Hotel to kameralny, czterogwiazdkowy obiekt położony w miejscowości Rafajlovići na Riwierze Czarnogórskiej. Hotel znajduje się naprzeciwko Morza Adriatyckiego, w pobliżu znanych plaż Bečići i Kamenovo.",
+  "Obiekt oferuje spokojny wypoczynek i jest polecany przede wszystkim dla par oraz osób poszukujących relaksu z dala od zgiełku. Goście mogą liczyć na piękne widoki na morze oraz wysoki standard obsługi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w miejscowości Rafajlovići na Riwierze Czarnogórskiej, około 5 km od centrum Budvy. Najbliższe plaże, w tym plaża w Rafajlovićach oraz plaża Kamenovo, znajdują się kilka minut spacerem (ok. 10-15 minut drogi). Są to plaże o charakterze piaszczysto-żwirowym."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 38 pokoi zlokalizowanych w jednym budynku hotelowym. W ofercie znajdują się pokoje dwuosobowe, trzyosobowe oraz apartamenty. Każdy pokój posiada klimatyzację, prywatny balkon z widokiem na morze, telewizor satelitarny, lodówkę oraz łazienkę."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja oraz bar. Oferty pobytowe najczęściej obejmują śniadania lub częściowe wyżywienie. Brak jest szczegółowych danych dotyczących klasycznej formuły all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji odkryty basen zewnętrzny oraz strefę zabiegową spa z jacuzzi. Obiekt oferuje bezpłatne Wi-Fi na terenie całego budynku. Hotel nie prowadzi animacji ani nie posiada zjeżdżalni czy aquaparku."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na morze z prywatnych balkonów",
+  "Kameralna atmosfera w hotelu liczącym 38 pokoi",
+  "Darmowe Wi-Fi na terenie całego obiektu",
+  "Bliskość malowniczych plaż"
+ ],
+ "cons": [
+  "Konieczność dojścia na plażę pieszo (ok. 10-15 minut)",
+  "Ukształtowanie terenu i wzniesienia w okolicy",
+  "Brak bogatego zaplecza animacyjnego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na piaszczysto-żwirową plażę zajmuje pieszo około 10-15 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym lotniskiem jest Port lotniczy Tivat, oddalony o około 24-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny basen lub aquapark?",
+   "a": "Hotel dysponuje odkrytym basenem zewnętrznym. Obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy w obiekcie działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest typowym obiektem adults only, jednak ze względu na brak mini klubu, animacji oraz obecność elementów małej architektury jak otwarte tarasy, rodziny z małymi dziećmi powinny zachować ostrożność."
+  }
+ ],
+ "address": "Rafailovići, Budva 85315, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 24.5,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Jacuzzi",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska",
+ "bars": 1,
+ "beachDistanceM": 1250,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe z klimatyzacją, balkonem i widokiem na morze",
+  "Pokoje trzyosobowe z klimatyzacją i balkonem",
+  "Apartamenty z aneksem jadalnym, pralką i dwiema łazienkami"
+ ],
+ "rooms": 38,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2777125,
+  "lon": 18.8814944,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels.com",
+  "google.com",
+  "hotelscombined.com",
+  "booking.com",
+  "planetofhotels.com",
+  "hotels-budva.com",
+  "hotelbudva.net"
+ ],
+ "updated": "2026-12-07"
+}

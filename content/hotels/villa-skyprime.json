@@ -1,0 +1,124 @@
+{
+ "id": "x:czarnogora:villa skyprime",
+ "slug": "villa-skyprime",
+ "name": "Villa Skyprime",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/budva/villa-skyprime/273743dfa96ad107a0361.jpg",
+ "city": "Budva",
+ "intro": [
+  "Villa Skyprime to czterogwiazdkowy obiekt położony w Czarnogórze, w miejscowości Budva, w dzielnicy Maini w pobliżu Rozino. Hotel znajduje się blisko ścisłego centrum, oferując kameralne warunki i dobrą bazę wypadową dla osób zwiedzających okolicy.",
+  "Obiekt jest polecany głównie dla par oraz podróżnych indywidualnych. Nie jest to obiekt typu tylko dla dorosłych, ale ze względu na brak animacji i stref dla dzieci, sprawdzi się przede wszystkim u osób szukających spokojniejszego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 300 do 400 metrów od ścisłego centrum Budvy. Najbliższa publiczna, piaszczysto-żwirowa plaža Slovenska Plaža jest oddalona o około 8 do 15 minut spacerem (ok. 800 do 900 metrów). Obiekt nie dysponuje własną, dedykowaną strefą na plaży, a leżaki i ręczniki nie są zapewniane przez hotel."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie obiektu znajduje się 39 pokoi, w tym m.in. pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem, telewizor z płaskim ekranem oraz balkon lub prywatne patio. Goście mają do dyspozycji także sejf, biurko, lodówkę, minibar oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie działa restauracja oraz bar przy basenie. Hotel nie oferuje formuły All Inclusive i zapewnia pobyty ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny oraz basen na dachu z tarasem słonecznym. Woda w basenach nie jest podgrzewana. Obiekt nie posiada krytych basenów, zjeżdżalni, aquaparku, strefy spa ani siłowni."
+  }
+ ],
+ "pros": [
+  "Basen na dachu z tarasem słonecznym i widokiem",
+  "Dogodna lokalizacja blisko centrum oraz dworca",
+  "Pomocny personel i dbałość o czystość",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Dłuższy spacer do publicznej plaży",
+  "Brak własnej strefy plażowej i bezpłatnych leżaków",
+  "Brak formuły All Inclusive",
+  "Uwagi gości dotyczące niższych kondygnacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaža Slovenska Plaža jest oddalona o około 800 do 900 metrów, co zajmuje około 8 do 15 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Tivat, oddalony o około 18 mil (11 do 22 km)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, a jedynie standardowy basen zewnętrzny oraz basen na dachu."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, obiekt oferuje pobyty ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "q": "Czy na terenie obiektu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani animacji, dlatego jest polecany głównie parom i osobom podróżującym indywidualnie."
+  }
+ ],
+ "address": "Mainski put bb, 85310 Budva, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Tivat",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen na dachu",
+  "Restauracja",
+  "Bar przy basenie",
+  "Wi-Fi",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Maini / Rozino",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.35,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące indywidualnie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje rodzinne",
+  "Pokoje standardowe z klimatyzacją, balkonem lub patio i łazienką"
+ ],
+ "rooms": 39,
+ "spa": false,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "hotelbudva.net",
+  "expedia.com",
+  "skyscanner.net",
+  "planetofhotels.com",
+  "hotels-budva.com",
+  "booking.com",
+  "montenegrohotel24.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-07"
+}

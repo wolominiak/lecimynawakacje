@@ -1,0 +1,124 @@
+{
+ "id": 25661,
+ "slug": "mala-plaza",
+ "name": "Mala Plaza",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Ulcinj"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/mala-plaza-obiekt-budynek-glowny-1275245227-570-428.jpg",
+ "city": "Ulcinj",
+ "intro": [
+  "Hotel Mala Plaza znajduje się w miejscowości Ulcinj w Czarnogórze, usytuowany bezpośrednio przy promenadzie nad Zatoką i popularnej plaży Mala Plaža. Obiekt mieści się w jednym budynku połączonym z restauracją i oferuje kameralną atmosferę z bazą 30 pokoi.",
+  "Obiekt jest polecany dla par oraz osób, które szukają niedrogiego noclegu w samym centrum miasta, blisko morza i lokalnego życia miejskiego. Hotel nie jest przeznaczony wyłącznie dla dorosłych i sprawdzi się u podróżnych ceniących bliskość atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum Ulcinja, tuż przy promenadzie i zaledwie kilkadziesiąt metrów od piaszczystej plaży Mala Ulcinjska Beach. Plaża jest ogólnodostępna i miejska, a leżaki oraz parasole można wynająć za dodatkową opłatą. Najbliższe lotnisko w Podgoricy oddalone jest o około 70-73 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 30 pokoi w wersjach dwuosobowych, trzyosobowych oraz czteroosobowych, z których roztacza się widok na morze lub miasto. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę, telewizor, minibar oraz bezpłatne Wi-Fi, a wybrane opcje posiadają dodatkowo balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja serwująca śniadania w formie bufetu lub kontynentalne oraz obiadokolacje i dania z karty, a także bar. Hotel nie oferuje formuły All Inclusive, a standardowe wyżywienie obejmuje śniadania lub opcję HB zawierającą śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden mały basen zewnętrzny połączony z tarasem słonecznym, z którego roztacza się ładny widok. W obiekcie nie ma strefy spa, siłowni, zjeżdżalni, aquaparku, mini klubu ani animacji. W okolicy można jednak skorzystać z dostępnych sportów wodnych, takich jak nurkowanie czy windsurfing."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja przy plaży i promenadzie",
+  "Piekny widok z tarasu na dachu z basenem",
+  "Mila obsługa",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Hałas w okolicy z uwagi na bliskość promenady",
+  "Bliskość meczetu i nawołujących modlitw generująca hałas",
+  "Skromne zaplecze hotelowe bez spa czy siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się zaledwie kilkadziesiąt metrów od piaszczystej plaży Mala Plaža, czyli dosłownie kilka kroków."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Port lotniczy Podgorica jest oddalony o około 70-73 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni. Na dachu znajduje się tylko jeden mały basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnych udogodnień dla najmłodszych, ale jest położony bardzo blisko piaszczystej plaży."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ulcinjskih moreplovaca 15, 85360 Ulcinj, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 71.5,
+ "airportName": "Port lotniczy Podgorica",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "taras słoneczny",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka i plaża Mala Plaža",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "osoby szukające noclegu blisko plaży i życia miejskiego"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double) z klimatyzacją, łazienką i telewizorem",
+  "Pokoje trzyosobowe (Triple) z minibarem i Wi-Fi",
+  "Pokoje czteroosobowe (Quadruple) z widokiem na morze lub miasto, wybrane z balkonem lub tarasem"
+ ],
+ "rooms": 30,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 14.6175037,
+  "lon": -90.5161794,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelulcinj.com",
+  "exploreo.com",
+  "google.com",
+  "super.com",
+  "planetofhotels.com",
+  "zenhotels.com",
+  "booking.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-07"
+}

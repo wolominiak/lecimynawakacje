@@ -1,0 +1,130 @@
+{
+ "id": 7455,
+ "slug": "otrant",
+ "name": "Otrant",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Ulcinj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/otrant-obiekt-basen-plaza-1496689975-570-428.jpg",
+ "city": "Ulcinj",
+ "intro": [
+  "Hotel Otrant znajduje się w Czarnogórze, w miejscowości Ulcinj, tuż przy słynnej piaszczystej zatoce Velika Plaža. Obiekt leży w spokojnej dzielnicy Gjerana, około 3 km od historycznego centrum i Starego Miasta.",
+  "Kompleks ma charakter wypoczynkowy i składa się z budynku głównego oraz dodatkowych aneksów willowych. Obiekt jest polecany głównie dla rodzin z dziećmi oraz osób szukających wypoczynku blisko szerokiej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży Velika Plaža, która stanowi wydzieloną strefę dla gości. Na miejscu dostępne są leżaki i parasole, które często oferowane są w pakiecie all inclusive. Odległość do historycznego centrum Ulcinj wynosi około 3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W całym kompleksie znajduje się około 240 pokoi i apartamentów, w tym pokoje standardowe, rodzinne oraz wille. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny oraz łazienkę z prysznicem lub wanną, suszarką do włosów i bezpłatnym zestawem kosmetyków. Standardowym wyposażeniem każdego pokoju jest także balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano basen zewnętrzny z widokiem na morze oraz basen kryty. Dla miłośników relaksu przygotowano centrum spa i wellness z sauną oraz ofertą masaży, a także siłownię. Na terenie obiektu organizowane są również programy animacyjne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotelowa restauracja główna serwuje dania kuchni śródziemnomorskiej oraz lokalnej w formie bufetu. Goście mogą również korzystać z restauracji á la carte oraz barów, w tym baru w lobby i przy basenie. Dostępna formuła all inclusive obejmuje główne posiłki oraz wybrane napoje."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowaną strefę dla dzieci oraz zewnętrzny plac zabaw. Obiekt oferuje także programy animacyjne dla dzieci. Dzięki zapleczu i bliskości plaży hotel jest odpowiedni dla rodzin z dziećmi."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość szerokiej, piaszczystej plaży",
+  "Ładne widoki z terenu hotelu",
+  "Smaczne jedzenie w restauracji",
+  "Dobre zaplecze basenowe i spa"
+ ],
+ "cons": [
+  "Standard niektórych pokoi wymaga odnowienia",
+  "Słabszy zasięg darmowego Wi-Fi w pokojach",
+  "Oddalenie od lotniska w Podgoricy i Tivat"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy wydzielonej części piaszczystej plaży Velika Plaža."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska i odległość od nich?",
+   "a": "Najbliższe lotnisko to port w Podgoricy oddalony o około 75 km, a port w Tivat znajduje się około 90 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach, takich jak recepcja, lobby i restauracja."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt oferuje strefę dla dzieci, plac zabaw, animacje oraz pokoje rodzinne."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "W faktach nie wspomniano o obecności aquaparku, hotel dysponuje natomiast basenem zewnętrznym i krytym."
+  }
+ ],
+ "address": "Velika plaža bb, 85360 Ulcinj, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Podgorica (TGD)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i wellness",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Restauracja á la carte",
+  "Bary",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": null,
+ "area": "Gjerana / Velika Plaža",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "wypoczynek nad plażą"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, balkonem i łazienką",
+  "Pokoje rodzinne",
+  "Wille"
+ ],
+ "rooms": 240,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.9109875,
+  "lon": 19.2394455,
+  "src": "osm"
+ },
+ "sources": [
+  "trip.com",
+  "hotelsmontenegro.me",
+  "maptons.com",
+  "otrantreef.com",
+  "agoda.com",
+  "wego.com",
+  "youtube.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-07"
+}

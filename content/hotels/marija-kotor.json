@@ -1,0 +1,117 @@
+{
+ "id": 266618,
+ "slug": "marija-kotor",
+ "name": "Marija (Kotor)",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Kotor"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/marija-kotor-obiekt-1789148105-570-428.jpg",
+ "city": "Kotor",
+ "intro": [
+  "Hotel Marija znajduje się w Czarnogórze, w historycznym centrum Kotoru bezpośrednio na Starym Mieście w obrębie Zatoki Kotorskiej. Obiekt mieści się w zabytkowym, barokowym budynku z 1995 roku, oferując kameralną atmosferę i zaledwie 16 pokoi.",
+  "Obiekt jest dedykowany głównie parom oraz miłośnikom zwiedzania, którzy szukają noclegu o unikalnym klimacie blisko zabytków. Ze względu na brak typowych udogodnień rekreacyjnych dla dzieci i położenie miejskie, hotel nie jest typowym ośrodkiem plażowym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum historycznym Kotoru pod adresem Stari Grad 449. Do najbliższej miejskiej, żwirowo-kamienistej plaży jest około 700-800 metrów, co zajmuje około 8 minut spacerem. Plaża jest publiczna i nie należy do hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 16 pokoi mieszczących się w zabytkowym budynku. Do wyboru są pokoje jednoosobowe, dwuosobowe typu Double lub Twin oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z prysznicem lub wanną, szlafroki oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej, śródziemnomorskiej i międzynarodowej oraz bar lub kawiarnia. W ofercie standardowej dostępne są śniadania w formie bufetu, które uwzględniają opcje wegetariańskie, wegańskie i bezglutenowe. Obiekt nie oferuje formuły All Inclusive."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Hotel nie posiada basenów, zjeżdżalni, aquaparku ani zaplecza spa i siłowni. Na terenie całego obiektu goście mogą korzystać z bezpłatnego dostępu do internetu Wi-Fi. Ze względu na charakter obiektu brak jest animacji oraz mini klubu."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja w samym sercu Starego Miasta",
+  "Unikalny historyczny klimat barokowego budynku",
+  "Smaczne śniadania z opcjami specjalnymi",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Brak windy w budynku",
+  "Małe rozmiary pokoi",
+  "Brak własnego parkingu bezpośrednio przy hotelu",
+  "Możliwy hałas z otaczających uliczek i restauracji",
+  "Odległość do plaży wynosi około 700-800 metrów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży miejskiej wynosi około 700-800 metrów, co stanowi spacer trwający około 8 minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczny Tivat oddalony jest od hotelu o około 5-6 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, na terenie obiektu nie ma basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla najmłodszych, takich jak mini klub czy animacje, dlatego jest wybierany głównie przez dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Old Town 449 (Stari Grad 449), 85330 Kotor",
+ "adultsOnly": false,
+ "airportKm": 5.5,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja",
+  "Szlafroki"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto",
+ "bars": 1,
+ "beachDistanceM": 750,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "miłośnicy zwiedzania",
+  "krótkie pobyty turystyczne"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1995,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe (Single)",
+  "Pokoje dwuosobowe (Double / Twin)",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 16,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4254818,
+  "lon": 18.7705109,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-07"
+}
