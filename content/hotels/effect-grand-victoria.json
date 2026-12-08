@@ -1,0 +1,130 @@
+{
+ "id": "x:bulgaria:effect grand victoria",
+ "slug": "effect-grand-victoria",
+ "name": "Effect Grand Victoria",
+ "country": "bulgaria",
+ "place": [
+  "bulgaria",
+  "Słoneczny Brzeg"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/bulharsko/oblast-burgas/slunecne-pobrezi/effect-grand-victoria-pl/5084/994e61c2794324fcef892-244.jpg",
+ "city": "Słoneczny Brzeg",
+ "intro": [
+  "Hotel Effect Grand Victoria zlokalizowany jest w Bułgarii, w miejscowości Słoneczny Brzeg, bezpośrednio przy nadmorskiej promenadzie i plaży. Obiekt usytuowany jest w dzielnicy Chayka, oferując dogodny dostęp do morza oraz pobliskich atrakcji kurortu.",
+  "Obiekt przeznaczony jest dla szerokiego grona odbiorców i cieszy się popularnością wśród par, rodzin z dziećmi oraz osób szukających wypoczynku blisko plaży i życia nocnego. Nowoczesna architektura oraz formuła Ultra All Inclusive zapewniają komfortowy pobyt."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel położony jest tuż przy szerokiej, piaszczystej i publicznej plaży, w odległości około 10 do 30 metrów od obiektu. Wejście do morza jest łagodne. Goście hotelowi mogą korzystać z bezpłatnych leżaków i parasoli w miarę ich dostępności. Odległość od lotniska w Burgas wynosi około 30 do 40 km, a do ścisłego centrum Słonecznego Brzegu można dojść w około 10 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje jednoosobowe, dwuosobowe w wariantach Superior lub z widokiem na morze i park, a także apartamenty z jedną sypialnią i aneksem kuchennym. Każde pomieszczenie wyposażone jest w klimatyzację, balkon lub taras, telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty, sejf, minibar oraz łazienkę z prysznicem lub wanną i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotel działa w formule Ultra All Inclusive. Na terenie obiektu znajduje się restauracja główna oraz restauracje tematyczne a la carte. Do dyspozycji gości oddano również całodobowy bar w lobby, bary przy basenie, snack bar oraz cukiernię, co zapewnia stały dostęp do napojów i przekąsek."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny ze słodką wodą oraz wydzielony brodzik dla dzieci. Hotel nie dysponuje basenem krytym, podgrzewanym ani zjeżdżalniami. Wśród udogodnień sportowych i relaksacyjnych wymienić można siłownię oraz strefę spa oferującą saunę i masaże."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest dobrze przystosowany dla najmłodszych gości. Dla dzieci przygotowano wydzieloną sekcję w basenie, plac zabaw oraz program animacyjny prowadzony przez zespół animatorów."
+  }
+ ],
+ "pros": [
+  "Znakomite położenie bezpośrednio przy szerokiej plaży i promenadzie",
+  "Smaczne i urozmaicone posiłki w formule Ultra All Inclusive",
+  "Bezpłatny serwis plażowy dla gości w miarę dostępności",
+  "Dobre wyposażenie pokoi oraz bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "W szczycie sezonu bywa głośno z powodu bliskości centrum rozrywkowego",
+  "Liczba bezpłatnych leżaków na plaży bywa ograniczona",
+  "Brak basenu krytego, podgrzewanego oraz zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, w odległości około 10 do 30 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Burgas wynosi około 30 do 40 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  }
+ ],
+ "address": "Chayka District, Sunny Beach 8240",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Burgas",
+ "amenities": [
+  "Wi-Fi",
+  "Strefa spa",
+  "Sauna",
+  "Masaże",
+  "Siłownia",
+  "Plac zabaw",
+  "Animacje",
+  "Bezpłatne leżaki i parasole na plaży"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Chayka",
+ "bars": 3,
+ "beachDistanceM": 20,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "osoby szukające wypoczynku blisko plaży i życia nocnego"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2002,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe (Superior / z widokiem na morze lub park)",
+  "apartamenty z jedną sypialnią i aneksem kuchennym"
+ ],
+ "rooms": 267,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.700056,
+  "lon": 27.717556,
+  "src": "web"
+ },
+ "sources": [
+  "hotelvictoria-bg.com",
+  "coraltravel.pl",
+  "booking.com",
+  "hotels.com",
+  "myhotels.sa",
+  "tripto.bg",
+  "guestreservations.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-08"
+}

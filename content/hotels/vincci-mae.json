@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:vincci mae",
+ "slug": "vincci-mae",
+ "name": "Vincci Mae",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/vincci-mae/aaf0d93f423ba8fc90177.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "Hotel Vincci Mae to czterogwiazdkowy obiekt położony w Hiszpanii, w Barcelonie, w dzielnicy Eixample w pobliżu Placu Francesc Macià. Budynek pochodzi z 1945 roku i został odnowiony według projektu wnętrz autorstwa Jaime Beriestain. Obiekt charakteryzuje się miejską zabudową i oferuje ponad 100 pokoi o różnym standardzie.",
+  "Obiekt jest skierowany głównie do par, turystów zwiedzających miasto oraz osób podróżujących służbowo. Hotel nie jest obiektem tylko dla dorosłych, jednak ze względu na brak udogodnień dla dzieci, takich jak mini klub czy animacje, najlepiej sprawdza się dla dorosłych gości."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel mieści się w ścisłym centrum miastowym, przy prestiżowej alei Avinguda Diagonal 596, z dala od wybrzeża. Najbliższe lotnisko Barcelona-El Prat znajduje się w odległości około 15 km od obiektu. Do ścisłego centrum, czyli Placu Katalońskiego, jest około 2,5 do 3 km, co zajmuje około 20 minut transportem publicznym."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Standard (Vincci Room), Premium oraz Deluxe, a także wersje jednoosobowe i z widokiem na aleję Diagonal lub góry Tibidabo. Wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem i dostępem do kanałów satelitarnych, sejf oraz minibar. W pokojach znajduje się również zestaw do parzenia kawy i herbaty, biurko oraz łazienka z prysznicem i suszarką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie nie ma formuły wyżywienia All Inclusive, goście mogą natomiast korzystać ze śniadań serwowanych w formie bufetu. Hotel dysponuje restauracją West serwującą dania kuchni hiszpańskiej. Na miejscu działa także bar na dachu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden mały, sezonowy basen typu plunge pool ze strefą solarium i barem. Hotel nie posiada pełnego zaplecza spa, zjeżdżalni, aquaparku, animacji ani mini klubu dla najmłodszych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja przy prestiżowej alei",
+  "Pomocny personel i wysoki poziom czystości",
+  "Stylowy wystrój wnętrz",
+  "Taras na dachu z widokiem i basenem"
+ ],
+ "cons": [
+  "Hałas z ruchliwej ulicy w pokojach na niższych piętrach",
+  "Bardzo mały rozmiar basenu",
+  "Brak formy wyżywienia All Inclusive",
+  "Brak udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel mieści się w ścisłym centrum miastowym, z dala od wybrzeża, a w faktach brak bezpośredniej informacji o dokładnej odległości do plaży miejskiej w Barcelonie."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym portem lotniczym jest port lotniczy Barcelona-El Prat, oddalony o około 15 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt nie posiada udogodnień dla najmłodszych, takich jak mini klub, animacje czy plac zabaw, a jego profil jest skierowany głównie do par i klientów biznesowych."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, sieć Wi-Fi jest dostępna w całym obiekcie."
+  }
+ ],
+ "address": "Avinguda Diagonal 596, 08021 Barcelona",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Port lotniczy Barcelona-El Prat",
+ "amenities": [
+  "Wi-Fi",
+  "basen typu plunge pool",
+  "restauracja",
+  "bar na dachu",
+  "solarium",
+  "windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Eixample / Plac Francesc Macià",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto",
+  "klient biznesowy"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1945,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard (Vincci Room)",
+  "Premium",
+  "Deluxe"
+ ],
+ "rooms": 126,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3934794,
+  "lon": 2.1459659,
+  "src": "osm"
+ },
+ "sources": [
+  "guestreservations.com",
+  "hotelplanner.com",
+  "barcelonaesmoltmes.cat",
+  "vinccimae.com",
+  "hotels-in-catalonia.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-08"
+}

@@ -1,0 +1,124 @@
+{
+ "id": 32456,
+ "slug": "villaggio-artemide",
+ "name": "Villaggio Artemide",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Sycylia",
+  "Giardini Naxos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/villaggio-artemide-basen-sport-i-rekreacja-703362753-570-428.jpg",
+ "city": "Giardini Naxos",
+ "intro": [
+  "Villaggio Artemide to kameralny obiekt usytuowany w miejscowości Giardini Naxos na Sycylii, w spokojnej dzielnicy Recanati. Hotel mieści się na zielonym terenie z niską zabudową w formie apartamentów i bungalowów otoczonych ogrodem.",
+  "Obiekt jest polecany głównie dla par oraz rodzin z dziećmi, które szukają niezależności i spokojnego wypoczynku w otoczeniu przyrody, preferując formułę apartamentów z własnym aneksem kuchennym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1 km od publicznej i piaszczysto-żwirowej plaży Recanati, do której można dojść spacerem w około 11-15 minut. Plaża nie jest prywatną własnością obiektu. Odległość do najbliższego lotniska w Katanii wynosi około 48-50 km, a do ścisłego centrum Giardini Naxos jest około 2-2,5 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 19 apartamentów i studiów. Pokoje wyposażone są w klimatyzację, telewizor z płaskim ekranem i kanałami satelitarnymi, prywatną łazienkę z bidetem, suszarką do włosów i zestawem kosmetyków oraz balkon lub patio z widokiem na ogród, basen lub góry. Każdy apartament posiada także w pełni wyposażony aneks kuchenny z lodówką, przyborami kuchennymi i stołem jadalnym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen sezonowy oraz przestrzeń dla dzieci w ogrodzie. Hotel nie dysponuje basenami podgrzewanymi, krytymi ani parkiem wodnym ze zjeżdżalniami. Dla aktywnych gości dostępny jest kort tenisowy w okolicy oraz możliwość wypożyczenia rowerów i samochodów."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Obiekt funkcjonuje w formule rezydencji z udogodnieniami aparthotelu, co oznacza, że goście mogą przygotowywać posiłki we własnym zakresie. Na terenie działa bar przy basenie oraz snack bar. Hotel nie oferuje klasycznej formuły All Inclusive, strefy SPA ani profesjonalnej siłowni, zapewnia natomiast bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Piękny i zadbany ogród",
+  "Czysty i duży basen",
+  "Spokojna i bezpieczna atmosfera",
+  "Pokoje z aneksami kuchennymi",
+  "Bliskość dużego supermarketu"
+ ],
+ "cons": [
+  "Około 1 km do plaży",
+  "Oddalony od ścisłego centrum",
+  "Brak bogatego zaplecza gastronomicznego na miejscu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Recanati oddalona jest o około 1 km, co stanowi spacer trwający 11-15 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Katania-Fontanarossa, oddalony o około 48-50 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, obiekt działa w formule rezydencji z apartamentami wyposażonymi w aneksy kuchenne, a na miejscu dostępny jest jedynie bar przy basenie."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie obiektu."
+  }
+ ],
+ "address": "Via Porticato sn, 98035 Giardini Naxos (ME)",
+ "adultsOnly": false,
+ "airportKm": 49,
+ "airportName": "Lotnisko Katania-Fontanarossa",
+ "amenities": [
+  "basen odkryty",
+  "bar przy basenie",
+  "kort tenisowy",
+  "wypożyczalnia rowerów",
+  "wypożyczalnia samochodów",
+  "ogród",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Recanati",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2005,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2012,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartamenty / studia z klimatyzacją, aneksem kuchennym i balkonem lub patio"
+ ],
+ "rooms": 19,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8146659,
+  "lon": 15.2546891,
+  "src": "osm"
+ },
+ "sources": [
+  "villaggioartemide.com",
+  "reserving.com",
+  "guestreservations.com",
+  "almosafer.com",
+  "booking.com",
+  "hotels.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-08"
+}

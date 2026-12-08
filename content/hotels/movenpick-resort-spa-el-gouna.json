@@ -1,0 +1,132 @@
+{
+ "id": 1192,
+ "slug": "movenpick-resort-spa-el-gouna",
+ "name": "Movenpick Resort & Spa El Gouna",
+ "country": "egipt",
+ "place": [
+  "Egipt",
+  "Hurghada",
+  "El Gouna"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/movenpick-resort-spa-el-gouna-obiekt-1751022550-570-428.jpg",
+ "city": "El Gouna",
+ "intro": [
+  "Movenpick Resort & Spa El Gouna to pięciogwiazdkowy kompleks wypoczynkowy położony na malowniczym półwyspie w egipskim kurorcie El Gouna. Obiekt usytuowany jest nad samym Morzem Czerwonym, otoczony rozległymi ogrodami i lagunami, co nadaje mu kameralny i spokojny charakter.",
+  "Hotel oferuje 420 przestronnych pokoi i suit w niskich budynkach. Zapewnia udogodnienia zarówno dla par szukających relaksu, jak i dla rodzin z dziećmi oraz miłośników sportów wodnych, a bliskość centrum miasteczka ułatwia zwiedzanie okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży o długości około 1,5 km, gdzie goście mogą korzystać z bezpłatnych leżaków i ręczników plażowych. Odległość od międzynarodowego portu lotniczego w Hurghadzie wynosi około 35-39 km. Do centrum miasteczka El Gouna jest niecały kilometr, co umożliwia szybki dojazd lub spacer."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 420 pokojami i suitami w kategoriach takich jak Classic czy Deluxe, z widokiem na ogród, lagunę lub morze. Każdy pokój wyposażony jest w klimatyzację, balkon lub taras, telewizor satelitarny, zestaw do parzenia kawy i herbaty, sejf, minibar oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilka restauracji, w tym główna restauracja bufetowa Palavrion, restauracja rybna El Sayadin oraz restauracje à la carte, takie jak tajska Bua Khao. Do dyspozycji gości są również bary, w tym przy basenach. Formuła wyżywienia zależy od oferty i obejmuje śniadania, opcję HB oraz opcjonalnie All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 odkryte baseny, w tym podgrzewane w sezonie. Hotel oferuje centrum SPA z sauną, łaźnią parową, masażami i jacuzzi, a także siłownię, korty tenisowe i zaplecze do sportów wodnych. Dla gości przygotowano program animacyjny oraz muzykę na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do przyjmowania rodzin z dziećmi. Na najmłodszych czeka dedykowany miniklub oraz plac zabaw, które zapewniają rozrywkę podczas pobytu."
+  }
+ ],
+ "pros": [
+  "Rozległy i zadbany teren z ogrodami i lagunami",
+  "Bezpośredni dostęp do prywatnej, piaszczystej plaży",
+  "Miła i pomocna obsługa",
+  "Bliskość centrum El Gouny"
+ ],
+ "cons": [
+  "Starszy styl niektórych wnętrz ze względu na wiek obiektu",
+  "Dodatkowe opłaty za wybrane usługi wariantowe"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży o długości ok. 1,5 km."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Hurghadzie wynosi około 35-39 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "W faktach nie ma informacji o aquaparku; hotel oferuje 3 odkryte baseny, w tym podgrzewane w sezonie."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich miniklub oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, hotel oferuje bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "El Gouna, Qesm Hurghada, P.O. Box 72, 84511 El Gouna, Egipt",
+ "adultsOnly": false,
+ "airportKm": 37,
+ "airportName": "Lotnisko Hurghada",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny odkryte",
+  "Baseny podgrzewane",
+  "Centrum SPA",
+  "Siłownia",
+  "Korty tenisowe",
+  "Sporty wodne",
+  "Miniklub",
+  "Plac zabaw",
+  "Bezpłatne Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "El Gouna",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy sportów wodnych"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1995,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2011,
+ "restaurants": 4,
+ "roomTypes": [
+  "Pokoje Classic z klimatyzacją, balkonem lub tarasem, telewizorem, zestawem do parzenia kawy/herbaty, sejfem, minibarem i łazienką",
+  "Pokoje Deluxe z widokiem na ogród, lagunę lub morze",
+  "Suity z pełnym wyposażeniem"
+ ],
+ "rooms": 420,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.3910332,
+  "lon": 33.6868214,
+  "src": "osm"
+ },
+ "sources": [
+  "accor.com",
+  "reserving.com",
+  "hrs.com",
+  "mapy.com",
+  "elgouna.com",
+  "etc.mk",
+  "hotelplanner.com",
+  "onthebeach.ie"
+ ],
+ "updated": "2026-12-08"
+}

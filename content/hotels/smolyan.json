@@ -1,0 +1,135 @@
+{
+ "id": 10649,
+ "slug": "smolyan",
+ "name": "Smolyan",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Słoneczny Brzeg"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/smolyan-budynek-glowny-1626752523-570-428.jpg",
+ "city": "Słoneczny Brzeg",
+ "intro": [
+  "Hotel Smolyan położony jest w Słonecznym Brzegu w Bułgarii, w odległości około jednego kilometra od ścisłego centrum kurortu. Ten kameralny, trzygwiazdkowy obiekt został oddany do użytku w 2005 roku i oferuje około 67-71 pokoi w budynku głównym.",
+  "Obiekt ma charakter budżetowy i jest polecany głównie dla par oraz osób szukających ekonomicznego noclegu blisko miejskich atrakcji. Goście nie znajdą tu rozbudowanej infrastruktury animacyjnej ani pakietu All Inclusive, co czyni go spokojniejszą bazą wypadową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 400 do 500 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do morza. Plaża nie jest prywatna, a leżaki oraz parasole są dodatkowo płatne. Odległość od lotniska w Burgas wynosi około 30 do 35 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są standardowe pokoje dwuosobowe oraz pokoje rodzinne. Każde pomieszczenie wyposażone jest w klimatyzację, balkon, łazienkę z prysznicem i suszarką do włosów, telewizor kablowy, lodówkę lub minibar oraz sejf."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna serwująca m.in. śniadania w formie bufetu, kawiarnia oraz bar przy basenie. W ofertach biur podróży dostępne są opcje ze śniadaniami lub śniadaniami i obiadokolacjami, przy czym klasyczny pakiet All Inclusive nie jest dostępny."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu zewnętrznego z wydzieloną częścią dla dzieci. W hotelu nie ma basenu krytego, podgrzewanego, zjeżdżalni ani aquaparku. Do dyspozycji jest również sauna, solarium oraz masaże."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt nie jest przeznaczony wyłącznie dla dorosłych, jednak ze względu na brak mini klubu i animacji nie jest typowym hotelem rodzinnym. Spodoba się parom i osobom nastawionym na zwiedzanie oraz korzystanie z atrakcji kurortu."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena i budżetowy charakter",
+  "Miła i pomocna obsługa",
+  "Czystość w pokojach",
+  "Smaczne posiłki",
+  "Dogodna lokalizacja blisko centrum"
+ ],
+ "cons": [
+  "Podstawowy i skromny standard",
+  "Słaby zasięg i niska prędkość Wi-Fi",
+  "Brak pakietu All Inclusive",
+  "Brak atrakcji, zjeżdżalni i animacji",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość od plaży wynosi około 400-500 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko znajduje się w Burgas i jest oddalone o około 30-35 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Hotel ma brodzik dla dzieci, ale nie oferuje mini klubu ani animacji."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Darmowe Wi-Fi jest dostępne głównie w ogólnodostępnych strefach publicznych, a w pokojach jego zasięg bywa słaby."
+  },
+  {
+   "q": "Czy hotel oferuje formułę All Inclusive?",
+   "a": "Nie, w standardowej ofercie brak klasycznego pakietu All Inclusive, dostępne są śniadania lub śniadania i obiadokolacje."
+  }
+ ],
+ "address": "Słoneczny Brzeg, 8240",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Burgas",
+ "amenities": [
+  "Basen odkryty",
+  "Sauna",
+  "Solarium",
+  "Masaże",
+  "Bar przy basenie",
+  "Kawiarnia",
+  "Restauracja",
+  "Wi-Fi w miejscach publicznych"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Słoneczny Brzeg",
+ "bars": 1,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "budżetowe wakacje"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2005,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe 2-osobowe z klimatyzacją, balkonem, łazienką i telewizorem",
+  "Pokoje rodzinne z klimatyzacją, balkonem, łazienką i telewizorem"
+ ],
+ "rooms": 69,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6584664,
+  "lon": 24.6978123,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelplanner.com",
+  "sunshine.co.uk",
+  "wakacje.pl",
+  "tui.pl",
+  "lastradar.pl",
+  "admiral.travel",
+  "traveligo.pl",
+  "hotels-burgas.com"
+ ],
+ "updated": "2026-12-08"
+}

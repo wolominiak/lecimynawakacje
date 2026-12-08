@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:marconi benidorm",
+ "slug": "marconi-benidorm",
+ "name": "Marconi Benidorm",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/marconi-benidorm-pl/999/55a6b0a10761b6c488d30-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Marconi Benidorm to trzygwiazdkowy obiekt zlokalizowany w hiszpańskim kurorcie Benidorm na Costa Blanca, położony w dzielnicy Poniente tuż przy parku Elche oraz blisko Starego Miasta. Budynek powstał w 1969 roku i został gruntownie odnowiony w 2002 roku, oferując 103 pokoje w sześciokondygnacyjnym budynku głównym.",
+  "Obiekt ma charakter typowo miejski i plażowy, stanowiąc doskonały wybór dla par oraz osób poszukujących zakwaterowania blisko morza i lokalnego życia nocnego. Hotel nie posiada bogatego zaplecza rekreacyjnego dla dzieci, przez co jest skierowany głównie do dorosłych podróżnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się tuż przy parku Elche i na skraju Starego Miasta w Benidormie, niedaleko tętniącego życia centrum turystycznego. Odległość od publicznej, piaszczystej plaży Poniente wynosi zaledwie 10-20 metrów, a droga na nią prowadzi przez ulicę i promenadę. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 103 pokoje w wariantach jednoosobowych oraz dwuosobowych, z widokiem na morze lub na dziedziniec wewnętrzny. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, telewizor, telefon oraz balkon lub taras w większości pomieszczeń. Sejf w pokojach bywa płatny."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu z daniami kuchni śródziemnomorskiej i międzynarodowej, a także bar lub kawiarnia. W ofercie hotelu nie ma formuły All Inclusive, a najpopularniejszymi wariantami są śniadania, śniadania z obiadokolacjami oraz pełne wyżywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden nieduży basen zewnętrzny, który znajduje się na dachu budynku i oferuje taras słoneczny z widokiem na zatokę. Hotel nie dysponuje basenem krytym, podgrzewanym, strefą SPA, siłownią ani zapleczem sportowym."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja blisko plaży Poniente i Starego Miasta",
+  "Piękny widok na morze z tarasu dachowego i wyższych pięter",
+  "Darmowe Wi-Fi dostępne w całym hotelu",
+  "Uprzejmy personel i wysoki standard czystości"
+ ],
+ "cons": [
+  "Niewielki basen na dachu bez zacienionych stref",
+  "Brak formuły All Inclusive w ofercie",
+  "Skromne zaplecze rekreacyjne bez animacji i siłowni",
+  "Starszy wystrój niektórych wnętrz"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel dzieli zaledwie 10-20 metrów od piaszczystej plaży Poniente."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to port w Alicante (ALC), oddalony o około 57 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pokojach oraz pomieszczeniach ogólnodostępnych."
+  },
+  {
+   "q": "Czy w hotelu są animacje dla dzieci?",
+   "a": "Nie, hotel nie prowadzi animacji ani nie posiada mini klubu dla dzieci."
+  }
+ ],
+ "address": "Calle de San Pedro 28, 03501 Benidorm, Alicante",
+ "adultsOnly": false,
+ "airportKm": 57,
+ "airportName": "Alicante (ALC)",
+ "amenities": [
+  "Wi-Fi",
+  "Taras słoneczny",
+  "Windy",
+  "Recepcja 24h"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Poniente",
+ "bars": 1,
+ "beachDistanceM": 15,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający",
+  "osoby starsze"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1969,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2002,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe (Single)",
+  "Pokoje dwuosobowe (Double/Twin) z widokiem na morze lub dziedziniec"
+ ],
+ "rooms": 103,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5373666,
+  "lon": -0.1367671,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "booking.com",
+  "hotelsbenidorm.net",
+  "google.com",
+  "billabook.com",
+  "hotels-benidorm.net",
+  "meetings-conventions.com",
+  "hotelmarconi.es"
+ ],
+ "updated": "2026-12-08"
+}

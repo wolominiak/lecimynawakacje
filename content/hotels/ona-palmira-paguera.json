@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:ona palmira paguera",
+ "slug": "ona-palmira-paguera",
+ "name": "Ona Palmira Paguera",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Paguera"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/paguera/ona-palmira-paguera/605ff4899e5865b82209f.jpg",
+ "city": "Paguera",
+ "intro": [
+  "Hotel Ona Palmira Paguera położony jest w miejscowości Paguera w regionie Calvià na Majorce, niedaleko nadmorskiej promenady. Obiekt składa się z kilku budynków otoczonych zadbanym ogrodem, co tworzy kameralną i urokliwą atmosferę blisko miejskiej infrastruktury.",
+  "Obiekt jest polecany dla par oraz osób szukających spokojnego wypoczynku w pobliżu piaszczystej plaży. Hotel nie jest przeznaczony wyłącznie dla dorosłych i oferuje podstawowe zaplecze rekreacyjne oraz gastronomiczne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 150 metrów od publicznej, piaszczystej plaży, takiej jak Playa Tora lub Platja de La Romana. Droga do centrum miejscowości i nadmorskiej promenady zajmuje zaledwie krótki spacer. Odległość od lotniska w Palmie de Mallorca wynosi około 32 do 34 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu standard, superior oraz deluxe, w tym pokoje dwuosobowe z możliwością dostawki. Standardowe wyposażenie obejmuje klimatyzację, telewizor z dostępem do kanałów satelitarnych, łazienkę, lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mogą korzystać z restauracji głównej, która serwuje posiłki w formie bufetu podczas śniadań i kolacji. Dostępne opcje wyżywienia zależą od oferty biura podróży i obejmują śniadania, półwyżywienie lub formułę all inclusive. Na terenie obiektu działa również bar przy basenie oraz bar salonowy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa zewnętrzne baseny odkryte oraz otaczający budynki ogród. Hotel nie posiada basenu krytego, podgrzewanego, zjeżdżalni ani aquaparku. Zaplecze sportowe obejmuje kort tenisowy, stół do ping-ponga, minigolf oraz strefę spa i odnowy biologicznej."
+  }
+ ],
+ "pros": [
+  "Bliskie sąsiedztwo piaszczystej plaży",
+  "Urokliwy i zadbany teren zielony z ogrodem",
+  "Smaczne posiłki serwowane w formie bufetu",
+  "Miła i pomocna obsługa",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Miejscami starsze wyposażenie lub prosty wystrój pokoi",
+  "Rozproszona struktura kilku budynków",
+  "Płatne leżaki i parasole na miejskiej plaży",
+  "Brak basenu krytego oraz aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel jest oddalony o około 150 metrów od publicznej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaką odległość dzieli obiekt od lotniska?",
+   "a": "Odległość od portu lotniczego Palma de Mallorca wynosi około 32-34 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji są dwa baseny odkryte."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje brodzik oraz udogodnienia, jednak nie posiada rozbudowanego mini klubu ani bogatego programu animacyjnego dla najmłodszych."
+  }
+ ],
+ "address": "Carrer de les Gavines, 24, 07160 Paguera, Majorka, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 33,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "kort tenisowy",
+  "minigolf",
+  "ping-pong",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Calvià",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standard",
+  "pokoje superior",
+  "pokoje deluxe"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5376442,
+  "lon": 2.4595674,
+  "src": "osm"
+ },
+ "sources": [
+  "onahotels.com",
+  "sembo.com",
+  "mallorca.com",
+  "oxfordtravels.com",
+  "broadwaytravel.com",
+  "booking.com",
+  "travelocity.com",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-08"
+}

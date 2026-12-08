@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:brisa marina hotel",
+ "slug": "brisa-marina-hotel",
+ "name": "Brisa Marina Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "S Illot"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/s-illot/brisa-marina-hotel/1751/f3fe0d0228cac6c842fd640bc97960a6_1-244.jpg",
+ "city": "S'Illot",
+ "intro": [
+  "Brisa Marina Hotel to obiekt o charakterze tylko dla dorosłych, położony w miejscowości S'Illot na wschodnim wybrzeżu Majorki. Znajduje się tuż przy nadmorskiej promenadzie Passeig Neptú, pomiędzy popularnymi plażami Cala Moreia a Sa Coma.",
+  "Hotel oferuje kameralną atmosferę i składa się z dwóch czteropiętrowych budynków dysponujących łącznie 56 pokojami. Obiekt jest dedykowany przede wszystkim parom oraz osobom dorosłym, które szukają spokojnego wypoczynku w pobliżu morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy nadmorskiej promenadzie, zaledwie kilka kroków (ok. 50 m) od publicznej, piaszczystej plaży Cala Moreia. W odległości około 500 metrów znajduje się kolejna plaża, Sa Coma. Na plażach można korzystać z opcji wynajmu leżaków. Do centrum S'Illot można dojść krótkim spacerem w około 10-15 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu double lub twin, w tym opcje z widokiem. Każdy pokój wyposażony jest w klimatyzację z funkcją ogrzewania, łazienkę z prysznicem, telewizor satelitarny, telefon oraz balkon lub taras. Za korzystanie z sejfu pobierana jest opłata. Obiekt przeszedł ostatni duży remont zimą 2016 roku."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja bufetowa, która serwuje dania kuchni międzynarodowej. Do dyspozycji gości jest również bar oraz bar przy basenie. W zależności od wybranej oferty, goście mogą wykupić same śniadania lub pakiety z szerszym wyżywieniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu ze słodką wodą oraz z przylegającego do niego tarasu słonecznego. Basen nie jest podgrzewany. Hotel nie posiada krytego basenu, aquaparku ani zjeżdżalni wodnych, a strefa wokół basenu znajduje się bardzo blisko promenady."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest przeznaczony wyłącznie dla osób dorosłych (adults only). Ze względu na brak udogodnień i animacji dla najmłodszych, nie jest on odpowiedni dla rodzin z dziećmi. To dobry wybór dla par szukających bazy wypadowej do zwiedzania wschodniego wybrzeża Majorki."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży Cala Moreia",
+  "Miła i pomocna obsługa",
+  "Kameralny charakter i tylko 56 pokoi",
+  "Darmowe Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Basen usytuowany bardzo blisko ulicy i promenady",
+  "Skromniejszy wybór dań w restauracji bufetowej",
+  "Płatny sejf w pokoju",
+  "Brak basenu krytego i strefy SPA"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do najbliższej piaszczystej plaży Cala Moreia jest zaledwie około 50 metrów, a do plaży Sa Coma około 500 metrów."
+  },
+  {
+   "q": "Czy hotel akceptuje dzieci?",
+   "a": "Nie, Brisa Marina Hotel to obiekt typu tylko dla dorosłych (adults only)."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Palma de Mallorca?",
+   "a": "Odległość z portu lotniczego w Palma de Mallorca do hotelu wynosi około 65 do 66 kilometrów."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Nie, hotel dysponuje tylko jednym zewnętrznym basenem ze słodką wodą i nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "address": "Passeig Neptú 15, 07560 S'Illot (Sant Llorenç des Cardassar), Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 65,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "recepcja 24h",
+  "taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "S'Illot",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1965,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (double/twin) z klimatyzacją, łazienką z prysznicem, telewizorem i balkonem lub tarasem"
+ ],
+ "rooms": 56,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5683368,
+  "lon": 3.3733001,
+  "src": "osm"
+ },
+ "sources": [
+  "marianthotels.com",
+  "thomascook.com",
+  "mapcarta.com",
+  "hotels-balearic-islands.com",
+  "majorca-mallorca.co.uk",
+  "planetofhotels.com",
+  "loveholidays.com",
+  "hotels-in-mallorca.net"
+ ],
+ "updated": "2026-12-08"
+}

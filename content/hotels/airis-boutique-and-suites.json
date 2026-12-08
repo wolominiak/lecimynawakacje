@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:airis boutique and suites",
+ "slug": "airis-boutique-and-suites",
+ "name": "Airis Boutique And Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Kato Daratso"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/kato-daratso/airis-boutique-and-suites-pl/2941/543_agrherctjs_988158-244.jpg",
+ "city": "Kato Daratso",
+ "intro": [
+  "Airis Boutique And Suites to nowoczesny, kameralny obiekt typu boutique położony w miejscowości Kato Daratso na Kretze. Hotel znajduje się w spokojnej okolicy, niedaleko Chanii, co czyni go dobrą bazą wypadową do zwiedzania zachodniej części wyspy.",
+  "Obiekt jest przeznaczony wyłącznie dla dorosłych, co zapewnia kameralną i relaksującą atmosferę. Jest to propozycja polecana przede wszystkim dla par oraz osób szukających spokojnego wypoczynku z dala od dużych i głośnych resortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 150-300 metrów od publicznej, piaszczystej plaży Agioi Apostoli z łagodnym wejściem do morza. Dojście na plażę zajmuje około 3 minut spacerem. Odległość do międzynarodowego lotniska w Chanii wynosi około 18 km, a do historycznego centrum Chanii jest około 4-6 km, z łatwym dojściem do przystanku lokalnego autobusu."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt składa się z jednego głównego budynku bez wind i oferuje około 57-59 pokoi w typach Twin/Double oraz Suites. Każdy pokój posiada klimatyzację, telewizor z płaskim ekranem, sejf, zestaw do parzenia kawy i herbaty, minilodówkę oraz łazienkę z prysznicem i suszarką do włosów. Standardowym uzupełnieniem jest także prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości pozostaje restauracja główna oraz bar przy basenie. Ze względu na butikowy profil obiektu, hotel nie oferuje tradycyjnej formuły All Inclusive, a dostępne opcje wyżywienia to głównie śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się zewnętrzny basen sezonowy, czynny zazwyczaj od końca kwietnia do końca października. Hotel nie posiada zjeżdżalni, aquaparku, krytego basenu ani animacji, stawiając na całkowity spokój. Dla aktywnych przygotowano małą siłownię oraz strefę masażu i SPA wymagającą wcześniejszej rezerwacji."
+  }
+ ],
+ "pros": [
+  "Nowoczesny i czysty wystrój",
+  "Bliskość ładnych, piaszczystych plaż",
+  "Kameralna atmosfera Adults Only",
+  "Miła i pomocna obsługa",
+  "Dogodne połączenie autobusowe z Chanią"
+ ],
+ "cons": [
+  "Brak windy w budynku",
+  "Mały teren i niewielki basen",
+  "Brak tradycyjnej formuły All Inclusive",
+  "Brak animacji i rozrywek dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Agioi Apostoli oddalona jest o około 150-300 metrów, co zajmuje około 3 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Chanii wynosi około 18 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only) i nie posiada infrastruktury dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Iridos 134, Daratsos 731 00",
+ "adultsOnly": true,
+ "airportKm": 18,
+ "airportName": "Lotnisko Chania",
+ "amenities": [
+  "Wi-Fi",
+  "Parking",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "SPA"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agioi Apostoli / Makrys Tichos",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 5,
+ "goodFor": [
+  "dorośli",
+  "pory",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Twin/Double",
+  "Suites"
+ ],
+ "rooms": 58,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.5134,
+  "lon": 24.0044,
+  "src": "web"
+ },
+ "sources": [
+  "airissuites.gr",
+  "google.gr",
+  "rome2rio.com",
+  "travelbyinterest.com",
+  "expedia.com",
+  "boutique-hotel.gr",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}

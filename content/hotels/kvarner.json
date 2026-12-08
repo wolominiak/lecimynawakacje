@@ -1,0 +1,129 @@
+{
+ "id": "x:chorwacja:kvarner",
+ "slug": "kvarner",
+ "name": "Kvarner",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Istria",
+  "Opatija"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/istrie/opatija/kvarner/1476/de5f57b5f61e93c0c6724-244.jpg",
+ "city": "Opatija",
+ "intro": [
+  "Hotel Kvarner to najstarszy obiekt turystyczny na wschodnim wybrzeżu Adriatyku, zlokalizowany w malowniczej miejscowości Opatija na Istrii. Znajduje się bezpośrednio przy słynnej nadmorskiej promenadzie Lungomare oraz parku im. sw. Jakuba, w samym centrum miasta nad Zatoką Kvarner.",
+  "Ten historyczny budynek neoklasycystyczny z 1884 roku oferuje unikalny klimat w stylu belle époque i jest polecany przede wszystkim dla par, miłośników historii oraz osób poszukujących spokojnego wypoczynku w otoczeniu zabytkowej architektury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy morzu, tuż obok reprezentacyjnej promenady Lungomare oraz w ścisłym centrum Opatii. Najbliższa plaża składa się z betonowych platform kąpielowych, skałek oraz niewielkich fragmentów żwirowych, co jest typowe dla tego regionu. Odległość do portu lotniczego Rijeka wynosi około 40-43 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje pokojami typu standard oraz superior, z których część oferuje bezpośredni widok na park lub zatokę Kvarner, a także balkony. W każdym pokoju znajduje się klimatyzacja, telewizor satelitarny, łazienka z wanną lub prysznicem, telefon, sejf oraz minibar. Wnętrza łączą historyczny charakter z podstawowymi udogodnieniami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna, restauracja a la carte, bar przy basenie oraz kawiarnia z tarasem widokowym na morze. Standardowa oferta biur podróży obejmuje najczęściej śniadania lub śniadania i obiadokolacje. Hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny z wodą morską. Goście mogą korzystać ze strefy wellness i spa o nazwie Revital Zone, która oferuje zabiegi oraz sauny. Na miejscu dostępne jest bezpłatne Wi-Fi, natomiast hotel nie posiada aquaparku ani bogatego zaplecza sportowego."
+  },
+  {
+   "title": "Dla dzieci i rodziny",
+   "text": "Hotel nie jest dedykowany rodzinom z dziećmi, ponieważ brakuje tu rozbudowanej infrastruktury dla najmłodszych. W obiekcie nie ma aquaparku, zjeżdżalni, dedykowanych stref dziecięcych ani stałego programu animacyjnego. Obiekt nie jest również hotelem tylko dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Unikalny, historyczny klimat z 1884 roku",
+  "Doskonała lokalizacja w centrum i przy promenadzie",
+  "Wspaniałe widoki na Zatokę Kvarner",
+  "Dostęp do strefy spa i basenu z wodą morską"
+ ],
+ "cons": [
+  "Wiekowy charakter obiektu miejscami wymagający odświeżenia",
+  "Ograniczone udogodnienia dla rodzin z dziećmi",
+  "Brak formuły All Inclusive",
+  "Plaża w formie betonowych platform i skałek"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel leży bezpośrednio przy morzu, przy nadmorskiej promenadzie Lungomare. Plaże mają charakter betonowych platform i skałek."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższy port lotniczy Rijeka oddalony jest o około 40-43 kilometry od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, oferuje natomiast basen zewnętrzny z wodą morską."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma ograniczone udogodnienia dla rodzin z dziećmi. Brak tu animacji, mini klubu oraz stref dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Ulica Pava Tomašića 2, 51410 Opatija",
+ "adultsOnly": false,
+ "airportKm": 41.5,
+ "airportName": "Rijeka (RJK)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Sauna",
+  "Restauracje",
+  "Bary",
+  "Wi-Fi",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Kvarner",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "betonowa platforma, skałki, żwir",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "miłośnicy historii",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1884,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, telewizorem, sejfem i minibarem",
+  "Pokoje superior z widokiem na park lub zatokę oraz balkonem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 45.3347215,
+  "lon": 14.3076502,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "historichotelsthenandnow.com",
+  "culturalheritageonline.com",
+  "mapy.com",
+  "h-rez.com",
+  "total-croatia-news.com",
+  "google.com.gh"
+ ],
+ "updated": "2026-12-08"
+}

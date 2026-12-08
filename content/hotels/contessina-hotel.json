@@ -1,0 +1,133 @@
+{
+ "id": "x:grecja:contessina hotel",
+ "slug": "contessina-hotel",
+ "name": "Contessina Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Tsilivi"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/tsilivi/contessina-hotel-pl/9868/c6b8bdf45c3d0206ea633c0d5deb7223_1-244.jpg",
+ "city": "Tsilivi",
+ "intro": [
+  "Contessina Hotel to pięciogwiazdkowy obiekt położony w miejscowości Tsilivi na wyspie Zakynthos w Grecji. Kompleks składa się z trzech budynków otaczających strefę basenową i wyróżnia się nowoczesnym designem w stylu butikowym.",
+  "Hotel znajduje się w dogodnej lokalizacji blisko centrum miasteczka oraz plaży. Jest polecany zarówno dla par szukających spokojnego wypoczynku, jak i dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 80 do 200 metrów od publicznej, piaszczystej plaży Tsilivi Beach, która posiada wyróżnienie Błękitnej Flagi. Dojście na plażę zajmuje kilka minut spacerem. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje typu Classic, Superior, Executive, Suite oraz Loft. Każdy pokój wyposażony jest w indywidualnie sterowaną klimatyzację, telewizor, sejf, lodówkę lub minibar, ekspres do kawy oraz zestaw do parzenia kawy i herbaty. Do dyspozycji gości jest także balkon lub taras oraz łazienka z prysznicem, szlafrokami, kapciami i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna Veggera oraz bary przy basenie serwujące przekąski i koktajle. Standardowe opcje wyżywienia to śniadania lub śniadania i obiadokolacje, a dostępność formuły All Inclusive zależy od oferty biura podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z kilku odkrytych basenów zewnętrznych oraz strefy spa i wellness, która obejmuje saunę, masaże i gabinet odnowy biologicznej. Dla osób dbających o formę przygotowano siłownię i klub fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzielone brodziki i baseny dla dzieci, plac zabaw oraz bezpłatny mini klub. Na terenie hotelu prowadzone są również łagodne animacje."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoka estetyka w stylu butikowym",
+  "Bliskość plaży oraz centrum Tsilivi",
+  "Czystość i miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Wyższe ceny adekwatne do standardu pięciu gwiazdek",
+  "Plaża jest ogólnodostępna, a leżaki i parasole są płatne",
+  "Sporadyczne niedogodności w obsłudze aplikacji hotelowych"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 80 do 200 metrów od piaszczystej plaży Tsilivi Beach."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Zakynthos wynosi około 8 do 10 kilometrów."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje m.in. brodziki, plac zabaw, bezpłatny mini klub oraz łagodne animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu oraz w pokojach."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, Contessina Hotel jest obiektem ogólnodostępnym, w przeciwieństwie do pobliskiego siostrzanego hotelu Contessina Suites & Spa."
+  }
+ ],
+ "address": "Tsilivi 291 00, Grecja",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Dionysios Solomos",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "siłownia",
+  "baseny",
+  "restauracja",
+  "bary",
+  "mini klub",
+  "plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Tsilivi (Planos)",
+ "bars": 2,
+ "beachDistanceM": 140,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "szukający spokojnego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Superior",
+  "Executive",
+  "Suite",
+  "Loft"
+ ],
+ "rooms": 177,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8165836,
+  "lon": 20.8652478,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "travelweekly.com",
+  "gtp.gr",
+  "discovergreece.com",
+  "britishairways.com",
+  "steller.co",
+  "expedia.com",
+  "michelin.com"
+ ],
+ "updated": "2026-12-08"
+}

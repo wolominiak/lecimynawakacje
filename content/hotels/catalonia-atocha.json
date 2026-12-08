@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:catalonia atocha",
+ "slug": "catalonia-atocha",
+ "name": "Catalonia Atocha",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/catalonia-atocha-pl/9817/ca2c2cfe0c9c6546eb8ec-244.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Catalonia Atocha to czterogwiazdkowy hotel położony w centrum Madrytu, w dzielnicy Cortes, przy ulicy Calle de Atocha 81. Obiekt mieści się w historycznym budynku z początków XX wieku, który zachował neoklasyczną fasadę i oferuje swoim gościom zakwaterowanie w 138 pokojach.",
+  "Hotel jest polecany głównie dla par oraz turystów, którzy planują zwiedzanie miasta i poszukują bazy noclegowej blisko głównych atrakcji. Obiekt akceptuje rodziny z dziećmi oraz zwierzęta domowe."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Madrytu, niedaleko stacji metra Antón Martín oraz najważniejszych muzeów, takich jak Prado czy Reina Sofia. Odległość od portu lotniczego Madryt-Barajas wynosi około 15 do 21 kilometrów. Do ścisłego centrum miasta można dojść w kilka minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe typu Double lub Twin, pokoje rodzinne oraz suity. Wybrane opcje posiadają prywatny mały basen lub taras. W każdym pokoju znajduje się klimatyzacja, łazienka z prysznicem lub wanną, telewizor Smart TV z Chromecastem, sejf, minibar oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni lokalnej i hiszpańskiej oraz bar i snack bar. Codziennie rano podawane są śniadania w formie bufetu z pokazami gotowania na żywo. Hotel nie oferuje formuły all inclusive, a maksymalna dostępna opcja wyżywienia to śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się sezonowy, mały basen odkryty typu plunge pool, który jest czynny od maja do października. Goście mogą również korzystać ze strefy wellness z masażami, płatnej strefy spa oraz siłowni. W obiekcie nie ma animacji, aquaparku ani mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w centrum blisko stacji metra i muzeów",
+  "Taras na dachu z basenem i widokiem na miasto",
+  "Pomocny personel i wysoki poziom czystości",
+  "Bezpłatne WiFi na terenie obiektu"
+ ],
+ "cons": [
+  "Mniejsze pokoje od strony dziedzińca z ograniczonym dostępem światła",
+  "Hałas dochodzący z ulicy w niektórych pokojach",
+  "Brak opcji wyżywienia all inclusive",
+  "Brak windy bezpośrednio przy wyjściu z metra utrudniający wnoszenie bagażu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu na lotnisko?",
+   "a": "Odległość od portu lotniczego Madryt-Barajas wynosi około 15 do 21 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest plaża?",
+   "a": "Nie, hotel znajduje się w śródlądowym mieście Madryt i nie posiada dostępu do plaży."
+  },
+  {
+   "q": "Czy obiekt oferuje wyżywienie all inclusive?",
+   "a": "Nie, w ofercie dostępne jest wyżywienie maksymalnie do śniadań."
+  },
+  {
+   "q": "Czy na terenie hotelu działa aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni, znajduje się tu jedynie mały, sezonowy basen na dachu."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne bezpłatne WiFi?",
+   "a": "Tak, hotel zapewnia bezpłatne WiFi dla swoich gości."
+  }
+ ],
+ "address": "Calle de Atocha 81, 28012 Madryt, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Madryt-Barajas",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Siłownia",
+  "Spa",
+  "Basen na dachu",
+  "Restauracja",
+  "Bar",
+  "Akceptacja zwierząt"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cortes",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1900,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje rodzinne",
+  "Suity (wybrane z prywatnym małym basenem lub tarasem)"
+ ],
+ "rooms": 138,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4119257,
+  "lon": -3.6977945,
+  "src": "osm"
+ },
+ "sources": [
+  "cataloniahotels.com",
+  "google.com.ng",
+  "travelweekly.com",
+  "travelocity.com",
+  "booking.com",
+  "trivago.com",
+  "businesstravelnews.com",
+  "google.com"
+ ],
+ "updated": "2026-12-08"
+}

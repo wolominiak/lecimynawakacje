@@ -1,0 +1,123 @@
+{
+ "id": "x:cypr:crystallo apartments",
+ "slug": "crystallo-apartments",
+ "name": "Crystallo Apartments",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Pafos",
+  "Pafos"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/kypr/zapadni-kypr/pafos/crystallo-apartments/2351/502433015481dd8655ecc-244.jpg",
+ "city": "Pafos",
+ "intro": [
+  "Crystallo Apartments to obiekt o charakterze aparthotelu położony w Pafos na Cyprze, w dzielnicy Kato Pafos. Obiekt oferuje niską zabudowę i znajduje się w pobliżu wybrzeża oraz lokalnego centrum turystycznego.",
+  "Hotel jest polecany głównie dla par oraz osób, które szukają niedrogiej bazy wypadowej do samodzielnego zwiedzania i przygotowywania posiłków. Nie jest to obiekt typu Adults Only."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 300 do 400 metrów od morza i publicznej plaży o piaszczysto-żwirowym charakterze. Obiekt nie posiada własnej plaży, a znajdujące się tam leżaki i parasole są dodatkowo płatne. Odległość do ścisłego centrum oraz portu w Pafos wynosi około 1,3 do 1,6 kilometra."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się standardowe studia oraz apartamenty z jedną sypialnią. Każdy pokój wyposażony jest w aneks kuchenny z lodówką, kuchenką mikrofalową i przyborami kuchennymi. Do dyspozycji gości jest także łazienka z prysznicem, klimatyzacja, telewizor LCD oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt funkcjonuje głównie w oparciu o formułę bez wyżywienia z możliwością dokupienia śniadań, nie oferując klasycznego pakietu All Inclusive. Na terenie obiektu działa bar przekąskowy przy basenie, który serwuje napoje i drobne posiłki."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden odkryty basen ze słodką wodą. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Na miejscu nie ma również profesjonalnej siłowni, klasycznego SPA, mini klubu dla dzieci ani zorganizowanych animacji."
+  }
+ ],
+ "pros": [
+  "Spokojna i świetna lokalizacja blisko plaży, sklepów oraz atrakcji",
+  "Przestronne pokoje z aneksami kuchennymi",
+  "Miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Skromne zaplecze rekreacyjne i basenowe",
+  "Starsze wyposażenie niektórych wnętrz",
+  "Brak klasycznej oferty All Inclusive oraz basenu podgrzewanego",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od morza i publicznej plaży wynosi około 300 do 400 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Pafos wynosi około 10 do 17 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, a na terenie znajduje się tylko jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani zorganizowanych animacji, ale oferuje przestronne apartamenty z aneksami kuchennymi."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Ikarou 2, 8041 Pafos",
+ "adultsOnly": false,
+ "airportKm": 13.5,
+ "airportName": "Pafos",
+ "amenities": [
+  "Wi-Fi",
+  "Wypożyczalnia samochodów",
+  "Wypożyczalnia rowerów",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kato Pafos",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.45,
+ "goodFor": [
+  "pary",
+  "osoby szukające bazy wypadowej do zwiedzania"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1988,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2012,
+ "restaurants": 0,
+ "roomTypes": [
+  "Standard Studios",
+  "Superior Studios",
+  "Apartments z jedną sypialnią"
+ ],
+ "rooms": 21,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 34.7675,
+  "lon": 32.4175,
+  "src": "web"
+ },
+ "sources": [
+  "thomascook.com",
+  "reserving.com",
+  "cyprusapartments.com",
+  "expedia.co.uk",
+  "zenhotels.com",
+  "hotels-in-paphos.com",
+  "hotels.com",
+  "crystalloapartments.com"
+ ],
+ "updated": "2026-12-08"
+}

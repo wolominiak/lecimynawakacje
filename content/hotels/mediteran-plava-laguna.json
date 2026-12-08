@@ -1,0 +1,120 @@
+{
+ "id": 20086,
+ "slug": "mediteran-plava-laguna",
+ "name": "Mediteran Plava Laguna",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Istria",
+  "Porec"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001807922-570-428.jpg",
+ "city": "Poreč",
+ "intro": [
+  "Mediteran Plava Laguna to duży hotel położony w Chorwacji, w malowniczej dzielnicy Plava Laguna w mieście Poreč na Istrii. Obiekt usytuowany jest na wzniesieniu otoczonym lasem cedrowym i dębowym, niedaleko urokliwej zatoki.",
+  "Hotel oferuje wypoczynek dla rodzin z dziećmi, par oraz osób ceniących aktywny wypoczynek blisko natury. Znajduje się w dogodnej odległości zarówno od plaży, jak i od historycznego centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel oddalony jest od plaży o około 100 do 300 metrów, na którą można dojść spacerem przez teren zielony. Plaża w okolicy jest publiczna i kamienista, z wybetonowanymi platformami do opalania oraz trawnikami. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W wielopiętrowym budynku znajduje się około 693 pokoi, w tym pokoje jednoosobowe, dwusobowe standardowe oraz typu superior z widokiem na park lub morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, biurko, telefon oraz większość posiada balkon. Sejf dostępny jest za dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny ze słodką wodą oraz wydzielony brodzik dla dzieci z podgrzewaną wodą morską, przy których leżaki i parasole są bezpłatne. W obiekcie nie ma zjeżdżalni ani aquaparku. Dostępna jest płatna strefa wellness oraz bogate zaplecze sportowe w pobliżu, takie jak korty tenisowe, mini golf i siatkówka plażowa."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi. Na najmłodszych czeka wydzielony brodzik z podgrzewaną wodą morską, mini klub oraz dzienne i wieczorne programy animacyjne."
+  }
+ ],
+ "pros": [
+  "Urokliwa i spokojna lokalizacja w otoczeniu zieleni",
+  "Bliskość morza i plaży",
+  "Urozmaicone jedzenie",
+  "Dobre opinie o czystości i obsłudze"
+ ],
+ "cons": [
+  "Hałas w szczycie sezonu w pokojach blisko basenu lub animacji",
+  "Pokoje bywają mniejsze",
+  "Dodatkowe opłaty za leżaki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 100-300 metrów, dojście prowadzi spacerem przez teren zielony."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to port lotniczny Pula oddalony o około 60 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest basen zewnętrzny i brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik, mini klub oraz animacje dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ul. Plava laguna 1, 52440 Poreč, Chorwacja",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Port lotniczy Pula",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "brodzik dla dzieci",
+  "restauracja",
+  "bary",
+  "mini klub",
+  "animacje",
+  "wellness"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Plava Laguna",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "kamienista z platformami",
+ "centerKm": 2,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwusobowe klasyczne/standardowe",
+  "pokoje typu superior z widokiem na park lub morze"
+ ],
+ "rooms": 693,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 45.2126022,
+  "lon": 13.595721,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com"
+ ],
+ "updated": "2026-12-08"
+}

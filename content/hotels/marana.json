@@ -1,0 +1,129 @@
+{
+ "id": "x:wlochy:marana",
+ "slug": "marana",
+ "name": "Marana",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia",
+  "Costa Smeralda/Golfo di Marinella"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/costa-smeralda-golfo-di-marinella/marana/iscina_hotel_marana_3.jpg",
+ "city": "Golfo Aranci",
+ "intro": [
+  "Hotel Marana położony jest na Sardynii w miejscowości Golfo Aranci, w malowniczej zatoce Golfo di Marinella na wybrzeżu Costa Smeralda. Obiekt charakteryzuje się nowoczesną, kameralną zabudową otoczoną śródziemnomorskim ogrodem.",
+  "Jest to kameralny hotel butikowy oferujący 64 pokoje, polecany zarówno dla par, jak i dla rodzin z dziećmi poszukujących spokojnego wypoczynku w pobliżu morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości 300 do 500 metrów od plaży, do której można dojść w około 5-7 minut ścieżką przez teren zielony. Goście mają do dyspozycji piaszczystą plażę Spiaggia di Marinella oraz wydzieloną strefę plażową z bezpłatnymi leżakami i parasolami. Odległość do najbliższego lotniska w Olbii wynosi około 12-16 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 64 pokojami rozmieszczonymi na kilku kondygnacjach. W ofercie znajdują się pokoje typu Superior, Junior Suite oraz Suite, z których wybrane posiadają widok na ogród, basen lub morze oraz prywatny basen lub jacuzzi. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, sejf, bezpłatne Wi-Fi oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca śniadania w formie bufetu oraz dania kuchni lokalnej i międzynarodowej. Do dyspozycji gości jest również bar oraz snack bar. W niektórych opiniach goście zwracali uwagę na ograniczoną różnorodność dań ciepłych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen oraz taras słoneczny wyposażony w leżaki. W obiekcie dostępne są usługi wellness i zabiegi kosmetyczne oraz wanna z hydromasażem. W okolicy można korzystać z wypożyczalni rowerów oraz uprawiać sporty wodne, takie jak nurkowanie czy windsurfing."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany do przyjmowania rodzin z dziećmi i nie jest obiektem typu adults-only. Z myślą o najmłodszych gościach na terenie obiektu przygotowano plac zabaw."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko piaszczystej plaży",
+  "Kameralny i nowoczesny charakter obiektu",
+  "Pomocny personel i wysoki poziom czystości",
+  "Smaczne śniadania"
+ ],
+ "cons": [
+  "Ograniczona różnorodność dań ciepłych w menu bufetowym",
+  "Brak basenów krytych i podgrzewanych",
+  "Odległość do plaży wymagająca kilkuminutowego spaceru"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-500 metrów od hotelu, co zajmuje około 5-7 minut spaceru."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Najbliższe lotnisko w Olbii oddalone jest o około 12-16 km, a dojazd samochodem zajmuje 20-25 minut."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, na terenie hotelu znajduje się zewnętrzny basen, ale obiekt nie posiada aquaparku."
+  }
+ ],
+ "address": "Località Punta Marana, Golfo di Marinella, 07020 Golfo Aranci (SS), Włochy",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Port lotniczy Olbia-Costa Smeralda",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Wi-Fi",
+  "Plac zabaw",
+  "Spa i wellness",
+  "Jacuzzi",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Golfo di Marinella / Punta Marana",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior (Double Room) z klimatyzacją, łazienką i balkonem",
+  "Junior Suite z wyposażeniem standardowym i wybranym widokiem",
+  "Suite z opcją prywatnego basenu lub jacuzzi"
+ ],
+ "rooms": 64,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.6544648,
+  "lon": 9.4426329,
+  "src": "osm"
+ },
+ "sources": [
+  "maranahotel.com",
+  "booking.com",
+  "trivago.com",
+  "google.com",
+  "hotels.com",
+  "charmingitaly.com",
+  "agoda.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-08"
+}

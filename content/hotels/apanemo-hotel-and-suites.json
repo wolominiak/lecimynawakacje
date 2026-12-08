@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:apanemo hotel and suites",
+ "slug": "apanemo-hotel-and-suites",
+ "name": "Apanemo Hotel And Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Akrotiri"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/akrotiri/apanemo-hotel-and-suites-pl/2588/1129bc30968dfaeaa7e3dcc996a24e6c_apanemo-244.jpg",
+ "city": "Akrotiri",
+ "intro": [
+  "Apanemo Hotel And Suites to trzygwiazdkowy obiekt położony w malowniczej miejscowości Akrotiri na Santorini w Grecji. Hotel usytuowany jest na klifie, co zapewnia spektakularne widoki na kalderę oraz wulkan.",
+  "Kompleks został zaprojektowany w stylu tradycyjnej wioski z cykladzką niską zabudową. Obiekty tego typu są polecane głównie dla par oraz osób poszukujących spokojnego wypoczynku w otoczeniu unikalnych krajobrazów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 500 metrów od centrum miejscowości Akrotiri. Najbliższe lotnisko na Santorini oddalone jest o około 10 do 12 kilometrów. Dojście do najbliższych plaż, takich jak Caldera Beach czy Red Beach, wynosi około 1 do 2 kilometrów. Są to naturalne, piaszczysto-żwirowe plaże publiczne."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "W ofercie hotelu znajdują się pokoje standardowe, suity tradycyjne, suity typu executive oraz wille wyposażone w prywatne małe baseny. Wszystkie pokoje posiadają klimatyzację, telewizor, lodówkę, łazienkę z prysznicem lub wanną, suszarkę do włosów oraz balkon lub taras z widokiem na morze i kalderę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest główny basen trzypoziomowy typu infinity oraz brodzik dla dzieci. Obiekt oferuje także jacuzzi oraz zabiegi spa i masaże. Na terenie hotelu nie ma animacji, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie kompleksu funkcjonuje sala śniadaniowa oraz bar. Hotel serwuje śniadania w wariancie kontynentalnym i nie posiada w swojej ofercie pakietu All Inclusive."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na kalderę i morze",
+  "Malowniczy basen infinity",
+  "Spokojna okolica sprzyjająca relaksowi",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Oddalenie od głównych atrakcji i plaż",
+  "Konieczność wynajęcia samochodu lub quada",
+  "Silne wiatry występujące na klifie",
+  "Specyficzne, strome schody w niektórych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do najbliższych plaż, takich jak Red Beach lub Caldera Beach, wynosi około 1,5 do 2 kilometrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy na Santorini oddalony jest od hotelu o około 10-12 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i posiada brodzik, jednak nie oferuje animacji ani mini klubu."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Akrotiri, 84700 Santorini",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port lotniczy Santorini",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Jacuzzi",
+  "Spa",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kaldera Akrotiri",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "suity tradycyjne",
+  "suity typu executive",
+  "wille z prywatnymi basenami"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3586389,
+  "lon": 25.3956111,
+  "src": "web"
+ },
+ "sources": [
+  "apanemo.com",
+  "booking.com",
+  "expedia.com",
+  "google.com",
+  "santorinibesthotels.com",
+  "grhotels.gr",
+  "adorehotels.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-08"
+}

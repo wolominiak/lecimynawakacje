@@ -1,0 +1,113 @@
+{
+ "id": "x:grecja:divelia",
+ "slug": "divelia",
+ "name": "Divelia",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Perissa"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/perissa/divelia-pl/9541/9db003cc959db944a04ce038711d509b_1-244.jpg",
+ "city": "Perissa",
+ "intro": [
+  "Divelia to kameralny hotel o tradycyjnym cykladzkim charakterze, położony w Grecji na wyspie Santorini, w miejscowości Perissa. Obiekt znajduje się w spokojnej okolicy pomiędzy Perissą a Perivolosem, oferując łącznie 19 pokoi i apartamentów.",
+  "Hotel jest polecany głównie dla par oraz rodzin z dziećmi szukających spokojnego wypoczynku w pobliżu czarnej, wulkanicznej plaży. Obiekt akceptuje gości w każdym wieku i zapewnia kameralną atmosferę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w spokojnej okolicy w miejscowości Perissa na Santorini, około 13-14 km od międzynarodowego lotniska. Do ścisłego centrum i głównego placu Perissy jest około 600-700 metrów. Słynna czarna plaża w Perissie oddalona jest od obiektu o około 350 metrów. Jest to plaża publiczna, piaszczysto-żwirowa, na której leżaki i parasole są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje łącznie 19 pokoi i apartamentów urządzonych w tradycyjnym stylu. W ofercie znajdują się pokoje dwuosobowe, takie jak Comfort czy Elite, oraz większe apartamenty rodzinne. Każdy pokój wyposażony jest w klimatyzację, balkon lub prywatną werandę z zestawem wypoczynkowym, telewizor, lodówkę, ekspres do kawy lub czajnik oraz łazienkę z prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden sezonowy basen zewnętrzny zlokalizowany na terenie obiektu. Przy basenie działa bar serwujący przekąski i napoje. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni, aquaparku ani animacji."
+  },
+  {
+   "title": "Usługi i wyżywienie",
+   "text": "Obiekt oferuje śniadania podawane w formie bufetu lub kontynentalne, natomiast w ofercie nie ma formuły All Inclusive. Goście mogą korzystać z bezpłatnego Wi-Fi na terenie całego obiektu oraz wypożyczalni samochodów i skuterów. Hotel nie posiada dużej siłowni ani dedykowanej strefy spa."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i tradycyjny cykladzki styl",
+  "Bliskość słynnej czarnej plaży w Perissie",
+  "Miły i pomocny personel",
+  "Dobra czystość i relacja jakości do ceny"
+ ],
+ "cons": [
+  "Mały basen mogący się zatłoczyć w sezonie",
+  "Słaba izolacja akustyczna drzwi w pokojach",
+  "Plaża jest publiczna, a leżaki na niej są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża w Perissie oddalona jest od hotelu o około 350 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko na Santorini znajduje się w odległości około 13-14 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i nie jest obiektem tylko dla dorosłych, choć nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Perissa 847 00, Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 13.5,
+ "airportName": "Santorini International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Bar przy basenie",
+  "Wypożyczalnia samochodów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Perissa",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.65,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "pools": 1,
+ "privateBeach": false,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokoje dwuosobowe Comfort",
+  "Pokoje dwuosobowe Elite",
+  "Apartamenty rodzinne"
+ ],
+ "rooms": 19,
+ "spa": false,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "diveliahotel.gr",
+  "reserve-online.net",
+  "booking.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-08"
+}

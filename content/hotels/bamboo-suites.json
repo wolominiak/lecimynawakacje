@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:bamboo suites",
+ "slug": "bamboo-suites",
+ "name": "Bamboo Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Ixia i Ialyssos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/ixia-a-ialyssos/bamboo-suites/be49db7f7b3a6295bff04.jpg",
+ "city": "Ialyssos",
+ "intro": [
+  "Bamboo Suites to kameralny, rodzinny hotel butikowy o niskiej zabudowie z ogrodami, położony w miejscowości Ialyssos w regionie Ixia na wyspie Rodos w Grecji. Obiekt ma charakter spokojnego miejsca wypoczynkowego i jest przeznaczony wyłącznie dla osób dorosłych.",
+  "Hotel znajduje się około 500 metrów od piaszczysto-żwirowej plaży w Ixia oraz niedaleko centrum Ialyssos. Jest to propozycja polecana głównie dla par i osób szukających spokojnego urlopu bez dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w regionie Ixia i Ialyssos, pod adresem Iliadon 2-6. Odległość do ogólnodostępnej, piaszczysto-żwirowej plaży w Ixia wynosi około 500 metrów. Obiekt jest oddalony o około 9-10 km od międzynarodowego lotniska na Rodos oraz około 10 minut jazdy samochodem od Starego Miasta w Rodos."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 17 pokoi typu Junior Suite oraz Suite, z których niektóre oferują widok na basen lub góry, prywatne jacuzzi albo bezpośrednie wyjście na basen. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem, zestaw do parzenia kawy i herbaty, lodówkę, sejf, bezpłatne Wi-Fi oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest sezonowy odkryty basen ze słodką wodą oraz taras słoneczny wyposażony w leżaki i parasole. Na terenie obiektu znajduje się także wanna z hydromasażem oraz możliwość zamówienia usług masażu. Hotel nie posiada dużego zaplecza rekreacyjnego, aquaparku ani animacji."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na miejscu działa restauracja serwująca śniadania oraz dania kuchni śródziemnomorskiej. Do dyspozycji gości jest również bar przy basenie, w którym można zamówić przekąski oraz koktajle."
+  }
+ ],
+ "pros": [
+  "bardzo pomocna i miła obsługa oraz rodzinna atmosfera",
+  "wysoki poziom czystości na terenie całego obiektu",
+  "spokojna okolica sprzyjająca wypoczynkowi",
+  "nowoczesny i przytulny design"
+ ],
+ "cons": [
+  "brak rozbudowanej infrastruktury kurortowej i dużego terenu rekreacyjnego",
+  "brak aquaparku, animacji oraz zaplecza dla dzieci",
+  "plaża oddalona o około 500 metrów i ma charakter ogólnodostępny, a nie prywatny"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży w Ixia wynosi około 500 metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 9-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani animacji."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, jest to obiekt przeznaczony wyłącznie dla osób dorosłych (Adults Only)."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Iliadon 2-6, Ialyssos 85100",
+ "adultsOnly": true,
+ "airportKm": 9.5,
+ "airportName": "Międzynarodowy port lotniczy Rodos",
+ "amenities": [
+  "basen odkryty",
+  "jacuzzi",
+  "taras słoneczny",
+  "leżaki i parasole",
+  "bar przy basenie",
+  "restauracja",
+  "Wi-Fi",
+  "masaż"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ixia",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite",
+  "Suite"
+ ],
+ "rooms": 17,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.423886,
+  "lon": 28.2000102,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "google.gr",
+  "reserve-online.net",
+  "rhodesislandhotels.com",
+  "easyjet.com",
+  "rhodeshotel24.com",
+  "lesboutiquehotels.com",
+  "discovergreece.com"
+ ],
+ "updated": "2026-12-08"
+}

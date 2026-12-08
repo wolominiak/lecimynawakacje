@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:bordoy continental don antonio",
+ "slug": "bordoy-continental-don-antonio",
+ "name": "Bordoy Continental Don Antonio",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Paguera"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/paguera/bordoy-continental-don-antonio/e004232c272d946d5984270dd12da7e8_2.jpg",
+ "city": "Paguera",
+ "intro": [
+  "Hotel Bordoy Continental Don Antonio położony jest w miejscowości Paguera na Majorce, w spokojnej, zalesionej okolicy na wzniesieniu. Obiekt oferuje gościom 151 pokoi usytuowanych w głównym budynku.",
+  "Obiekt chętnie wybierany jest przez pary oraz osoby szukające spokojnego wypoczynku w otoczeniu natury, a także przez miłośników golfa. Hotel nie jest obiektem wyłącznie dla dorosłych i posiada udogodnienia dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 25-30 km od lotniska w Palma de Mallorca oraz 600-700 metrów od centrum Paguera. Do publicznych plaż piaszczystych jest stąd około kilkunastominutowy spacer, a w sezonie kursuje bezpłatny hotelowy bus. Plażowanie wiąże się z korzystaniem z serwisów plażowych dostępnych za opłatą."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje typu Standard Double, Twin, Triple, Quadruple, a także wersje z widokiem na morze lub basen. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, telewizor, sejf oraz balkon lub taras. Goście mogą korzystać także z bezpłatnego Wi-Fi na terenie całego obiektu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania kuchni międzynarodowej i śródziemnomorskiej w formie bufetu oraz bar przy basenie. Dostępne są różne warianty wyżywienia, w tym śniadania, śniadania z obiadokolacjami oraz formuła All Inclusive."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Do dyspozycji gości są dwa odkryte baseny zewnętrzne z tarasem słonecznym oraz jeden basen kryty, podgrzewany. Dla miłośników relaksu przygotowano strefę spa z jacuzzi, sauną i ofertą masaży oraz całodobową siłownię."
+  }
+ ],
+ "pros": [
+  "Piekne panoramiczne widoki na morze i okoliczne wzgórza",
+  "Smaczne i urozmaicone posiłki",
+  "Spokojna i cicha okolica w otoczeniu natury",
+  "Miły i pomocny personel"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu wymagające marszu pod górę",
+  "Oddalenie od bezpośredniej linii plaży",
+  "Plaże są publiczne i leżaki są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości kilkunastominutowego spaceru. Hotel zapewnia dla wygody gości bezpłatny bus."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z lotniska w Palma de Mallorca wynosi około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada plac zabaw dla dzieci i nie jest obiektem tylko dla dorosłych, choć jego głównym atutem jest spokojny charakter."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "W faktach nie wspomniano o aquaparku, hotel dysponuje dwoma basenami zewnętrznymi i jednym krytym."
+  }
+ ],
+ "address": "Carrer Bonavida 11, 07160 Paguera (Calvià), Illes Balears",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Jacuzzi",
+  "Basen kryty",
+  "Baseny zewnętrzne",
+  "Bezpłatny bus na plażę"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Paguera",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.65,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "miłośnicy golfa",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double",
+  "Twin",
+  "Triple",
+  "Quadruple",
+  "Sea View"
+ ],
+ "rooms": 151,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5445,
+  "lon": 2.4502,
+  "src": "web"
+ },
+ "sources": [
+  "bordoyhotels.com",
+  "planetofhotels.com",
+  "kayak.com",
+  "guestreservations.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}

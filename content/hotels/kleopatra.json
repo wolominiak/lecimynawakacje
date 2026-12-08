@@ -1,0 +1,123 @@
+{
+ "id": 272699,
+ "slug": "kleopatra",
+ "name": "Kleopatra",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Ulcinj"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/kleopatra-basen-teren-hotelu-obiekt-1867311632-570-428.jpg",
+ "city": "Ulcinj",
+ "intro": [
+  "Hotel Kleopatra to kameralny i rodzinny obiekt położony w Czarnogórze, w miejscowości Ulcinj, w malowniczej dzielnicy Pinjesh. Hotel usytuowany jest na wzniesieniu, dzięki czemu roztacza się z niego widok na morze.",
+  "Obiekt oferuje spokojną atmosferę i jest prowadzony w rodzinnym stylu. To odpowiedni wybór dla par oraz osób, które szukają wypoczynku z dala od zgiełku, a jednocześnie blisko historycznego centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży na wzgórzu w dzielnicy Pinjesh, około 1 km od historycznego centrum Ulcinja. Najbliższa piaszczysta plaża Mala Plaža znajduje się w odległości około 950 metrów do mili od obiektu. Jest to plaża ogólnodostępna miejska, a w okolicy trzeba liczyć się z koniecznością pokonywania podejść w drodze powrotnej z plaży lub centrum."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 15 pokoi, w tym pokoje dwuosobowe, trzyosobowe, czteroosobowe oraz apartamenty. Standardowe wyposażenie obejmuje klimatyzację, łazienkę, telewizor z kanałami satelitarnymi, lodówkę oraz balkon, a wybrane jednostki posiadają dodatkowo aneks kuchenny."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen zewnętrzny z tarasem słonecznym, który w opiniach gości jest chwalony za dostępność do późnych godzin wieczornych. W hotelu nie ma basenów krytych, podgrzewanych, zjeżdżalni, animacji ani mini klubu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W hotelu działa restauracja oraz bar serwujące dania kuchni tradycyjnej i międzynarodowej. W ofertach nie ma standardowego systemu all inclusive, a goście korzystają zazwyczaj ze śniadań lub wyżywienia częściowego."
+  }
+ ],
+ "pros": [
+  "miła i pomocna obsługa",
+  "czystość na terenie obiektu",
+  "smaczne śniadania",
+  "ładny widok na morze z położonego na wzgórzu obiektu",
+  "basen dostępny do późnych godzin wieczornych"
+ ],
+ "cons": [
+  "wzgórzyste położenie wymagające pokonywania podejść",
+  "oddalenie od linii brzegowej",
+  "brak dedykowanej strefy hotelowej na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Najbliższa piaszczysta plaża Mala Plaža znajduje się około 950 m - 1 milę od hotelu."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe porty lotnicze to Podgorica oddalona o ok. 74 km oraz Tivat oddalony o ok. 85-90 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu znajduje się tylko jeden odkryty basen zewnętrzny bez zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada animacji ani mini klubu dla dzieci, ale jest chętnie wybierany na spokojny wypoczynek."
+  },
+  {
+   "q": "Czy w obiekcie działa darmowe Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Rruga e Kosovës / Pinjesh b.b., 85360 Ulcinj",
+ "adultsOnly": false,
+ "airportKm": 74,
+ "airportName": "Port Lotniczy Podgorica",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "taras słoneczny",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Pinjesh",
+ "bars": 1,
+ "beachDistanceM": 950,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje 2-osobowe (double)",
+  "pokoje 3-osobowe (triple)",
+  "pokoje 4-osobowe (quadruple)",
+  "apartamenty"
+ ],
+ "rooms": 15,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 48.6820313,
+  "lon": 26.586888,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "hotelplanner.com",
+  "hkleopatra.com",
+  "trip.com",
+  "planetofhotels.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-08"
+}

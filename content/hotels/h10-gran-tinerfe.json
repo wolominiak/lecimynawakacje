@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:h10 gran tinerfe",
+ "slug": "h10-gran-tinerfe",
+ "name": "H10 Gran Tinerfe",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/h10-gran-tinerfe-pl/8586/18531ebbdca625a8997ea-244.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel H10 Gran Tinerfe to czterogwiazdkowy obiekt położony w miejscowości Costa Adeje na Teneryfie, bezpośrednio przy promenadzie oraz publicznej plaży El Bobo. Budynek ma jedenastopiętrową strukturę i działa od 1972 roku, a w 2009 roku przeszedł większy remont.",
+  "Obiekt funkcjonuje w formule tylko dla dorosłych, co zapewnia spokojną atmosferę wypoczynku. Jest przeznaczony głównie dla par, grup dorosłych oraz osób poszukujących noclegu blisko miejskiej infrastruktury i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy publicznej, piaszczystej plaży El Bobo, do której prowadzi bezpośrednie dojście piesze. Odległość od portu lotniczego Tenerife Sur wynosi około 15 do 20 kilometrów. Obiekt usytuowany jest tuż obok kasyna i blisko ścisłego centrum kurortu, co zapewnia łatwy dostęp do lokalnych atrakcji."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 11-piętrowym budynku znajduje się około 364 pokoi, w tym pokoje standardowe oraz wyższe kategorie, takie jak pokoje typu Privilege. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor z płaskim ekranem, minibar oraz balkon lub taras. Goście mogą korzystać także z sejfu, który często bywa dodatkowo płatny."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna oferująca posiłki w formie bufetu z elementami show cooking oraz restauracje a la carte. Do dyspozycji gości jest również kilka barów, w tym bar przy basenie oraz bar chill-out. Dostępna formuła All Inclusive obejmuje posiłki bufetowe oraz wybrane napoje alkoholowe i bezalkoholowe w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są trzy baseny zewnętrzne oraz dwa jacuzzis, przy czym wybrane baseny są podgrzewane w sezonie zimowym. Hotel nie posiada zjeżdżalni ani aquaparku, stawiając na spokojny wypoczynek. Program rozrywkowy obejmuje dzienne i wieczorne animacje realizowane przez zespół Blue Team."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży i w centrum kurortu",
+  "Ładne widoki na ocean z tarasów",
+  "Dobre śniadania i wysoki poziom czystości",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Dodatkowe opłaty za sejf, ręczniki basenowe i saunę",
+  "Miejscami starsza infrastruktura budynku",
+  "Możliwy hałas z otaczającej okolicy miejskiej",
+  "Plaża jest publiczna, a leżaki są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel leży bezpośrednio przy piaszczystej plaży El Bobo."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od portu lotniczego Tenerife Sur wynosi około 15 do 20 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych (wiek 18+)."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, Wi-Fi jest bezpłatne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  }
+ ],
+ "address": "Av. Rafael Puig Lluvina, 13, 38660 Costa Adeje, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 17.5,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Siłownia",
+  "Baseny zewnętrzne",
+  "Jacuzzi",
+  "Restauracja bufetowa",
+  "Bary",
+  "Kort tenisowy",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Adeje / Playa de las Américas",
+ "bars": 5,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy dorosłych",
+  "osoby szukające wypoczynku bez dzieci"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1972,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe Double",
+  "Pokoje z widokiem na basen lub morze",
+  "Pokoje Privilege z dodatkowymi świadczeniami"
+ ],
+ "rooms": 364,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0722273,
+  "lon": -16.7317817,
+  "src": "osm"
+ },
+ "sources": [
+  "h10hotels.com",
+  "travelweekly.com",
+  "aroundus.com",
+  "toptenerifehotels.com",
+  "hotelplanner.com",
+  "agoda.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}

@@ -1,0 +1,127 @@
+{
+ "id": 3158,
+ "slug": "topazio",
+ "name": "Topazio",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/topazio-basen-139391-570-428.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Hotel Topazio leży w portugalskiej Albufeirze, w regionie Algarve, w dzielnicy Areias de São João. Obiekt charakteryzuje się kameralną zabudową składającą się z budynku głównego oraz apartamentów i bungalowów, które gruntownie odnowiono w 2018 roku.",
+  "Obiekt jest polecany dla par, grup przyjaciół oraz osób szukających nocnego życia i bliskości plaży. Posiada profil przyjazny dorosłym i nastawiony na spokojny wypoczynek."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się ok. 450-500 metrów od publicznej, piaszczystej plaży Praia dos Aveiros oraz Praia da Oura. Leżaki i ręczniki plażowe są tam zazwyczaj płatne dodatkowo. Odległość od lotniska w Faro wynosi ok. 39-45 km, a od ścisłego centrum Albufeiry ok. 2,5-3 km. Słynna rozrywkowa ulica The Strip znajduje się zaledwie kilka kroków, około 100-300 metrów od obiektu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 85 pokojach gościnnych znajdują się pokoje standardowe Classic i Soul, pokoje superior oraz apartamenty i bungalowy Sunset i Chillout z aneksami kuchennymi wyposażonymi w lodówkę, kuchenkę mikrofalową, płytę grzewczą i naczynia. Standardowe wyposażenie obejmuje klimatyzację, telewizor LCD, sejf, zestaw do parzenia kawy i herbaty, łazienkę z suszarką oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt dysponuje salą śniadaniową oraz barem przy basenie serwującym przekąski i koktajle. W hotelu nie ma klasycznej oferty All Inclusive. Wyżywienie dostępne jest najczęściej w formule ze śniadaniami w formie bufetu lub bez wyżywienia dla osób korzystających z pokoi z aneksem kuchennym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen sezonowy ze strefą relaksu. W hotelu nie ma basenów podgrzewanych i krytych, zjeżdżalni, aquaparku, strefy dla dzieci, miniklubu ani animacji. Obiekt nie posiada pełnowymiarowego spa ani siłowni, jednak na zamówienie dostępny jest gabinet masażu i zabiegi kosmetyczne."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i ulicy The Strip",
+  "Gruntownie odnowione wnętrza",
+  "Pokoje z aneksami kuchennymi",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Kameralny charakter"
+ ],
+ "cons": [
+  "Hałas dochodzący nocą z pobliskich klubów i ulicy",
+  "Brak klasycznej oferty All Inclusive",
+  "Brak zaplecza sportowo-rekreacyjnego i animacji",
+  "Plaża jest publiczna, a leżaki są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 450-500 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Faro wynosi około 39-45 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma profil nastawiony na spokojny wypoczynek dorosłych i par, nie posiada animacji ani miniklubu dla dzieci."
+  }
+ ],
+ "address": "Rua Vasco da Gama 2, 8200-294 Albufeira",
+ "adultsOnly": false,
+ "airportKm": 42,
+ "airportName": "Faro",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Aneks kuchenny w pokojach",
+  "Masaże na zamówienie",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Areias de São João",
+ "bars": 1,
+ "beachDistanceM": 475,
+ "beachType": "piaszczysta",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "grupy przyjaciół",
+  "osoby szukające nocnego życia"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2018,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe (Classic/Soul)",
+  "pokoje superior",
+  "apartamenty/bungalowy (Sunset/Chillout) z aneksem kuchennym"
+ ],
+ "rooms": 85,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0873355,
+  "lon": -8.2310721,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "google.com.ng",
+  "google.com",
+  "topaziovibehotel.com",
+  "thomascook.com",
+  "albufeiraahotel.com",
+  "booking.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-08"
+}

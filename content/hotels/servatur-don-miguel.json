@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:servatur don miguel",
+ "slug": "servatur-don-miguel",
+ "name": "Servatur Don Miguel (Only Adults +18)",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/servatur-don-miguel-only-adults-a-18-pl/2310/1fc6a096a5e6b0e3794d0-244.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Servatur Don Miguel to hotel przeznaczony wyłącznie dla dorosłych, położony w miejscowości Playa del Inglés na Gran Canarii. Obiekt znajduje się w ścisłym centrum, tuż obok popularnego centrum handlowego Yumbo Centrum.",
+  "Obiekt polecany jest przede wszystkim dla par oraz osób szukających rozrywki i bliskości życia nocnego. Hotel oferuje między innymi odkryty basen, siłownię oraz formułę All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej dzielnicy Playa del Inglés, zaledwie 200 metrów od Yumbo Centrum. Odległość do publicznej, piaszczystej plaży wynosi około 1,5 km, co zajmuje około 15 minut spacerem. Goście mogą również skorzystać z bezpłatnego busa oferowanego przez hotel."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W 286 pokojach rozmieszczonych w budynkach wielopiętrowych do dyspozycji są typy Single, Double / Superior oraz Suite. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem i suszarką, telewizor satelitarny, sejf, minilodówkę oraz balkon lub taras. Obiekt przeszedł w przeszłości modernizacje."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja główna z bufetem i show-cooking, restauracja a la carte oraz bar przy basenie. Formuła All Inclusive obejmuje główne posiłki w formie bufetu, przekąski oraz wybrane lokalne napoje. Dostępne są również oferty ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 duży odkryty basen ze słodką wodą, leżakami bąbelkowymi i kaskadą, a także wanna z hydromasażem. Hotel oferuje również siłownię, kort tenisowy oraz strefę solarium. Wieczorami organizowane są regularne animacje, pokazy na żywo i występy artystyczne."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko sklepów i życia nocnego",
+  "Miła obsługa",
+  "Smaczne posiłki",
+  "Ładna strefa basenowa",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Plaża oddalona o 1,5 km",
+  "Pewne ślady zużycia niektórych elementów pokoi",
+  "Rozległy układ budynków wymagający chodzenia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 1,5 km od hotelu, co stanowi około 15 minut spacerem. Hotel zapewnia także bezpłatny bus."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z lotniska na Gran Canarii wynosi około 25-28 km, a czas dojazdu to około 25-30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only, +18) i nie posiada strefy dla dzieci."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Avenida de Tirajana 30, 35100 San Bartolomé de Tirajana",
+ "adultsOnly": true,
+ "airportKm": 26.5,
+ "airportName": "Lotnisko Gran Canaria (LPA)",
+ "amenities": [
+  "basen odkryty",
+  "jacuzzi",
+  "siłownia",
+  "kort tenisowy",
+  "Wi-Fi",
+  "solarium",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Yumbo Centrum",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "osoby szukające rozrywki"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Single (jednoosobowe)",
+  "Double / Superior (dwuosobowe)",
+  "Suite"
+ ],
+ "rooms": 286,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 27.760228,
+  "lon": -15.5787044,
+  "src": "osm"
+ },
+ "sources": [
+  "servatur.com",
+  "thomascook.com",
+  "guestreservations.com",
+  "agoda.com",
+  "youtube.com",
+  "travelagewest.com",
+  "trivago.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}

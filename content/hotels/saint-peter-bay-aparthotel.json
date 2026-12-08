@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:saint peter bay aparthotel",
+ "slug": "saint-peter-bay-aparthotel",
+ "name": "Saint Peter Bay Aparthotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Kavos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/kavos/saint-peter-bay-aparthotel/106ac17ce91d47229fb8d.JPG",
+ "city": "Kavos",
+ "intro": [
+  "Saint Peter Bay Aparthotel to niewielki, prowadzony rodzinnie obiekt położony w Grecji na wyspie Korfu, w miejscowości Kavos, a dokładniej w spokojnej dzielnicy Agios Petros. Hotel oferuje kameralną atmosferę i otoczony jest zieloną okolicą, co zapewnia wytchnienie z dala od głośnego centrum miejscowości.",
+  "Obiektywnie rzecz biorąc, miejsce to jest polecane przede wszystkim dla par, rodzin oraz osób szukających spokojniejszego wypoczynku. Dzięki zróżnicowanej ofercie pokoi i apartamentów każdy znajdzie tu odpowiednie warunki na pobyt."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Kavos, w dzielnicy Agios Petros, około 1,9-2 km od ścisłego centrum. Do najbliższej piaszczystej plaży Agios Petros lub Kavos jest około 1,2-1,5 km, co oznacza spacer trwający mniej więcej 15 minut. Plaża ma charakter ogólnodostępny i nie jest prywatną strefą hotelową."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 9 pokoi i apartamentów, w tym pokoje typu twin/double, pokoje trzyosobowe, pokoje rodzinne oraz apartamenty. Wybrane jednostki posiadają aneks kuchenny z lodówką i płytą grzewczą. Na standardowe wyposażenie składa się także klimatyzacja, telewizor, łazienka z prysznicem i suszarką do włosów, czajnik elektryczny oraz balkon, taras lub widok na morze."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca potrawy kuchni greckiej oraz międzynarodowej. Goście mogą również korzystać z baru lub baru przekąskowego ulokowanego przy basenie. W miejscach ogólnodostępnych dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 zewnętrzny basen ze słodką wodą, przy którym znajduje się taras słoneczny z leżakami. Dodatkowo na terenie rekreacyjnym można skorzystać z tenisa stołowego."
+  }
+ ],
+ "pros": [
+  "Przyjazna i pomocna obsługa",
+  "Spokojna atmosfera w zielonej okolicy",
+  "Czystość na terenie obiektu",
+  "Smaczne jedzenie w restauracji"
+ ],
+ "cons": [
+  "Oddalenie od ścisłego centrum",
+  "Konieczność dojścia na plażę",
+  "Niewielki rozmiar obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 1,2-1,5 km, co zajmuje w przybliżeniu 15 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od Międzynarodowego Portu Lotniczego Korfu im. Kapodistriasa wynosi około 45-50 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, na terenie znajduje się jeden zewnętrzny basen ze słodką wodą i tarasem słonecznym."
+  },
+  {
+   "q": "Czy pokoje posiadają aneksy kuchenne?",
+   "a": "Aneks kuchenny z lodówkiem i płytą grzewczą znajduje się w wybranym typie pokoi i apartamentów."
+  }
+ ],
+ "address": "Agios Petros, Kavos, 49080, Grecja",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Międzynarodowy Port Lotniczy Korfu im. Kapodistriasa",
+ "amenities": [
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "Basen zewnętrzny",
+  "Leżaki",
+  "Tenis stołowy",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agios Petros",
+ "bars": 1,
+ "beachDistanceM": 1350,
+ "beachType": "piaszczysta",
+ "centerKm": 1.95,
+ "goodFor": [
+  "pary",
+  "rodziny",
+  "osoby szukające spokojniejszego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje typu twin/double",
+  "pokoje trzyosobowe",
+  "pokoje rodzinne",
+  "apartamenty"
+ ],
+ "rooms": 9,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.401,
+  "lon": 20.1,
+  "src": "web"
+ },
+ "sources": [
+  "saintpeterbay.com",
+  "agoda.com",
+  "mapcarta.com",
+  "booking.com",
+  "planetofhotels.com",
+  "korfuhotels.com",
+  "skyscanner.qa",
+  "easyjet.com"
+ ],
+ "updated": "2026-12-08"
+}

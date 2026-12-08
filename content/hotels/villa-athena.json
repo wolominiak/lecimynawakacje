@@ -1,0 +1,120 @@
+{
+ "id": "x:wlochy:villa athena",
+ "slug": "villa-athena",
+ "name": "Villa Athena",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Giardini Naxos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/giardini-naxos/villa-athena/3fd972d39f8e08f6fa675.jpg",
+ "city": "Giardini Naxos",
+ "intro": [
+  "Villa Athena to kameralny, trzygwiazdkowy obiekt położony na Sycylii w miejscowości Giardini Naxos. Hotel znajduje się w ścisłym centrum, w centralnej dzielnicy blisko plaży nad malowniczą Zatoką Naxos.",
+  "Obiekt działa w powiązaniu z sąsiednim hotelem Sporting Baia i oferuje około 30 pokoi. To odpowiednia propozycja dla par oraz osób, które szukają niedrogiej bazy wypadowej do zwiedzania regionu, takiego jak Taormina czy Etna."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum Giardini Naxos przy Via Naxos i Via Lungomare Schisò. Odległość do publicznej, piaszczysto-żwirowej plaży wynosi około 30 do 100 metrów. Goście mogą korzystać z plaży partnerskiej należącej do sąsiedniego hotelu Sporting Baia, gdzie leżaki i ręczniki dostępne są za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 28-33 pokojami jednoosobowymi, dwusobowymi typu twin lub double oraz trzyosobowymi. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf, szafę oraz balkon. W każdej prywatnej łazience znajduje się prysznic, suszarka do włosów oraz podstawowy zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Posiłki serwowane są w restauracji znajdującej się na terenie obiektu lub w sąsiednim hotelu partnerskim Sporting Baia. Oferta obejmuje śniadania w formie bufetu oraz opcję z dwoma posiłkami dziennie, czyli śniadania i obiadokolacje w formule HB. Hotel nie posiada w swojej ofercie standardowej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Villa Athena nie posiada własnego basenu ani strefy wellness bezpośrednio na swoim terenie. Goście mogą korzystać z zaplecza rekreacyjnego, basenów, siłowni oraz sauny i spa w sąsiednim hotelu partnerskim Sporting Baia. Na miejscu nie prowadzi się animacji ani nie ma zjeżdżalni."
+  }
+ ],
+ "pros": [
+  "Ścisła lokalizacja w centrum Giardini Naxos",
+  "Bliska odległość od piaszczysto-żwirowej plaży",
+  "Dobra baza wypadowa do zwiedzania Taorminy i Etny",
+  "Bezpłatne Wi-Fi w ogólnodostępnych miejscach"
+ ],
+ "cons": [
+  "Brak własnego basenu na terenie obiektu",
+  "Konieczność korzystania z części udogodnień w sąsiednim hotelu",
+  "Leżaki na plaży partnerskiej są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 30 do 100 metrów od budynku."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższym portem lotniczym jest lotnisko Katania-Fontanarossa, oddalone o około 52-60 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Villa Athena nie posiada własnego basenu ani aquaparku, ale goście mogą korzystać z basenów w sąsiednim hotelu partnerskim."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, zjeżdżalni ani animacji, dlatego jest polecany głównie dla par i osób szukających bazy wypadowej."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "Via Naxos 265 (lub Via Lungomare Schisò), 98035 Giardini Naxos (ME), Włochy",
+ "adultsOnly": false,
+ "airportKm": 56,
+ "airportName": "Port lotniczy Katania-Fontanarossa",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Sejf",
+  "Balkon"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Via Naxos / Via Lungomare Schisò",
+ "bars": 1,
+ "beachDistanceM": 65,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwusobowe (twin/double) z balkonem i klimatyzacją",
+  "Pokoje trzyosobowe z łazienką i telewizorem"
+ ],
+ "rooms": 30,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.2917284,
+  "lon": 13.5913926,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "chincherinihotels.com",
+  "kayak.com",
+  "expedia.com",
+  "planetofhotels.com",
+  "hotelplanner.com"
+ ],
+ "updated": "2026-12-08"
+}

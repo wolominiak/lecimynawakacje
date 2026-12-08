@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:bluesea rey carlos",
+ "slug": "bluesea-rey-carlos",
+ "name": "Bluesea Rey Carlos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/bluesea-rey-carlos/27073bc26844fb3c6e42926a65eb7568_151-244.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Bluesea Rey Carlos to trzykwiazdkowy obiekt położony w miejscowości Playa del Inglés na Gran Canarii. Hotel mieści się w jednym głównym budynku i oferuje około 160-170 pokoi oraz apartamentów z aneksem kuchennym.",
+  "Obiektywnie rzecz biorąc, jest to budżetowa baza wypadowa dla par oraz osób szukających niezależnego wypoczynku w centralnej części kurortu. Bliskość sklepów, wydm i plaży sprawia, że miejsce to odpowiada turystom nastawionym na zwiedzanie okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Playa del Inglés, w pobliżu centrum handlowego CITA. Odległość do publicznej, piaszczystej plaży wynosi około 400-700 metrów, co pozwala na dotarcie do niej w kilka minut spacerem. Plaża nie jest prywatna, a leżaki i ręczniki są na niej płatne dodatkowo. Odległość od lotniska na Gran Canarii to około 30-34 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, apartamenty z jedną sypialnią oraz ulepszone pokoje typu Superior. Wyposażenie obejmuje klimatyzację, telewizję satelitarną, łazienkę z suszarką, lodówkę, balkon lub taras oraz sejf płatny dodatkowo. Apartamenty posiadają również aneks kuchenny, co ułatwia samodzielne przygotowywanie posiłków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz bar przy basenie i bar przekąskowy. Dostępne są różne warianty wyżywienia, w tym śniadania, obiadokolacje oraz opcja All Inclusive. Opcja all inclusive obejmuje podstawowe posiłki bufetowe oraz wybrane lokalne napoje i przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu z wydzieloną mniejszą częścią. W obiekcie brakuje podgrzewanego basenu krytego, zjeżdżalni oraz rozbudowanego aquaparku. Do dyspozycji jest wypożyczalnia rowerów oraz podstawowe udogodnienia relaksacyjne, takie jak jacuzzi i masaże, natomiast hotel nie posiada rozbudowanego centrum fitness."
+  }
+ ],
+ "pros": [
+  "Dogodna i centralna lokalizacja blisko sklepów i restauracji",
+  "Bliskość wydm Maspalomas i plaży",
+  "Pokoje z aneksem kuchennym",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Widoczne ślady zużycia niektórych wnętrz",
+  "Monotonne lub skromne posiłki bufetowe",
+  "Hałaśliwa okolica życia nocnego",
+  "Płatny sejf i brak bezpłatnych leżaków na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 400-700 metrów, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko znajduje się najbliższe lotnisko?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 30-34 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, dostępny jest jeden zewnętrzny basen."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel nie ma dedykowanego mini klubu dla dzieci ani rozbudowanego programu animacyjnego."
+  },
+  {
+   "q": "Czy na terenie hotelu działa WiFi?",
+   "a": "Tak, połączenie WiFi jest dostępne na terenie hotelu."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only."
+  }
+ ],
+ "address": "Avenida de Tirajana, 14, 35100 San Bartolomé de Tirajana, Las Palmas",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "WiFi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar przy basenie",
+  "Jacuzzi",
+  "Masaże",
+  "Wypożyczalnia rowerów",
+  "Aneks kuchenny w apartamentach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": 2,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające budżetowej bazy wypadowej"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1974,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2010,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Apartamenty z jedną sypialnią z aneksem kuchennym",
+  "Ulepszone pokoje Superior"
+ ],
+ "rooms": 165,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7519874,
+  "lon": -15.5769832,
+  "src": "osm"
+ },
+ "sources": [
+  "thomascook.com",
+  "booking.com",
+  "blueseahotels.com",
+  "besthotelsgrancanaria.com",
+  "holidaygems.co.uk",
+  "hotel.info",
+  "google.es",
+  "trivago.com"
+ ],
+ "updated": "2026-12-08"
+}

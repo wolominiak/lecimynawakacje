@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:los rosales apartamentos",
+ "slug": "los-rosales-apartamentos",
+ "name": "Los Rosales Apartamentos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "La Palma",
+  "Los Cancajos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/la-palma/los-cancajos/los-rosales-apartamentos-pl/40765da962032434b648b154816af0dc_1.jpg",
+ "city": "Los Cancajos",
+ "intro": [
+  "Los Rosales Apartamentos to kameralny kompleks położony w miejscowości Los Cancajos na wyspie La Palma w Hiszpanii. Obiekt usytuowany jest w strefie kurortu, blisko wybrzeża oraz około 400 metrów od lokalnego centrum handlowo-usługowego. Mały kompleks oferuje zakwaterowanie w niskiej zabudowie otoczonej ogrodem.",
+  "Obiekt ma charakter aparthotelu i jest polecany dla par, osób szukających spokojnego wypoczynku we własnym zakresie oraz turystów planujących zwiedzanie wyspy i nurkowanie. Hotel akceptuje rodziny z dziećmi, choć nie posiada specjalnych udogodnień ani animacji dla najmłodszych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 400 metrów od publicznej plaży Los Cancajos, która charakteryzuje się ciemnym, wulkanicznym piaskiem. Plaża nie jest prywatna, a leżaki, parasole oraz ręczniki plażowe są dostępne za dodatkową opłatą. Obiekt znajduje się również w bliskiej odległości od lotniska na La Palmie oraz stolicy wyspy, Santa Cruz de La Palma."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje kilkadziesiąt jednostek mieszkalnych, w tym studia oraz apartamenty z jedną lub dwiema sypialniami i typu duplex. Każdy pokój wyposażony jest w salon z sofą i telewizorem, aneks kuchenny z lodówką, kuchenką, mikrofalówką oraz czajnikiem, a także łazienkę i balkon lub taras. Goście mogą korzystać z płatnego sejfu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt funkcjonuje w formule aparthotelu z zakwaterowaniem bez wyżywienia lub ze śniadaniami, ponieważ nie posiada własnej restauracji głównej. Pokoje wyposażone są w aneksy kuchenne, a w najbliższym otoczeniu hotelu działa wiele barów i restauracji. Ewentualne pakiety All Inclusive zależą od zewnętrznych ofert biur podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen odkryty ze słodką wodą, który nie jest podgrzewany. Teren wokół basenu otoczony jest ogrodem i tarasem słonecznym wyposażonym w leżaki. W obiekcie nie ma aquaparku, zjeżdżalni, siłowni ani animacji."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i lotniska",
+  "Spokojna atmosfera i przemiła obsługa",
+  "Przestronne tarasy i czystość na terenie obiektu",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Skromne i podstawowe wyposażenie",
+  "Brak własnej restauracji i wyżywienia na miejscu",
+  "Brak atrakcji, animacji oraz udogodnień dla dzieci",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży Los Cancajos wynosi około 400 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy La Palma oddalony jest od obiektu o około 2 do 3 kilometrów."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest jeden odkryty basen."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny, jednak nie posiada specjalnych udogodnień, mini klubu ani animacji dla dzieci."
+  }
+ ],
+ "address": "Calle Corvina 21, 38712 Los Cancajos",
+ "adultsOnly": false,
+ "airportKm": 2.5,
+ "airportName": "Port lotniczy La Palma",
+ "amenities": [
+  "Basen odkryty",
+  "Darmowe Wi-Fi",
+  "Aneks kuchenny",
+  "Taras słoneczny",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Los Cancajos",
+ "bars": null,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "zwiedzanie",
+  "nurkowanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1988,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studia",
+  "Apartamenty z 1 lub 2 sypialniami",
+  "Apartamenty typu duplex"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.646165,
+  "lon": -17.7589149,
+  "src": "osm"
+ },
+ "sources": [
+  "guestreservations.com",
+  "centraldereservas.com",
+  "onthebeach.ie",
+  "islascanarias-hoteles.com",
+  "booking.com",
+  "eurowings.com",
+  "trip.com",
+  "canary-apart-hotels.com"
+ ],
+ "updated": "2026-12-08"
+}
