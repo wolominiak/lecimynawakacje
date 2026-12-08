@@ -1,0 +1,125 @@
+{
+ "id": 17125,
+ "slug": "ariston-monclassico",
+ "name": "Ariston (Monclassico)",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Val di Sole",
+  "Monclassico"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/ariston-monclassico-obiekt-1489111322-570-428.jpg",
+ "city": "Monclassico",
+ "intro": [
+  "Hotel Ariston to tradycyjny obiekt górski o charakterze alpejskiego domku, położony w malowniczej miejscowości Monclassico w dolinie Val di Sole we włoskim regionie Trentino-Alto Adige. Obiekt oferuje kameralną atmosferę i idealne warunki do wypoczynku w otoczeniu gór.",
+  "Hotel jest polecany zarówno dla par szukających relaksu w nowoczesnej strefie wellness, jak i dla miłośników aktywnego wypoczynku w górach, w tym narciarzy oraz rowerzystów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w regionie alpejskim Val di Sole, zaledwie kilka minut spacerem od historycznego centrum Monclassico. Do stacji kolei elektrycznej można dojść pieszo w około 9 minut. Bezpośrednio przy obiekcie zatrzymuje się skibus, który ułatwia dojazd do wyciągów narciarskich."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje kilkudziesięcioma miejscami noclegowymi w pokojach jednoosobowych, dwuosobowych oraz wieloosobowych, w tym typach Economy i Standard z balkonem lub bez. Wnętrza urządzone są w stylu górskim, a na wyposażeniu znajduje się prywatna łazienka z prysznicem, telewizor z płaskim ekranem oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i strefa wellness",
+   "text": "Do dyspozycji gości jest podgrzewany basen zewnętrzny typu Sky Pool z hydromasażem, basen kryty oraz zewnętrzne jacuzzi. Nowoczesne centrum wellness obejmuje również strefy saun, strefy relaksu z pijalnią ziół oraz gabinety zabiegowe."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Restauracja hotelowa serwuje dania kuchni trydenckiej. Śniadania podawane są w formie bufetu z elementami show-cooking, a goście mogą wybierać spośród opcji wyżywienia obejmujących śniadania, śniadania z obiadokolacjami lub pełne wyżywienie."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna strefa spa z ciepłym basenem zewnętrznym",
+  "Smaczne posiłki i kuchnia trydencka",
+  "Przystanek skibusa bezpośrednio przy hotelu",
+  "Bardzo miła obsługa"
+ ],
+ "cons": [
+  "Niektóre pokoje wymagają odświeżenia lub remontu",
+  "Brak dostępu do morza i plaży"
+ ],
+ "faq": [
+  {
+   "q": "Czy hotel posiada plażę?",
+   "a": "Nie, hotel położony jest w regionie górskim i nie ma dostępu do morza ani plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe większe lotnisko to Verona-Villafranca, oddalone o około 150-160 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen?",
+   "a": "Tak, hotel oferuje kryty basen, zewnętrzny podgrzewany basen typu Sky Pool oraz zewnętrzne jacuzzi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi, choć strefa saun przeznaczona jest tylko dla dorosłych."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Via di Novalina 106, 38020 Monclassico (TN)",
+ "adultsOnly": false,
+ "airportKm": 155,
+ "airportName": "Verona-Villafranca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen kryty",
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Sauny",
+  "Jacuzzi",
+  "Narciarnia",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Val di Sole",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy górskich wędrówek",
+  "narciarze"
+ ],
+ "gym": null,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe Economy i Standard",
+  "Pokoje wieloosobowe"
+ ],
+ "rooms": 28,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 46.3377661,
+  "lon": 10.8926709,
+  "src": "osm"
+ },
+ "sources": [
+  "visittrentino.info",
+  "hotelaristonvaldisole.com",
+  "expedia.com",
+  "google.com.jm",
+  "visitvaldisole.it",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}

@@ -1,0 +1,121 @@
+{
+ "id": 25685,
+ "slug": "playa-canaria",
+ "name": "Playa Canaria",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/playa-canaria-basen-obiekt-1847629509-570-428.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Playa Canaria znajduje się w miejscowości Puerto de la Cruz na Teneryfie, w spokojnej dzielnicy El Durazno. Obiekt otoczony jest rozległym ogrodem tropikalnym o powierzchni ponad 15 000 m2 i oferuje piękne widoki na wulkan Teide oraz dolinę Orotava.",
+  "Obiekt dysponuje 248 pokojami urządzonymi w stylu kanaryjskim. Jest to miejsce polecane dla par oraz osób poszukujących spokojnego wypoczynku w otoczeniu przyrody, które akceptuje również rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 2 km od ścisłego centrum Puerto de la Cruz oraz 21-25 km od lotniska Teneryfa Północ. Do miejskich, wulkanicznych plaż oraz kompleksu basenów Lago Martiánez jest około 1,3-1,5 km. W wyznaczonych godzinach hotel zapewnia bezpłatny bus do centrum, z wyłączeniem sobotnich popołudni i niedziel."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 248 pokoi urządzonych w odcieniach zieleni i bieli w stylu kanaryjskim. Każdy pokój wyposażony jest w klimatyzację, telewizję, łazienkę oraz balkon lub taras. Korzystanie z sejfu wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja bufetowa oraz bar lub kawiarnia. Goście mogą wybrać spośród różnych wariantów wyżywienia, takich jak śniadania, połówkowe wyżywienie lub opcja all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji basen odkryty oraz basen kryty. Dla aktywnych przygotowano siłownię oraz program animacyjny dla dzieci i dorosłych. Działa tu także strefa spa z jacuzzi, sauną i łaźnią turecką, do której wstęp jest płatny."
+  }
+ ],
+ "pros": [
+  "Duży, malowniczy ogród tropikalny",
+  "Pikne widoki na wulkan Teide i dolinę Orotava",
+  "Bezpłatny bus hotelowy do centrum",
+  "Dostępny basen kryty i odkryty"
+ ],
+ "cons": [
+  "Duża odległość od plaży i centrum",
+  "Podejście pod górę w drodze powrotnej z miasta",
+  "Dodatkowo płatny wstęp do strefy spa",
+  "Płatny sejf w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do najbliższych plaż miejskich i kompleksu Lago Martiánez jest około 1,3-1,5 km."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska Teneryfa Północ wynosi około 21-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, w ogólnodostępnych strefach hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Fakty nie wspomniają o obecności aquaparku ani zjeżdżalni, hotel oferuje basen odkryty i kryty."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich program animacyjny."
+  }
+ ],
+ "address": "Calle Guerrero nr 14, 38400 Puerto de la Cruz",
+ "adultsOnly": false,
+ "airportKm": 23,
+ "airportName": "Teneryfa Północ (TFN)",
+ "amenities": [
+  "basen odkryty",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "Wi-Fi w miejscach publicznych",
+  "bus do centrum"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "El Durazno",
+ "bars": 1,
+ "beachDistanceM": 1400,
+ "beachType": "piaszczysta, wulkaniczna, czarna",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje w stylu kanaryjskim z klimatyzacją, telewizją, łazienką i balkonem lub tarasami"
+ ],
+ "rooms": 248,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7634502,
+  "lon": -15.5704504,
+  "src": "osm"
+ },
+ "sources": [
+  "jump2spain.com",
+  "travelweekly.com",
+  "blueseahotels.com",
+  "buscounchollo.com",
+  "amimir.com"
+ ],
+ "updated": "2026-12-08"
+}

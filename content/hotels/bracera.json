@@ -1,0 +1,131 @@
+{
+ "id": 31077,
+ "slug": "bracera",
+ "name": "Bracera",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/bracera-budynek-glowny-528510592-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Bracera to nowoczesny obiekt miejski położony w ścisłym centrum Budvy w Czarnogórze, zaledwie 400 metrów od urokliwego Starego Miasta. Obiekt składa się z budynku głównego oraz aneksu, oferując kameralną atmosferę i wygodny dostęp do miejskich atrakcji oraz licznych restauracji i klubów.",
+  "Obiekt jest idealnym wyborem dla par oraz osób szukających aktywnego wypoczynku blisko życia nocnego i nadmorskiej promenady. Hotel przyjmuje rodziny z dziećmi, choć nie posiada typowego rozległego terenu rekreacyjnego ani animacji, skupiając się na wygodzie i bliskości plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Budvy, około 17-21 km od najbliższego lotniska w Tivat. Publiczna plaża Slovenska plaža oddalona jest o około 100-200 metrów od obiektu. Plaża jest żwirowo-kamienista, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 48-51 jednostek mieszkalnych, w tym pokoje dwuosobowe, studia oraz apartamenty rodzinne z wybranymi aneksami kuchennymi. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD, sejf, minibar, łazienkę z prysznicem, zestaw kosmetyków, bezpłatne Wi-Fi oraz balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotelowa restauracja główna z tarasem oraz bar lub lounge oferują posiłki w zależności od wybranej oferty. Dostępne są śniadania, śniadania i obiadokolacje oraz pełne wyżywienie, natomiast w obiekcie nie obowiązuje formuła All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się kryty basen, często z widokiem na morze. Do dyspozycji gości oddano również centrum spa i wellness z sauną, łaźnią turecką i gabinetem masażu oraz siłownię. Hotel nie posiada zjeżdżalni, aquaparku ani zewnętrznej strefy basenowej."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel przyjmuje rodziny z dziećmi, oferując im przestronne apartamenty rodzinne. W obiekcie nie ma jednak mini klubu, dedykowanej strefy wodnej dla najmłodszych ani żadnych animacji."
+  }
+ ],
+ "pros": [
+  "Bardzo dogodna lokalizacja blisko centrum i plaży",
+  "Czyste i przestronne pokoje z balkonami",
+  "Dostęp do krytego basenu oraz strefy spa",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Brak własnego terenu zielonego i ogrodu",
+  "Płatny lub ograniczony parking",
+  "Hałas z miejskiej ulicy w pokojach od strony bulwaru",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Slovenska plaža znajduje się w odległości około 100-200 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest lotnisko w Tivat, oddalone o około 17-21 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i oferuje apartamenty rodzinne, jednak nie posiada mini klubu, animacji ani dedykowanego brodzika."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Donji Bulevar bb, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i wellness",
+  "Siłownia",
+  "Kryty basen",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe Standard z widokiem na morze",
+  "Studia",
+  "Apartamenty rodzinne z aneksem kuchennym"
+ ],
+ "rooms": 50,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2857389,
+  "lon": 18.8418937,
+  "src": "osm"
+ },
+ "sources": [
+  "guestreservations.com",
+  "google.com",
+  "hotelplanner.com",
+  "hotelbudva.net",
+  "globtourmontenegro.com",
+  "hotelbracera.me",
+  "montenegro.travel",
+  "gulliver.me"
+ ],
+ "updated": "2026-12-08"
+}

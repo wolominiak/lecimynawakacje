@@ -1,0 +1,124 @@
+{
+ "id": 43700,
+ "slug": "aquarius",
+ "name": "Aquarius",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/aquarius-gory-obiekt-1415765901-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Aquarius to nieduży obiekt miejski w stylu śródziemnomorskim, położony w Czarnogórze w miejscowości Budva, w dzielnicy Slovenska Plaža przy ulicy Zmajeva. Obiekt składa się z dwóch budynków z małym, zielonym dziedzińcem i oferuje kameralną atmosferę. Znajduje się blisko tętniącego życiem centrum oraz lokalnych atrakcji.",
+  "Obiekt jest polecany głównie dla par oraz turystów nastawionych na zwiedzanie i korzystanie z miejskich udogodnień. Hotel nie jest przeznaczony wyłącznie dla dorosłych i akceptuje rodziny z dziećmi, choć nie posiada dedykowanych atrakcji najmłodszych. Bliskość plaży oraz promenady czyni go dobrą bazą wypadową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się w Budvie przy ulicy Zmajeva, około 400 metrów od ścisłego centrum, czyli Starego Miasta. Odległość do najbliższej piaszczysto-żwirowej plaży Slovenska Plaža wynosi około 100-250 metrów. Plaża jest ogólnodostępna i niehotelowa, a znajdujące się na niej leżaki oraz parasole są płatne dodatkowo. Najbliższe lotnisko w Tivacie oddalone jest o około 20-21 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W całym obiekcie znajduje się 36 pokoi zlokalizowanych w dwóch budynkach oznaczonych jako korpusy A i B. Do dyspozycji gości są pokoje dwuosobowe, trzyosobowe oraz apartamenty, w tym typu studio i LUX. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem oraz telefon. Większość pokoi posiada również balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na parterze budynku działa restauracja w stylu śródziemnomorskim, która specjalizuje się w daniach mięsnych i rybnych, oraz bar. W ofertach biur podróży standardowo dostępne jest wyżywienie w formacie ze śniadaniami lub w wersji ze śniadaniami i obiadokolacjami. Goście mogą liczyć na wysoką jakość dań serwowanych w restauracji."
+  },
+  {
+   "title": "Sport, rekreacja i udogodnienia",
+   "text": "Kameralny charakter hotelu wiąże się z brakiem rozbudowanej infrastruktury rekreacyjnej. Na terenie obiektu nie ma basenów, zjeżdżalni, aquaparku, strefy spa ani siłowni. Hotel nie prowadzi również żadnych animacji dla gości. Do dyspozycji jest bezpłatne Wi-Fi na terenie całego obiektu."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży, promenady i Starego Miasta",
+  "Wysoka jakość dań serwowanych w restauracji",
+  "Kameralna atmosfera w niedużym, zielonym otoczeniu",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Skromne i powtarzalne śniadania",
+  "Zróżnicowany standard i niewielki metraż niektórych pokoi",
+  "Sporadyczne problemy z klimatyzacją",
+  "Brak basenów oraz jakichkolwiek animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczysto-żwirowej plaży Slovenska Plaža wynosi około 100-250 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Tivat jest oddalony o około 20-21 kilometrów, a czas dojazdu wynosi około 30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, obiekt nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada mini klubu, animacji ani dedykowanych atrakcji dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, hotel oferuje bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Zmajeva 8, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Dziedziniec"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Slovenska Plaža",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje 2-osobowe",
+  "Pokoje 3-osobowe",
+  "Apartamenty typu studio",
+  "Apartamenty typu LUX"
+ ],
+ "rooms": 36,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 51.4930403,
+  "lon": -0.192273,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelsmontenegro.me",
+  "paks.ru",
+  "rtours.me",
+  "w-reservation.com",
+  "belvi.rs",
+  "tophotels.ru",
+  "admiral.travel"
+ ],
+ "updated": "2026-12-08"
+}

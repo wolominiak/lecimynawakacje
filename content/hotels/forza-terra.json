@@ -1,0 +1,130 @@
+{
+ "id": 271234,
+ "slug": "forza-terra",
+ "name": "Forza Terra",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001424277-570-428.jpg",
+ "city": "Dobrota",
+ "intro": [
+  "Hotel Forza Terra to pięciogwiazdkowy, kameralny obiekt butikowy położony w miejscowości Dobrota w Czarnogórze, bezpośrednio nad malowniczą Zatoką Kotorską. Obiekt usytuowany jest w spokojnej okolicy, zaledwie 2,5 do 3 kilometrów od historycznego centrum Kotora.",
+  "Hotel oferuje luksusowy i spokojny wypoczynek w eleganckiej atmosferze, będąc idealnym wyborem przede wszystkim dla par oraz osób ceniących wysoki standard i kameralność. Obiekt przyjmuje rodziny z dziećmi, choć nie posiada specjalnych udogodnień dla najmłodszych, takich jak mini klub czy animacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w Dobrocie nad brzegiem Zatoki Kotorskiej, około 10 kilometrów od lotniska w Tivat. Do dyspozycji gości jest prywatna, mała plaża z dostępem do pomostu i doków, wyposażona w bezpłatne leżaki oraz parasole. Odległość do Starego Miasta w Kotorze wynosi około 2,5-3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W jednym głównym budynku mieści się kilkanaście pokoi i apartamentów, w tym pokoje dwuosobowe Standard i Superior, pokoje Flexible oraz apartamenty Junior Suite. Każdy pokój wyposażony jest w klimatyzację, ogrzewanie podłogowe, Smart TV, sejf, minibar oraz łazienkę z szlafrokami, kapciami i suszarką. Część jednostek mieszkalnych dysponuje balkonem lub tarasem z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni śródziemnomorskiej i francuskiej, a także bar oraz bar przy basenie. Standardowa oferta nie obejmuje formuły all inclusive i zazwyczaj ogranicza się do śniadań lub śniadań z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dwóch basenów: odkrytego ze słonecznym tarasem oraz krytego. Do dyspozycji jest również strefa spa z sauną, łaźnią turecką, jacuzzi, gabinetem masażu oraz siłownia. Obiekt nie posiada zjeżdżalni, aquaparku ani animacji."
+  }
+ ],
+ "pros": [
+  "Wyjątkowa obsługa i wysoka czystość",
+  "Doskonała kuchnia śródziemnomorska i francuska",
+  "Piękne widoki na Zatokę Kotorską",
+  "Luksusowa i kameralna atmosfera"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Mała baza rekreacyjna na zewnątrz",
+  "Brak animacji, zjeżdżalni i mini klubu",
+  "Brak formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio nad brzegiem zatoki i dysponuje prywatną, małą plażą z pomostem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższym lotniskiem jest port lotniczny Tivat, oddalony o około 10 km w linii prostej, co oznacza około 15 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak ma kameralny charakter i nie oferuje mini klubu, animacji ani specjalnych udogodnień dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Dobrota bb, 85330 Kotor",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Tivat",
+ "amenities": [
+  "basen odkryty",
+  "basen kryty",
+  "spa",
+  "sauna",
+  "jacuzzi",
+  "siłownia",
+  "restauracja",
+  "bary",
+  "Wi-Fi",
+  "plaża prywatna"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Kotorska",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "prywatna, mała plaża z pomostem",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "luksusowy wypoczynek",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe Standard",
+  "pokoje dwuosobowe Superior",
+  "pokoje Flexible",
+  "apartamenty Junior Suite"
+ ],
+ "rooms": 12,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4498329,
+  "lon": 18.7651694,
+  "src": "osm"
+ },
+ "sources": [
+  "adriatours-ks.com",
+  "amimir.com",
+  "montenegrohotel24.com",
+  "trip.com",
+  "myboutiquehotel.com",
+  "hotels-kotor.com",
+  "hotels.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-08"
+}

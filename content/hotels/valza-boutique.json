@@ -1,0 +1,126 @@
+{
+ "id": 266720,
+ "slug": "valza-boutique",
+ "name": "Valza Boutique",
+ "country": "albania",
+ "place": [
+  "Albania",
+  "Riwiera Albańska",
+  "Vlora"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001701294-570-428.jpg",
+ "city": "Vlora",
+ "intro": [
+  "Valza Boutique to nowoczesny, kameralny hotel położony we Wlorze, w dzielnicy Uji i Ftohtë nad Zatoką Wlorską na Riwierze Albańskiej. Obiekt zaczął przyjmować gości w 2022 roku i wyróżnia się miejskim charakterem oraz butikową atmosferą.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku z dala od dużych kompleksów kurortowych. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje również rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy ulicy Rruga Llambro Rexho we Wlorze, około 150-160 km od lotniska w Tiranie. Do ścisłego centrum miasta można dojechać w kilka minut samochodem. Najbliższa plaża oddalona jest o kilka minut spacerem (około 100-300 metrów) i ma charakter publiczny, piaszczysto-żwirowy lub kamienisty."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Double w wersjach Superior lub Deluxe, a także opcje Suite i Family Suite z balkonami. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem i suszarką, telewizor, minibar oraz bezpłatne Wi-Fi. Z większości okien rozciąga się widok na morze lub miasto."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja umieszczona na dachu budynku, z której roztacza się widok na morze. W ofercie gastronomicznej znajdują się dania kuchni śródziemnomorskiej, włoskiej, owoce morza oraz specjały lokalne. W standardzie ofert turystycznych dostępne są śniadania lub wyżywienie w formule ze śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel Valza Boutique nie posiada basenów wewnętrznych ani zewnętrznych, zjeżdżalni wodnych ani aquaparku. Na miejscu nie ma również rozbudowanej strefy SPA, profesjonalnej siłowni, mini klubu dla dzieci ani programu animacyjnego. Goście mogą natomiast korzystać z bezpłatnego dostępu do sieci Wi-Fi w całym obiekcie."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoka czystość w całym obiekcie",
+  "Restauracja na dachu z pięknym widokiem na zatokę",
+  "Miła i pomocna obsługa",
+  "Smaczne posiłki serwowane na miejscu"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Brak bezpośredniego położenia przy plaży",
+  "Brak typowej infrastruktury resortowej i animacji",
+  "Formuła wyżywienia ograniczona do śniadań lub HB"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości kilku minut spacerem od hotelu, czyli około 100-300 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższym portem lotniczym jest międzynarodowe lotnisko w Tiranie, oddalone o około 150-160 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub baseny?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest obiektem tylko dla dorosłych i przyjmuje rodziny, jednak nie posiada specjalnej infrastruktury dziecięcej, takiej jak mini klub czy animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rruga Llambro Rexho 1, 9405 Wlora, Albania",
+ "adultsOnly": false,
+ "airportKm": 155,
+ "airportName": "Port lotniczy Tirana",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja na dachu",
+  "Bary",
+  "Kawiarnia",
+  "Pokoje z balkonami"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Uji i Ftohte",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2022,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Superior",
+  "Double Deluxe",
+  "Suite",
+  "Family Suite"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4152155,
+  "lon": 19.4850622,
+  "src": "osm"
+ },
+ "sources": [
+  "valza.al",
+  "geoview.info",
+  "mapcarta.com",
+  "hamiczech.tips",
+  "hoteles.com",
+  "booking.com",
+  "myboutiquehotel.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-08"
+}

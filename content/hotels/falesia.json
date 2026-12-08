@@ -1,0 +1,133 @@
+{
+ "id": "x:portugalia:falesia",
+ "slug": "falesia",
+ "name": "Falesia",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Algarve",
+  "Albufeira"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/algarve/albufeira/falesia/fe380d86405b73113f67b.jpg",
+ "city": "Albufeira",
+ "intro": [
+  "Hotel Falesia położony jest w miejscowości Albufeira, w regionie Algarve w Portugalii, w zielonej okolicy Açoteias. Obiekt oferuje kameralną atmosferę i otoczony jest rozległymi ogrodami, co sprzyja wyciszeniu i wypoczynkowi.",
+  "Jest to obiekt typu Adults Only, przeznaczony wyłącznie dla dorosłych gości, co czyni go idealnym wyborem dla par oraz osób poszukujących spokoju bez zgiełku typowego dla rodzinnych kurortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 800-900 metrów od słynnej, piaszczystej plaży Praia da Falésia, która słynie z malowniczych, czerwonych klifów. Dla gości kursuje bezpłatny, hotelowy bus dowożący na plażę. Odległość od międzynarodowego lotniska w Faro wynosi około 30 km, a do centrum Albufeiry jest około 8,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano od 152 do 169 pokoi dwuosobowych z widokiem na basen, ogród lub okolicę. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon, łazienkę z suszarką, telewizor, minilodówkę, sejf, zestaw do parzenia kawy i herbaty oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni regionalnej i międzynarodowej, a także kilka barów, w tym bar przy basenie oraz bar wewnętrzny. Oferta wyżywienia obejmuje śniadania lub opcję z częściowym wyżywieniem w postaci śniadań i kolacji. Hotel nie prowadzi klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dwóch basenów: odkrytego w ogrodzie oraz krytego i podgrzewanego. Do dyspozycji jest również zaplecze relaksacyjne Ambar Spa z sauną, łaźnią turecką i gabinetami zabiegowymi, a także siłownia, przestrzeń do jogi, kort tenisowy oraz sąsiadujące pole golfowe."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest dedykowany parom oraz dorosłym podróżnym szukającym kameralnej i spokojnej atmosfery w otoczeniu zieleni. Ze względu na formułę Adults Only oraz brak infrastruktury rekreacyjnej dla dzieci, hotel nie jest przystosowany do przyjmowania najmłodszych gości."
+  }
+ ],
+ "pros": [
+  "Zadbane, zielone otoczenie i ogrody",
+  "Bardzo dobre śniadania",
+  "Bezpłatny bus na plażę",
+  "Strefa spa i basen kryty",
+  "Spokojna atmosfera tylko dla dorosłych"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dojścia lub jazdy busem",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Brak klasycznej formuły All Inclusive",
+  "Skromniejsza oferta rozrywkowa poza terenem hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Praia da Falésia oddalona jest o około 800-900 metrów. Hotel zapewnia dla gości bezpłatny bus dowożący na miejsce."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Faro wynosi około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych. Do dyspozycji są dwa baseny: odkryty oraz kryty podgrzewany."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only, zazwyczaj od 16. roku życia) i nie posiada infrastruktury ani animacji dla dzieci."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz na terenie hotelu."
+  }
+ ],
+ "address": "Praceta dos Gaios, Praia da Falésia, 8200-380 Albufeira",
+ "adultsOnly": true,
+ "airportKm": 30,
+ "airportName": "Lotnisko w Faro",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "basen kryty podgrzewany",
+  "spa",
+  "sauna",
+  "łaźnia turecka",
+  "siłownia",
+  "kort tenisowy",
+  "bar przy basenie",
+  "bus na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Açoteias / Pinhal do Concelho",
+ "bars": 2,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysta",
+ "centerKm": 8.5,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (z widokiem na basen, ogród lub horyzont)"
+ ],
+ "rooms": 160,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0949677,
+  "lon": -8.1756355,
+  "src": "osm"
+ },
+ "sources": [
+  "falesia.com",
+  "google.com",
+  "hotelalbufeira.net",
+  "booking.com",
+  "thomascook.com",
+  "oyster.com",
+  "expedia.com",
+  "google.com.gh"
+ ],
+ "updated": "2026-12-08"
+}

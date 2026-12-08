@@ -1,0 +1,124 @@
+{
+ "id": 36401,
+ "slug": "eleven",
+ "name": "Eleven",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Petrovac"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/eleven-budynek-glowny-843933066-570-428.jpg",
+ "city": "Petrovac",
+ "intro": [
+  "Hotel Eleven to kameralny, nowy obiekt usytuowany w malowniczym i spokojnym miasteczku Petrovac na Riwierze Czarnogórskiej. Budynek otoczony jest historycznym gajem oliwnym, co zapewnia wyjątkowy klimat i sprzyja pełnemu wypoczynkowi.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób poszukujących kameralnej atmosfery z dala od zgiełku. Znajduje się w bliskiej odległości od plaży oraz centrum kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 200 do 250 metrów od głównej plaży w Petrovacu, do której można dojść w zaledwie 3 minuty spacerem. Nieco dalej, w około 7 minut spacerem, położona jest kolejna popularna plaża Lučice. Obie lokalizacje oferują publiczne plaże piaszczysto-żwirowe. Odległość od lotniska w Tivat wynosi około 35 do 40 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości oddano łącznie 23 nowoczesne pokoje dwuosobowe oraz 2 ekskluzywne apartamenty typu suites. Wszystkie pomieszczenia posiadają klimatyzację, telewizor, sejf oraz łazienki z wanną lub prysznicem. Standardowym wyposażeniem są także kapcie oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja hotelowa oraz bar. W standardowych ofertach biur podróży wyżywienie dostępne jest w formule ze śniadaniami serwowanymi w formie bufetu. Goście mogą liczyć na lokalne i domowe wyroby."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się jeden niewielki odkryty basen, usytuowany bezpośrednio wśród drzew oliwnych. Wokół basenu przygotowano leżaki dla gości. Obiekt nie dysponuje aquaparkiem, zjeżdżalniami, mini klubem dla dzieci ani rozbudowanym centrum SPA."
+  }
+ ],
+ "pros": [
+  "Wysoki poziom czystości w całym obiekcie",
+  "Bardzo miła i pomocna obsługa",
+  "Smaczne śniadania z domowymi wyrobami",
+  "Spokojna okolica w sąsiedztwie gaju oliwnego blisko plaży"
+ ],
+ "cons": [
+  "Ograniczona przestrzeń wokół małego basenu",
+  "Widok na trwające w sąsiedztwie inne inwestycje budowlane",
+  "Brak profesjonalnej siłowni i dużego SPA",
+  "Brak dedykowanych animacji oraz klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do głównej plaży w Petrovacu jest około 200-250 metrów, czyli 3 minuty spacerem. Do plaży Lučice można dojść w około 7 minut."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe lotnisko to Tivat oddalone o około 35-40 km, a port lotniczny w Podgoricy znajduje się w odległości około 50 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Do dyspozycji gości jest tylko jeden niewielki odkryty basen."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Dla kogo przeznaczony jest ten hotel?",
+   "a": "Hotel polecany jest głównie dla par oraz osób dorosłych szukających spokoju i kameralnej atmosfery."
+  }
+ ],
+ "address": "9. ulica br. 11, 85300 Petrovac, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "klimatyzacja",
+  "restauracja",
+  "bar",
+  "basen"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Double Rooms) z klimatyzacją, telewizorem, sejfem, łazienką i balkonem lub patio",
+  "apartamenty (Junior Suite, Presidential Two-Bedroom Apartment) z pełnym wyposażeniem"
+ ],
+ "rooms": 25,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.3721159,
+  "lon": 49.8350509,
+  "src": "osm"
+ },
+ "sources": [
+  "hoteleleven.me",
+  "almosafer.com",
+  "google.com",
+  "thomascook.com",
+  "worldplaces.me",
+  "yandex.com",
+  "booking.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-08"
+}

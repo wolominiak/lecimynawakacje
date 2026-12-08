@@ -1,0 +1,128 @@
+{
+ "id": 41108,
+ "slug": "harmonia",
+ "name": "Harmonia",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/harmonia-obiekt-1624120246-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Harmonia to czterogwiazdkowy obiekt położony w malowniczej Czarnogórze, na półwyspie Zavala w miejscowości Budva. Obiekt mieści się w jednym głównym budynku i oferuje około 50 pokoi, co zapewnia kameralną atmosferę z dala od zgiełku.",
+  "Hotel jest polecany dla par oraz rodzin z dziećmi, które poszukują spokojniejszego wypoczynku w otoczeniu przyrody i z pięknymi widokami na morze."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na półwyspie Zavala w Budvie, około 1,6 do 2 km od centrum miasta. Odległość do najbliższego lotniska w Tivat wynosi około 20-22 km, a do portu lotniczego w Podgoricy jest około 35-40 km. Obiekt oddalony jest od piaszczysto-żwirowej plaży o około 30-150 m, położonej pomiędzy plażą Dukley a plażą Bečići."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu Superior z widokiem na ogród lub morze oraz przestronne apartamenty rodzinne. Standardowe wyposażenie obejmuje klimatyzację, łazienkę, telewizor z płaskim ekranem, sejf oraz czajnik elektryczny. Wybrane opcje posiadają dodatkowo balkon oraz aneks kuchenny wyposażony w zmywarkę i piekarnik."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni włoskiej, śródziemnomorskiej i bliskowschodniej oraz bar. W standardowej ofercie dostępne są śniadania lub wyżywienie częściowe. Obiekt nie oferuje szerokiej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego basenu zewnętrznego, w tym basenu typu infinity. Hotel dysponuje również strefą wellness z sauną i wanną z hydromasażem oraz centrum fitness. Dla najmłodszych przygotowano plac zabaw."
+  }
+ ],
+ "pros": [
+  "Piekny panoramiczny widok na morze",
+  "Wysoka jakość obsługi i czystość",
+  "Smaczne posiłki w restauracji",
+  "Strefa wellness z sauną i jacuzzi"
+ ],
+ "cons": [
+  "Wyższe ceny",
+  "Czasowe ograniczenia lub konieczność dłuższego dojścia do niektórych fragmentów okolicznych plaż",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 30 do 150 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do lotniska w Tivat wynosi około 20-22 km, a do lotniska w Podgoricy około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i posiada dla nich plac zabaw, choć nie oferuje mini klubu ani stałych animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Zavala Peninsula, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen infinity",
+  "sauna",
+  "jacuzzi",
+  "siłownia",
+  "plac zabaw",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "półwysep Zavala",
+ "bars": 1,
+ "beachDistanceM": 30,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe Superior z widokiem na ogród lub morze",
+  "apartamenty rodzinne"
+ ],
+ "rooms": 50,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2818185,
+  "lon": 18.8593467,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelsbudva.com",
+  "dukleyhotels.com",
+  "travelweekly.com",
+  "seemice.com",
+  "meetselect.com",
+  "harmoniahotel.com",
+  "trivago.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}

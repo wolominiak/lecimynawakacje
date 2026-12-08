@@ -1,0 +1,125 @@
+{
+ "id": 38629,
+ "slug": "blue-marine",
+ "name": "Blue Marine",
+ "country": "albania",
+ "place": [
+  "Albania",
+  "Riwiera Albańska",
+  "Durres"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/blue-marine-obiekt-budynek-glowny-870553123-570-428.jpg",
+ "city": "Durres",
+ "intro": [
+  "Hotel Blue Marine to trzykondygnacyjny obiekt o kameralnym charakterze, położony w albańskim Durres, w dzielnicy Shkëmbi i Kavajës. Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży, co czyni go dobrą bazą wypadową nad morze.",
+  "Miejsce to jest polecane przede wszystkim dla par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku w pobliżu wybrzeża. Hotel oferuje przyjazną atmosferę oraz podstawowe zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży, oddalonej zaledwie o kilka kroków od basenu. Najbliższe lotnisko w Tiranie oddalone jest o około 35 kilometrów, natomiast do centrum Durrës jest około 10-11 kilometrów. Obiekt leży w spokojnej okolicy, stanowiąc dogodne miejsce do wypoczynku."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 53-56 pokoi, w tym pokoje dwuosobowe, trzyosobowe oraz rodzinne i suity z widokiem na morze lub góry. Każde pomieszczenie wyposażone jest w klimatyzację, balkon, prywatną łazienkę z prysznicem, telewizor satelitarny oraz lodówkę lub minibar. Pokoje są regularnie sprzątane, a ręczniki wymieniane codziennie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca dania kuchni lokalnej oraz śródziemnomorskiej, a także bar. W ofertach dostępne są śniadania oraz wyżywienie częściowe. Goście mogą liczyć na smaczne posiłki przygotowywane ze świeżych składników."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego, odkrytego basenu zewnętrznego z wydzieloną przestrzenią do relaksu. Hotel nie posiada jednak aquaparku, zjeżdżalni wodnych ani krytego basenu. W obiekcie nie ma także rozbudowanego zaplecza sportowego, siłowni czy strefy SPA."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość piaszczystej plaży",
+  "Uprzejmy i pomocny personel",
+  "Czystość i codzienne sprzątanie pokoi",
+  "Dobre połączenie z lotniskiem w Tiranie"
+ ],
+ "cons": [
+  "Skromniejszy wybór dań podczas posiłków",
+  "Brak strefy SPA, siłowni i zjeżdżalni",
+  "Możliwy hałas z okolicy",
+  "Brak animacji dla dzieci i dorosłych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży, zaledwie kilka kroków od basenu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Tirana (Nënë Tereza) znajduje się w odległości około 35 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi, posiada natomiast sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi, choć nie posiada rozbudowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości obiektu."
+  }
+ ],
+ "address": "Rruga Liria 71, 2021 Durrës, Albania",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Port lotniczy Tirana (Nënë Tereza)",
+ "amenities": [
+  "Wi-Fi",
+  "Parking",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Shkëmbi i Kavajës / Shkallnur",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 10.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe Deluxe i Superior",
+  "pokoje trzyosobowe",
+  "pokoje rodzinne",
+  "suity"
+ ],
+ "rooms": 55,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.4110295,
+  "lon": 39.9605409,
+  "src": "osm"
+ },
+ "sources": [
+  "bluemarinehotel.al",
+  "agoda.com",
+  "booking.com",
+  "flyin.com",
+  "hotelscombined.com",
+  "kayak.com",
+  "hoteles.com",
+  "google.com.ng"
+ ],
+ "updated": "2026-12-08"
+}

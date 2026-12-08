@@ -1,0 +1,125 @@
+{
+ "id": 271318,
+ "slug": "vila-perast",
+ "name": "Vila Perast",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Perast"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/vila-perast-obiekt-1846132405-570-428.jpg",
+ "city": "Perast",
+ "intro": [
+  "Vila Perast to kameralny, trzygwiazdkowy hotel o unikalnym charakterze, który mieści się w historycznym, chronionym przez UNESCO XV-wiecznym pałacu. Obiekt usytuowany jest w samym sercu historycznego centrum Perastu, bezpośrednio przy nabrzeżu w malowniczej Zatoce Kotorskiej.",
+  "Hotel oferuje spokojną atmosferę i jest polecany przede wszystkim dla par oraz miłośników zabytków. Ze względu na swój specyficzny charakter i brak typowych udogodnień dla najmłodszych, obiekt nie jest dedykowany rodzinom z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum miasteczka Perast, bezpośrednio nad brzegiem morza, co zapewnia bezpośredni dostęp do zatoki. W okolicy brak jest klasycznej, szerokiej plaży piaszczystej. Zamiast tego goście mają do dyspozycji typowe dla tej części Zatoki Kotorskiej betonowe lub kamieniste platformy kąpielowe oraz możliwość wejścia do wody z pomostu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje klimatyzowane pokoje oraz apartamenty mieszczące się w zabytkowym budynku. Każda jednostka mieszkalna wyposażona jest w telewizor z płaskim ekranem, ogrzewanie oraz prywatną łazienkę. Wybrane pokoje posiadają dodatkowo komfortową część wypoczynkową."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja á la carte oraz bar lub snack bar. Oferta wyżywienia opiera się zazwyczaj na śniadaniach lub częściowym wyżywieniu. Obiekt nie posiada standardowej formuły all inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Goście mogą korzystać z kameralnej strefy spa, w której znajduje się sauna oraz oferta masaży. Na terenie całego obiektu dostępne jest bezpłatne Wi-Fi. Hotel nie posiada dużego kompleksu basenowego, zjeżdżalni, aquaparku ani strefy animacji."
+  }
+ ],
+ "pros": [
+  "Unikalny, historyczny klimat XV-wiecznego pałacu",
+  "Malownicze położenie nad samą wodą w centrum Perastu",
+  "Kameralna strefa spa z sauną",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak klasycznej plaży piaszczystej (wejście do wody z platform lub pomostu)",
+  "Ograniczona przestrzeń wokół obiektu",
+  "Brak udogodnień dla dzieci, takich jak mini klub czy animacje",
+  "Brak formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel ma bezpośredni dostęp do zatoki. W okolicy nie ma klasycznej plaży piaszczystej, a kąpiel odbywa się z betonowych lub kamienistych platform oraz pomostów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko jest do hotelu?",
+   "a": "Najbliższym portem lotniczym jest Tivat, oddalony o około 20-25 km. Lotnisko w Podgoricy znajduje się w odległości około 60 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku, dużego kompleksu basenowego ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest nastawiony na rodziny z dziećmi. W ofercie brak mini klubu, animacji, placu zabaw oraz specjalnych stref dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Obala Kapetana Marka Martinovića bb, 85337 Perast, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja á la carte",
+  "Bar",
+  "Spa",
+  "Sauna",
+  "Masaże",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Kotorska",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "kamienisto-betonowa platforma",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "miłośnicy zabytków",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje klimatyzowane z telewizorem i łazienką",
+  "Apartamenty z częścią wypoczynkową"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4855241,
+  "lon": 18.7000885,
+  "src": "osm"
+ },
+ "sources": [
+  "vilaperast.me",
+  "montenegro.travel",
+  "expedia.com",
+  "hotels.com",
+  "hotels-kotor.com",
+  "agoda.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-08"
+}
