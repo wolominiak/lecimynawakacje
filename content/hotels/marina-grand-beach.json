@@ -1,0 +1,133 @@
+{
+ "id": 10879,
+ "slug": "marina-grand-beach",
+ "name": "Marina Grand Beach",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Złote Piaski"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/marina-grand-beach-obiekt-teren-hotelu-basen-1000788375-570-428.jpg",
+ "city": "Złote Piaski",
+ "intro": [
+  "Marina Grand Beach to czterogwiazdowy hotel położony w południowej części kurortu Złote Piaski w Bułgarii, zaledwie kilkadziesiąt metrów od szerokiej i piaszczystej plaży. Obiekt usytuowany jest w dziewięciopiętrowym budynku głównym otoczonym niewielkim terenem, niedaleko od centrum miasteczka.",
+  "Hotel oferuje ponad 230 pokoi, zaplecze rekreacyjne z basenami oraz centrum SPA. Obiekt jest dedykowany zarówno parom, jak i rodzinom z dziećmi, które cenią sobie bliskość morza oraz łatwy dostęp do miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w południowej części Złotych Piasków, około 200 metrów od centrum kurortu. Publiczna, piaszczysta plaża z łagodnym wejściem do morza oddalona jest o zaledwie 30 metrów od obiektu. Plaża nie jest prywatna, a leżaki i parasole są tam zazwyczaj dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje 2-osobowe z widokiem na park lub na morze oraz przestronniejsze suity. Standardowe wyposażenie obejmuje klimatyzację, telewizję satelitarną, telefon, sejf, minibar, balkon oraz łazienkę z wanną lub prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Goście mogą korzystać z restauracji głównej, kawiarni oraz kilku barów, w tym baru w lobby i przy basenie. Formuła All Inclusive lub All Inclusive Plus zapewnia posiłki w formie bufetu oraz wybrane lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny oraz basen kryty. Dla gości przygotowano także centrum SPA z sauną, łaźnią parową i masażami, salę fitness oraz kort do squasha. Hotel nie posiada jednak aquaparku ze zjeżdżalniami."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzieloną sekcję lub brodzik w strefie basenowej. W ofercie hotelu znajduje się także miniklub dla dzieci oraz okresowe animacje umilające pobyt najmłodszym gościom."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy szerokiej piaszczystej plaży",
+  "Bliskość centrum kurortu Złote Piaski",
+  "Ładne widoki na morze z wyższych pięter budynku",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Dobra jakość serwowanych posiłków"
+ ],
+ "cons": [
+  "Duże zatłoczenie w sezonie turystycznym",
+  "Leżaki i parasole na publicznej plaży są płatne",
+  "Brak prywatnej plaży hotelowej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości zaledwie około 30 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższe lotnisko to port lotniczy w Warnie (VAR), oddalony o około 30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje basen zewnętrzny i kryty."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, miniklub oraz okresowe animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Golden Sands Resort, 9007 Warna, Bułgaria",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Warna",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty",
+  "centrum SPA",
+  "sauna",
+  "łaźnia parowa",
+  "siłownia",
+  "kort do squasha",
+  "salon piękności",
+  "restauracja",
+  "bary",
+  "kawiarnia",
+  "miniklub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Złote Piaski",
+ "bars": 3,
+ "beachDistanceM": 30,
+ "beachType": "piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2002,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje 2-osobowe z widokiem na park",
+  "pokoje 2-osobowe z widokiem na morze",
+  "suity"
+ ],
+ "rooms": 230,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 43.2800185,
+  "lon": 28.0419166,
+  "src": "osm"
+ },
+ "sources": [
+  "marinagrandbeach.bg",
+  "youtube.com",
+  "coraltravel.pl",
+  "proxy.travel",
+  "trip.com",
+  "itaka.pl",
+  "tui.pl"
+ ],
+ "updated": "2026-12-09"
+}

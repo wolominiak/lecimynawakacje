@@ -1,0 +1,126 @@
+{
+ "id": 42378,
+ "slug": "hyatt-regency-kotor-bay-resort-ex-blue-kotor-bay",
+ "name": "Hyatt Regency Kotor Bay Resort (ex. Blue Kotor Bay)",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Kotor"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hyatt-regency-kotor-bay-resort-ex-blue-kotor-bay-obiekt-1137097069-570-428.jpg",
+ "city": "Kotor",
+ "intro": [
+  "Hyatt Regency Kotor Bay Resort to pięciogwiazdkowy obiekt położony w miejscowości Donji Stoliv nad malowniczą Zatoką Kotorską na Riwierze Czarnogórskiej. Kompleks otwarty w 2020 roku i gruntownie odnowiony w latach 2023-2024 oferuje około 252 pokoje i apartamenty z widokiem na zatokę lub góry.",
+  "Hotel ma charakter spokojnego, luksusowego kurortu i jest polecany głównie dla par oraz osób szukających wypoczynku w otoczeniu przyrody. Obiekt nie jest hotelem tylko dla dorosłych, jednak jego infrastruktura i cicha okolica sprzyjają relaksowi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt usytuowany jest bezpośrednio przy brzegu Zatoki Kotorskiej, około 13 km od lotniska w Tivat. Odległość do historycznego centrum Kotoru wynosi kilka do kilkunastu kilometrów. Hotel dysponuje prywatną plażą o charakterze betonowo-kamienistym i platformowym, z wejściem do wody z pomostu, gdzie dostępne są leżaki i ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 252 jednostek mieszkalnych, w tym pokoje standardowe, luksusowe suity oraz około 47 apartamentów. Wnętrza są klimatyzowane i wyposażone w telewizor z płaskim ekranem oraz łazienkę z prysznicem. Wybrane pokoje posiadają dodatkowo prywatne tarasy lub jacuzzi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka restauracji i barów, w tym restauracja bufetowa, restauracja a la carte oraz bar przy plaży. Standardowe oferty zazwyczaj opierają się na śniadaniach lub śniadaniach z obiadokolacją. Obiekt nie oferuje tradycyjnej formuły All Inclusive w większości standardowych rezerwacji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji baseny odkryte, których liczba wynosi trzy, oraz jeden basen kryty. Hotel nie posiada typowego aquaparku ze zjeżdżalniami wodnymi. Dla miłośników aktywności i relaksu przygotowano centrum wellness i spa, siłownię, saunę oraz łaźnię parową."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na zatokę i góry",
+  "Wysoki standard obsługi i nowoczesne spa",
+  "Spokojna okolica bezpośrednio przy brzegu",
+  "Prywatna plaża z bezpłatnymi leżakami"
+ ],
+ "cons": [
+  "Oddalenie od ścisłego centrum Kotoru wymagające dojazdu",
+  "Plaża w formie betonowych platform bez piaszczystego brzegu",
+  "Brak tradycyjnej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest bezpośrednio przy brzegu i posiada prywatną plażę."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska w Tivat wynosi około 13 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada typowego aquaparku ze zjeżdżalniami, ale oferuje baseny zewnętrzne i jeden kryty."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest typowym obiektem dla rodzin z dziećmi ze względu na brak animacji czy aquaparku, a jego profil jest nastawiony głównie na par i osoby szukające spokoju."
+  }
+ ],
+ "address": "Donji Stoliv bb, Donji Stoliv, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 13,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Baseny odkryte",
+  "Sauna",
+  "Łaźnia parowa",
+  "Prywatna plaża"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska / Zatoka Kotorska",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "betonowo-kamienista z pomostem",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2020,
+ "pools": 4,
+ "privateBeach": true,
+ "renovated": 2024,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe (guestrooms) z klimatyzacją i TV",
+  "luksusowe suity (suites)",
+  "apartamenty (apartments) z widokiem na zatokę lub góry, wybrane z tarasem lub jacuzzi"
+ ],
+ "rooms": 252,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4654089,
+  "lon": 18.7335476,
+  "src": "osm"
+ },
+ "sources": [
+  "google.rs",
+  "yandex.com",
+  "maptons.com",
+  "hyatt.com",
+  "kayak.com",
+  "agoda.com",
+  "montenegro.travel",
+  "expedia.com"
+ ],
+ "updated": "2026-12-09"
+}

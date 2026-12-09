@@ -1,0 +1,127 @@
+{
+ "id": "x:czarnogora:fagus",
+ "slug": "fagus",
+ "name": "Fagus",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/budva/fagus-pl/3646/bda7c23d0c4c071ad54db-244.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Fagus to niewielki i kameralny obiekt usytuowany w centralnej części Budvy w Czarnogórze, dokładnie pomiędzy Starym Miastem a plażą Slovenska. Budynek funkcjonuje od 2018 roku i oferuje gościom sześciokondygnacyjną zabudowę główną oraz aneks z windą. Miejsce to jest zlokalizowane blisko miejskiej infrastruktury i głównych atrakcji regionu.",
+  "Obiekt jest polecany głównie dla par oraz osób dorosłych szukających miejskiego wypoczynku, choć nie jest hotelem wyłącznie dla dorosłych. Ze względu na swoją specyfikację oferuje ograniczoną infrastrukturę rekreacyjną oraz skromne udogodnienia dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 500 metrów od ścisłego centrum Budvy przy ulicy Vojvođanska 3. Do najbliższej piaszczysto-żwirowej plaży miejskiej jest około 200 do 500 metrów. Plaża nie jest własnością hotelu, a leżaki oraz parasole są tam dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje typu Small Double, Standard Double, Superior Double oraz Superior Suite, z których część oferuje widok na morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, minibar oraz czajnik elektryczny. Wybrane jednostki posiadają również balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się jedna restauracja główna działająca także w formule a la carte oraz jeden bar. W oferty zazwyczaj wliczone są śniadania lub śniadania z obiadokolacją. W hotelu nie ma klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego niedużego, sezonowego basenu zewnętrznego ulokowanego na dachu lub tarasie budynku. Obiekt dysponuje również strefą spa i wellness z sauną oraz zabiegami relaksacyjnymi. Na terenie hotelu nie ma krytego basenu, aquaparku, zjeżdżalni, klasycznej siłowni, miniklubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja w Budvie",
+  "Niewielki, kameralny charakter obiektu",
+  "Basen na dachu z widokiem",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Wysoki poziom czystości"
+ ],
+ "cons": [
+  "Plaża jest oddalona o 200-500 m i nie jest prywatna",
+  "Brak infrastruktury dla dzieci i animacji",
+  "Skromniejsza infrastruktura rekreacyjna bez siłowni i aquaparku",
+  "Możliwość wystąpienia hałasu z sąsiedztwa lub wind"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 200 do 500 metrów w zależności od wybranej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Tivacie wynosi około 23 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel ma ograniczone udogodnienia dla dzieci, brak w nim miniklubu, animacji czy specjalnych atrakcji najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Vojvođanska 3, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 23,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "winda",
+  "basen na dachu",
+  "restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "pomiędzy Starym Miastem a plażą Slovenska",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby dorosłe",
+  "wypoczynek w mieście"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2018,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Small Double",
+  "Standard Double",
+  "Superior Double",
+  "Superior Suite"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2855638,
+  "lon": 18.8381359,
+  "src": "osm"
+ },
+ "sources": [
+  "ayconhotels.com",
+  "hotelfagus.me",
+  "catdays.net",
+  "agoda.com",
+  "coral.ge",
+  "booking.com",
+  "kayak.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-09"
+}

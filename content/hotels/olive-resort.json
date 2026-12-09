@@ -1,0 +1,128 @@
+{
+ "id": 267938,
+ "slug": "olive-resort",
+ "name": "Olive Resort",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 0,
+ "photo": "/no-index/zdjecie/id/20001807274-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Olive Resort to obiekt o charakterze aparthotelowym, zlokalizowany w miejscowości Reževići w gminie Budva na Riwierze Czarnogórskiej. Kompleks otoczony jest zielenią i oferuje kameralną atmosferę z dala od zgiełku miast, stanowiąc dobrą bazę wypadową do zwiedzania okolicy.",
+  "Obiekt jest polecany głównie dla par, rodzin z dziećmi oraz wszystkich osób szukających spokojnego wypoczynku w przestronnych apartamentach z widokiem na morze. Ze względu na lokalizację, podczas pobytu zalecane jest korzystanie z samochodu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Reževići, około 3 km od centrum Petrovac na Moru. W pobliżu położone są publiczne plaże Riwiery Budvańskiej, takie jak Drobni Pijesak, do których można dojechać samochodem. Plaża nie jest prywatna, a w okolicy dominują wybrzeża żwirowe oraz piaszczysto-żwirowe."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są studia oraz przestronne apartamenty, w tym opcje z trzema sypialniami. Każdy lokal wyposażony jest w klimatyzację, aneks kuchenny lub kuchnię z lodówką i płytą kuchenną, telewizor Smart TV, prywatną łazienkę oraz balkon lub taras z widokiem na morze bądź ogród."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się sezonowy basen zewnętrzny, w tym basen typu infinity, wokół którego zorganizowano taras słoneczny. Do dyspozycji gości jest również zadbany ogród oraz strefa do grillowania."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie posiada zorganizowanej formuły All Inclusive ani własnych restauracji serwujących główne posiłki. Jednostki mieszkalne wyposażone są w aneksy kuchenne umożliwiające przygotowywanie posiłków we własnym zakresie, a w pobliżu działają lokalne restauracje."
+  },
+  {
+   "title": "Udogodnienia i usługi",
+   "text": "Na terenie całego obiektu można korzystać z bezpłatnego dostępu do sieci Wi-Fi. Dla gości przygotowano bezpłatny parking oraz miejsca garażowe. Za dodatkową opłatą dostępna jest również usługa transferu lotniskowego."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na morze z terenu obiektu",
+  "Przestronne apartamenty z w pełni wyposażonym aneksem kuchennym",
+  "Czysty basen zewnętrzny typu infinity",
+  "Bezpłatny parking i Wi-Fi"
+ ],
+ "cons": [
+  "Oddalenie od ścisłego centrum i sklepów",
+  "Konieczność dojeżdżania samochodem do plaży",
+  "Brak formuły wyżywienia All Inclusive i restauracji na miejscu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "W pobliżu hotelu znajduje się kilka plaż Riwiery Budvańskiej, takich jak Drobni Pijesak, do których dojeżdża się samochodem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko to Tivat, oddalone o około 85 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny internet Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel posiada własną plażę?",
+   "a": "Nie, plaże w okolicy są publiczne."
+  },
+  {
+   "q": "Czy w pokojach są aneksy kuchenne?",
+   "a": "Tak, studia i apartamenty posiadają kuchnię lub aneks kuchenny z lodówką i płytą kuchenną."
+  }
+ ],
+ "address": "Krstac bb, 85300 Reževići",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Tivat (TIV)",
+ "amenities": [
+  "Wi-Fi",
+  "Parking",
+  "Basen",
+  "Basen infinity",
+  "Taras słoneczny",
+  "Ogród",
+  "Strefa grillowa",
+  "Transfer lotniskowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Reževići / Petrovac na Moru",
+ "bars": 0,
+ "beachDistanceM": null,
+ "beachType": "żwirowa i piaszczysto-żwirowa",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "szukający spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studia z klimatyzacją, aneksem kuchennym i łazienką",
+  "Przestronne apartamenty z sypialniami, kuchnią i balkonem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": -0.7249577,
+  "lon": 36.435763,
+  "src": "osm"
+ },
+ "sources": [
+  "rooms.bh",
+  "agoda.com",
+  "bedandbreakfast.eu",
+  "expedia.co.uk",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-09"
+}

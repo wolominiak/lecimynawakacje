@@ -1,0 +1,129 @@
+{
+ "id": 15113,
+ "slug": "los-andes",
+ "name": "Los Andes",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Val di Fiemme",
+  "Castello di Fiemme"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/los-andes-obiekt-292464580-570-428.jpg",
+ "city": "Castello di Fiemme",
+ "intro": [
+  "Hotel Los Andes znajduje się we Włoszech, w malowniczym regionie Val di Fiemme w miejscowości Castello-Molina di Fiemme. Obiekt reprezentuje tradycyjny styl alpejski i położony jest w otoczeniu górskim Dolomitów, co czyni go doskonałym miejscem na wypoczynek o każdej porze roku.",
+  "Ten trzygwiazdkowy obiekt skierowany jest przede wszystkim do miłośników sportów zimowych, pieszych wędrówek oraz rodzin z dziećmi. Hotel oferuje przytulną atmosferę, kryty basen oraz zaplecze wellness, stanowiąc wygodną bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel mieści się przy Via Dolomiti 5 w dzielnicy Castello di Fiemme. Odległość do najbliższego lotniska w Bolzano wynosi około 35-36 km, natomiast do centrum miejscowości Cavalese jest około 3 km. Region słynie z doskonałych warunków do uprawiania narciarstwa, a stok Alpe Cermis oddalony jest o około 4 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 51 pokoi w stylu górskim, w tym warianty standardowe oraz rodzinne. Każdy pokój wyposażony jest w prywatną łazienkę z prysznicem lub wanną, bidet oraz suszarkę do włosów. Dodatkowo w pokojach znajduje się telewizor, szafa, bezpłatne Wi-Fi, a część z nich posiada również balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje tradycyjna restauracja oraz bar. Restauracja serwuje dania kuchni włoskiej, śródziemnomorskiej i lokalnej, uwzględniając opcje wegetariańskie, bezglutenowe oraz bezlaktozowe. Goście najczęściej korzystają z formatu śniadań lub obiadokolacji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z krytego, podgrzewanego basenu oraz strefy spa i wellness, w której znajduje się sauna, solarium oraz wanna z hydromasażem. Obiekt nie posiada profesjonalnej siłowni ani aquaparku. Zimą dużym atutem jest przechowalnia nart oraz bliskość stoków."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do przyjmowania rodzin z dziećmi. Na najmłodszych czeka zewnętrzny plac zabaw oraz brodzik. Hotel nie prowadzi stałych zorganizowanych animacji dla dzieci."
+  }
+ ],
+ "pros": [
+  "Świetna baza wypadowa w Dolomity",
+  "Kryty, podgrzewany basen i strefa wellness",
+  "Smaczna kuchnia z opcjami specjalnymi",
+  "Bliskość stoków narciarskich"
+ ],
+ "cons": [
+  "Brak klimatyzacji w pokojach",
+  "Okresowo słabszy zasięg Wi-Fi wieczorami",
+  "Brak pełnego pakietu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel znajduje się w regionie górskim w Dolomitach i nie ma dostępu do morza ani plaży."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższe lotnisko w Bolzano oddalone jest o około 35-36 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, ale dysponuje krytym, podgrzewanym basenem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt akceptuje rodziny z dziećmi i oferuje dla nich brodzik oraz zewnętrzny plac zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Via Dolomiti 5, 38030 Castello-Molina di Fiemme (TN), Włochy",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Bolzano Airport",
+ "amenities": [
+  "kryty basen",
+  "spa i wellness",
+  "restauracja",
+  "bar",
+  "Wi-Fi",
+  "przechowalnia nart",
+  "plac zabaw dla dzieci"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Val di Fiemme",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "miłośnicy górskich wędrówek",
+  "narciarze"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe w stylu górskim z prywatną łazienką i Wi-Fi",
+  "Pokoje rodzinne z prywatną łazienką i Wi-Fi"
+ ],
+ "rooms": 51,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 46.2826064,
+  "lon": 11.4378307,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "visitfiemme.it",
+  "booking.com",
+  "reserving.com",
+  "hotel-losandes.com",
+  "guestreservations.com",
+  "agoda.com",
+  "google.com.ng"
+ ],
+ "updated": "2026-12-09"
+}

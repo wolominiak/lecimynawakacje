@@ -1,0 +1,127 @@
+{
+ "id": 13349,
+ "slug": "jardin-tropical",
+ "name": "Jardin Tropical",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/jardin-tropical-teren-hotelu-basen-1008430217-570-428.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel Jardin Tropical leży w miejscowości Costa Adeje na Teneryfie, tuż przy nadmorskiej promenadzie w pobliżu portu Puerto Colón. Obiekt wyróżnia się charakterystyczną, niską mauretańską i śródziemnomorską zabudową otoczoną subtropikalnymi ogrodami.",
+  "Obiekt jest polecany dla par, osób szukających spokojniejszego wypoczynku w eleganckim stylu oraz miłośników sportu takich jak kolarstwo i golf. Hotel nie jest przeznaczony wyłącznie dla dorosłych i posiada również udogodnienia dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w sąsiedztwie turystycznego serca Costa Adeje oraz Playa de las Américas, około 16-20 km od lotniska Reina Sofia. Najbliższa publiczna, piaszczysta plaża oddalona jest o około 400 metrów. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie hotelu znajduje się od 390 do 419 pokoi, w tym pokoje standardowe, suity oraz pokoje w wyższym standardzie. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką do włosów i szlafrokami, telewizor, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest kilka restauracji, w tym restauracja główna bufetowa z kuchnią międzynarodową i pokazami gotowania oraz restauracje tematyczne à la carte. Formuła All Inclusive obejmuje wyżywienie bufetowe, przekąski oraz wybrane napoje bezalkoholowe i alkohole."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się baseny odkryte z widokiem na ocean, centrum wellness i spa oraz otwarta siłownia zewnętrzna. Hotel nie posiada typowego aquaparku ze zjeżdżalniami, ale w pobliżu mieści się park wodny Siam Park. Goście mogą również korzystać z zaplecza dla rowerzystów."
+  }
+ ],
+ "pros": [
+  "Unikalna mauretańska architektura i subtropikalne ogrody",
+  "Piękny widok na Ocean Atlantycki i wyspę La Gomera",
+  "Smaczne jedzenie w restauracjach",
+  "Bogate zaplecze sportowe i spa"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do własnej, prywatnej plaży",
+  "Wyższe ceny usług dodatkowych",
+  "Odległość do plaży wynosi około 400 metrów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od najbliższej plaży?",
+   "a": "Najbliższa publiczna piaszczysta plaża znajduje się około 400 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z lotniska Reina Sofia wynosi około 16-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Hotel nie posiada typowego aquaparku ze zjeżdżalniami, jednak w pobliżu zlokalizowany jest park wodny Siam Park."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel posiada strefę dla dzieci, mini klub oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Gran Bretaña s/n, 38660 Adeje, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Reina Sofia",
+ "amenities": [
+  "baseny odkryte",
+  "spa",
+  "siłownia zewnętrzna",
+  "Wi-Fi",
+  "mini klub",
+  "zaplecze dla rowerzystów",
+  "restauracje á la carte"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Adeje",
+ "bars": null,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojniejszego wypoczynku",
+  "miłośnicy sportu",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1987,
+ "pools": null,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje standardowe",
+  "suity",
+  "pokoje w wyższym standardzie Preferred Club"
+ ],
+ "rooms": 400,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0754042,
+  "lon": -16.7337093,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "webtenerife.co.uk",
+  "hyatt.com",
+  "designertravel.co.uk",
+  "britishairways.com",
+  "momondo.com",
+  "hoteldesigns.net",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-09"
+}

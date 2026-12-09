@@ -1,0 +1,127 @@
+{
+ "id": 42205,
+ "slug": "premier",
+ "name": "Premier",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Becici"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/premier-plaza-1129253863-570-428.jpg",
+ "city": "Bečići",
+ "intro": [
+  "Hotel Premier to kameralny, butikowy obiekt o charakterze miejsko-wypoczynkowym, zlokalizowany w malowniczej miejscowości Bečići na Riwierze Czarnogórskiej w Czarnogórze. Oferuje gościom zakwaterowanie w kilkunastu lub ponad dwudziestu pokojach mieszczących się w jednym głównym budynku.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób poszukujących spokojniejszego wypoczynku blisko morza, a jednocześnie w dogodnej odległości od atrakcji turystycznych Budvy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Bečići/Boreti pod adresem Ulica Alekse Šantića 4. Odległość od najbliższej, piaszczystej plaży publicznej wynosi około 300 metrów, a leżaki i parasole są tam zazwyczaj płatne dodatkowo. Najbliższe lotnisko w Tivat oddalone jest o około 23 km, natomiast do centrum Budvy są stąd około 3 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, typu superior oraz rodzinne apartamenty. Każde pomieszczenie wyposażone jest w klimatyzację, prywatny balkon lub taras, telewizor LCD, sejf, minibar oraz łazienkę z prysznicem, suszarką, szlafrokami i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja á la carte, która serwuje dania kuchni śródziemnomorskiej i lokalnej oraz śniadania w formie kontynentalnej lub bufetowej. Hotel nie funkcjonuje w formule All Inclusive, a najczęściej spotykane oferty obejmują śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego z tarasem słonecznym. Obiekt nie posiada krytego basenu, podgrzewanej wody, zjeżdżalni, aquaparku ani rozbudowanego zaplecza sportowego czy rekreacyjnego."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel nie posiada dedykowanego mini klubu, placu zabaw ani zorganizowanych animacji dla najmłodszych gości. Z uwagi na spokojny charakter i ograniczoną infrastrukturę rozrywkową, obiekt nie jest typowym kurortem nastawionym na rodziny z dziećmi."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Czystość w pokojach",
+  "Duże balkony",
+  "Dobra lokalizacja blisko plaży i przystanku autobusowego"
+ ],
+ "cons": [
+  "Skromniejsze śniadania o ograniczonym wyborze",
+  "Ograniczona liczba miejsc parkingowych przy hotelu w sezonie",
+  "Brak rozbudowanej infrastruktury rekreacyjnej poza małym basenem"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Odległość od piaszczystej plaży wynosi około 300 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to Tivat, oddalone o około 23 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, przez co nie jest typowym obiektem rodzinnego wypoczynku."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Ulica Alekse Šantića 4, 85310 Budva / Bečići",
+ "adultsOnly": false,
+ "airportKm": 23,
+ "airportName": "Tivat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Taras słoneczny",
+  "Restauracja á la carte",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bečići/Boreti",
+ "bars": null,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double",
+  "Superior",
+  "Family Suite"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 7.4088039,
+  "lon": 3.8954675,
+  "src": "osm"
+ },
+ "sources": [
+  "makemytrip.global",
+  "trivago.com",
+  "admiral.travel",
+  "guestreservations.com",
+  "booking.com",
+  "hotels-me.net",
+  "travelmyth.com",
+  "skytravel.jp"
+ ],
+ "updated": "2026-12-09"
+}

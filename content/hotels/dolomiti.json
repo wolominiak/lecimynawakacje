@@ -1,0 +1,129 @@
+{
+ "id": 26193,
+ "slug": "dolomiti",
+ "name": "Dolomiti",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Val di Fassa-Carezza",
+  "Vigo di Fassa"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/dolomiti-obiekt-teren-hotelu-246109852-570-428.jpg",
+ "city": "Vigo di Fassa",
+ "intro": [
+  "Hotel Dolomiti to kameralny, prowadzony rodzinnie obiekt zlokalizowany w malowniczej miejscowości Vigo di Fassa w regionie Trydent-Górna Adyga we Włoszech. Znajduje się w historycznym budynku przy głównej trasie Strada Dolomites i oferuje około 47 pokojów w jednym budynku.",
+  "Obiekt jest dedykowany przede wszystkim parami, rodzinom oraz miłośnikom aktywnego wypoczynku w górach. Stanowi dobrą bazę wypadową dla narciarzy, pieszych turystów i fanów trekkingu szukających spokojnego miejsca na nocleg."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w miejscowości Vigo di Fassa w dolinie Val di Fassa, pod adresem Strada Dolomites, 9. Odległość od centrum miejscowości wynosi około 800 metrów do 1 kilometra. Najbliższe lotnisko w Bolzano oddalone jest o około 27 do 40 kilometrów. W najbliższej okolicy znajdują się liczne trasy narciarskie oraz szlaki turystyczne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 47 pokojów jedno, dwu, trzy i czteroosobowych oraz junior suites, zlokalizowanych w jednym budynku. Większość pokoi posiada balkon oraz podstawowe wyposażenie obejmujące łazienkę z prysznicem lub wanną i suszarką do włosów, ogrzewanie, telewizor, sejf i telefon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja oraz bar połączony z salą wypoczynkową. Hotel oferuje wyżywienie w formie śniadań lub połowy wyżywienia, czyli tak zwanej mezza pensione. Śniadania serwowane są w formie bufetu, natomiast kolacje składają się z dań wybieranych z menu oraz bufetu sałatkowego."
+  },
+  {
+   "title": "Strefa wellness i rekreacja",
+   "text": "Obiekt nie posiada basenów krytych ani zewnętrznych, jednak oferuje strefę wellness z sauną fińską, łaźnią turecką lub parową, prysznicami emocjonalnymi, ścieżką Kneippa oraz hydromasażem, który jest płatny dodatkowo. Dla gości przygotowano również małą salę fitness oraz schowek na sprzęt narciarski wyposażony w suszarkę do butów."
+  }
+ ],
+ "pros": [
+  "Kameralna, rodzinna atmosfera w historycznym budynku",
+  "Bliskość tras narciarskich i szlaków turystycznych",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Dostęp do strefy wellness z sauną i łaźnią"
+ ],
+ "cons": [
+  "Brak basenów na terenie obiektu",
+  "Hydromasaż w strefie wellness jest dodatkowo płatny",
+  "Około 800-1000 metrów do centrum miejscowości"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko znajduje się w Bolzano i jest oddalone o około 27-40 km."
+  },
+  {
+   "q": "Czy hotel posiada basen lub aquapark?",
+   "a": "Nie, hotel nie dysponuje basenami zewnętrznymi ani krytymi, posiada natomiast strefę wellness."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Jakie wyżywienie oferuje hotel?",
+   "a": "Hotel oferuje śniadania oraz wyżywienie typu połowa wyżywienia (śniadania w formie bufetu oraz kolacje z menu i bufetem sałatkowym)."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla narciarzy?",
+   "a": "Tak, w pobliżu znajdują się trasy narciarskie, a hotel oferuje specjalny schowek na sprzęt z suszarką do butów."
+  }
+ ],
+ "address": "Strada Dolomites, 9, 38036 San Giovanni di Fassa (TN), Włochy",
+ "adultsOnly": false,
+ "airportKm": 33.5,
+ "airportName": "Bolzano Airport",
+ "amenities": [
+  "Wi-Fi",
+  "strefa wellness",
+  "restauracja",
+  "bar",
+  "schowek na narty",
+  "sala fitness"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Val di Fassa",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.9,
+ "goodFor": [
+  "pary",
+  "rodziny",
+  "miłośnicy aktywnego wypoczynku",
+  "narciarze",
+  "fani trekkingu"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe",
+  "pokoje trzyosobowe",
+  "pokoje czteroosobowe",
+  "junior suites"
+ ],
+ "rooms": 47,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 46.4210326,
+  "lon": 11.6817643,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hoteldolomiti.net",
+  "snowtrex.us",
+  "trip.com",
+  "europe-mountains.com",
+  "snowtrex.it",
+  "fassa.com",
+  "visittrentino.info"
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,134 @@
+{
+ "id": 23521,
+ "slug": "hunguest-sun-resort",
+ "name": "Hunguest Sun Resort",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Herceg Novi"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/hunguest-sun-resort-obiekt-teren-hotelu-basen-1627751230-570-428.jpg",
+ "city": "Herceg Novi",
+ "intro": [
+  "Hunguest Sun Resort to trzygwiazdkowy kompleks położony w Czarnogórze, w miejscowości Herceg Novi, bezpośrednio nad Zatoką Kotorską na Riwierze Czarnogórskiej. Obiekt znajduje się przy słynnej nadmorskiej promenadzie Pet Danica, w otoczeniu śródziemnomorskiej roślinności i parku, co zapewnia spokojną atmosferę wypoczynku.",
+  "Kompleks składa się z kilku budynków oraz pawilonów, oferując łącznie 229 pokoi. Hotel jest polecany głównie parom oraz osobom szukającym relaksu w malowniczym otoczeniu, blisko historycznego centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży nad samym brzegiem morza, tuż przy nadmorskiej promenadzie Pet Danica i około 500-1000 metrów od ścisłego centrum Herceg Novi. Bezpośrednio przy obiekcie znajduje się prywatna plaża betonowa lub platformowa. Goście mogą korzystać na niej z bezpłatnych leżaków i parasoli."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 229 pokoi 1-, 2-, 3-osobowych oraz suit, z których część posiada balkony i widok na morze. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z wanną lub prysznicem oraz suszarką do włosów. W pokojach znajduje się również minibar, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działają główne restauracje, takie jak Lovcen oraz Jadranka, które serwują dania kuchni lokalnej i międzynarodowej oraz posiadają tarasy widokowe na morze. Do dyspozycji gości są także bary. W ofercie dostępne są najczęściej śniadania, śniadanie i obiadokolacja lub pełne wyżywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji odkryty basen ogrodowy, który w chłodniejszych okresach jest podgrzewany. Centrum wellness i SPA oferuje saunę fińską, saunę na podczerwień, łaźnię parową, jacuzzi oraz masaże. Aktywni goście mogą skorzystać ze strefy fitness, boiska wielofunkcyjnego oraz sportów wodnych dostępnych na plaży."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano dedykowany brodzik. Na terenie obiektu prowadzone są również podstawowe animacje i programy dla dzieci, co sprawia, że najmłodsi goście nie będą się nudzić."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja bezpośrednio przy morzu i promenadzie",
+  "Prywatna plaża z bezpłatnymi leżakami i parasolami",
+  "Smaczne posiłki serwowane w restauracjach z widokiem na morze",
+  "Bogate zaplecze wellness i spa"
+ ],
+ "cons": [
+  "Starsze wnętrza niektórych budynków wymagające odświeżenia",
+  "Brak tradycyjnej, piaszczystej plaży",
+  "Zewnętrzne sporty wodne są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży, nad samym brzegiem morza."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska i odległość od nich?",
+   "a": "Najbliższe lotniska to Tivat w Czarnogórze (ok. 25-32 km) oraz lotnisko w Dubrowniku w Chorwacji (ok. 25-30 km)."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku. Do dyspozycji jest odkryty basen ogrodowy oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik dla dzieci oraz podstawowe animacje i programy dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych, restauracjach oraz w pokojach."
+  }
+ ],
+ "address": "Sveta Bubala bb, 85340 Herceg Novi",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Tivat / Dubrownik",
+ "amenities": [
+  "basen odkryty",
+  "brodzik",
+  "sauna",
+  "jacuzzi",
+  "spa",
+  "fitness",
+  "wi-fi",
+  "restauracja",
+  "bar",
+  "boisko wielofunkcyjne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zatoka Kotorska",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "betonowa/platformowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje 1-osobowe",
+  "Pokoje 2-osobowe",
+  "Pokoje 3-osobowe",
+  "Suity (w tym opcje z balkonem i widokiem na morze)"
+ ],
+ "rooms": 229,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4547687,
+  "lon": 18.5265878,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "montenegro.travel",
+  "hotels.com",
+  "meetings-conventions.com",
+  "seemice.com",
+  "google.com",
+  "guestreservations.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,125 @@
+{
+ "id": 259601,
+ "slug": "ponta-plaza",
+ "name": "Ponta Plaza",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Becici"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ponta-plaza-basen-plaza-obiekt-1752002580-570-428.jpg",
+ "city": "Becici",
+ "intro": [
+  "Hotel Ponta Plaza to czterogwiazdkowy obiekt położony w Czarnogórze, w miejscowości Bečići, w dzielnicy Rafailovići. Hotel znajduje się tuż przy plaży Bečići, oferując dogodne warunki do wypoczynku nad samym morzem. Okolica łączy spokojniejszy charakter z bliskością centrum miejscowości, które oddalone jest o niecały kilometr.",
+  "Obiekt dysponuje 34 pokojami i apartamentami, co nadaje mu kameralną atmosferę. Jest to miejsce polecane dla par oraz rodzin z dziećmi, które szukają noclegu blisko plaży i cenią sobie mniejsze, bardziej zaciszne hotele z dostępem do strefy spa i basenów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży Bečići, zaledwie kilka kroków od brzegu. Goście mają do dyspozycji piaszczysto-żwirową plażę z dostępem do prywatnej strefy plażowej. Odległość do centrum Bečići wynosi niecały kilometr, a do portu lotniczego w Tivat jest około 21 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajduje się 34 pokoi i apartamentów wyposażonych w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem oraz bezpłatny zestaw kosmetyków. Większość pokoi posiada balkon z widokiem na morze, a część jednostek wyposażono dodatkowo w aneks kuchenny z płytą grzewczą i czajnikiem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen typu infinity oraz kryty basen podgrzewany. Na terenie obiektu działa również strefa spa i wellness, sauna, sala fitness oraz centrum odnowy biologicznej. Dla najmłodszych przygotowano kryty kącik i plac zabaw."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotelowa restauracja serwuje dania kuchni europejskiej oraz lokalne specjały. Codziennie rano podawane są śniadania w formie bufetu, które zawierają również opcje wegetariańskie i bezglutenowe. Na terenie obiektu działa także bar."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży",
+  "Piękne widoki na morze",
+  "Basen infinity oraz basen kryty",
+  "Kameralna atmosfera w 34 pokojach",
+  "Pomocny personel i wysoka czystość"
+ ],
+ "cons": [
+  "Potencjalny hałas z okolicznych prac budowlanych",
+  "Ograniczona liczba miejsc parkingowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży Bečići, zaledwie kilka kroków od brzegu."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Tivat wynosi około 21 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin i oferuje kryty kącik oraz plac zabaw dla dzieci."
+  },
+  {
+   "q": "Jakie baseny są dostępne w obiekcie?",
+   "a": "Do dyspozycji gości jest zewnętrzny basen typu infinity oraz kryty basen podgrzewany."
+  }
+ ],
+ "address": "Becicka plaza bb, 85315 Bečići / Budva, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny infinity",
+  "basen kryty podgrzewany",
+  "spa",
+  "sauna",
+  "siłownia",
+  "plac zabaw dla dzieci",
+  "prywatna plaża"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rafailovići",
+ "bars": 1,
+ "beachDistanceM": 10,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje i apartamenty z klimatyzacją, telewizorem, łazienką i balkonem",
+  "Wybrane pokoje z aneksami kuchennymi"
+ ],
+ "rooms": 34,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2816192,
+  "lon": 18.8760395,
+  "src": "osm"
+ },
+ "sources": [
+  "meetselect.com",
+  "montenegrohotel24.com",
+  "booking.com",
+  "planetofhotels.com",
+  "trivago.com",
+  "skyscanner.net",
+  "montenegro-hotel.top",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-09"
+}

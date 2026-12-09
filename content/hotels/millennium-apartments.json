@@ -1,0 +1,115 @@
+{
+ "id": 270788,
+ "slug": "millennium-apartments",
+ "name": "Millennium Apartments",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/millennium-apartments-obiekt-1841225370-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Millennium Apartments to nowoczesny obiekt apartamentowy położony w malowniczej Budvie na Riwierze Czarnogórskiej. Hotel oferuje kameralne warunki w jednym nowoczesnym budynku z windą, stanowiąc dobrą bazę wypadową do zwiedzania okolicy i odkrywania uroków regionu.",
+  "Obiekt jest dedykowany przede wszystkim dla par, osób podróżujących służbowo oraz turystów szukających niezależności podczas wakacji. Ze względu na brak typowej infrastruktury kurortowej i rozrywkowej, zapewnia spokojny pobyt bez tłumów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy ulicy Mainski put 5, niedaleko głównej drogi wjazdowej oraz dworca autobusowego. Odległość do najbliższej piaszczysto-żwirowej plaży Slovenska plaža wynosi około 800 metrów, co zajmuje około 9 minut spacerem. Plaża jest ogólnodostępna, a leżaki i ręczniki są dodatkowo płatne. Do Starego Miasta w Budvie jest około 1,5 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest około 20 apartamentów i pokoi typu Double, Superior oraz One lub Two-Bedroom Apartment. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem i suszarką, telewizor z płaskim ekranem, balkon lub taras oraz zestaw do parzenia kawy i herbaty. Wybrane opcje posiadają dodatkowo aneks kuchenny z lodówką i czajnikiem oraz część wypoczynkową."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie posiada własnej rozbudowanej infrastruktury gastronomicznej ani formuły all inclusive. Pokoje są oferowane zazwyczaj bez wyżywienia lub ze śniadaniami. W samym budynku oraz w najbliższej okolicy znajdują się liczne restauracje i bary serwujące posiłki lokalne i międzynarodowe."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Na terenie obiektu nie ma basenów, zjeżdżalni, aquaparku ani strefy spa czy siłowni. Goście mogą jednak korzystać z bezpłatnego Wi-Fi na terenie całego budynku oraz darmowego prywatnego parkingu. Hotel nie prowadzi animacji ani nie posiada udogodnień dla dzieci."
+  }
+ ],
+ "pros": [
+  "wysoka czystość i nowoczesny wystrój",
+  "nowe wyposażenie pokoi i apartamentów",
+  "uprzejma obsługa",
+  "darmowy prywatny parking",
+  "bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "brak basenu",
+  "odległość od plaży wynosząca około 800 metrów",
+  "brak wyżywienia w standardzie typowego hotelu kurortowego",
+  "brak udogodnień dla dzieci i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża oddalona jest o około 800 metrów, co stanowi spacer trwający około 9 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko znajduje się w Tivacie, w odległości około 20-22 km."
+  },
+  {
+   "q": "Czy hotel posiada basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu, animacji ani innych udogodnień dla najmłodszych, dlatego jest wybierany głównie przez pary i dorosłych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Mainski put 5, Budva",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Bezpłatny prywatny parking",
+  "Winda",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska",
+ "bars": null,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "turystów preferujących zwiedzanie i niezależność"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Double/Superior Room - pokój dwuosobowy z klimatyzacją, łazienką i TV",
+  "One/Two-Bedroom Apartment - apartament z jedną lub dwiema sypialniami, aneksem kuchennym i balkonem"
+ ],
+ "rooms": 20,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 47.4932729,
+  "lon": 19.0521994,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-09"
+}

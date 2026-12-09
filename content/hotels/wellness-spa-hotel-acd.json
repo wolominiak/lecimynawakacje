@@ -1,0 +1,131 @@
+{
+ "id": "x:czarnogora:wellness and spa hotel acd",
+ "slug": "wellness-spa-hotel-acd",
+ "name": "Wellness & Spa Hotel Acd",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Herceg Novi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/herceg-novi/wellness-a-spa-hotel-acd/ee4fb54a58178570a038e912cfa3d2d2_02-244.jpg",
+ "city": "Herceg Novi",
+ "intro": [
+  "Wellness & Spa Hotel Acd to czterogwiazdkowy obiekt położony w Czarnogórze, tuż przy malowniczej Zatoce Kotorskiej w dzielnicy Meljine. Hotel oferuje kameralną atmosferę i składa się z jednego głównego budynku z tarasem dachowym, z którego roztaczają się piękne widoki na morze.",
+  "Obiekt jest odpowiedni zarówno dla par szukających spokojniejszego wypoczynku, jak i dla rodzin z dziećmi. Bliskość lokalnych atrakcji oraz dogodne zaplecze rekreacyjne sprawiają, że stanowi dobrą bazę wypadową do zwiedzania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Herceg Novi, w dzielnicy Meljine, bezpośrednio przy Zatoce Kotorskiej. Do publicznej plaży można dojść w kilka minut spacerem, pokonując dystans około 500-700 metrów. Plaża w tej okolicy ma charakter żwirowo-kamienisty."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 45 klimatyzowanych pokoi mieszczących się w budynku głównym. Każde pomieszczenie wyposażone jest w balkon, telewizor z płaskim ekranem, łazienkę oraz bezpłatne Wi-Fi. Wybrane, wyższe standardy posiadają dodatkowo aneks kuchenny lub wydzieloną część dzienną."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, bar oraz restauracja a la carte połączona ze Sky Barem na dachu. Oferta gastronomiczna obejmuje najczęściej śniadania lub śniadania i obiadokolacje. Hotel nie posiada klasycznego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Główną atrakcją rekreacyjną jest sezonowy basen zewnętrzny usytuowany na dachu budynku, połączony z tarasem widokowym. Goście mogą również korzystać z centrum wellness i spa oferującego zabiegi, sauny, łaźnie parowe oraz bezpłatną siłownię."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano krytą salę zabaw, która zapewnia bezpieczną przestrzeń do spędzania czasu. W obiekcie nie ma aquaparku, zjeżdżalni wodnych ani rozbudowanych animacji dla dzieci."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i tylko 45 pokoi",
+  "Piękne widoki z tarasu dachowego",
+  "Bezpłatne Wi-Fi w całym obiekcie",
+  "Centrum wellness i spa z siłownią",
+  "Sala zabaw dla dzieci"
+ ],
+ "cons": [
+  "Około 500-700 metrów do plaży",
+  "Brak klasycznego pakietu All Inclusive",
+  "Uwagi dotyczące czystości",
+  "Ograniczenia w korzystaniu ze strefy spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 500-700 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe porty lotnicze to Tivat oddalony o ok. 21 km oraz Dubrownik w Chorwacji oddalony o ok. 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje krytą salę zabaw dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, w tym w pokojach."
+  }
+ ],
+ "address": "Narodnog fronta 91, 85348 Herceg Novi",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Siłownia",
+  "Sala zabaw",
+  "Taras dachowy",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Meljine",
+ "bars": 2,
+ "beachDistanceM": 600,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 2.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, balkonem, telewizorem, łazienką i Wi-Fi",
+  "Pokoje o wyższym standardzie z aneksem kuchennym lub wydzieloną częścią dzienną"
+ ],
+ "rooms": 45,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4555394,
+  "lon": 18.5622685,
+  "src": "osm"
+ },
+ "sources": [
+  "hercegnovi.travel",
+  "geoview.info",
+  "hotels-me.net",
+  "hrs.com",
+  "booking.com",
+  "expedia.com",
+  "hotelsmontenegro.me",
+  "hotels.com"
+ ],
+ "updated": "2026-12-09"
+}

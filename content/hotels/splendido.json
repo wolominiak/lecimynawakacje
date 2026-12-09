@@ -1,0 +1,124 @@
+{
+ "id": "x:czarnogora:splendido",
+ "slug": "splendido",
+ "name": "Splendido",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Prčanj"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/prcanj/splendido/a66d19a33aa5ace583e01.jpg",
+ "city": "Prčanj",
+ "intro": [
+  "Hotel Splendido to kameralny obiekt o standardzie 3 gwiazdek, położony w Czarnogórze w miejscowości Prčanj, w dzielnicy Glavati. Kompleks znajduje się bezpośrednio nad brzegiem Zatoki Kotorskiej i składa się ze zrekonstruowanych budynków o charakterze historycznym oraz architekturze w stylu morskim.",
+  "Obiekt jest polecany głównie dla par oraz osób, które szukają spokojnej atmosfery i chcą zwiedzać region Boki Kotorskiej. Hotel nie jest przeznaczony wyłącznie dla dorosłych, ale ze względu na brak animacji i aquaparku nie jest to typowy obiekt familijny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy lokalnej drodze nadbrzeżnej i brzegu zatoki, tuż nad jej wodami. Plaża w bezpośrednim sąsiedztwie obiektu to głównie betonowe mola, platformy kąpielowe oraz kamieniste podejście do wody z dostępnymi leżakami. Do historycznego centrum Kotoru jest około 2,5 do 3 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Pokoje w hotelu wyposażone są w klimatyzację, telewizję kablową, minibar oraz sejf. W łazienkach znajduje się suszarka do włosów, a dla gości przygotowano także szlafroki i kapcie. Wybrane pokoje oferują bezpośredni widok na morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca między innymi dania kuchni włoskiej oraz owoce morza, a także bar. Standardowa formuła wyżywienia nie opiera się na all inclusive i najczęściej obejmuje śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen z tarasem słonecznym i leżakami. Obiekt oferuje także gabinet masażu, strefę relaksu oraz małą salę fitness lub siłownię. W miejscach publicznych można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Piękne widoki na Zatokę Kotorską",
+  "Kameralna atmosfera",
+  "Miła obsługa",
+  "Bliskość brzegu zatoki"
+ ],
+ "cons": [
+  "Brak typowej piaszczystej plaży",
+  "Płatny lub mocno ograniczony parking",
+  "Konieczność dojeżdżania do centrum Kotoru",
+  "Brak formuły all inclusive w standardzie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel leży tuż nad wodami zatoki, a w jego sąsiedztwie znajdują się betonowe mola, platformy kąpielowe oraz kamieniste podejście do wody."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższym portem lotniczym jest Tivat, oddalony o około 5 do 12 km w linii prostej."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani dużymi strukturami rekreacyjnymi dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanych atrakcji, animacji ani klubu dla dzieci, dlatego jest polecany głównie dla par i osób szukających spokoju."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach publicznych."
+  }
+ ],
+ "address": "Glavati bb, 85335 Prčanj, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Tivat",
+ "amenities": [
+  "basen odkryty",
+  "restauracja",
+  "bar",
+  "siłownia",
+  "gabinet masażu",
+  "Wi-Fi w miejscach publicznych",
+  "taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Glavati",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "betonowa i kamienista",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "zwiedzanie regionu"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje z klimatyzacją, telewizją kablową, minibarem, sejfem, łazienką z suszarką, szlafrokiem i kapciami (wybrane z widokiem na morze)"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": -34.9073396,
+  "lon": -56.2015882,
+  "src": "osm"
+ },
+ "sources": [
+  "splendido-hotel.com",
+  "guestreservations.com",
+  "meetings-conventions-asia.com",
+  "planetofhotels.com",
+  "travelmaniac.org",
+  "google.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-09"
+}

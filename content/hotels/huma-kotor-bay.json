@@ -1,0 +1,118 @@
+{
+ "id": 60833,
+ "slug": "huma-kotor-bay",
+ "name": "Huma Kotor Bay",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/huma-kotor-bay-obiekt-1533132541-570-428.jpg",
+ "city": "Kotor",
+ "intro": [
+  "Huma Kotor Bay to pięciogwiazdkowy hotel położony nad samym brzegiem Zatoki Kotorskiej w miejscowości Dobrota w Czarnogórze. Obiekt znajduje się około 2,2 km od historycznego centrum Kotoru i 13 km od lotniska w Tivacie.",
+  "Kompleks ma kameralny, luksusowy charakter i oferuje 89 pokoi oraz suit w budynku głównym oraz 10 prywatnych willi przy plaży. Jest to miejsce polecane dla par oraz rodzin poszukujących spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej plaży, która ma charakter betonowo-żwirowy i wyposażona jest w pomosty oraz platformy do opalania. Goście mogą bezpłatnie korzystać z leżaków, parasoli, kabin plażowych oraz ręczników. Odległość do Starego Miasta w Kotorze wynosi około 2,2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe w wersjach Classic, Deluxe i Premium z widokiem na miasto, ogród lub morze, a także przestronne suity. Każdy pokój posiada klimatyzację, telewizor Smart TV, sejf, czajnik, minibar, łazienkę z prysznicem lub wanną oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają 3 restauracje specjalizujące się w kuchni śródziemnomorskiej i lokalnej oraz bar przy plaży i basenie. Oferta wyżywienia nie opiera się na formule All Inclusive i standardowo obejmuje śniadania lub opcje z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa zewnętrzne baseny, w tym jeden typu infinity. Hotel nie posiada basenu krytego, podgrzewanego oraz aquaparku ze zjeżdżalniami. W obiekcie działa strefa spa z sauną, łaźnią parową oraz siłownia."
+  }
+ ],
+ "pros": [
+  "Piekny widok na zatoke",
+  "Wysoki standard wykończenia",
+  "Swietna lokalizacja blisko Kotoru",
+  "Bezpośredni dostęp do prywatnej plaży"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Okresowe braki ręczników przy basenie",
+  "Uwagi dotyczące wydajności obsługi w recepcji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy prywatnej plaży betonowo-żwirowej."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od lotniska w Tivacie wynosi około 13 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Dobrota 175, 85331 Kotor",
+ "adultsOnly": false,
+ "airportKm": 13,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Plaża prywatna",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Dobrota",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "betonowo-żwirowa",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje dwuosobowe Classic, Deluxe, Premium z widokiem na miasto, ogród lub morze",
+  "Suity",
+  "Prywatne wille"
+ ],
+ "rooms": 99,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.447855,
+  "lon": 18.7662211,
+  "src": "osm"
+ },
+ "sources": [
+  "humahotel.me",
+  "mapcarta.com",
+  "worldplaces.me",
+  "hotels.com",
+  "expedia.com",
+  "hotels-kotor.com",
+  "myboutiquehotel.com",
+  "cleartrip.com"
+ ],
+ "updated": "2026-12-09"
+}

@@ -1,0 +1,123 @@
+{
+ "id": 270815,
+ "slug": "piazza-ii",
+ "name": "Piazza II",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Petrovac"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/piazza-ii-teren-hotelu-1841745358-570-428.jpg",
+ "city": "Petrovac",
+ "intro": [
+  "Hotel Piazza II to czterogwiazdkowy kompleks apartamentowy położony w miejscowości Petrovac w Czarnogórze. Obiekt znajduje się w historycznym centrum oraz strefie pieszej, zaledwie kilka kroków od głównej plaży miejskiej.",
+  "Obiekt ma charakter aparthotelu i jest polecany głównie dla par oraz rodzin z dziećmi, które cenią samodzielność w zwiedzaniu. Dzięki w pełni wyposażonym aneksom kuchennym goście mogą sami przygotowywać posiłki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży w ścisłym centrum Petrovaca, w strefie pieszej. Do głównej plaży miejskiej jest zaledwie kilka kroków. Plaża ma charakter piaszczysto-żwirowy i jest ogólnodostępna."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się apartamenty jedno- oraz wielopokojowe, takie jak One-Bedroom Apartment czy Apartment with Sea View. Każdy lokum posiada klimatyzację, aneks kuchenny, prywatną łazienkę, pralkę oraz balkon lub patio z widokiem na morze, ogród lub miasto."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie posiada własnej restauracji, barów ani formuły all inclusive. Goście mają do dyspozycji w pełni wyposażone aneksy kuchenne w swoich apartamentach, co umożliwia niezależne przygotowywanie posiłków."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie kompleksu nie ma basenów, zjeżdżalni, aquaparku ani strefy spa czy siłowni. Do dyspozycji gości jest natomiast ogród oraz taras słoneczny."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja tuż przy plaży",
+  "Wysoki poziom czystości w apartamentach",
+  "Widoki na morze z balkonów lub patiów",
+  "Pomocny personel"
+ ],
+ "cons": [
+  "Brak tradycyjnego zaplecza hotelowego i wyżywienia",
+  "Potencjalny hałas ze względu na położenie w strefie pieszej",
+  "Brak basenów oraz strefy spa i rekreacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się zaledwie kilka kroków od głównej plaży miejskiej."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do lotniska w Tivati wynosi około 35 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, obiekt nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt akceptuje rodziny z dziećmi, choć nie posiada specjalnego zaplecza dziecięcego typu mini klub."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Ulica II broj 97, 85300 Petrovac",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Tivat Airport",
+ "amenities": [
+  "Wi-Fi",
+  "klimatyzacja",
+  "aneks kuchenny",
+  "pralka",
+  "taras słoneczny",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Czarnogórska",
+ "bars": 0,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "samodzielne podróże"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "One-Bedroom Apartment",
+  "Apartment with Sea View"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.9018278,
+  "lon": 12.4838018,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "montenegrohotel24.com",
+  "skyscanner.gg",
+  "planetofhotels.com",
+  "wego.com",
+  "wego.ps",
+  "hotels-me.net"
+ ],
+ "updated": "2026-12-09"
+}
