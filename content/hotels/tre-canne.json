@@ -1,0 +1,130 @@
+{
+ "id": 272714,
+ "slug": "tre-canne",
+ "name": "Tre Canne",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/tre-canne-obiekt-1867336359-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Tre Canne położony jest w centrum Budvy w Czarnogórze, blisko bulwaru, promenady oraz zaledwie kilkadziesiąt metrów od popularnej plaży Slovenska Plaža. Nowoczesny kompleks składa się z trzech szklanych wież i oferuje komfortowe warunki zakwaterowania w przestronnych apartamentach z pełnym wyposażeniem.",
+  "Obiekt jest polecany dla par oraz osób, które cenią miejski wypoczynek, zwiedzanie i bliskość lokalnej infrastruktury kurortu. Hotel nie prowadzi animacji ani nie posiada dedykowanego mini klubu, dlatego najlepiej sprawdza się podczas wyjazdów dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Kompleks znajduje się w centralnej dzielnicy Budvy, około 1 kilometra od historycznego Starego Miasta. Publiczna, piaszczysto-żwirowa plaża Slovenska Plaža oddalona jest o 50-150 metrów od obiektu. Plaża nie jest prywatna, a korzystanie z leżaków i parasoli wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest ponad 250 apartamentów i pokoi zlokalizowanych w trzech wieżach. Oferta obejmuje apartamenty typu studio, lokale z jedną, dwiema lub trzema sypialniami oraz luksusowe penthousy. Każdy pokój posiada klimatyzację, prywatny taras, telewizor, sejf, łazienkę oraz aneks kuchenny z lodówką, płytą grzewczą i pralką."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na dachu budynku działa restauracja a la carte Hedone, a w okolicy dostępne są restauracje partnerskie serwujące dania kuchni lokalnej i międzynarodowej. Hotel nie oferuje tradycyjnego pakietu All Inclusive, a rezerwacje zazwyczaj obejmują warianty bez wyżywienia lub ze śniadaniami. Goście mają również do dyspozycji aneksy kuchenne w swoich pokojach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "W strefie relaksu znajduje się kryty basen oraz basen na dachu budynku, który oferuje widok na zatokę. Obiekt nie posiada aquaparku ani zjeżdżalni wodnych. Na terenie kompleksu działa centrum Sky View Wellness i SPA z saunami, łaźnią turecką i gabinetami masażu oraz klub fitness."
+  }
+ ],
+ "pros": [
+  "Swietna centralna lokalizacja blisko promenady i plaży",
+  "Wspaniałe widoki z wyższych pięter i dachu",
+  "Przestronne i dobrze wyposażone apartamenty z aneksami kuchennymi",
+  "Bogate zaplecze SPA i basen na dachu"
+ ],
+ "cons": [
+  "Brak prywatnej plaży i płatne serwisy plażowe",
+  "Brak tradycyjnego pakietu All Inclusive",
+  "Zgiełk związany z położeniem w ścisłym centrum miasta",
+  "Dodatkowe opłaty za korzystanie z wybranych stref wellness"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Slovenska Plaža znajduje się około 50-150 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższy port lotniczy znajduje się w Tivacie i jest oddalony o około 20-22 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu, animacji dla dzieci ani zjeżdżalni, dlatego jest skierowany głównie do par i osób dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Donji Bulevar b.b., 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Port lotniczy w Tivacie",
+ "amenities": [
+  "Wi-Fi",
+  "Basen kryty",
+  "Basen na dachu",
+  "SPA",
+  "Sauna",
+  "Siłownia",
+  "Restauracja",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica centralna",
+ "bars": null,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "miejski wypoczynek",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "apartamenty typu studio",
+  "apartamenty z 1 sypialnią",
+  "apartamenty z 2 sypialniami",
+  "apartamenty z 3 sypialniami",
+  "penthousy"
+ ],
+ "rooms": 250,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2860763,
+  "lon": 18.8426726,
+  "src": "osm"
+ },
+ "sources": [
+  "trecanne.me",
+  "montenegro.travel",
+  "seemice.com",
+  "findlatitudeandlongitude.com",
+  "reserving.com",
+  "planetofhotels.com",
+  "hotels.com",
+  "impt.io"
+ ],
+ "updated": "2026-12-09"
+}

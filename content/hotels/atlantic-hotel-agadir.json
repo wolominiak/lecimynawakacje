@@ -1,0 +1,123 @@
+{
+ "id": "x:maroko:atlantic hotel agadir",
+ "slug": "atlantic-hotel-agadir",
+ "name": "Atlantic Hotel Agadir",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/maroko/atlantske-pobrezi/agadir/atlantic-hotel-agadir/2fc041d02d4eebb44f861.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Atlantic Hotel Agadir to czterogwiazdkowy obiekt położony w centralnej części Agadiru w Marokku. Budynek posiada 2-3 kondygnacje i oferuje około 44 do 50 pokoi, co nadaje mu kameralny charakter z dala od zgiełku wielkich kurortów.",
+  "Hotel jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku blisko miejskiej infrastruktury. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, jednak ze względu na brak rozbudowanej oferty dla dzieci sprawdzi się przede wszystkim u osób dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centralnej części Agadiru pod adresem Avenue Hassan II. Do piaszczystej plaży z bezpłatnymi leżakami można dojść w kilkanaście minut, co daje odległość około 1 kilometra od obiektu. Najbliższe lotnisko Agadir Al-Massira oddalone jest o około 20 do 25 kilometrów na południowy wschód."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jednoosobowe oraz standardowe pokoje dwuosobowe z łóżkiem małżeńskim lub dwoma pojedynczymi. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają dwie restauracje serwujące między innymi dania kuchni międzynarodowej. W ofertach dla gości dostępne są najczęściej opcje ze śniadaniami lub śniadaniami i obiadokolacjami. Do dyspozycji gości są również dwa bary przy basenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości pozostaje odkryty basen zewnętrzny oraz basen kryty. Obiekt nie posiada zjeżdżalni ani aquaparku. Na terenie hotelu znajduje się także centrum spa Rose des Sables z tradycyjnym hammamem oraz ofertą masaży i zabiegów."
+  }
+ ],
+ "pros": [
+  "miła i pomocna obsługa",
+  "wysoki poziom czystości",
+  "smaczne i urozmaicone śniadania",
+  "przyjemny taras na dachu"
+ ],
+ "cons": [
+  "konieczność dojścia na plaża pieszo",
+  "mniejszy teren hotelowy niż w wielkich resortach",
+  "skromniejsza infrastruktura rekreacyjna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1 km od hotelu, co oznacza spacer trwający kilkanaście minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Agadir Al-Massira jest oddalone o około 20 do 25 kilometrów na południowy wschód od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje basen odkryty i kryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada rozbudowanej oferty dla małych dzieci, w tym brakuje mini klubu, dlatego jest polecany głównie parom i dorosłym."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, w tym także w pokojach."
+  }
+ ],
+ "address": "Avenue Hassan II, BP 53, 80000 Agadir",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Agadir Al-Massira",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "spa",
+  "hammam",
+  "basen kryty",
+  "basen odkryty",
+  "taras na dachu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centrum Agadiru",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokój jednoosobowy",
+  "Pokój standardowy dwuosobowy (z łóżkiem małżeńskim lub dwoma pojedynczymi)"
+ ],
+ "rooms": 47,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4193518,
+  "lon": -9.5976166,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "infozone.ma",
+  "booking.com",
+  "atlantichotelagadir.com",
+  "tab.travel",
+  "loveholidays.com",
+  "hotels.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-09"
+}

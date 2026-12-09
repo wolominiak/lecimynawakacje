@@ -1,0 +1,127 @@
+{
+ "id": 21128,
+ "slug": "golden-beach-agadir",
+ "name": "Golden Beach (Agadir)",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/golden-beach-agadir-basen-teren-hotelu-1777471122-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Golden Beach to czterogwiazdkowy aparthotel położony w Maroku, w Agadirze, w spokojnej dzielnicy turystycznej Founty Sonaba. Obiekt znajduje się bezpośrednio przy zatoce, zaledwie około 250 metrów od szerokiej, piaszczystej plaży.",
+  "Obiekt oferuje przestronne i w pełni wyposażone apartamenty z aneksami kuchennymi. Jest to propozycja polecana dla par oraz rodzin z dziećmi, które poszukują budżetowego wypoczynku z możliwością samodzielnego przygotowywania posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy turystycznej Founty Sonaba, naprzeciwko plaży, po drugiej stronie alei nadmorskiej. Do publicznej, piaszczystej plaży jest około 250 metrów. Odległość do ścisłego centrum Agadiru wynosi od 1,5 do 3,5 km, co pozwala na dotarcie tam w około 15 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 66 przestronnymi apartamentami i suitami usytuowanymi w modernistycznym budynku z windami. Każdy pokój posiada klimatyzację, balkon lub taras, łazienkę z prysznicem lub wanną oraz suszarką do włosów, a także telewizor z kanałami satelitarnymi. Do dyspozycji gości jest również aneks kuchenny wyposażony w lodówkę, płytę grzewczą, czajnik elektryczny oraz naczynia i przybory kuchenne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen ze słodką wodą oraz taras słoneczny. Wokół basenu dostępne są leżaki i parasole. Należy jednak pamiętać, że niecki basenowe są zamykane wczesnym popołudniem lub wieczorem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie dostępne są opcje bez wyżywienia oraz ze śniadaniami. Na miejscu działa restauracja serwująca dania kuchni francuskiej i lokalnej, a także kawiarnia oraz sklepik. Śniadania bywają przez gości oceniane jako monotonne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzielony brodzik przy głównym basenie. Hotel jest odpowiedni dla rodzin z dziećmi szukających noclegu z aneksem kuchennym. Brak tu jednak dedykowanego mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Bardzo blisko plaży i zatoki",
+  "Duże apartamenty z aneksami kuchennymi",
+  "Miły i pomocny personel",
+  "Spokojna okolica",
+  "Bliskość centrum miasta"
+ ],
+ "cons": [
+  "Monotonne śniadania",
+  "Słyszalność dźwięków z korytarza w pokojach",
+  "Baseny zamykane wczesnym popołudniem lub wieczorem",
+  "Budynek miejscami nosi ślady upływu czasu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 250 metrów od hotelu, po drugiej stronie ulicy."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Agadirze?",
+   "a": "Odległość z hotelu do międzynarodowego lotniska Agadir-Al Massira wynosi około 25 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi w miejscach publicznych oraz wybranych strefach."
+  },
+  {
+   "q": "Czy pokoje posiadają aneksy kuchenne?",
+   "a": "Tak, wszystkie apartamenty i suity wyposażone są w aneksy kuchenne z lodówką, płytą grzewczą, czajnikiem oraz naczyniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi ze względu na przestronne apartamenty z kuchnią oraz brodzik dla najmłodszych."
+  }
+ ],
+ "address": "Secteur C Zone Touristique, Founty Sonaba, lot. 3, Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Windy",
+  "Taras słoneczny",
+  "Sklepik",
+  "Kawiarnia"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Founty Sonaba",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "wypoczynek budżetowy"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty i suity z klimatyzacją, balkonem lub taras, łazienką (prysznic/wanna, suszarka), telewizorem satelitarnym i aneksem kuchennym."
+ ],
+ "rooms": 66,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4006017,
+  "lon": -9.5971014,
+  "src": "osm"
+ },
+ "sources": [
+  "at-hotels.com",
+  "agoda.com",
+  "thomascook.com",
+  "mapcarta.com",
+  "booking.com",
+  "goldenbeach.ma",
+  "wakacje.pl",
+  "hotels.com"
+ ],
+ "updated": "2026-12-09"
+}

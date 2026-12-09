@@ -1,0 +1,121 @@
+{
+ "id": 41192,
+ "slug": "new-farah",
+ "name": "New Farah",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/new-farah-basen-teren-hotelu-992128984-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hotel New Farah to trzygwiazdkowy obiekt zlokalizowany w Maroku, w centrum Agadiru, w ruchliwej dzielnicy handlowej. Miejska zabudowa i położenie blisko miejskiej infrastruktury sprawiają, że jest to propozycja dla osób szukających budżetowego noclegu w sercu miasta.",
+  "Obiekt jest chętnie wybierany przez pary oraz podróżnych nastawionych na zwiedzanie i korzystanie z miejskich atrakcji. Nie jest to luksusowy kurort plażowy, lecz prosty hotel miejski z podstawowym zapleczem rekreacyjnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej części Agadiru, około 25-30 km od lotniska Agadir-Al Massira. Do publicznej, piaszczystej plaży można dojść w około 10-15 minut spacerem przez strefę handlową. Plaża nie jest własnością hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe oraz rodzinne, w niektórych wariantach wyposażone w aneksy kuchenne. Każdy pokój posiada prywatny balkon, telewizor LCD oraz minibar. Wystrój i wyposażenie mogą nosić ślady zużycia ze względu na starszy charakter obiektu."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja, kawiarnia oraz bar, w tym bar z shishą i taras na dachu. Obiekt oferuje różne formy zakwaterowania, przy czym dokładny zakres i dostępność formuły All Inclusive nie są jednoznacznie potwierdzone."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji jeden odkryty basen zewnętrzny. Hotel nie posiada zjeżdżalni, aquaparku ani krytych basenów. Brak również oficjalnych informacji o rozbudowanym programie animacyjnym."
+  }
+ ],
+ "pros": [
+  "Dobra, centralna lokalizacja w Agadirze",
+  "Miła i pomocna obsługa",
+  "Dostęp do tarasu na dachu i baru z shishą",
+  "Pokoje rodzinne z aneksem kuchennym"
+ ],
+ "cons": [
+  "Starszy wystrój i zużyte wyposażenie pokoi",
+  "Plaża oddalona o 10-15 minut spacerem i brak prywatnej plaży",
+  "Hałas z okolicy związany z życiem nocnym",
+  "Brak oficjalnego potwierdzenia oferty All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na publiczną, piaszczystą plażę zajmuje około 10-15 minut spacerem przez strefę handlową."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Odległość od portu lotniczego Agadir-Al Massira wynosi około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel dysponuje tylko jednym basenem zewnętrznym i nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel ma bezpłatne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest Wi-Fi."
+  },
+  {
+   "q": "Czy plaża jest prywatna?",
+   "a": "Nie, plaża jest publiczna i hotel nie posiada na niej swojej wydzielonej strefy."
+  }
+ ],
+ "address": "Rue de la Foire, 80000 Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Port lotniczy Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Recepcja 24h",
+  "Taras na dachu",
+  "Minibar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica handlowa / centrum",
+ "bars": 2,
+ "beachDistanceM": 1250,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróżni budżetowi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z balkonem, TV i minibarem",
+  "pokoje rodzinne z aneksem kuchennym, balkonem, TV i minibarem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4179965,
+  "lon": -9.5948106,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "hotelscombined.com",
+  "yandex.ru",
+  "tripexpert.com",
+  "trivago.com",
+  "hotels.com",
+  "thomascook.com",
+  "h-rez.com"
+ ],
+ "updated": "2026-12-09"
+}

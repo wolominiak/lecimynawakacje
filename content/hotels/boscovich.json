@@ -1,0 +1,129 @@
+{
+ "id": 272709,
+ "slug": "boscovich",
+ "name": "Boscovich",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Podgorica"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001804463-570-428.jpg",
+ "city": "Podgorica",
+ "intro": [
+  "Hotel Boscovich to nowoczesny, butikowy obiekt zlokalizowany w samym centrum Podgoricy, w dzielnicy śródmiejskiej przy ulicy Marka Miljanova. Otwarty w 2019 roku hotel mieści się w jednym budynku i oferuje 30 komfortowo wyposażonych pokoi oraz apartamentów.",
+  "Obiekt położony jest w głębi lądu, z dala od morskiej Riwiera Czarnogórskiej, co czyni go dobrym wyborem dla par, osób podróżujących służbowo oraz turystów nastawionych na zwiedzanie miasta. Hotel nie posiada basenów ani zaplecza rekreacyjnego typowego dla kurortów nadmorskich."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel znajduje się w ścisłym centrum Podgoricy, co zapewnia łatwy dostęp do miejskich atrakcji. Odległość od najbliższego portu lotniczego Podgorica wynosi około 11-13 km. Należy pamiętać, że obiekt położony jest w głębi lądu i nie posiada dostępu do morza ani plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 30 pokoi i apartamentów, w tym warianty Standard Single, Double, Superior, Triple, Quadruple, Studio oraz Deluxe Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, sejf, minibar, biurko oraz łazienkę z prysznicem lub wanną."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej oraz bar lub kawiarnia. Obiekt nie funkcjonuje w formule All Inclusive, a w standardowej ofercie dostępne są śniadania w formie bufetu."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "W obiekcie znajduje się małe centrum fitness dla osób chcących zadbać o formę. Hotel nie oferuje basenów, aquaparku, animacji ani rozbudowanego zaplecza SPA, choć wybrane pokoje posiadają wanny z hydromasażem. Na terenie całego budynku można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "doskonała lokalizacja w ścisłym centrum miasta",
+  "bardzo miła i pomocna obsługa",
+  "wysoki poziom czystości",
+  "smaczne śniadania i dania w restauracji"
+ ],
+ "cons": [
+  "brak dostępu do morza i plaży",
+  "hałas z ulicy w pokojach od strony frontowej",
+  "brak darmowej wody mineralnej w pokojach w niektórych standardach",
+  "brak basenu i zaplecza rekreacyjnego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest w głębi lądu w Podgoricy i nie ma dostępu do morza, plaży, leżaków ani ręczników plażowych."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z Portu Lotniczego Podgorica wynosi około 11-13 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, strefy dla dzieci ani animacji, dlatego jest dedykowany głównie parom oraz podróżnym biznesowym."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Marka Miljanova 55, 81000 Podgorica",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Port Lotniczy Podgorica",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "klimatyzacja",
+  "winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Downtown",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Single/Double",
+  "Superior",
+  "Triple",
+  "Quadruple",
+  "Studio",
+  "Deluxe Suite"
+ ],
+ "rooms": 30,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 45.4824961,
+  "lon": 9.2027862,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hotelboscovich.com",
+  "planetofhotels.com",
+  "greatsmallhotels.com",
+  "kongres-magazine.eu",
+  "myhotels.sa",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-09"
+}

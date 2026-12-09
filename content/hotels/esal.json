@@ -1,0 +1,123 @@
+{
+ "id": 38633,
+ "slug": "esal",
+ "name": "Esal",
+ "country": "albania",
+ "place": [
+  "Albania",
+  "Riwiera Albańska",
+  "Durres"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/esal-budynek-glowny-obiekt-870909259-570-428.jpg",
+ "city": "Durres",
+ "intro": [
+  "Hotel Esal to kameralny obiekt o standardzie 3 gwiazdek, położony w Albanii w mieście Durres, konkretnie w znanej dzielnicy Shkëmbi i Kavajës. Obiekt mieści się w jednym budynku i oferuje zaledwie 20 pokoi, co zapewnia spokojną i domową atmosferę podczas pobytu.",
+  "Obiekt znajduje się zaledwie kilkadziesiąt metrów od piaszczystej plaży z wydzieloną strefą. Jest to propozycja odpowiednia dla osób szukających budżetowego wypoczynku blisko morza, a także dla podróżujących w celach służbowych lub tranzytem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy głównym pasie wybrzeża w rejonie Shkëmbi i Kavajës, około 6 km od centrum Durrës. Odległość do najbliższego portu lotniczego w Tiranie wynosi około 22 km. Goście mają do dyspozycji piaszczystą plażę oddaloną o kilkadziesiąt metrów od obiektu, na której znajduje się prywatna strefa plażowa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W jednopiętrowym lub wielokondygnacyjnym budynku hotelowym znajduje się 20 pokoi wyposażonych w klimatyzację oraz telewizor z płaskim ekranem i dostępem do kanałów satelitarnych. Każdy pokój posiada również lodówkę lub minibar, biurko oraz łazienkę z prysznicem. Dodatkowo część pokoi dysponuje balkonem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja serwująca dania kuchni europejskiej oraz lokalnej. Posiłki wydawane są zazwyczaj w formie śniadań kontynentalnych. Do dyspozycji gości jest także bar oraz bar plażowy."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "Na terenie obiektu można korzystać z bezpłatnego Wi-Fi oraz darmowego parkingu. Hotel oferuje zaplecze ułatwiające organizację podróży, w tym transfer lotniskowy, przechowalnię bagażu oraz usługę prania. W budynku znajduje się także winda."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży",
+  "Miła obsługa",
+  "Darmowy parking",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Skromne udogodnienia",
+  "Ograniczony wybór infrastruktury rekreacyjnej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się zaledwie kilkadziesiąt metrów od piaszczystej plaży z dostępem do prywatnej strefy."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego im. Matki Teresy w Tiranie wynosi około 22 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenu ani aquaparku."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Jakie wyżywienie oferuje hotel?",
+   "a": "Wyżywienie w hotelu serwowane jest zazwyczaj w formie śniadań kontynentalnych."
+  }
+ ],
+ "address": "Rruga Shkëmbi i Kavajës, Durrës 2001",
+ "adultsOnly": false,
+ "airportKm": 22,
+ "airportName": "Port lotniczy im. Matki Teresy w Tiranie",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Bezpłatny parking",
+  "Winda",
+  "Przechowalnia bagażu",
+  "Pralnia",
+  "Transfer lotniskowy"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Shkëmbi i Kavajës",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 6,
+ "goodFor": [
+  "osoby szukające budżetowego wypoczynku",
+  "podróżujący służbowo",
+  "podróżujący tranzytem"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój standardowy z klimatyzacją, telewizorem, lodówką lub minibarem, biurkiem i łazienką z prysznicem (część pokoi z balkonem)"
+ ],
+ "rooms": 20,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 40.5080616,
+  "lon": 72.8180674,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "myhotels.sa",
+  "hotels.com",
+  "trip.com",
+  "hotels-al.com",
+  "travelmaniac.org",
+  "skyscanner.net",
+  "expedia.com"
+ ],
+ "updated": "2026-12-09"
+}

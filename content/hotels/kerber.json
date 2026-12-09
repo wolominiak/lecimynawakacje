@@ -1,0 +1,122 @@
+{
+ "id": 272707,
+ "slug": "kerber",
+ "name": "Kerber",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Podgorica"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001804461-570-428.jpg",
+ "city": "Podgorica",
+ "intro": [
+  "Hotel Kerber to kameralny obiekt o standardzie 3 gwiazdek, który znajduje się w ścisłym centrum Podgoricy, w dzielnicy Nova Varoš przy ulicy Novaka Miloševa. Obiekt mieści się w tradycyjnym, miejskim budynku i dysponuje około 20 pokojami.",
+  "Hotel jest położony w głębi lądu, co czyni go odpowiednim wyborem dla par, osób podróżujących służbowo oraz turystów zwiedzających stolicę i region kontynentalny Czarnogóry."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w samym centrum miasta Podgorica. Odległość do najbliższego portu lotniczego w Podgoricy wynosi około 11 kilometrow. Obiekt położony jest w głębi lądu i nie posiada dostępu do morza ani plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 20 pokoi, w tym między innymi typu Standard Twin oraz Double. Każdy pokój wyposażony jest w klimatyzację, bezpłatne Wi-Fi, telewizor z płaskim ekranem, sejf, biurko, lodówkę oraz łazienkę."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja oraz bar lub lounge. W standardowych ofertach pobytu dostępne są śniadania. Hotel nie prowadzi sprzedaży w formule All Inclusive."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Dla gości poszukujących aktywności przygotowano niewielką salę fitness oraz siłownię. Na terenie całego obiektu można korzystać z bezpłatnego bezprzewodowego internetu Wi-Fi. Hotel oferuje także opcje opieki nad dziećmi za dodatkową opłatą."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w ścisłym centrum miasta",
+  "Miła i pomocna obsługa",
+  "Wysoki poziom czystości w obiekcie",
+  "Bezpłatny dostęp do sieci Wi-Fi"
+ ],
+ "cons": [
+  "Brak dostępu do morza i plaży",
+  "Skromny wybór dań podczas śniadań",
+  "Brak basenów i stref rekreacyjnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel leży w głębi lądu i nie posiada dostępu do morza, plaż, leżaków ani ręczników plażowych."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego Podgorica (TGD) wynosi około 11 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, obiekt nie dysponuje basenami ani aquaparkiem."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości na terenie hotelu."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, w ofercie standardowej dostępne są wyłącznie śniadania, a hotel nie posiada formuły All Inclusive."
+  }
+ ],
+ "address": "Novaka Miloševa br. 6, 81000 Podgorica",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port lotniczy Podgorica",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Opieka nad dziećmi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Nova Varoš",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Twin",
+  "Standard Double"
+ ],
+ "rooms": 20,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4405042,
+  "lon": 19.2636682,
+  "src": "osm"
+ },
+ "sources": [
+  "sembo.com",
+  "worldplaces.me",
+  "ekarta.me",
+  "flyin.com",
+  "booking.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-09"
+}

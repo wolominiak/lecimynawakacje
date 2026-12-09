@@ -1,0 +1,125 @@
+{
+ "id": "x:maroko:hamilton agadir",
+ "slug": "hamilton-agadir",
+ "name": "Hamilton Agadir",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/maroko/atlantske-pobrezi/agadir/hamilton-agadir/2487c5c6e5f4d858b8d25.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hamilton Agadir to czterogwiazdkowy hotel zlokalizowany w ścisłym centrum Agadiru, przy alei Boulevard Mohammed V, w sąsiedztwie Pałaców Królewskich. Obiekt otoczony jest ogrodem i stanowi dobrą bazę wypadową do zwiedzania miasta.",
+  "Hotel oferuje 174 pokoje i przeznaczony jest głównie dla par oraz turystów poszukujących niedrogiego wypoczynku blisko miejskiej infrastruktury, sklepów i atrakcji turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum Agadiru, około 25-30 km od lotniska Agadir-Al Massira. Publiczna, piaszczysta plaża oddalona jest o około 1 km, co oznacza spacer trwający 10-15 minut. Serwis plażowy jest zazwyczaj płatny."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 174 pokoi, w tym pokoje typu Double z widokiem na ogród lub morze, Executive Sea View, pokoje rodzinne oraz suity. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni marokańskiej i międzynarodowej w formie bufetu, restauracja z opcją halal oraz dwa bary: przy basenie i w lobby. Dostępne są różne warianty wyżywienia, w tym śniadania, obiadokolacje oraz All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenu zewnętrznego, który w wyznaczonych okresach jest podgrzewany. Hotel dysponuje również centrum spa z sauną, łaźnią turecką i masażami, siłownią oraz klubem nocnym. Organizowane są także okazjonalne animacje wieczorne."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja w centrum blisko sklepów",
+  "Zadbany ogród wokół budynku",
+  "Bezpłatne Wi-Fi na terenie hotelu",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Starsze budownictwo mimo przeprowadzonego remontu",
+  "Odległość od plaży wymagająca spaceru",
+  "Skromniejsze zaplecze dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1 km od hotelu, co zajmuje pieszo około 10-15 minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Agadir-Al Massira oddalone jest o około 25-30 km, a dojazd zajmuje od 20 do 40 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku ani zjeżdżalni wodnych, na terenie znajduje się basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Dla kogo polecany jest ten hotel?",
+   "a": "Hotel polecany jest głównie parom oraz osobom szukającym bazy wypadowej do zwiedzania w umiarkowanej cenie."
+  }
+ ],
+ "address": "Boulevard Mohammed V, Agadir City Center, Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Agadir-Al Massira (AGA)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Klub nocny",
+  "Restauracja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Agadir City Center",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "budżetowe wakacje"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1976,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2022,
+ "restaurants": 2,
+ "roomTypes": [
+  "Double (widok na ogród lub morze)",
+  "Executive Sea View",
+  "Pokoje rodzinne",
+  "Suity"
+ ],
+ "rooms": 174,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.415,
+  "lon": -9.598,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "reserving.com",
+  "hotelhamiltonagadir.com",
+  "trip.com",
+  "guestreservations.com",
+  "agoda.com",
+  "kayak.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-09"
+}
