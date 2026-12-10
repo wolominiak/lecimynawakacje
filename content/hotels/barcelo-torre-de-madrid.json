@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:barcelo torre de madrid",
+ "slug": "barcelo-torre-de-madrid",
+ "name": "Barcelo Torre De Madrid",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/barcelo-torre-de-madrid-pl/2964/57a512a568124ad876549-244.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Barcelo Torre De Madrid to elegancki hotel miejski położony w samym centrum Madrytu, w dzielnicy Moncloa-Aravaca, tuż przy placu Plaza de España i słynnej alei Gran Vía. Obiekt mieści się w kultowym, historycznym wieżowcu Torre de Madrid i oferuje nowoczesny, unikalny design autorstwa Jaime Hayóna.",
+  "Hotel jest polecany głównie dla par, miłośników miejskiego stylu życia na wyjazd typu city break oraz podróżnych biznesowych. Ze względu na swój miejski charakter obiekt nie posiada typowych udogodnień kurortowych, takich jak plaża czy animacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży bezpośrednio przy placu Plaza de España i alei Gran Vía w Madrycie. Do ścisłego centrum, takiego jak Puerta del Sol czy Plaza Mayor, można dojść w około 15 minut spacerem. Odległość od międzynarodowego lotniska Adolfo Suárez Madryt-Barajas wynosi około 12-20 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 258 pokojach rozlokowanych na wielu piętrach wieżowca znajdują się typy takie jak Deluxe, Premium oraz Suite. Każdy pokój wyposażony jest w klimatyzację, duże łóżka typu king-size, telewizor z płaskim ekranem, sejf na laptopa oraz zestaw do parzenia kawy i herbaty. W łazienkach do dyspozycji gości jest prysznic z efektem deszczu, suszarka do włosów oraz markowe kosmetyki."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Somos serwująca kuchnię lokalną i nowoczesną, gastrobar La Santa María na parterze oraz bar w lobby Garra z muzyką i DJ-em. Śniadania podawane są w specjalnej strefie B-Likeat. Standardowe opcje wyżywienia to śniadania lub pobyt bez wyżywienia, bez opcji All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 kryty, podgrzewany basen umieszczony na 8. piętrze, z którego roztacza się panoramiczny widok na miasto. Hotel posiada również strefę wellness ze spa, gabinetami zabiegowymi, sauną i tarasem do relaksu z leżakami. Ponadto goście mogą korzystać z całodobowej siłowni."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum miasta",
+  "Nowoczesny i unikalny design wnętrz",
+  "Basen kryty z widokiem na miasto",
+  "Bogate śniadania i dobre zaplecze gastronomiczne"
+ ],
+ "cons": [
+  "Wysokie ceny dodatkowe za śniadania i parking",
+  "Brak dostępu do plaży i udogodnień kurortowych",
+  "Brak strefy dla dzieci i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel jest hotelem miejskim w centrum Madrytu i nie ma dostępu do plaży."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Adolfo Suárez Madryt-Barajas wynosi około 12-20 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień dla najmłodszych, takich jak mini klub, animacje czy strefa dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie całego hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Plaza de España 18, 28008 Madryt, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Adolfo Suárez Madryt-Barajas",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Restauracja",
+  "Bary",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Moncloa-Aravaca",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "city break",
+  "podróże biznesowe"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe",
+  "Premium",
+  "Suite"
+ ],
+ "rooms": 258,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.424191,
+  "lon": -3.7123333,
+  "src": "osm"
+ },
+ "sources": [
+  "barcelo.com",
+  "google.com.ng",
+  "pleasantholidays.com",
+  "hyatt.com",
+  "venuereport.com",
+  "guestreservations.com",
+  "thehotelguru.com",
+  "upgradedpoints.com"
+ ],
+ "updated": "2026-12-10"
+}

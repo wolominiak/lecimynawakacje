@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:aqua suites",
+ "slug": "aqua-suites",
+ "name": "Aqua Suites",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Puerto del Carmen"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/puerto-del-carmen/aqua-suites-pl/9d6a691253ebea6250ef1.jpg",
+ "city": "Puerto del Carmen",
+ "intro": [
+  "Aqua Suites to kameralny, czterogwiazdkowy hotel butikowy położony w miejscowości Puerto del Carmen na Lanzarote w Hiszpanii. Obiekt wyróżnia się nowoczesną, niską zabudową oraz spokojną atmosferą, idealną na kameralny wypoczynek z dala od masowej turystyki.",
+  "Hotel oferuje około 67 przestronnych apartamentów typu suite. Jest chętnie wybierany przez pary oraz rodziny z dziećmi szukające komfortu, dobrego jedzenia i relaksu w dogodnej lokalizacji niedaleko głównej promenady."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Puerto del Carmen, kilka minut spacerem od ścisłego centrum i głównej promenady handlowej. Najbliższa publiczna, piaszczysta plaża oddalona jest o około 500 do 600 metrów, co zajmuje niespełna 8-10 minut drogi pieszo. Na samej plaży leżaki i parasole są dodatkowo płatne, natomiast ręczniki basenowe i plażowe można bez problemu wypożyczyć w hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano przestronne apartamenty, takie jak Junior Suite, które gwarantują wysoki komfort pobytu. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar oraz zestaw do parzenia kawy i herbaty. Goście mają do dyspozycji prywatną łazienkę z prysznicem oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonują restauracje i bary serwujące posiłki w wariantach ze śniadaniami lub w formule z dwoma posiłkami. Oferta kulinarna ma charakter butikowy, a serwowane dania wyróżniają się wysoką jakością i są przygotowywane bezpośrednio na zamówienie gości."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu, który w sezonie zimowym jest podgrzewany. Obiekt nie posiada dużego aquaparku ani skomplikowanych zjeżdżalni wodnych. Na terenie hotelu znajduje się także mała siłownia oraz kącik wellness oferujący masaże."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzielony brodzik. Hotel nie prowadzi głośnych animacji masowych i nie posiada rozbudowanego mini klubu, przez co infrastruktura dla dzieci jest dość skromna."
+  }
+ ],
+ "pros": [
+  "Wysoki poziom czystości w całym obiekcie",
+  "Bardzo miła i pomocna obsługa",
+  "Pyszne posiłki przygotowywane na zamówienie",
+  "Duże, przestronne apartamenty typu suite",
+  "Spokojna, kameralna atmosfera"
+ ],
+ "cons": [
+  "Brak położenia bezpośrednio przy samej plaży",
+  "Skromniejsza infrastruktura sportowo-animacyjna dla dzieci",
+  "Brak dużego aquaparku i rozbudowanych atrakcji wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 500-600 metrów od obiektu, co oznacza spacer trwający około 8-10 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Lotnisko w Arrecife oddalone jest o około 8-10 km, a dojazd samochodem zajmuje w przybliżeniu 10 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada dużego aquaparku ani zjeżdżalni, do dyspozycji gości jest jedynie basen zewnętrzny i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany na spokojny wypoczynek, posiada brodzik, jednak infrastruktura dla najmłodszych jest dość skromna i brak tu rozbudowanego mini klubu czy animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Anzuelo, 23, 35510 Puerto del Carmen, Lanzarote",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Lotnisko w Arrecife (ACE)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Masaże",
+  "Kącik wellness",
+  "Ręczniki plażowe"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Puerto del Carmen",
+ "bars": null,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite - przestronny apartament z klimatyzacją, telewizorem, minibarem, zestawem do parzenia kawy i herbaty, sejfem, łazienką z prysznicem oraz umeblowanym balkonem lub tarasem"
+ ],
+ "rooms": 67,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6360407,
+  "lon": 2.7231183,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "mapcarta.com",
+  "booking.com",
+  "expedia.co.uk",
+  "easyjet.com",
+  "aquasuiteslanzarote.com",
+  "thetravelexpert.ie",
+  "lanzarote.com"
+ ],
+ "updated": "2026-12-10"
+}

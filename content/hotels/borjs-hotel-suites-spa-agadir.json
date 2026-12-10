@@ -1,0 +1,127 @@
+{
+ "id": 41193,
+ "slug": "borjs-hotel-suites-spa-agadir",
+ "name": "Borjs Hotel Suites & Spa (Agadir)",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/borjs-hotel-suites-spa-agadir-basen-teren-hotelu-obiekt-992129283-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Borjs Hotel Suites & Spa to czterogwiazdkowy obiekt położony w Maroku, w Agadirze, w dzielnicy Quartier Founty. Hotel znajduje się w odległości krótkiego spaceru od wybrzeża oraz około 1,2 km od ścisłego centrum miasta, co zapewnia dogodny dostęp do lokalnych atrakcji.",
+  "Obiekt ma spokojny charakter i oferuje komfortowe warunki wypoczynku. Jest polecany przede wszystkim dla par oraz osób poszukujących relaksu w pobliżu plaży, a także dla rodzin z dziećmi ze względu na udogodnienia takie jak brodzik czy przestronne apartamenty."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Quartier Founty w Agadirze, około 1,2 km od ścisłego centrum miasta. Publiczna, piaszczysta plaża oddalona jest o około 540-600 metrów, co umożliwia dotarcie do niej pieszo w około 10 minut. Najbliższy port lotniczny Agadir-Al Massira znajduje się w odległości około 19 km od obiektu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje typu Double/Twin Deluxe z widokiem na basen, a także przestronne Classic Junior Suites oraz Senior Suites. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem, sejf, minibar, biurko, suszarkę do włosów oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, bar przekąskowy oraz restauracja na dachu, która oferuje między innymi shishę. Dostępne warianty wyżywienia obejmują śniadania kontynentalne w formie bufetu, a także oferty z częściowym wyżywieniem lub formułą All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z odkrytego basenu zewnętrznego oraz dedykowanego brodzika dla dzieci. W obiekcie znajduje się również centrum spa, które oferuje tradycyjny marokański hammam, saunę oraz różnorodne zabiegi masażu."
+  }
+ ],
+ "pros": [
+  "Duża powierzchnia pokoi i apartamentów",
+  "Miła i pomocna obsługa",
+  "Ładny widok z tarasu na dachu",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Bliskość plaży i centrum miasta"
+ ],
+ "cons": [
+  "Wnętrza miejscami wymagają odświeżenia",
+  "Potencjalny hałas z baru na dachu w godzinach nocnych",
+  "Plaża jest publiczna i oddalona o kilkaset metrów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 540-600 metrów od hotelu, co oznacza około 10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska Agadir-Al Massira wynosi około 19 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich wydzieloną strefę lub brodzik."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się strefa spa?",
+   "a": "Tak, hotel dysponuje centrum spa z tradycyjnym hammamem, sauną oraz masażami."
+  }
+ ],
+ "address": "Lot F7, Quartier Founty, 80000 Agadir",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Hammam",
+  "Sauna",
+  "Restauracja na dachu",
+  "Bar przekąskowy",
+  "Brodzik dla dzieci"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Quartier Founty",
+ "bars": 2,
+ "beachDistanceM": 570,
+ "beachType": "piaszczysta",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokojniejszego wypoczynku"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Double/Twin Deluxe z widokiem na basen",
+  "Classic Junior Suites",
+  "Senior Suites"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.3972833,
+  "lon": -9.5941581,
+  "src": "osm"
+ },
+ "sources": [
+  "tab.travel",
+  "agoda.com",
+  "trivago.co.uk",
+  "viamichelin.com",
+  "thomascook.com",
+  "trip.com",
+  "guestreservations.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-10"
+}

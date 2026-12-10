@@ -1,0 +1,131 @@
+{
+ "id": 20805,
+ "slug": "joya-paradise",
+ "name": "Joya Paradise",
+ "country": "tunezja",
+ "place": [
+  "Tunezja",
+  "Djerba",
+  "Midoun"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/joya-paradise-basen-obiekt-1776951351-570-428.jpg",
+ "city": "Midoun",
+ "intro": [
+  "Hotel Joya Paradise to czterogwiazdkowy obiekt położony w dzielnicy turystycznej Zone Touristique w miejscowości Midoun na wyspie Djerba w Tunezji. Obiekt oferuje kameralną atmosferę i dysponuje około 150 pokojami.",
+  "Hotel jest polecany głównie parom oraz rodzinom z dziećmi szukającym spokojnego wypoczynku w umiarkowanej cenie. Dzięki dogodnej lokalizacji stanowi dobrą bazę wypadową do poznawania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 700 metrów od szerokiej, piaszczystej plaży, na której goście mają do dyspozycji wydzieloną część prywatną z bezpłatnymi leżakami i parasolami. Dla wygody podróżnych organizowany jest regularny, bezpłatny dowóz busem hotelowym na plażę. Odległość od centrum Midoun wynosi około 4-5 km, natomiast od międzynarodowego lotniska Djerba-Zarzis dzieli go odcinek 22-30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 150-151 pokoi, w tym pokoje dwuosobowe z możliwością dostawki oraz pokoje jednoosobowe i apartamenty typu suite. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem lub wanną oraz suszarką do włosów. Standardem jest także minibar, sejf oraz prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt zapewnia wyżywienie w formule All Inclusive, która obejmuje główne posiłki w formie bufetu oraz wybrane napoje. Na terenie hotelu działa restauracja główna międzynarodowa Dauphin Bleu. Do dyspozycji gości są również różnorodne bary, w tym bar na plaży oraz bary przy basenie i w salonie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się baseny odkryte oraz basen kryty, które zapewniają relaks niezależnie od pogody. Goście mogą bezpłatnie korzystać z siłwni oraz centrum spa oferującego saunę, jacuzzi, masaże i zabiegi pielęgnacyjne. Dodatkowo na terenie resortu prowadzone są animacje czasowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do przyjmowania rodzin z dziećmi i nie jest hotelem przeznaczonym wyłącznie dla dorosłych. Najmłodsi goście mogą spędzać czas w dedykowanym miniklubie. Hotel oferuje również udogodnienia w pokojach, takie jak dostawki."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Urozmaicona oferta All Inclusive",
+  "Darmowy bus dowożący na plażę",
+  "Dobre centrum spa i basen kryty"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca korzystania z transportu",
+  "Niewielka baza pokojowa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 700 metrów od hotelu. Na miejsce można dojść na piechotę lub skorzystać z bezpłatnego busa hotelowego."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Djerba-Zarzis wynosi około 22-30 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich miniklub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel posiada plażę prywatną?",
+   "a": "Tak, na plaży znajduje się wydzielona prywatna część z bezpłatnymi leżakami i parasolami dla gości hotelowych."
+  }
+ ],
+ "address": "Zone Touristique, BP 357, 4116 Djerba Midoun",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Djerba-Zarzis",
+ "amenities": [
+  "basen odkryty",
+  "basen kryty",
+  "spa",
+  "siłwnia",
+  "miniklub",
+  "bar na plaży",
+  "Wi-Fi",
+  "sejf",
+  "klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zone Touristique",
+ "bars": 3,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje 2-osobowe z możliwością dostawki",
+  "Pokoje pojedyncze",
+  "Suite"
+ ],
+ "rooms": 150,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 33.8412283,
+  "lon": 10.9937074,
+  "src": "osm"
+ },
+ "sources": [
+  "joyaparadisespa.com",
+  "nolimitstravels.tn",
+  "mapcarta.com",
+  "almosafer.com",
+  "travelmaniac.org",
+  "trip.com",
+  "skyscanner.co.in",
+  "agoda.com"
+ ],
+ "updated": "2026-12-10"
+}

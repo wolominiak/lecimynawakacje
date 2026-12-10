@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:bluesea marieta",
+ "slug": "bluesea-marieta",
+ "name": "Bluesea Marieta",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/bluesea-marieta-spanelsko/38d3_hotel_exterior_2-png.jpg",
+ "city": "San Bartolomé de Tirajana",
+ "intro": [
+  "Bluesea Marieta to hotel zlokalizowany w Hiszpanii na Gran Canarii, w popularnej miejscowości San Bartolomé de Tirajana, w dzielnicy Playa del Inglés. Obiekt usytuowany jest blisko centrum kurortu oraz zaledwie kilkaset metrów od piaszczystej plaży.",
+  "Ten czterogwiazdkowy hotel przeznaczony jest wyłącznie dla dorosłych, co zapewnia spokojną atmosferę sprzyjającą relaksowi. Obiekt polecany jest przede wszystkim dla par oraz osób poszukujących wypoczynku bez dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel dzieli odległość około 200 do 250 metrów od publicznej, piaszczystej plaży Playa del Inglés, do której można dojść w 4 do 5 minut spacerem. Na miejscu leżaki i parasole są płatne dodatkowo, natomiast w hotelu dostępne są ręczniki plażowe. Obiekt leży około 30 kilometrów od lotniska Gran Canaria i w pieszej odległości od sklepów, barów oraz rozrywek centrum kurortu."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Goście mają do dyspozycji około 192 pokoje typu Deluxe Double mieszczące się w jednym głównym budynku hotelowym. Pokoje mogą posiadać widok na basen lub boczny i pełny widok na morze. W każdym z nich znajduje się klimatyzacja, łazienka z prysznicem, telewizor z płaskim ekranem i kanałami satelitarnymi, czajnik elektryczny, balkon lub taras oraz płatny sejf."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest główny basen zewnętrzny, który w sezonie zimowym jest podgrzewany, oraz taras na dachu z dwoma małymi basenami lub jacuzzi, łóżkami balijskimi i widokiem na ocean. Na terenie obiektu funkcjonuje strefa spa z sauną, jacuzzi oraz gabinetami zabiegowymi i masażami, a także siłownia. Hotel zapewnia również animacje dzienne i wieczorne, w tym muzykę na żywo i pokazy."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Oferta gastronomiczna obejmuje restaurację główną serwującą posiłki w formie bufetu z pokazami kulinarnymi oraz trzy bary, w tym bar na dachu. Dostępna jest formuła All Inclusive, która obejmuje posiłki bufetowe oraz wybrane lokalne napoje i przekąski."
+  }
+ ],
+ "pros": [
+  "Swietny taras na dachu z panoramą i basenami",
+  "Dobra lokalizacja blisko plaży i centrum",
+  "Smaczne posiłki w formie bufetu",
+  "Formuła tylko dla dorosłych gwarantująca spokój"
+ ],
+ "cons": [
+  "Słaba izolacja akustyczna pokoi",
+  "Ograniczenia w ofercie All Inclusive",
+  "Zmienna jakość niektórych dań"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 200-250 metrów od plaży, co zajmuje około 4-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska Gran Canaria wynosi około 30 km."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla rodzin z dziećmi?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych (Adults Only, 16+)."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych obszarach ogólnodostępnych."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, w faktach nie ma informacji o aquaparku, hotel posiada natomiast główny basen oraz baseny/jacuzzi na dachu."
+  }
+ ],
+ "address": "Avenida de Italia 11, 35100 San Bartolomé de Tirajana, Las Palmas",
+ "adultsOnly": true,
+ "airportKm": 30,
+ "airportName": "Gran Canaria",
+ "amenities": [
+  "Klimatyzacja",
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Taras na dachu",
+  "Animacje",
+  "Sejf"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": 3,
+ "beachDistanceM": 225,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Double - standardowy pokój z klimatyzacją, łazienką z prysznicem, telewizorem satelitarnym, czajnikiem, sejfem oraz balkonem lub tarasem; z widokiem na basen lub z bocznym/pełnym widokiem na morze"
+ ],
+ "rooms": 192,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7620951,
+  "lon": -15.5640285,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "onthebeach.co.uk",
+  "google.es",
+  "blueseahotels.com",
+  "playa-del-ingles-hotels.com",
+  "thomascook.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-10"
+}

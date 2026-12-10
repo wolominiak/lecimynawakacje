@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:glavas inn",
+ "slug": "glavas-inn",
+ "name": "Glavas Inn",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Gerakini"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/gerakini/glavas-inn-pl/25a93f15ed77d7e0b1108.jpg",
+ "city": "Gerakini",
+ "intro": [
+  "Hotel Glavas Inn znajduje się w miejscowości Gerakini na Chalkidiki w Grecji, położony na zalesionym wzgórzu z widokiem na Zatokę Toronejską. Obiekt otwarty w 1990 roku ma kameralny charakter i jest zatopiony w zielonym ogrodzie na zboczu.",
+  "Obiekt oferuje około 65 do 71 pokoi i jest polecany głównie dla par oraz rodzin poszukujących spokojnego wypoczynku w malowniczym otoczeniu. Hotel nie jest przeznaczony wyłącznie dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży na zalesionym wzgórzu w regionie Trikorfo Gerakinis. Piaszczysta plaża oddalona jest o około 60 do 100 metrów, a wejście na nią prowadzi przez kładkę lub mostek oraz windę ze wzgórza. Leżaki i parasole na plaży są zazwyczaj płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe oraz suity. Każdy pokój wyposażony jest w balkon lub taras, klimatyzację, telewizor z płaskim ekranem i satelitą, lodówkę, telefon, sejf oraz łazienkę z prysznicem, suszarką do włosów i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca dania kuchni greckiej i śródziemnomorskiej w formie bufetu oraz bar przy basenie. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane lokalne napoje, natomiast alkohole importowane są płatne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny, jacuzzi oraz hydromasaż. Dla dzieci przygotowano wydzieloną część w postaci brodzika oraz plac zabaw, przy czym hotel nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Piękne widoki na Zatokę Toronejską",
+  "Kameralna i spokojna atmosfera",
+  "Bezpłatne Wi-Fi na terenie hotelu",
+  "Smaczne jedzenie w formie bufetu"
+ ],
+ "cons": [
+  "Konieczność korzystania z windy i kładki w drodze na plażę",
+  "Płatne leżaki i parasole na plaży",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 60-100 metrów od hotelu. Droga na nią prowadzi przez kładkę lub mostek oraz windę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko w Salonikach (SKG) oddalone jest o około 65-70 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani rozbudowanego aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest odpowiedni dla rodzin z dziećmi i oferuje brodzik oraz plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Trikorfo Gerakinis, 63100 Chalkidiki, Grecja",
+ "adultsOnly": false,
+ "airportKm": 67.5,
+ "airportName": "Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "jacuzzi",
+  "restauracja",
+  "bar przy basenie",
+  "plac zabaw",
+  "parking",
+  "wypożyczalnia rowerów"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Trikorfo Gerakinis",
+ "bars": 1,
+ "beachDistanceM": 80,
+ "beachType": "piaszczysta",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "suity"
+ ],
+ "rooms": 68,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.2627568,
+  "lon": 23.4726579,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "onthebeach.co.uk",
+  "grhotels.gr",
+  "google.com.gi",
+  "michelin.com",
+  "travelmaniac.org",
+  "booking.com",
+  "google.com"
+ ],
+ "updated": "2026-12-10"
+}

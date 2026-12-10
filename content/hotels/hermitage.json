@@ -1,0 +1,121 @@
+{
+ "id": 41783,
+ "slug": "hermitage",
+ "name": "Hermitage",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Via Lattea",
+  "Sestriere"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001718355-570-428.jpg",
+ "city": "Sestriere",
+ "intro": [
+  "Hotel Hermitage to trzygwiazdkowy obiekt położony we Włoszech, w miejscowości Sestriere, dokładnie w dzielnicy Borgata, która jest częścią znanego regionu narciarskiego Via Lattea. Obiekt usytuowany jest w spokojnej okolicy z dala od zgiełku, oferując tradycyjny, górski charakter.",
+  "Miejsce to dedykowane jest przede wszystkim narciarzom, miłośnikom białego szaleństwa oraz parom i rodzinom szukającym dogodnej bazy wypadowej w góry. Hotel nie posiada rozbudowanej infrastruktury rekreacyjnej dla dzieci czy osób niejeżdżących na nartach."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i otoczenie",
+   "text": "Hotel znajduje się w spokojnej dzielnicy Borgata Sestriere pod adresem Via Del Colle 50. Obiekt położony jest blisko centrum tej osady, a do głównego centrum Sestriere można dojechać w kilka minut. Najbliższym lotniskiem jest port lotniczy Turyn-Caselle, oddalony o około 65 km w linii prostej."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca dania kuchni włoskiej, międzynarodowej i regionalnej oraz bar. Goście mogą korzystać z pakietów obejmujących śniadania w formie bufetu lub wyżywienie w formule HB, gdzie kolacje serwowane są w formie menu do wyboru."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Hotel oferuje pokoje jedno-, dwu-, trzy- i czterosobowe, w tym opcje rodzinne z oddzielnymi łóżkami lub dostawkami. Wnętrza urządzone są w stylu górskim. Standardowe wyposażenie obejmuje prywatną łazienkę z prysznicem lub wanną oraz telewizor z płaskim ekranem."
+  },
+  {
+   "title": "Sport i rekreacja",
+   "text": "Głównym atutem lokalizacji jest bliskość stoków i wyciągów narciarskich regionu Via Lattea, takich jak Monte Banchetta, oddalonych o zaledwie 50-150 metrów. Hotel nie dysponuje basenem, aquaparkiem, siłownią ani klasycznym spa. W ogólnodostępnych miejscach oraz pokojach dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja tuż obok stoków i wyciągów narciarskich",
+  "Bardzo miły i pomocny personel",
+  "Smaczne posiłki w formie śniadań i obiadokolacji",
+  "Spokojna okolica z dala od zgiełku"
+ ],
+ "cons": [
+  "Brak dodatkowych udogodnień typu wellness, basen czy siłownia",
+  "Skromne wyposażenie pokoi",
+  "Brak atrakcji i animacji dla osób niejeżdżących na nartach lub dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od wyciągów narciarskich?",
+   "a": "Hotel położony jest bardzo blisko stoków i wyciągów narciarskich regionu Via Lattea, w odległości około 50-150 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Turyn-Caselle, położony w odległości około 65 km w linii prostej."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenów, aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada dedykowanej infrastruktury dziecięcej, mini klubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Via Del Colle 50, 10058 Borgata Sestriere (TO), Włochy",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Port lotniczy Turyn-Caselle",
+ "amenities": [
+  "Restauracja",
+  "Bar",
+  "Wi-Fi",
+  "Styl górski"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Borgata",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": null,
+ "goodFor": [
+  "narciarze",
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jedno-, dwu-, trzy- i czterosobowe z prywatną łazienką i telewizorem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 44.9697145,
+  "lon": 6.8911516,
+  "src": "osm"
+ },
+ "sources": [
+  "hmi.travel",
+  "google.com",
+  "trip.com",
+  "sunweb.co.uk",
+  "europe-mountains.com",
+  "multibuytravel.com",
+  "agoda.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-10"
+}

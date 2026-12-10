@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:aparthotel levante club",
+ "slug": "aparthotel-levante-club",
+ "name": "Aparthotel Levante Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/aparthotel-levante-club/8301/98c7e1c44c1b93f74a0da-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Aparthotel Levante Club to nowoczesny obiekt o charakterze aparthotelu, położony w hiszpańskim kurorcie Benidorm na Costa Blanca. Hotel znajduje się w spokojniejszej bocznej ulicy, a jednocześnie w dogodnej lokalizacji pozwalającej na szybkie dotarcie do plaży oraz lokalnych rozrywek.",
+  "Obiekt jest dedykowany zarówno parom, jak i rodzinom z dziećmi, które cenią sobie niezależność podczas urlopu. Dzięki w pełni wyposażonym aneksom kuchennym w apartamentach goście mogą samodzielnie przygotowywać posiłki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się w dzielnicy Rincón de Loix w Benidormie, pod adresem Calle Estocolmo 8. Odległość do popularnej, piaszczystej plaży Levante wynosi około 150-200 metrów. Plaża jest publiczna, a leżaki i parasole są na niej dodatkowo płatne. Do ścisłego centrum Benidormu jest około 2 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt oferuje apartamenty z jedną lub dwiema sypialniami oraz salonem z miejscem do spania. Każdy pokój dysponuje prywatnym tarasem lub balkonem, klimatyzacją, telewizorem oraz łazienką. Do dyspozycji gości jest również w pełni wyposażony aneks kuchenny zawierający lodówkę, płytę grzewczą, mikrofalówkę oraz czajnik lub toster."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się łącznie trzy baseny, w tym dwa odkryte działające sezonowo oraz jeden kryty basen, który zimą jest podgrzewany i wymaga stosowania czepków. Wokół basenów nie ma zjeżdżalni ani aquaparku. Goście mogą korzystać także z pokoju gier."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie działa restauracja oraz bar-kawiarnia serwujące przekąski i napoje. Oferty wyżywienia najczęściej opierają się na formule bez wyżywienia z własnym cateringiem lub obejmują śniadania i częściowe wyżywienie. Hotel nie posiada klasycznego, pełnego programu All Inclusive."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzieloną część basenową oraz zewnętrzny plac zabaw. Obiekt nie organizuje rozbudowanych animacji dla dzieci, jednak dobrze sprawdza się podczas rodzinnych wakacji dzięki niezależnej formule apartamentów."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży Levante i rozrywek",
+  "Funkcjonalne apartamenty z w pełni wyposażonym aneksem kuchennym",
+  "Czystość i miła obsługa",
+  "Dostęp do basenu krytego i odkrytych"
+ ],
+ "cons": [
+  "Płatny parking z ograniczoną liczbą miejsc",
+  "Kaucja zwrotna pobierana przy zameldowaniu",
+  "Brak własnych bezpłatnych leżaków na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży Levante wynosi około 150-200 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczny w Alicante, oddalony o około 55-60 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, dostępne są natomiast trzy baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich wydzieloną część basenową oraz zewnętrzny plac zabaw."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pomieszczeniach ogólnodostępnych, jak i w apartamentach."
+  },
+  {
+   "q": "Jakie opcje wyżywienia są dostępne?",
+   "a": "Hotel oferuje opcje bez wyżywienia z aneksem kuchennym, a także ze śniadaniami lub częściowym wyżywieniem (brak pełnego All Inclusive)."
+  }
+ ],
+ "address": "Calle Estocolmo 8, 03503 Benidorm, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 57.5,
+ "airportName": "Aeropuerto de Alicante-Elche",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Basen kryty",
+  "Aneks kuchenny",
+  "Plac zabaw",
+  "Pokój gier",
+  "Bar-kawiarnia"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rincón de Loix",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty z jedną lub dwiema sypialniami oraz salonem z miejscem do spania, tarasem lub balkonem, klimatyzacją, telewizorem, łazienką i aneksem kuchennym."
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5441,
+  "lon": -0.1115,
+  "src": "web"
+ },
+ "sources": [
+  "mapy.com",
+  "hotelesbcl.com",
+  "booking.com",
+  "hotelscombined.com",
+  "hotels.com",
+  "vrbo.com"
+ ],
+ "updated": "2026-12-10"
+}

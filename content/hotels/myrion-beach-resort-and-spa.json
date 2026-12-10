@@ -1,0 +1,119 @@
+{
+ "id": "x:grecja:myrion beach resort and spa",
+ "slug": "myrion-beach-resort-and-spa",
+ "name": "Myrion Beach Resort And Spa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Maleme"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/maleme/myrion-beach-resort-and-spa/2ad6039260d4f65da8c40f34b166d26e_dji_0083.jpg",
+ "city": "Gerani",
+ "intro": [
+  "Myrion Beach Resort And Spa to pięciogwiazdkowy hotel położony w miejscowości Gerani w regionie Chania na Kretze. Obiekt charakteryzuje się nowoczesną, niską zabudową o butikowym charakterze i oferuje 112 pokoi.",
+  "Hotel jest przeznaczony wyłącznie dla dorosłych (Adults Only). Stanowi idealny wybór dla par oraz osób szukających spokoju i wypoczynku w eleganckiej atmosferze."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się zaledwie kilkadziesiąt metrów od piaszczystej plaży publicznej w rejonie Gerani i Maleme, gdzie wydzielono dedykowaną strefę. Goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych. Odległość do międzynarodowego lotniska w Chanii wynosi około 35 kilometrów, a do centrum Chanii jest około 18 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 112 nowoczesnych pokoi w różnych wariantach, takich jak Superior z widokiem na ogród, rzekę, basen lub morze, a także opcje typu Swim-Up. Dostępne są również pokoje Grand Superior, Junior Suites oraz luksusowe Executive Suites z prywatnym basenem. W każdym pokoju znajduje się klimatyzacja, telewizor, minibar, sejf, zestaw do parzenia kawy i herbaty, suszarka, szlafroki oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Zaplecze gastronomiczne obejmuje restaurację główną Cosmos, w której serwowane są śniadania i kolacje, oraz restaurację á la carte Thimari. Na terenie obiektu działają także dwa bary: główny bar Citrus oraz bar przy basenie. Oferta pozwala na skosztowanie różnorodnych dań w eleganckim otoczeniu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ośrodka znajduje się duży basen zewnętrzny oraz kryty, podgrzewany basen. Wybrane pokoje zapewniają bezpośredni dostęp do basenu dzielonego lub prywatnego. Miłośnicy aktywnego wypoczynku mogą skorzystać z kortu do padla oraz w pełni wyposażonej siłowni, a w ciągu dnia organizowany jest lekki program animacyjny."
+  },
+  {
+   "title": "Spa i relaks",
+   "text": "W hotelowym centrum spa goście mogą skorzystać z licznych zabiegów pielęgnacyjnych, masaży oraz hammamu. Obiekt zapewnia wysoki standard czystości, nowoczesny design oraz bardzo miłą obsługę. Na terenie całego resortu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoki standard czystości",
+  "Hotel tylko dla dorosłych gwarantujący spokój",
+  "Bliskość piaszczystej plaży z bezpłatnymi leżakami",
+  "Szeroki wybór pokoi z opcjami Swim-Up i prywatnymi basenami"
+ ],
+ "cons": [
+  "Ograniczona infrastruktura wynikająca z kameralnego charakteru",
+  "Brak udogodnień dla rodzin z dziećmi",
+  "Dodatkowe opłaty za korzystanie z kortu do padla i hammamu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się kilkadziesiąt metrów od hotelu, zaledwie kilka kroków."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska w Chanii do hotelu wynosi około 35 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, Myrion Beach Resort And Spa to obiekt przeznaczony wyłącznie dla dorosłych (Adults Only)."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "W faktach nie ma informacji o obecności aquaparku, hotel dysponuje natomiast dużym basenem zewnętrznym i basenem krytym."
+  }
+ ],
+ "address": "Gerani 730 14, Chania, Grecja",
+ "adultsOnly": true,
+ "airportKm": 35,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen kryty podgrzewany",
+  "centrum spa",
+  "siłownia",
+  "kort do padla",
+  "hammam",
+  "leżaki i parasole na plaży"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Gerani / Maleme",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 18,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior (Garden View, River/Pool View, Sea View, Swim-Up)",
+  "Grand Superior (w tym opcje Swim-Up)",
+  "Junior Suites",
+  "Executive Suites z prywatnym basenem"
+ ],
+ "rooms": 112,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [],
+ "updated": "2026-12-10"
+}

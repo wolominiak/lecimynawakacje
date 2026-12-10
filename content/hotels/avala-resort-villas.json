@@ -1,0 +1,132 @@
+{
+ "id": "x:czarnogora:avala resort and villas",
+ "slug": "avala-resort-villas",
+ "name": "Avala Resort & Villas",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/budva/avala-resort-a-villas/2ed567d0ef875e50805736c77adfada6_1-244.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Avala Resort & Villas położony jest w Budvie, bezpośrednio przy historycznych murach Starego Miasta oraz nad zatoką przy plaży Ricardova Glava. Obiekt oferuje 303 pokoje w budynku głównym oraz strefie willowej.",
+  "Kompleks skierowany jest głównie do par oraz osób poszukujących wypoczynku w ścisłym centrum turystycznym, blisko zabytków i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w dzielnicy Gospostina, tuż przy Starym Mieście w Budvie. Prywatna strefa plażowa Ricardova Glava oddalona jest o kilkadziesiąt metrów od budynków. Plaża ma charakter piaszczysto-żwirowy i wyposażona jest w pomost, a goście mają w cenie leżaki, parasole oraz ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 303 jednostek mieszkalnych, w tym pokoje standardowe, superior, suity, wille oraz penthousy. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z suszarką, telewizor, sejf, płatny minibar oraz balkon lub taras z widokiem na morze lub góry."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działają restauracje bufetowe oraz à la carte, a także kilka barów, w tym bar przy basenie i przy plaży. Standardem w ofertach biur podróży są pakiety ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny odkryte, w tym basen infinity z widokiem na morze oraz brodzik, a także kryty basen z jacuzzi czynny przez cały rok. Obiekt posiada duże centrum Spa & Wellness z sauną i łaźnią oraz w pełni wyposażoną siłownię."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel polecany jest parom oraz osobom ceniącym bliskość miejskich atrakcji i luksusowe zaplecze rekreacyjne. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, a oferta animacyjna ogranicza się głównie do wieczornej muzyki na żywo."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy Starym Mieście i plaży",
+  "Basen infinity z pięknym widokiem na morze",
+  "Duże centrum Spa & Wellness i kryty basen",
+  "Prywatna strefa plażowa z darmowymi leżakami"
+ ],
+ "cons": [
+  "Skomplikowany układ architektoniczny z dużą ilością schodów",
+  "Tłoczno w sezonie turystycznym",
+  "Wyższe ceny usług"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaża Ricardova Glava znajduje się zaledwie kilkadziesiąt metrów od budynków hotelowych."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższy port lotniczy Tivat oddalony jest o około 19-22 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast baseny odkryte i kryty."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel akceptuje rodziny z dziećmi i posiada m.in. brodzik."
+  }
+ ],
+ "address": "Mediteranska 2, 85310 Budva, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Tivat (TIV)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa & Wellness",
+  "Siłownia",
+  "Basen infinity",
+  "Basen kryty",
+  "Prywatna plaża",
+  "Jacuzzi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Gospostina",
+ "bars": 3,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "osoby ceniące bliskość zabytków",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1937,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2011,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje superior",
+  "Suity",
+  "Wille",
+  "Penthousy"
+ ],
+ "rooms": 303,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2785,
+  "lon": 18.8415,
+  "src": "web"
+ },
+ "sources": [
+  "guestreservations.com",
+  "avalaresort.com",
+  "reserving.com",
+  "trivago.com",
+  "agoda.com",
+  "h-rez.com",
+  "onthebeach.co.uk",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-10"
+}

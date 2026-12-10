@@ -1,0 +1,123 @@
+{
+ "id": "x:chorwacja:villa radin",
+ "slug": "villa-radin",
+ "name": "Villa Radin",
+ "country": "chorwacja",
+ "place": [
+  "chorwacja",
+  "Dalmacja północna",
+  "Vodice - Srima"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/chorvatsko/dalmacie-severni/vodice-srima/villa-radin-pl/4505/ac68b7a06606063a5e76d-244.jpg",
+ "city": "Vodice",
+ "intro": [
+  "Hotel Villa Radin to kameralny, dwukondygnacyjny obiekt butikowy położony w Chorwacji w miejscowości Vodice na półwyspie Punta. Znajduje się bezpośrednio przy plaży i zaledwie kilkaset metrów od centrum miasta, oferując bliskość brzegu Adriatyku i widok na archipelag Šibenik.",
+  "Obiekt otoczony jest urokliwym ogrodem z magnoliami i zapewnia spokojną, kameralną atmosferę. Jest to miejsce polecane przede wszystkim dla par szukających romantycznego wypoczynku oraz dla rodzin z dziećmi ceniących ciszę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Chorwacji w miejscowości Vodice, na półwyspie Punta pod adresem Grgura Ninskog 10. Plaża znajduje się bezpośrednio przy obiekcie, w odległości zaledwie kilkunastu metrów. Odległość do centrum Vodice wynosi od 150 do 500 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 15 eleganckich pokoi oraz przestronny apartament o powierzchni 80 m2. Wszystkie jednostki wyposażone są w klimatyzację, telewizor z płaskim ekranem, minibar, sejf oraz łazienkę z suszarką. Każdy pokój posiada także prywatny balkon lub patio z widokiem na morze, basen lub ogród."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca śniadania w formie bufetu oraz kolacje, a także bar przy basenie. Goście mogą również korzystać z oferty pobliskiej restauracji partnerskiej La Belle Vie. W ofercie dominuje wyżywienie bazujące na śniadaniach lub śniadaniach i obiadokolacjach, bez formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu otoczonego ogrodem. Obiekt oferuje bezpłatne WiFi na terenie całego terenu, wypożyczalnię rowerów oraz zaplecze do gier, w tym rzutki, piłkarzyki i konsolę. Hotel nie posiada zjeżdżalni, aquaparku, siłowni, centrum spa ani animacji."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość plaży i morza",
+  "Kameralna atmosfera i urokliwy ogród",
+  "Pomocna i wysoko oceniana obsługa",
+  "Bliskość centrum Vodice",
+  "Bezpłatne WiFi na terenie obiektu"
+ ],
+ "cons": [
+  "Mały obiekt z ograniczoną infrastrukturą rozrywkową",
+  "Brak basenów krytych i podgrzewanych",
+  "Brak programu All Inclusive",
+  "Brak animacji, mini klubu oraz aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się bezpośrednio przy hotelu, w odległości około 10-50 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliżej jest do portu lotniczego w Split (około 48-50 km) oraz portu lotniczego w Zadarze (około 65 km)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt oferuje bezpłatne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany dla rodzin ceniących spokojną atmosferę, jednak nie posiada mini klubu, animacji ani placu zabaw."
+  }
+ ],
+ "address": "Grgura Ninskog 10, 22211 Vodice",
+ "adultsOnly": false,
+ "airportKm": 48,
+ "airportName": "Port lotniczy Split",
+ "amenities": [
+  "WiFi",
+  "Basen zewnętrzny",
+  "Wypożyczalnia rowerów",
+  "Bar przy basenie",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Półwysep Punta",
+ "bars": 1,
+ "beachDistanceM": 20,
+ "beachType": "kamienista / żwirowa",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe twin/double z klimatyzacją, minibarem, sejfem i balkonem",
+  "Apartament o powierzchni 80 m2 z wyposażeniem"
+ ],
+ "rooms": 16,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.7525577,
+  "lon": 15.7719514,
+  "src": "osm"
+ },
+ "sources": [
+  "rudanhotels.com",
+  "hotelvillaradin.com",
+  "vodice.hr",
+  "planetofhotels.com",
+  "meetings-conventions.com",
+  "booking.com",
+  "easemytrip.com"
+ ],
+ "updated": "2026-12-10"
+}

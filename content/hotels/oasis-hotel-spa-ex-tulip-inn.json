@@ -1,0 +1,127 @@
+{
+ "id": 1544,
+ "slug": "oasis-hotel-spa-ex-tulip-inn",
+ "name": "Oasis Hotel & Spa (ex Tulip Inn)",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/oasis-hotel-spa-ex-tulip-inn-basen-1472697156-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Oasis Hotel & Spa, znany wcześniej jako Tulip Inn, to czterogwiazdkowy obiekt położony w Maroku, w ścisłym centrum Agadiru, na skrzyżowaniu Rue Paul Doumer i Boulevard Mohammed V. Hotel mieści się w pięciopiętrowym budynku głównym otwartym w 1991 roku i odnowionym w 2011 roku. Obiekt oferuje 152 pokoje i znajduje się w strefie łączącej miejską infrastrukturę z bliskością nadmorskiej promenady.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających niedrogiej bazy wypadowej w mieście, które chcą korzystać z miejskich atrakcji, a jednocześnie mieć blisko do plaży. Hotel nie jest obiektem typu adults only, dzięki czemu przyjmuje gości z dziećmi, dla których przygotowano plac zabaw oraz część basenu. Bliskość lokalnych restauracji i sklepów sprzyja samodzielnemu zwiedzaniu okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Agadiru, w odległości około 25-30 km od międzynarodowego lotniska Agadir-Al Massira. Publiczna, piaszczysta plaża oddalona jest o około 200 metrów, co pozwala na dotarcie do niej podczas kilkuminutowego spaceru prowadzącego do nadmorskiej promenady. Leżaki i parasole na plaży są płatne lub dostępne w ramach lokalnych usług."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 152 pokoi zlokalizowanych w głównym pięciopiętrowym budynku. W ofercie znajdują się pokoje dwuosobowe typu double lub twin oraz suity. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z marmurowym wykończeniem, sejf, minibar lub lodówkę oraz balkon lub taras z widokiem na morze, basen lub miasto."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Zaplecze gastronomiczne hotelu obejmuje restaurację główną, bar oraz kawiarnię lub snack bar. Dostępne pakiety żywieniowe zazwyczaj obejmują śniadania lub opcję półpensji z śniadaniami i obiadokolacjami. Posiłki serwowane są w formie bufetu lub dań serwowanych, w zależności od oferty organizatora."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen zewnętrzny z wydzieloną częścią dla dzieci, przy którym nie ma zjeżdżalni ani aquaparku. Goście mogą korzystać z centrum spa oferującego saunę, łaźnię parową i masaże, a także z pełni wyposażonej siłwni, klubu fitness oraz boiska wielofunkcyjnego. Hotel zapewnia także skromne animacje i wydarzenia."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży, centrum miasta i atrakcji",
+  "Bliskość nadmorskiej promenady",
+  "Miła obsługa",
+  "Dostęp do siłowni i centrum spa"
+ ],
+ "cons": [
+  "Widoczne ślady upływu czasu i starsze wyposażenie",
+  "Zużyte łazienki w pokojach",
+  "Hałas dochodzący z ruchliwej ulicy",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 200 metrów od hotelu, co oznacza kilka minut spaceru."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska Agadir-Al Massira wynosi około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, na terenie obiektu jest jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich plac zabaw oraz wydzieloną część w basenie zewnętrznym."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "skrzyżowanie Rue Paul Doumer i Boulevard Mohammed V, Agadir 80010",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "basen zewnętrzny",
+  "spa",
+  "siłownia",
+  "sauna",
+  "łaźnia parowa",
+  "restauracja",
+  "bar",
+  "plac zabaw",
+  "boisko wielofunkcyjne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "dzielnica centralna/nadmorska",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające niedrogiej bazy wypadowej"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1991,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (double/twin) z klimatyzacją, telewizorem, łazienką z marmurowym wykończeniem, sejfem, minibarem oraz balkonem lub tarasem",
+  "suity z klimatyzacją, telewizorem, łazienką z marmurowym wykończeniem, sejfem, minibarem oraz balkonem lub tarasem"
+ ],
+ "rooms": 152,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.415,
+  "lon": -9.6,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "guestreservations.com",
+  "hotels-agadir.org",
+  "travelweekly.com",
+  "trip.com",
+  "thomascook.com",
+  "hrs.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-10"
+}

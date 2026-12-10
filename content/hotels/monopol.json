@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:monopol",
+ "slug": "monopol",
+ "name": "Monopol",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/monopol-pl/3665/69ab72118e1765f3184ba325e4e5c7a8_11-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Monopol to obiekt o tradycyjnym, kanaryjskim charakterze, który mieści się w historycznym budynku z wewnętrznym patio pod szklanym dachem i drewnianymi galeriami. Hotel leży w ścisłym centrum miejscowości Puerto de la Cruz na Teneryfie, tuż przy deptaku i placu z kościołem.",
+  "Obiekt oferuje 92 pokoje i jest polecany głównie dla par oraz osób, które szukają spokojnego wypoczynku w klimatycznym miejscu z dobrym dostępem do miejskich atrakcji. To dobra baza wypadowa do zwiedzania okolicy i korzystania z lokalnych udogodnień."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio w ścisłym, historycznym centrum Puerto de la Cruz, przy deptaku i placu z kościołem, w dzielnicy San Telmo. Odległość do najbliższych publicznych plaż, takich jak miejska Playa del Muelle lub wulkaniczna Playa Jardín, wynosi około 300 do 800 metrów. Korzystanie z plaż jest ogólnodostępne, a leżaki i ręczniki są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 92 pokoi jednoosobowych oraz dwuosobowych, z których część posiada balkon oraz widok na wewnętrzne patio lub miasto. Standardowe wyposażenie obejmuje łazienkę, telewizor, minibar lub lodówkę oraz sejf, który jest płatny. Pokoje nie posiadają klimatyzacji, a wystrój niektórych z nich może być przestarzały."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen zlokalizowany na dachu budynku, który jest podgrzewany i posiada przyległy taras słoneczny. W obiekcie znajduje się również mała strefa fitness z siłownią, sauna oraz jacuzzi. Hotel nie posiada zjeżdżalni, aquaparku ani dedykowanego mini klubu dla dzieci, a okazjonalnie organizowane są wieczorne programy rozrywkowe lub występy na żywo."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, bar oraz bar przy basenie. Dostępne opcje wyżywienia obejmują śniadania, najczęściej w formie bufetu, lub pakiety z obiadokolacjami."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja w ścisłym centrum",
+  "Unikalny, historyczny urok kanaryjskiego budynku",
+  "Podgrzewany basen na dachu z tarasem słonecznym",
+  "Miła obsługa i dbałość o czystość"
+ ],
+ "cons": [
+  "Przestarzałe wyposażenie niektórych pokoi",
+  "Brak klimatyzacji w pokojach",
+  "Dodatkowe opłaty za sejf i Wi-Fi",
+  "Plaże oddalone o kilkaset metrów i bez bezpłatnych leżaków"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Do najbliższych publicznych plaż jest około 300-800 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska Teneryfa Północ wynosi około 23-25 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla najmłodszych, ale jest dostępny dla rodzin, choć ze względu na swój charakter polecany jest głównie parom."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie hotelu, jednak w niektórych ofertach lub pokojach może być dodatkowo płatne."
+  }
+ ],
+ "address": "Calle Quintana 15, 38400 Puerto de la Cruz, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Teneryfa Północ",
+ "amenities": [
+  "Basen na dachu",
+  "Podgrzewany basen",
+  "Sauna",
+  "Jacuzzi",
+  "Siłownia",
+  "Wi-Fi",
+  "Bar przy basenie"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "San Telmo",
+ "bars": 2,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysto-wulkaniczna",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe z łazienką i telewizorem",
+  "Pokoje dwuosobowe z łazienką, telewizorem i opcją widoku na patio lub miasto",
+  "Pokoje dwuosobowe z balkonem"
+ ],
+ "rooms": 92,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4173059,
+  "lon": -16.5485246,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hotelplanner.com",
+  "monopoltf.com",
+  "oyster.com",
+  "h-rez.com",
+  "expedia.com",
+  "thomascook.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-10"
+}

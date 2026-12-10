@@ -1,0 +1,135 @@
+{
+ "id": 16053,
+ "slug": "maria-del-mar",
+ "name": "Maria del Mar",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/maria-del-mar-basen-teren-hotelu-1024547793-570-428.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel Maria del Mar znajduje się w centralnej dzielnicy Lloret de Mar na wybrzeżu Costa Brava w Hiszpanii. Obiekt mieści się w jednym dużym budynku otwartym w 1960 roku i odnowionym w 2007 roku.",
+  "Ten czterogwiazdkowy hotel jest polecany dla par, grup znajomych oraz rodzin z dziećmi szukających wypoczynku blisko plaży i miejskiego życia."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum miejscowości, co zapewnia łatwy dostęp do sklepów i lokali rozrywkowych. Odległość do piaszczystej plaży wynosi około 300 do 400 metrów, co pozwala na dotarcie do morza podczas kilkuminutowego spaceru. Plaża jest miejska, a leżaki i parasole są dostępne za dodatkową opłatą. Najbliższe lotnisko w Gironie oddalone jest o około 30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 323 pokoi mieszczących się w jednym budynku. W ofercie znajdują się pokoje standardowe jednoosobowe, dwuosobowe typu twin, trzyosobowe oraz czteroosobowe pokoje typu superior. Każde pomieszczenie wyposażone jest w klimatyzację, prywatny balkon, telewizor z kanałami satelitarnymi oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu z kuchnią śródziemnomorską i pokazami gotowania na żywo. Goście mogą korzystać także z restauracji z daniami z grilli, kawiarni, baru przy basenie oraz pubu. Dostępne formy wyżywienia obejmują śniadania, śniadania z obiadokolacją oraz pełne wyżywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel oferuje łącznie 3 baseny, w tym 2 zewnętrzne z częścią dla dzieci oraz splash pad ze zjeżdżalniami. Trzeci basen jest kryty i podgrzewany w chłodniejszych miesiącach roku. Do dyspozycji gości jest również sala fitness, strefa gier, bilard oraz tenis stołowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Najmłodsi goście mogą korzystać z wydzielonej części w basenie zewnętrznym oraz ze splash padu ze zjeżdżalniami. W obiekcie działa także mini klub dla dzieci. Dodatkowo organizowane są specjalne programy animacyjne."
+  }
+ ],
+ "pros": [
+  "Bardzo dobra, centralna lokalizacja blisko sklepów i morza",
+  "Urozmaicone i smaczne posiłki w formie bufetu",
+  "Bogate zaplecze basenowe ze zjeżdżalniami dla dzieci",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Hałas w pokojach wynikający z położenia w strefie rozrywkowej",
+  "Cienkie ściany w budynku",
+  "Mniejsza powierzchnia standardowych pokoi",
+  "Płatne leżaki i parasole na plaży miejskiej"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 300 do 400 metrów od piaszczystej plaży, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do portu lotniczego w Gironie wynosi około 30 km, natomiast do Barcelony jest około 90 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "W hotelu są 3 baseny, w tym splash pad z atrakcjami i zjeżdżalniami dla najmłodszych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel oferuje mini klub, animacje, basen z częścią dla dzieci oraz zjeżdżalnie."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "C/ Ponent, 11-13, 17310 Lloret de Mar, Girona",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Girona (GRO)",
+ "amenities": [
+  "Klimatyzacja",
+  "Wi-Fi",
+  "Basen kryty",
+  "Baseny zewnętrzne",
+  "Zjeżdżalnie",
+  "Siłownia",
+  "Animacje",
+  "Mini klub",
+  "Restauracja a la carte",
+  "Bar przy basenie"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Centrum",
+ "bars": 3,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1960,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2007,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe jednoosobowe",
+  "pokoje standardowe dwuosobowe typu twin",
+  "pokoje standardowe trzyosobowe",
+  "pokoje czteroosobowe typu superior"
+ ],
+ "rooms": 323,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6997916,
+  "lon": 2.8421612,
+  "src": "osm"
+ },
+ "sources": [
+  "mariadelmarhotel.com",
+  "catalunya.com",
+  "google.com",
+  "hotelplanner.com",
+  "trivago.com",
+  "wikimapia.org",
+  "yandex.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-10"
+}

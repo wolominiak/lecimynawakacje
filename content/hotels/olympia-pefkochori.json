@@ -1,0 +1,120 @@
+{
+ "id": "x:grecja:olympia",
+ "slug": "olympia-pefkochori",
+ "name": "Olympia",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Pefkochori"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/pefkochori/olympia-pl/8a929d20e35eb0b69d856.jpg",
+ "city": "Pefkochori",
+ "intro": [
+  "Hotel Olympia to mały, kameralny i rodzinny obiekt położony w miejscowości Pefkochori na półwyspie Kassandra w regionie Chalkidiki w Grecji. Oferuje zakwaterowanie w blisko 37 pokojach i charakteryzuje się spokojną atmosferą wśród drzew piniowych.",
+  "Obiekt jest polecany dla par oraz osób poszukujących budżetowego wypoczynku w pobliżu lokalnych tawern i centrum miejscowości. Posiada uniwersalny charakter odpowiedni na nieskomplikowane wakacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 150-450 metrów od publicznej, piaszczystej plaży. Leżaki i ręczniki na plaży są zazwyczaj płatne dodatkowo. Do ścisłego centrum Pefkochori można dojść w około 5 minut spacerem. Odległość do lotniska w Salonikach wynosi około 80-90 km."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen oraz taras słoneczny. W obiekcie brak krytych basenów, podgrzewanej wody, zjeżdżalni oraz aquaparku. Hotel nie posiada również rozbudowanego zaplecza typu duże SPA czy profesjonalna siłownia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać ze śniadań serwowanych w formie bufetu. Na terenie obiektu działa także bar przy basenie, w którym można zamówić przekąski i napoje."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt dedykowany jest parom oraz osobom planującym budżetowy wypoczynek blisko centrum. Dzięki miłej obsłudze i spokojnej okolicy sprzyja relaksowi, choć nie oferuje luksusowych udogodnień."
+  }
+ ],
+ "pros": [
+  "miła i rodzinna obsługa",
+  "czystość na terenie obiektu",
+  "spokojna okolica pośród drzew piniowych",
+  "bliskość centrum i lokalnych tawern"
+ ],
+ "cons": [
+  "ograniczona liczba leżaków przy basenie",
+  "odległość od miejsc zatrzymywania się autokarów transferowych",
+  "brak prywatnej plaży i bezpłatnych leżaków nad morzem",
+  "skąpe zaplecze rekreacyjne bez SPA i siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do piaszczystej plaży wynosi w zależności od źródła od 150 do 450 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Salonikach wynosi około 80-90 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt dysponuje tylko jednym odkrytym basenem i tarasem słonecznym."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter uniwersalny i rodzinny, choć nie posiada dedykowanego miniklubu dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu jest dostęp do internetu Wi-Fi."
+  }
+ ],
+ "address": "Pefkochori, 630 85 Kassandra, Grecja",
+ "adultsOnly": false,
+ "airportKm": 85,
+ "airportName": "Thessaloniki Airport - SKG",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "bar przy basenie",
+  "taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra, Chalkidiki",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "budżetowe wakacje"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [],
+ "rooms": 37,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9861855,
+  "lon": 23.6147774,
+  "src": "osm"
+ },
+ "sources": [
+  "e-travels.gr",
+  "grhotels.gr",
+  "trivago.co.uk",
+  "thomascook.com",
+  "hotelschalkidiki.com",
+  "olympicholidays.com",
+  "lastminute.com",
+  "tui.co.uk"
+ ],
+ "updated": "2026-12-10"
+}

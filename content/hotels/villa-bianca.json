@@ -1,0 +1,126 @@
+{
+ "id": "x:wlochy:villa bianca",
+ "slug": "villa-bianca",
+ "name": "Villa Bianca",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Taormina"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/taormina/villa-bianca-italie/fcedab0408babd605e9fd51854ee1089_1-244.jpg",
+ "city": "Taormina",
+ "intro": [
+  "Hotel Villa Bianca to czterogwiazdkowy obiekt położony na Sycylii we Włoszech, w malowniczej miejscowości Taormina, a dokładniej w dzielnicy Mazzarò. Hotel znajduje się tuż przy zatoce Mazzarò oraz w sąsiedztwie rezerwatu Isola Bella. Budynek posiada tradycyjną architekturę i oferuje 74 pokoje dla gości poszukujących spokojnej bazy do zwiedzania regionu.",
+  "Obiekt jest chętnie wybierany przede wszystkim przez pary oraz osoby dorosłe, które cenią bliskość morza oraz wygodne połączenie z historycznym centrum miasta. Hotel nie posiada typowych udogodnień dla dzieci ani animacji, skupiając się na zapewnieniu kameralnej atmosfery i dogodnej lokalizacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży zaledwie około 35 do 60 metrów od publicznej, piaszczysto-żwirowej lub kamienistej plaży Spiaggia di Mazzarò. Leżaki i parasole na plaży są zazwyczaj płatne dodatkowo. Tuż obok hotelu znajduje się stacja kolejki linowej Funivia, która zapewnia szybki dojazd do historycznego centrum Taorminy oddalonego o około 1,9 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 74 pokoi w wersjach standardowych jedno-, dwu- i trzyosobowych oraz z widokiem na morze lub ogród. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną i suszarką do włosów, telewizor satelitarny, sejf oraz bezpłatne Wi-Fi. Część pokoi posiada również prywatny balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna oraz bar lub lounge bar. Goście mogą wybierać spośród ofert zawierających śniadania lub śniadania i obiadokolacje. Standardowa formuła All Inclusive nie jest dostępna w tym hotelu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada własnego basenu bezpośrednio na terenie obiektu, jednak goście mogą korzystać z infrastruktury basenowej partnerskiego hotelu Ipanema znajdującego się w pobliżu. W obiekcie nie ma także siłowni, centrum SPA, zjeżdżalni wodnych ani animacji."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja blisko plaży Mazzarò",
+  "Tuż obok stacji kolejki linowej do centrum Taorminy",
+  "Piękne widoki na morze z tarasu dachowego i wybranych pokoi",
+  "Bezpłatne Wi-Fi w pokojach i przestrzeniach ogólnodostępnych"
+ ],
+ "cons": [
+  "Brak własnego basenu na terenie hotelu",
+  "Starszy i tradycyjny wystrój niektórych wnętrz",
+  "Brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Spiaggia di Mazzarò oddalona jest o około 35-60 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska i ile trwa transfer?",
+   "a": "Odległość od lotniska w Katanii wynosi około 55-60 km, a transfer trwa w przybliżeniu 1,5 godziny."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnych udogodnień dla najmłodszych, dlatego jest polecany głównie dorosłym i parom."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "Via Nazionale 228, 98039 Taormina (ME), Włochy",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Lotnisko Katania-Fontanarossa",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Restauracja",
+  "Bar",
+  "Taras dachowy",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mazzarò",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.9,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "aktywnie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe jednoosobowe",
+  "Pokoje standardowe dwuosobowe",
+  "Pokoje standardowe trzyosobowe",
+  "Pokoje z widokiem na morze",
+  "Pokoje z widokiem na ogród"
+ ],
+ "rooms": 74,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8549084,
+  "lon": 15.3003917,
+  "src": "osm"
+ },
+ "sources": [
+  "taorminahotels.net",
+  "jet2holidays.com",
+  "agoda.com",
+  "guestreservations.com",
+  "mapy.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-10"
+}

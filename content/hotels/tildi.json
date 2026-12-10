@@ -1,0 +1,130 @@
+{
+ "id": 18198,
+ "slug": "tildi",
+ "name": "Tildi",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/tildi-basen-1640046090-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hotel Tildi to obiekt o czterogwiazdkowym standardzie położony w Maroku, w Agadirze, w dzielnicy Ville Nouvelle przy ulicy Rue Hubert Giraud. Obiekt znajduje się około 1 km od ścisłego centrum miasta, co zapewnia dogodny dostęp do miejskich atrakcji.",
+  "Obiekt oferuje tradycyjną marokańską gościnność i jest polecany głównie dla par oraz osób poszukujących spokojnego wypoczynku w miejskim klimacie. Hotel dysponuje blisko 116-160 pokojami zlokalizowanymi w głównym budynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Ville Nouvelle w Agadirze, około 1 km od ścisłego centrum miasta. Odległość do najbliższej publicznej, piaszczystej plaży wynosi około 500-900 metrów, do której można dotrzeć kilkuminutowym spacerem lub dojazdem. Od portu lotniczego Agadir-Al Massira obiekt dzieli odległość około 21-25 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe typu twin z widokiem na miasto lub basen, pokoje trzyosobowe oraz suity, w tym Junior Suite i Senior Suite. Wszystkie pomieszczenia wyposażone są w klimatyzację, telewizor z dostępem do kanałów satelitarnych, łazienkę z prysznicem, minibar oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, która serwuje dania kuchni marokańskiej oraz międzynarodowej. Do dyspozycji gości jest również bar usytuowany bezpośrednio przy basenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z odkrytego basenu zewnętrznego. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Do dyspozycji jest natomiast strefa spa oferująca tradycyjny hammam, saunę, jacuzzi i masaże, a także siłownia, bilard, rzutki i tenis stołowy."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany szczególnie dla par oraz osób, które chcą spędzić wakacje w mieście, blisko lokalnych atrakcji. Hotel nie jest obiektem typu adults only, jednak jego charakter bardziej odpowiada dorosłym podróżnym."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko atrakcji miejskich",
+  "Miła obsługa",
+  "Utrzymana czystość",
+  "Zaplecze spa z tradycyjnym hammamem"
+ ],
+ "cons": [
+  "Twarde materace w łóżkach",
+  "Hałas z ulicy w pokojach od strony ulicy",
+  "Brak czajników w pokojach",
+  "Odległość od plaży wymagająca spaceru lub dojazdu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 500-900 metrów i można ją pokonać spacerem lub dojazdem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Droga z portu lotniczego Agadir-Al Massira zajmuje odległość około 21-25 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, goście mają do dyspozycji zewnętrzny basen."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu jest dostęp do internetu Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem przeznaczonym wyłącznie dla dorosłych."
+  }
+ ],
+ "address": "Rue Hubert Giraud, 80000 Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 23,
+ "airportName": "Lotnisko Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Hammam",
+  "Sauna",
+  "Jacuzzi",
+  "Siłownia",
+  "Basen odkryty"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Ville Nouvelle",
+ "bars": 1,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "wypoczynek w mieście"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 2009,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe/twin (City View / Pool View)",
+  "Pokoje trzyosobowe",
+  "Junior Suite",
+  "Senior Suite"
+ ],
+ "rooms": 138,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4233972,
+  "lon": -9.6065322,
+  "src": "osm"
+ },
+ "sources": [
+  "traveland.ma",
+  "trivago.com",
+  "mapcarta.com",
+  "google.com.ng",
+  "at-hotels.com",
+  "trip.com",
+  "agoda.com",
+  "mitmagazine.co.uk"
+ ],
+ "updated": "2026-12-10"
+}

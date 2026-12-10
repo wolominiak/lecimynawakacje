@@ -1,0 +1,129 @@
+{
+ "id": 2229,
+ "slug": "eden-club",
+ "name": "Eden Club",
+ "country": "tunezja",
+ "place": [
+  "Tunezja",
+  "Monastir"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/eden-club-aquapark-806311878-570-428.jpg",
+ "city": "Monastir",
+ "intro": [
+  "Eden Club to trwający w ekonomicznym standardzie 3* hotel położony w Tunezji, w miejscowości Monastir, bezpośrednio przy piaszczystej plaży. Obiekt usytuowany jest w spokojnej dzielnicy turystycznej Skanes, otoczony zielonym ogrodem z niską zabudową pawilonową.",
+  "Kompleks charakteryzuje się bogatym zapleczem rekreacyjnym z aquaparkiem oraz animacjami, co sprawia, że jest chętnie wybierany na niedrogie wakacje przez rodziny z dziećmi oraz osoby szukające rozrywki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej i prywatnej plaży z drobnym piaskiem. Międzynarodowe lotnisko w Monastirze oddalone jest o zaledwie około 6 km, co zapewnia bardzo krótki transfer. Do centrum Monastiru jest około 13 do 16 km, a do sąsiedniej Susy około 6 do 7 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się około 400 pokoi w budynkach głównych oraz bungalowach. Dostępne są pokoje standardowe z możliwością dostawki oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, łazienkę z prysznicem lub wanną oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działają 2 restauracje - główna oraz à la carte. Goście mogą korzystać z kilku barów, w tym baru przy basenie, na plaży oraz w lobby. Formuła All Inclusive obejmuje posiłki w formie bufetu, lokalne napoje oraz popołudniowe przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano basen zewnętrzny oraz park wodny Eden Aqua Park ze zjeżdżalniami. W ofercie sportowej znajduje się między innymi kort tenisowy, mini golf, siatkówka plażowa oraz siłownia. Dla relaksu przygotowano centrum spa z sauną i hammamem."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel dobrze odpowiada na potrzeby rodzin z najmłodszymi gośćmi. Na terenie obiektu znajduje się brodzik dla dzieci, mini klub oraz plac zabaw. Dodatkową atrakcją są animacje oraz zjeżdżalnie wodne w aquaparku."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do szerokiej i piaszczystej plaży",
+  "Niewielka odległość od lotniska w Monastirze",
+  "Bogate zaplecze dla dzieci i aquapark ze zjeżdżalniami",
+  "Rozległy teren z dużą ilością zieleni"
+ ],
+ "cons": [
+  "Widoczny upływ czasu i starsze wyposażenie pokoi",
+  "Ostatni większy remont w 2009 roku",
+  "Standard serwisu typowy dla budżetowych obiektów 3*"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Monastirze wynosi około 6 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny Eden Aqua Park ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje mini klub, brodzik, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne głównie w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Route Touristique Skanès, BP 43, 5000 Monastir, Tunezja",
+ "adultsOnly": false,
+ "airportKm": 6,
+ "airportName": "Habib Bourguiba International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Aquapark",
+  "Spa",
+  "Siłownia",
+  "Kort tenisowy",
+  "Mini golf",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Zone Touristique Skanes",
+ "bars": 4,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 14.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "osoby szukające budżetowych wakacji",
+  "fani zjeżdżalni i aquaparków"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2009,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z możliwością dostawki",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 400,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.7838001,
+  "lon": 10.6890003,
+  "src": "osm"
+ },
+ "sources": [
+  "worldplaces.me",
+  "discovertunisia.com",
+  "hotelplanner.com",
+  "nolimitstravels.tn",
+  "travelmaniac.org",
+  "agoda.com",
+  "sembo.com",
+  "wikimapia.org"
+ ],
+ "updated": "2026-12-10"
+}

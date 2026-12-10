@@ -1,0 +1,125 @@
+{
+ "id": 44806,
+ "slug": "intouriste",
+ "name": "Intouriste",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/intouriste-basen-1640132089-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hotel Intouriste znajduje się w Maroku, w Agadire, w dzielnicy turystycznej Founty (Bayaine). Obiekt usytuowany jest w pobliżu zatoki i plaży w Agadire, oferując zakwaterowanie w budynku głównym z 5 kondygnacjami.",
+  "Obiekt jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które poszukują przestronnych pokoi w formie apartamentów. Hotel nie jest przeznaczony wyłącznie dla dorosłych i zapewnia swobodną atmosferę podczas pobytu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy turystycznej Founty, około 850 metrów do 1,5 km od ścisłego centrum Agadiru. Odległość od międzynarodowego lotniska Agadir-Al Massira wynosi około 25 km, a dojazd zajmuje 35-40 minut. Do szerokiej, piaszczystej plaży publicznej w Agadirie jest około 800-1200 metrów, co zajmuje około 10-13 minut spacerem. Plaża nie jest prywatna, a dostępność leżaków i ręczników zależy od oferty organizatora."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Obiekt oferuje łącznie 96 pokoi, apartamentów oraz studiów zlokalizowanych w 5-piętrowym budynku głównym, który przeszedł gruntowny remont. W ofercie znajdują się pokoje standardowe, studia, apartamenty i suity. Wyposażenie obejmuje klimatyzację, telewizor satelitarny, łazienkę, balkon lub taras, sejf oraz w wielu wariantach aneksy kuchenne lub zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja główna oraz restauracje tematyczne a la carte serwujące potrawy kuchni marokańskiej, azjatyckiej i śródziemnomorskiej. Do dyspozycji gości jest także bar przy basenie oraz kawiarnia. Formuły wyżywienia obejmują w zależności od rezerwacji śniadania, pakiety HB oraz opcje all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen główny oraz wydzielona sekcja i brodzik dla dzieci. Obiekt nie posiada rozbudowanego aquaparku ani basenu krytego, a animacje są ograniczone, obejmując na przykład okazjonalną muzykę na żywo. Goście mogą korzystać ze strefy spa z masażami i tradycyjnym marokańskim hammamem oraz z siłowni."
+  }
+ ],
+ "pros": [
+  "Przestronne pokoje, apartamenty i studia z aneksami",
+  "Miła obsługa i wysoki poziom czystości",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Strefa spa z tradycyjnym hammamem i siłownia"
+ ],
+ "cons": [
+  "Dystans do plaży wynoszący około 800-1200 metrów",
+  "Brak prywatnej plaży hotelowej",
+  "Podstawowy standard infrastruktury gastronomicznej",
+  "Brak rozbudowanego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do szerokiej, piaszczystej plaży publicznej wynosi około 800-1200 metrów, co zajmuje około 10-13 minut pieszo."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Agadir-Al Massira wynosi około 25 km, a czas dojazdu to około 35-40 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada rozbudowanego aquaparku, oferuje natomiast odkryty basen główny oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje m.in. brodzik oraz duże apartamenty z aneksami kuchennymi."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "Lot G9 Founty, 80000 Agadir",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa i hammam",
+  "Siłownia",
+  "Restauracje a la carte",
+  "Aneks kuchenny w pokojach"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Founty",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2025,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe",
+  "studia",
+  "apartamenty",
+  "suity"
+ ],
+ "rooms": 96,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4129068,
+  "lon": -9.6004793,
+  "src": "osm"
+ },
+ "sources": [
+  "7across.com",
+  "youtube.com",
+  "almosafer.com",
+  "hotels.com",
+  "planetofhotels.com",
+  "broadwaytravel.ie",
+  "mitmagazine.co.uk",
+  "expedia.ca"
+ ],
+ "updated": "2026-12-10"
+}

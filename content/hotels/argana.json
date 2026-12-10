@@ -1,0 +1,135 @@
+{
+ "id": 3558,
+ "slug": "argana",
+ "name": "Argana",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/argana-obiekt-teren-hotelu-640240071-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hotel Argana położony jest w centrum Agadiru w Maroku, niedaleko plaży nad Oceanem Atlantyckim. Obiekt mieści się w piętrowym budynku głównym z windami i oferuje pobyty dla par oraz rodzin z dziećmi.",
+  "Obiekt zapewnia zakwaterowanie blisko miejskich atrakcji, sklepów i restauracji. Goście mają do dyspozycji zaplecze rekreacyjne oraz opcje wyżywienia obejmujące m.in. śniadania i formułę All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Agadiru, około 500 metrów od głównego placu miasta, a odległość do lotniska Agadir-Al Massira wynosi około 25-30 km. Szeroka, piaszczysta plaża oddalona jest o około 300 metrów, co pozwala na dotarcie do niej w kilka minut spacerem. Na plaży znajduje się wydzielona część hotelowa z bezpłatnymi leżakami i parasolami dla gości."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 5-piętrowym budynku głównym z windami znajduje się od 238 do 267 pokoi, w tym pokoje jednoosobowe, dwuosobowe typu twin oraz suity. Każdy pokój wyposażony jest w prywatny balkon z widokiem na basen, ogród lub ocean, klimatyzację, telewizor z kanałami satelitarnymi oraz łazienkę z wanną lub prysznicem i suszarką do włosów. Dodatkowo w pokojach znajduje się sejf oraz minibar lub lodówka."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, restauracja międzynarodowa L'Arganier oraz restauracja z kuchnią tradycyjną marokańską. Do dyspozycji gości są również bary, w tym bar przy basenie oraz snack bar. Wyżywienie dostępne jest w różnych wariantach, w tym ze śniadaniami oraz w formule All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny zewnętrzne, jednak obiekt nie posiada basenu krytego, podgrzewanego ani aquaparku ze zjeżdżalniami. W ofercie sportowej znajduje się siłownia, centrum fitness, tenis stołowy, bilard oraz rzutki. Hotel zapewnia również bezpłatne połączenie Wi-Fi na swoim terenie."
+  },
+  {
+   "title": "Dla dzieci i animacje",
+   "text": "Dla najmłodszych przygotowano wydzielony brodzik oraz miniklub. W ciągu dnia i wieczorem organizowane są standardowe programy animacyjne. Goście mogą również korzystać z wieczornych atrakcji w klubie nocnym lub dyskotece zlokalizowanej na terenie obiektu."
+  },
+  {
+   "title": "Spa i relaks",
+   "text": "W hotelowym centrum spa na gości czeka tradycyjny marokański hammam, sauny fińskie, gabinet kosmetyczny, salon fryzjerski oraz szeroki wybór masaży. Strefa ta pozwala na pełny relaks po dniu spędzonym na zwiedzaniu lub plażowaniu."
+  }
+ ],
+ "pros": [
+  "Świetna centralna lokalizacja blisko plaży",
+  "Miły i pomocny personel",
+  "Smaczne posiłki",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Hałas dochodzący wieczorami z okolicy basenu i klubu",
+  "Tłok i kolejki w porach posiłków",
+  "Wnętrza wymagające odświeżenia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Agadir-Al Massira oddalony jest o około 25-30 km, a dojazd samochodem zajmuje około 25-38 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, oferuje natomiast baseny zewnętrzne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi i oferuje dla nich miniklub oraz brodzik."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne bezpłatnie na terenie całego hotelu."
+  }
+ ],
+ "address": "Boulevard Mohamed V, B.P. 93, Agadir 80000",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "basen odkryty",
+  "spa",
+  "hammam",
+  "sauna",
+  "siłownia",
+  "restauracje",
+  "bary",
+  "miniklub",
+  "dyskoteka",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Centrum miasta",
+ "bars": 3,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1976,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2013,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe/twin",
+  "Suity"
+ ],
+ "rooms": 250,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 29.7165468,
+  "lon": -8.9700087,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "argana-hotel.com",
+  "google.com",
+  "hotels.com",
+  "booking-morocco.com",
+  "reserving.com",
+  "planetofhotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-10"
+}

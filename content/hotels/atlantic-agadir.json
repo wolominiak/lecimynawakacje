@@ -1,0 +1,127 @@
+{
+ "id": 11093,
+ "slug": "atlantic-agadir",
+ "name": "Atlantic (Agadir)",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/atlantic-agadir-basen-teren-hotelu-1017537919-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hotel Atlantic w Agadirze to kameralny obiekt o niskiej, trzypiętrowej zabudowie, który oferuje około 44 do 50 pokoi. Położony jest w ścisłym centrum miasta, co zapewnia łatwy dostęp do lokalnych atrakcji oraz infrastruktury kurortu.",
+  "Obiekt charakteryzuje się spokojną atmosferą i brakiem typowego klimatu wielkiego resortu. Polecany jest przede wszystkim dla par oraz osób poszukujących wypoczynku w miejskim stylu, z bliskością sklepów i punktów usługowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Agadiru, w pobliżu muzeum Amazigh, parku Vallée des Oiseaux oraz targu Souk El Had. Do piaszczystej plaży z łagodnym wejściem można dojść w kilkanaście minut spacerem (około 1 km). Na plaży dla gości przygotowano wydzieloną strefę z bezpłatnymi leżakami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje 2-osobowe oraz typu standard. Każdy pokój wyposażony jest w klimatyzację, telewizor z kanałami satelitarnymi, sejf, telefon, minilodówkę, bezpłatne Wi-Fi oraz prywatną łazienkę z prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości są 2 restauracje, w tym restauracja Le Jad serwująca dania kuchni międzynarodowej, a także bar przy basenie oraz snack bar. Hotel oferuje pakiety ze śniadaniami lub śniadaniami i obiadokolacjami (HB), nie posiada natomiast klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen zewnętrzny oraz wydzielona sekcja dla dzieci. Hotel nie posiada aquaparku ani zjeżdżalni, a w ofercie rozrywkowej pojawia się jedynie okazjonalna muzyka na żywo, bez rozbudowanych animacji."
+  },
+  {
+   "title": "Wellness i usługi",
+   "text": "Goście mogą korzystać ze strefy spa, która obejmuje gabinet masażu, łaźnię turecką (hammam) oraz łaźnię parową. Na terenie całego hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko centrum i atrakcji",
+  "Miła i pomocna obsługa oraz czystość",
+  "Smaczne posiłki i przyjemny taras na dachu",
+  "Kameralna atmosfera"
+ ],
+ "cons": [
+  "Mniejszy wybór udogodnień resortowych",
+  "Brak rozbudowanych animacji i dużego terenu zielonego",
+  "Budynek nie jest najnowocześniejszy",
+  "Około kilometra do plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 1 km, co stanowi kilkunastominutowy spacer."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczny Agadir Al-Massira, oddalony o około 27-28 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada wydzieloną sekcję dla dzieci przy basenie, jednak ze względu na kameralny charakter i brak animacji nie jest typowym obiektem resortowym dla rodzin."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenue Hassan II, B.P. 53, 80000 Agadir",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Agadir Al-Massira",
+ "amenities": [
+  "basen zewnętrzny",
+  "spa",
+  "hammam",
+  "restauracje",
+  "bar przy basenie",
+  "Wi-Fi",
+  "taras na dachu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ścisłe centrum miasta",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta z łagodnym wejściem",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje 2-osobowe oraz typu standard z klimatyzacją, TV sat, sejfem, telefonem, minilodówką, Wi-Fi oraz łazienką z prysznicem i suszarką do włosów."
+ ],
+ "rooms": 47,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4193518,
+  "lon": -9.5976166,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "annuaire-gratuit.ma",
+  "tab.travel",
+  "easyjet.com",
+  "booking.com",
+  "loveholidays.com",
+  "trip.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-10"
+}

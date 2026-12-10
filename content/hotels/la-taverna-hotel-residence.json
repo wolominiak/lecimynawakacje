@@ -1,0 +1,130 @@
+{
+ "id": "x:wlochy:la taverna hotel residence",
+ "slug": "la-taverna-hotel-residence",
+ "name": "La Taverna Hotel Residence",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kalabria",
+  "Ricadi/capo vaticano"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/italie/kalabrie/ricadi-capo-vaticano/la-taverna-hotel-residence/b1fa2220ab7bbc2ba783c.jpg",
+ "city": "Ricadi",
+ "intro": [
+  "La Taverna Hotel Residence to kameralny obiekt położony we Włoszech, w malowniczym regionie Kalabria, na przylądku Capo Vaticano w miejscowości Ricadi. Hotel znajduje się na zielonym wzgórzu z niską zabudową, oferując przepiękne widoki na morze oraz okoliczne wyspy.",
+  "Obiekty działa w formule hotelowo-rezydencjonalnej i dysponuje około dwudziestoma pokojami oraz apartamentami. Ze względu na spokojną okolicę, domową atmosferę oraz udogodnienia dla najmłodszych, miejsce to jest polecane w szczególności dla par oraz rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w spokojnej okolicy Capo Vaticano, niedaleko słynnej piaszczystej plaży Grotticelle. Odległość do morza wynosi około 600 do 1000 metrów i można ją pokonać pieszo lub korzystając z bezpłatnego hotelowego busika. Najbliższe tętniące życiem centrum Tropea oddalone jest o około 9-10 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe oraz apartamenty z aneksami kuchennymi umożliwiającymi samodzielne przygotowywanie posiłków. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD, sejf, lodówkę lub minibar, prywatną łazienkę z prysznicem i suszarką do włosów oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni regionalnej i narodowej oraz pizzę, a także bar przy basenie. W zależności od oferty goście mogą zdecydować się na codzienne śniadania lub pobyt z dwoma posiłkami typu half board."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen wyposażony w hydromasaż, wodospad oraz przylegającą strefę solarium. Wśród dostępnych aktywności znajduje się mała sala fitness, wypożyczalnia rowerów górskich oraz tenis stołowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekty jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych bezpieczny brodzik przy basenie. Na terenie hotelu prowadzone są również łagodne animacje oraz działa mini klub dla dzieci."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na morze i wyspy Liparyjskie",
+  "Smaczna domowa kuchnia regionalna",
+  "Bezpłatny transport na plażę",
+  "Spokojna i kameralna okolica"
+ ],
+ "cons": [
+  "Konieczność pokonania drogi pod górę przy powrocie z plaży",
+  "Skromniejsze śniadania o powtarzalnym menu",
+  "Niewielka liczba pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 600-1000 metrów od obiektu. Goście mogą dojść na nią pieszo lub skorzystać z bezpłatnego hotelowego busika."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono jest?",
+   "a": "Najbliższym międzynarodowym portem lotniczym jest Lamezia Terme, oddalony od hotelu o około 65-70 kilometrów."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku. Do dyspozycji gości jest jeden odkryty basen z hydromasażem, wodospadem i brodzikiem dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich brodzik, łagodne animacje oraz mini klub."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w ogólnodostępnych miejscach na terenie hotelu."
+  }
+ ],
+ "address": "Via Grotticelle, 89866 Ricadi (VV)",
+ "adultsOnly": false,
+ "airportKm": 67.5,
+ "airportName": "Port lotniczy Lamezia Terme",
+ "amenities": [
+  "Basen odkryty",
+  "Hydromasaż",
+  "Wi-Fi",
+  "Siłownia",
+  "Wypożyczalnia rowerów",
+  "Tenis stołowy",
+  "Bezpłatny bus na plażę",
+  "Parking"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Capo Vaticano",
+ "bars": 1,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 9.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2002,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, łazienką i balkonem lub patio",
+  "Apartamenty z aneksami kuchennymi do samodzielnego przygotowywania posiłków"
+ ],
+ "rooms": 21,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.627,
+  "lon": 15.834,
+  "src": "web"
+ },
+ "sources": [
+  "lastminute.com",
+  "trip.com",
+  "calabriahotelspage.com",
+  "residencelataverna.com",
+  "booking.com",
+  "reserving.com",
+  "guestreservations.com",
+  "expedia.ca"
+ ],
+ "updated": "2026-12-10"
+}

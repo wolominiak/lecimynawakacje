@@ -1,0 +1,133 @@
+{
+ "id": "x:grecja:petrino eco village",
+ "slug": "petrino-eco-village",
+ "name": "Petrino Eco Village",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Afitos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/afitos/petrino-eco-village-recko/6c52459b9fdd4756cb4fa.jpg",
+ "city": "Afitos",
+ "intro": [
+  "Petrino Eco Village to kameralny hotel butikowy położony w miejscowości Afitos na półwyspie Kassandra w regionie Chalkidiki. Obiekt wyróżnia się tradycyjną architekturą wykonaną z lokalnego kamienia i drewna, otoczoną ogrodami z drzewami oliwnymi.",
+  "Hotel oferuje spokojny wypoczynek z dala od masowej turystyki i jest dedykowany głównie dla par oraz osób poszukujących relaksu w ekologicznym klimacie. Obiekt nie jest hotelem tylko dla dorosłych i zapewnia udogodnienia dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 700 do 1000 metrów od plaży, na którą można dojść pieszo lub skorzystać z transferu. Plaże w okolicy są piaszczysto-żwirowe i ogólnodostępne, a leżaki oraz parasole są płatne. Odległość do centrum urokliwej miejscowości Afitos wynosi około 900 metrów do 1,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje łącznie 39 pokojami, wśród których znajdują się pokoje standardowe, rodzinne oraz dwupoziomowe suity typu maisonettes. W wyposażeniu znajduje się klimatyzacja, telewizor, sejf, mała lodówka, zestaw do parzenia kawy i herbaty oraz łazienka z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, bar przy basenie oraz bistro. Obiekt oferuje głównie śniadania podawane w formie bogatego bufetu greckiego i amerykańskiego lub jako tradycyjne koszyki śniadaniowe dostarczane do pokoju. Hotel nie posiada klasycznej formy wyżywienia All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze słodką wodą, zewnętrzne jacuzzi oraz strefa wellness i spa oferująca masaże i zabiegi. Na terenie obiektu można także korzystać z zajęć jogi oraz kina plenerowego. Wokół basenu znajduje się taras słoneczny."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano wydzieloną część w basenie czyli brodzik oraz zewnętrzny plac zabaw. Obiekt ze względu na kameralny charakter i spokojne otoczenie sprzyja wypoczynkowi rodzinnemu, choć nie posiada dużego aquaparku ani rozbudowanych animacji."
+  }
+ ],
+ "pros": [
+  "Piekny, tradycyjny wystroj z kamienia i drewna",
+  "Urokliwy, zielony teren z drzewami oliwnymi",
+  "Bardzo dobre śniadania w formie bufetu lub koszyków",
+  "Kameralna atmosfera i miła obsługa"
+ ],
+ "cons": [
+  "Odleglosc od plazy wymagajaca spaceru lub dojazdu",
+  "Strome schody w pokojach typu maisonette",
+  "Leżaki i parasole na plaży są dodatkowo płatne",
+  "Ograniczony zasieg Wi-Fi w niektórych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 700 do 1000 metrów, można tam dojść pieszo lub skorzystać z transferu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczy w Salonikach (SKG), oddalony o około 80 do 90 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest jeden basen ze słodką wodą i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Bezpłatne Wi-Fi dostępne jest na terenie ogólnodostępnym, natomiast w pokojach zasięg może być ograniczony."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel oferuje brodzik, plac zabaw i pokoje rodzinne, choć ma charakter kameralny i spokojny."
+  }
+ ],
+ "address": "Główna ulica (Main Street), Afitos, 63077",
+ "adultsOnly": false,
+ "airportKm": 85,
+ "airportName": "Lotnisko w Salonikach (SKG)",
+ "amenities": [
+  "Basen odkryty",
+  "Jacuzzi zewnętrzne",
+  "Spa i wellness",
+  "Masaże",
+  "Plac zabaw dla dzieci",
+  "Kino plenerowe",
+  "Joga",
+  "Wi-Fi w miejscach publicznych",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Półwysep Kassandra",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, TV, sejfem, lodówką i zestawem do kawy",
+  "Pokoje rodzinne",
+  "Suity typu maisonettes (dwupoziomowe)"
+ ],
+ "rooms": 39,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.096,
+  "lon": 23.441,
+  "src": "web"
+ },
+ "sources": [
+  "reserve-online.net",
+  "adorehotels.com",
+  "expedia.com",
+  "britishairways.com",
+  "tui.co.uk",
+  "petrino-hotel.gr",
+  "trip.com",
+  "skyscanner.qa"
+ ],
+ "updated": "2026-12-10"
+}
