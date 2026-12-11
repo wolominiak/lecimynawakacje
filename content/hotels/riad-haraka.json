@@ -1,0 +1,126 @@
+{
+ "id": 33840,
+ "slug": "riad-haraka",
+ "name": "Riad Haraka",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Marrakesz-Safi",
+  "Marrakesz"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/riad-haraka-restauracja-teren-hotelu-1777982629-570-428.jpg",
+ "city": "Marrakesz",
+ "intro": [
+  "Riad Haraka to kameralny obiekt o tradycyjnym charakterze, zlokalizowany w sercu Medyny w Marrakeszu. Hotel mieści się w tradycyjnym budynku typu riad z wewnętrznym patio i oferuje zaledwie 6 pokoi, co zapewnia spokojną i zaciszną atmosferę w zabytkowej części miasta.",
+  "Obiekt jest polecany przede wszystkim dla par oraz turystów poszukujących autentycznego marokańskiego klimatu i bliskości centrum. Ze względu na swój charakter i brak typowych udogodnień dla najmłodszych, nie jest to obiekt dedykowany rodzinom z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel znajduje się w ścisłym centrum Marrakeszu, w dzielnicy Medina, pod adresem 49 Derb Sidi Ahmed Soussi. Obiekt oddalony jest o około 15 minut spacerem od słynnego placu Dżima al-Fina. Region jest całkowicie śródlądowy, dlatego hotel nie posiada dostępu do plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 6 pokoi w tradycyjnym budynku z jednym piętrem. W ofercie znajdują się pokoje typu Standard Double Room, Superior Double Room oraz Junior Suite. Każdy pokój wyposażony jest w klimatyzację i ogrzewanie, prywatną łazienkę z prysznicem, suszarkę do włosów, część wypoczynkową oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie obiektu działa restauracja oraz salon i bar, gdzie posiłki, w tym tradycyjne dania kuchni marokańskiej, serwowane są na życzenie. Goście mogą korzystać z darmowego Wi-Fi w pokojach oraz miejscach ogólnodostępnych. Ostatni remont obiektu przeprowadzono w 2015 roku."
+  },
+  {
+   "title": "Rekreacja i spa",
+   "text": "Na terenie obiektu znajduje się jeden mały basen zlokalizowany na dziedzińcu lub tarasie na dachu, który nie jest podgrzewany. Hotel oferuje tradycyjne spa z łaźnią turecką hammam oraz masaże dostępne za dodatkową opłatą. W obiekcie nie ma siłowni, animacji, zjeżdżalni ani miniklubu."
+  }
+ ],
+ "pros": [
+  "miła i pomocna obsługa",
+  "wysoki poziom czystości",
+  "smaczne śniadania i dania kuchni marokańskiej",
+  "zaciszna atmosfera w ścisłym centrum miasta"
+ ],
+ "cons": [
+  "trudna lokalizacja do odnalezienia w labiryncie uliczek mediny dla osób przyjeżdżających po raz pierwszy",
+  "brak dostępu do plaży z uwagi na śródlądowe położenie",
+  "bardzo ograniczona infrastruktura rekreacyjna bez siłowni czy animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest w głębi lądu w regionie śródlądowym i nie ma dostępu do plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Marrakesz-Menara znajduje się standardowo około 6 do 8 kilometrów od centrum i medyny."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem, zjeżdżalniami ani strefą wodną dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla najmłodszych, takich jak miniklub czy strefa dla dzieci, i jest polecany głównie parom oraz dorosłym turystom."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "49 Derb Sidi Ahmed Soussi, Derb El Karma, 40000 Marrakesz",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Marrakesz-Menara",
+ "amenities": [
+  "restauracja",
+  "bar",
+  "spa",
+  "hammam",
+  "masaże",
+  "basen",
+  "Wi-Fi",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Medina",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści szukający spokojnego klimatu",
+  "osoby szukające tradycyjnego doświadczenia"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double Room",
+  "Superior Double Room",
+  "Junior Suite"
+ ],
+ "rooms": 6,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 31.6368571,
+  "lon": -7.993021,
+  "src": "osm"
+ },
+ "sources": [
+  "riadharaka.com",
+  "youtube.com",
+  "mapy.com",
+  "reserving.com",
+  "travelyalla.com",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-11"
+}

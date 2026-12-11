@@ -1,0 +1,127 @@
+{
+ "id": 33068,
+ "slug": "silver-sands-beach",
+ "name": "Silver Sands Beach",
+ "country": "cypr",
+ "place": [
+  "Cypr",
+  "Cypr Południowy",
+  "Protaras"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/silver-sands-beach-basen-1110038444-570-428.jpg",
+ "city": "Protaras",
+ "intro": [
+  "Hotel Silver Sands Beach to trzygwiazdowy obiekt położony w południowej części Cypru, w popularnym kurorcie Protaras. Znajduje się w samym centrum miejscowości przy nadmorskiej promenadzie, tuż obok piaszczystej plaży oraz w pobliżu znanej zatoki Fig Tree Bay.",
+  "Obiekt ma charakter typowo miejsko-wypoczynkowy i jest chętnie wybierany zarówno przez pary, jak i przez rodziny z dziećmi. Dzięki bliskości plaży oraz centrum kurortu stanowi dobrą bazę wypadową do spędzania wolnego czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum Protaras, ok. 300 m od ścisłego centrum, a od najbliższego lotniska w Larnace dzieli go dystans około 42-67 km. Obiekt oddzielony jest od publicznej, piaszczystej plaży jedynie nadmorską promenadą, w odległości około 50 metrów. Plaża oferuje łagodne wejście do wody, jednak leżaki, parasole oraz ręczniki plażowe są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe z widokiem na ląd, bocznym lub bezpośrednim widokiem na morze. Pokoje przeszły renowację i są wyposażone w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów. W każdym pokoju znajduje się także telewizor z płaskim ekranem, minilódka, zestaw do parzenia kawy i herbaty, balkon oraz sejf, za który mogą obowiązywać dodatkowe opłaty."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Hotel oferuje posiłki w restauracji głównej w formie bufetu, a także bar w lobby oraz bar przy basenie. Dostępne są różne warianty wyżywienia, w tym formuła All Inclusive, która obejmuje śniadania, obiady, kolacje, lokalne napoje alkoholowe i bezalkoholowe oraz przekąski i lody w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 zewnętrzny basen ze słodką wodą oraz wydzielony brodzik dla dzieci, natomiast brak jest krytego basenu oraz zjeżdżalni. Dla gości przygotowano dzienne i wieczorne animacje, a także podstawowe zaplecze rekreacyjne i małą siłownię. Dodatkowo płatne są sauna oraz gabinet masażu."
+  }
+ ],
+ "pros": [
+  "Swietna, centralna lokalizacja tuż przy plaży",
+  "Mila obsługa",
+  "Smaczne posiłki",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Hałas dochodzący wieczorami z pobliskich barów i lokali rozrywkowych",
+  "Małe i wolno działające windy",
+  "Leżaki na trawniku wokół basenu tworzące błotniste plamy w sezonie",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel oddalony jest od plaży o około 50 metrów i jest od niej oddzielony jedynie nadmorską promenadą."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym portem lotniczym jest lotnisko w Larnace, oddalone o około 42-67 km w zależności od wybranej trasy."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi i posiada dla nich wydzielony brodzik oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "3 Demokritou Street, Protaras, Paralimni 5296, Cypr",
+ "adultsOnly": false,
+ "airportKm": 54.5,
+ "airportName": "Port lotniczy w Larnace (LCA)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bary",
+  "Siłownia",
+  "Sauna",
+  "Masaż",
+  "Animacje",
+  "Winda"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Protaras",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin) z widokiem na ląd",
+  "Pokoje dwuosobowe z bocznym widokiem na morze",
+  "Pokoje dwuosobowe z bezpośrednim widokiem na morze"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 18.4822756,
+  "lon": -77.5253375,
+  "src": "osm"
+ },
+ "sources": [
+  "tsokkos.com",
+  "coraltravel.pl",
+  "planetofhotels.com",
+  "thomascook.com",
+  "booking.com",
+  "trip.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-11"
+}

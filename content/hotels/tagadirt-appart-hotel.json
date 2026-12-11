@@ -1,0 +1,119 @@
+{
+ "id": "x:maroko:tagadirt appart hotel",
+ "slug": "tagadirt-appart-hotel",
+ "name": "Tagadirt Appart-Hotel",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Agadir"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/maroko/atlantske-pobrezi/agadir/tagadirt-appart-hotel/015e2cb5014e0e2c2a34671d293c0398_dsc_1309.JPG",
+ "city": "Agadir",
+ "intro": [
+  "Tagadirt Appart-Hotel położony jest w Agadirze w Maroku, w ścisłym centrum i tętniącej życiem okolicy blisko wybrzeża Zatoki Agadirskej. Ten trzygwiazdkowy, budżetowy obiekt składa się z mniejszych pawilonów otoczonych ogrodem.",
+  "Kompleks oferuje 246 jednostek mieszkalnych i jest polecany dla par oraz rodzin poszukujących przystępnego cenowo wypoczynku w pobliżu plaży oraz lokalnych sklepów i restauracji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w strefie turystycznej, około 20-24 km od międzynarodowego lotniska Agadir-Al Massira. Do publicznej, piaszczystej plaży z łagodnym wejściem do oceanu jest około 200-450 metrów, co pozwala na dotarcie tam w kilka minut spacerem. Leżaki i parasole na plaży są zazwyczaj płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje standardowe, studio oraz apartamenty z salonem, z których część posiada prywatny taras lub balkon oraz aneks kuchenny z podstawowym wyposażeniem. Kompleks składa się z wielopoziomowych budynków bez wind, na terenie których znajduje się wiele schodów. Należy pamiętać, że w pokojach standardowych nie ma klimatyzacji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny zewnętrzne, w tym osobny basen dla dzieci. Hotel nie dysponuje krytymi basenami, podgrzewaną wodą ani zjeżdżalniami wodnymi. Dla gości przygotowano podstawowe animacje oraz klub dla najmłodszych."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie działa restauracja główna serwująca posiłki w formie bufetu oraz 2 bary, w tym bar przy basenie i przekąskowy. Dostępne formy wyżywienia obejmują między innymi codzienne śniadania lub pakiet All Inclusive."
+  }
+ ],
+ "pros": [
+  "Świetna, centralna lokalizacja blisko plaży",
+  "Urokliwy i zadbany ogród",
+  "Miła i pomocna obsługa",
+  "Korzystny stosunek ceny do jakości"
+ ],
+ "cons": [
+  "Brak windy i liczne schody utrudniające poruszanie się",
+  "Widoczny upływ czasu i konieczność odświeżenia obiektów",
+  "Brak klimatyzacji w pokojach standardowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200-450 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska Agadir-Al Massira wynosi około 20-24 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada 2 odkryte baseny zewnętrzne i basen dla dzieci, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje basen dla dzieci oraz klub dla najmłodszych, dlatego jest polecany dla rodzin."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "Boulevard du 20 Aout, 80000 Agadir",
+ "adultsOnly": false,
+ "airportKm": 22,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi w przestrzeniach ogólnych",
+  "Spa",
+  "Hammam",
+  "Ogród",
+  "Bar przy basenie"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Strefa turystyczna / Centrum",
+ "bars": 2,
+ "beachDistanceM": 325,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "studio",
+  "apartamenty z salonem"
+ ],
+ "rooms": 246,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "yandex.com",
+  "morocco-hotels24.com",
+  "trivago.com",
+  "expedia.com",
+  "agoda.com",
+  "trip.com",
+  "h-rez.com",
+  "appart-hotel-tagadirt.com"
+ ],
+ "updated": "2026-12-11"
+}

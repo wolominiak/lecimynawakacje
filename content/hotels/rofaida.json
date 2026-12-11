@@ -1,0 +1,120 @@
+{
+ "id": 68752,
+ "slug": "rofaida",
+ "name": "Rofaida",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/rofaida-basen-budynek-glowny-1610063042-570-428.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Rofaida to kameralny aparthotel położony w dzielnicy turystycznej Founty w Agadirze w Maroku. Obiekt funkcjonuje od 2016 roku i oferuje spokojną atmosferę oraz zakwaterowanie w 66 apartamentach i pokojach rozłożonych na 4 kondygnacjach.",
+  "Hotel jest polecany głównie dla par oraz rodzin z dziećmi, które szukają niezależnego wypoczynku w formule aparthotelu z aneksem kuchennym. Obiekt znajduje się w cichej okolicy, niedaleko plaży i centrum Agadiru."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Founty w Agadirze, około 28-29 km od międzynarodowego lotniska Agadir-Al Massira. Do publicznej, piaszczystej plaży z szeroką promenadą można dojść w około 10 minut spacerem, pokonując dystans blisko 1,2 km. Plaża nie jest prywatna, a leżaki i parasole są dostępne we własnym zakresie lub odpłatnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 66 pokojami i apartamentami na 4 kondygnacjach. W ofercie znajdują się pokoje dwuosobowe o powierzchni około 30 m2 oraz większe apartamenty z jedną lub dwiema sypialniami i salonem o powierzchni od 45 m2 do 70 m2. Każda jednostka posiada klimatyzację, telewizor, łazienkę z wanną lub prysznicem, balkon lub taras oraz w pełni wyposażony aneks kuchenny z lodówką, mikrofalówką, piekarnikiem i ekspresem do kawy."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa kawiarnia Tea Room serwująca śniadania oraz restauracja. Obiektywnie brakuje tu klasycznej formuły All Inclusive, a goście mogą wybierać pobyty ze śniadaniami lub bez wyżywienia, korzystając z prywatnych aneksów kuchennych w swoich apartamentach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen dla dorosłych oraz brodzik dla dzieci otoczone kameralnym ogrodem. W obiekcie nie ma aquaparku, zjeżdżalni, krytego basenu, profesjonalnego spa ani rozbudowanej siłowni."
+  }
+ ],
+ "pros": [
+  "Przestronne i czyste apartamenty z aneksami kuchennymi",
+  "Spokojna okolica w dzielnicy turystycznej Founty",
+  "Darmowe i nielimitowane Wi-Fi na terenie całego obiektu",
+  "Miła i pomocna obsługa hotelowa"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia przy plaży (około 1,2 km)",
+  "Brak formuły All Inclusive i skromniejsza oferta gastronomiczna",
+  "Brak animacji, mini klubu oraz zaplecza sportowego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na publiczną, piaszczystą plażę zajmuje około 10 minut spacerem, co daje dystans około 1,2 km."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Agadir-Al Massira wynosi około 28-29 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku. Do dyspozycji gości jest tylko odkryty basen i brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich brodzik oraz przestronne apartamenty, jednak nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, darmowe i nielimitowane Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Parcelle N°3, Founty, 80000 Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "ogród",
+  "aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Founty",
+ "bars": 1,
+ "beachDistanceM": 1200,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (ok. 30 m2)",
+  "Apartamenty z jedną lub dwiema sypialniami i salonem (od ok. 45 m2 do 70 m2)"
+ ],
+ "rooms": 66,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 30.4002385,
+  "lon": -9.5903907,
+  "src": "osm"
+ },
+ "sources": [
+  "rofaidaresidence.com",
+  "thomascook.com",
+  "youtube.com",
+  "reserving.com",
+  "agoda.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-11"
+}

@@ -1,0 +1,129 @@
+{
+ "id": "x:maroko:robinson club agadir",
+ "slug": "robinson-club-agadir",
+ "name": "Robinson Club Agadir",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/maroko/atlantske-pobrezi/agadir/robinson-club-agadir/f69dd66a940925a180a56.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Robinson Club Agadir to czterogwiazdkowy kompleks o orientalnym charakterze, położony w dzielnicy Founty tuż obok letniego Pałacu Królewskiego w Maroku. Obiekt rozciąga się na rozległym terenie o powierzchni około 175 000 metrów kwadratowych i składa się z niskiej, trzykondygnacyjnej zabudowy otoczonej ogrodami.",
+  "Hotel jest polecany dla par, rodzin z dziećmi oraz osób aktywnych i miłośników sportu. Oferuje bogatą infrastrukturę rekreacyjną oraz bezpośredni dostęp do szerokiej, piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej plaży o łagodnym wejściu do wody, w dzielnicy Founty w Agadirze. Do dyspozycji gości są bezpłatne leżaki, parasole oraz ręczniki plażowe. Obiekt jest oddalony o około 26 do 30 kilometrów od międzynarodowego lotniska w Agadirze."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje łącznie około 343 pokoje w różnych wariantach, takich jak pokoje typu Double, pokoje rodzinne oraz suity. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z suszarką, telewizor satelitarny, mini-lodówkę, zestaw do parzenia kawy i herbaty, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają trzy restauracje, w tym restauracja główna z bufetami, restauracja plażowa oraz restauracja specjalistyczna. Formuła All Inclusive obejmuje bogate bufety, wybrane napoje i przekąski serwowane w wyznaczonych barach, takich jak bary przy basenie i na plaży czy Café Maure."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z łącznie 3 basenów, na co składają się 2 baseny odkryte oraz 1 kryty basen mieszczący się w strefie wellness. Hotel nie posiada typowego aquaparku ze zjeżdżalniami. Do dyspozycji jest również nowoczesna siłwnia, korty tenisowe oraz centrum WellFit oferujące saunę i łaźnię turecką."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano dedykowane programy oraz kluby dla dzieci i młodzieży w różnych grupach wiekowych, których dostępność zależy od okresu wakacyjnego. Na terenie obiektu znajduje się także plac zabaw oraz programy animacyjne."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do szerokiej, piaszczystej plaży",
+  "Urozmaicone i smaczne posiłki",
+  "Bogata oferta sportowa i rekreacyjna",
+  "Zadbane otoczenie w orientalnym stylu"
+ ],
+ "cons": [
+  "Duży nacisk na język niemiecki w animacjach",
+  "Sporadyczne tłoki w restauracjach w godzinach szczytu",
+  "Brak typowego aquaparku ze zjeżdżalniami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Al Massira w Agadirze wynosi około 26-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada typowego aquaparku ze zjeżdżalniami, oferuje natomiast 3 baseny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje kluby dziecięce, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Chemin des Dunes, Founty 2, 80000 Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 28,
+ "airportName": "Lotnisko Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i hammam",
+  "Siłwnia",
+  "Korty tenisowe",
+  "Leżaki i parasole",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Founty",
+ "bars": 4,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby aktywne",
+  "miłośnicy sportu"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje Double (Classic/Partial Sea View)",
+  "Pokoje rodzinne (Family Room)",
+  "Suity (Suite z widokiem na morze)"
+ ],
+ "rooms": 343,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.3876208,
+  "lon": -9.5945388,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "amimagazine.global",
+  "ticati.com",
+  "robinson.com",
+  "hotels.com",
+  "thomascook.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-11"
+}

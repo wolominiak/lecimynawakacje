@@ -1,0 +1,123 @@
+{
+ "id": 5013,
+ "slug": "san-panteleimon",
+ "name": "San Panteleimon",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Riwiera Olimpijska"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/san-panteleimon-basen-1575427229-570-428.jpg",
+ "city": "Neos Panteleimonas",
+ "intro": [
+  "Hotel San Panteleimon to kameralny obiekt o standardzie czterogwiazdkowym, położony w regionie Riwiera Olimpijska w Grecji. Obiekt znajduje się w miejscowości Neos Panteleimonas, niedaleko historycznego zamku w Platamonas, w otoczeniu sprzyjającym spokojnemu wypoczynkowi.",
+  "Hotel oferuje kameralną atmosferę i jest polecany przede wszystkim dla par oraz rodzin z dziećmi szukających relaksu z dala od zgiełku. Goście mogą liczyć na bliskość piaszczystej plaży oraz widoki na morze, górę Olimp lub hotelowy ogród."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w miejscowości Neos Panteleimonas, około 35 km od Katerini i w pobliżu zamku w Platamonas. Piaszczysta, wyróżniona Błękitną Flagą plaża oddalona jest o zaledwie 90-100 metrów od obiektu. Jest to plaża miejska i ogólnodostępna, na której leżaki oraz parasole są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 68 pokoi zlokalizowanych w głównym budynku o stylu śródziemnomorskim. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor, lodówkę, sejf oraz łazienkę z prysznicem. Standardem jest także umeblowany balkon z widokiem na morze, górę Olimp lub ogród."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne hotelu składa się z restauracji głównej serwującej posiłki oraz baru przy basenie i snack baru. Goście mogą korzystać z oferty gastronomicznej na miejscu, a opinie wskazują na smaczne serwowane jedzenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen zewnętrzny, przy którym zlokalizowany jest bar. Hotel nie posiada basenów krytych ani podgrzewanych. W miejscach ogólnodostępnych oraz w pokojach dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych gościach przygotowano plac zabaw oraz dedykowany pokój zabaw. Obiekt jest dobrze przystosowany dla rodzin z dziećmi szukających spokojnego wypoczynku."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży wyróżnionej Błękitną Flagą",
+  "Kameralna atmosfera i tylko 68 pokoi",
+  "Miła obsługa i smaczne jedzenie",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Leżaki i parasole na plaży są dodatkowo płatne",
+  "Skromniejsza infrastruktura rozrywkowa",
+  "Brak basenu krytego oraz podgrzewanego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 90-100 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym portem lotniczym jest międzynarodowy port lotniczy w Salonikach (SKG), oddalony o około 115 km."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Tak, dla dzieci przygotowano plac zabaw oraz pokój zabaw."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy plaża przy hotelu jest bezpłatna?",
+   "a": "Plaża jest ogólnodostępna i miejska, natomiast korzystanie z leżaków i parasoli na niej jest dodatkowo płatne."
+  }
+ ],
+ "address": "New Panteleimon Beach, Neos Panteleimon, 600 65, Pieria, Grecja",
+ "adultsOnly": false,
+ "airportKm": 115,
+ "airportName": "Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "restauracja",
+  "bar przy basenie",
+  "plac zabaw",
+  "pokój zabaw"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Paralia Panteleimonos",
+ "bars": 1,
+ "beachDistanceM": 95,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje z klimatyzacją, telewizorem, lodówką, łazienką z prysznicem, sejfem oraz balkonem z widokiem na morze, górę Olimp lub ogród"
+ ],
+ "rooms": 68,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 40.0165811,
+  "lon": 22.5890617,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "filostravel.gr",
+  "sanpanteleimon.gr",
+  "greekonza.com",
+  "reserving.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-11"
+}
