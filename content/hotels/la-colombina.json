@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:la colombina",
+ "slug": "la-colombina",
+ "name": "La Colombina",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "La Gomera"
+ ],
+ "stars": 1,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/la-gomera/san-sebastian-de-la-gomera/la-colombina/89a0d9efa80c887b05140bbd5e626d62_img_83952.jpg",
+ "city": "San Sebastián de La Gomera",
+ "intro": [
+  "Hotel La Colombina to jednogwiazdkowy obiekt położony w ścisłym centrum San Sebastián de La Gomera na Wyspach Kanaryjskich. Budynek mieści się przy ulicy Calle Ruiz de Padrón, w pobliżu teatru Infanta Cristina.",
+  "Obiekt ma skromny, miejski charakter i oferuje kilkadziesiąt pokoi. Jest to propozycja przeznaczona głównie dla par, osób podróżujących służbowo oraz turystów nastawionych na zwiedzanie wyspy i piesze wędrówki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum miejscowości, zaledwie około 300 metrów od głównego placu. Najbliższa plaża miejska i publiczna oddalona jest o 700-1100 metrów, co oznacza około 7-10 minut spacerem. Jest to plaża piaszczysto-żwirowa, a obiekt nie posiada własnego odcinka plaży ani darmowych leżaków."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jednoosobowe, dwuosobowe typu Twin i Double, a także wybrane pokoje Superior oraz rodzinne typu Triple. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem lub wanną oraz suszarką, sejf, małą lodówkę i podłogi wyłożone parkietem."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na miejscu działa restauracja połączona z kawiarnią i barem. Hotel nie oferuje formuły All Inclusive, a posiłki serwowane są wyłącznie w opcji ze śniadaniami lub w formule dwóch posiłków (HB)."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu nie ma basenów, zjeżdżalni, aquaparku ani animacji. Do dyspozycji gości pozostaje jedynie taras słoneczny lub solarium oraz darmowe Wi-Fi w pokojach."
+  }
+ ],
+ "pros": [
+  "Bardzo centralna lokalizacja w mieście",
+  "Dobra czystość na terenie obiektu",
+  "Pomocny personel",
+  "Darmowe Wi-Fi w pokojach"
+ ],
+ "cons": [
+  "Skromny standard ze względu na niską kategorię",
+  "Brak basenu oraz udogodnień kurortowych",
+  "Odległość od plaży wynosząca do 1100 metrów",
+  "Małe łazienki w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 700-1100 metrów od hotelu, co zajmuje około 7-10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to port lotniczy La Gomera, oddalony o około 50 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, na terenie obiektu nie ma basenu ani aquaparku, dostępny jest jedynie taras słoneczny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu, animacji ani udogodnień typowo kurortowych, jest polecany głównie dorosłym."
+  },
+  {
+   "q": "Czy w pokojach działa darmowe Wi-Fi?",
+   "a": "Tak, w pokojach dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Calle Ruiz de Padrón 83, 38800 San Sebastián de La Gomera, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy La Gomera",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Taras słoneczny",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "San Sebastián de La Gomera",
+ "bars": 1,
+ "beachDistanceM": 900,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "turyści nastawieni na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "jednoosobowe",
+  "dwuosobowe (Twin/Double)",
+  "Superior",
+  "rodzinne (Triple)"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0938305,
+  "lon": -17.1132491,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "expedia.com",
+  "skyscanner.net",
+  "hotels.com",
+  "hotellacolombina.com",
+  "centraldereservas.com"
+ ],
+ "updated": "2026-12-11"
+}

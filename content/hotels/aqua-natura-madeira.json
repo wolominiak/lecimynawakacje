@@ -1,0 +1,132 @@
+{
+ "id": "x:portugalia:aqua natura madeira",
+ "slug": "aqua-natura-madeira",
+ "name": "Aqua Natura Madeira",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Porto Moniz"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/porto-moniz/aqua-natura-madeira-pl/7876/telentranceaquanatura-244.jpg",
+ "city": "Porto Moniz",
+ "intro": [
+  "Hotel Aqua Natura Madeira położony jest w miejscowości Porto Moniz w Portugalii, bezpośrednio przy słynnych naturalnych basenach wulkanicznych. Ten kameralny obiekt znajduje się na klifie i oferuje wspaniałe widoki na ocean oraz góry.",
+  "Obiekt dysponuje kilkudziesięcioma pokojami w jednym głównym budynku i ze względu na swój charakter oraz brak animacji czy aquaparku jest chętniej wybierany przez dorosłych, pary oraz miłośników przyrody."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości krótkiego spaceru, około 5 minut, od ścisłego centrum Porto Moniz. Do publicznych, naturalnych basenów lawowych jest zaledwie około 100 metrów. W okolicy nie ma klasycznej piaszczystej plaży, a wejście do wody odbywa się z pomostów lub skał."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji pokoje typu Twin oraz Double, z których większość oferuje prywatny balkon oraz widok na ocean. Wyposażenie obejmuje klimatyzację, telewizor satelitarny, minibar, sejf oraz zestaw do parzenia kawy i herbaty. W łazienkach znajduje się suszarka do włosów i zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa panoramiczna restauracja Sea View Restaurante oraz bar na dachu Sea View Rooftop. Oferta wyżywienia opiera się zazwyczaj na śniadaniach lub śniadaniach z obiadokolacją. Obiekt nie oferuje standardowej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się strefa solarium z jacuzzi oraz niewielkim basenem z widokiem na ocean. Do dyspozycji gości jest również strefa spa z sauną i gabinetem masażu oraz siłwnia. Hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany przede wszystkim parom, miłośnikom pieszych wędrówek oraz osobom uprawiającym nurkowanie, ponieważ w pobliżu działa centrum nurkowe. Ze względu na brak udogodnień dla najmłodszych, takich jak mini klub czy animacje, nie jest to typowy hotel rodzinny."
+  }
+ ],
+ "pros": [
+  "Rewelacyjne widoki na ocean i góry",
+  "Doskonała lokalizacja tuż przy naturalnych basenach",
+  "Miła i pomocna obsługa oraz czystość",
+  "Smaczne śniadania i panoramiczna restauracja"
+ ],
+ "cons": [
+  "Stromy podjazd do parkingów hotelowych",
+  "Brak klasycznej piaszczystej plaży w pobliżu",
+  "Ograniczone zaplecze rekreacyjne i brak dużego basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Około 100 metrów dzieli hotel od publicznych, naturalnych basenów lawowych. Brak tu klasycznej plaży piaskowej."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska na Maderze wynosi około 65 do 70 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, animacji ani mini klubu, przez co jest wybierany głównie przez dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Rotunda da Piscina nr 3, 9270-156 Porto Moniz, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 67.5,
+ "airportName": "Cristiano Ronaldo Madeira International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Sauna",
+  "Jacuzzi",
+  "Siłownia",
+  "Bar na dachu",
+  "Restauracja",
+  "Solarium",
+  "Parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Porto Moniz",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "skalista / naturalne baseny wulkaniczne",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "miłośnicy przyrody",
+  "piesze wędrówki",
+  "nurkowanie"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2014,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Twin - z klimatyzacją, balkonem i widokiem na ocean",
+  "Pokoje Double - z klimatyzacją, balkonem i widokiem na ocean"
+ ],
+ "rooms": 30,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.8683986,
+  "lon": -17.1711397,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "trivago.com",
+  "praiasdeportugal.com",
+  "expedia.com",
+  "madeira-islandshotels.com",
+  "visitmadeira.com",
+  "aquanaturahotels.com",
+  "wildernesstravel.com"
+ ],
+ "updated": "2026-12-11"
+}

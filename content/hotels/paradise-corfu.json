@@ -1,0 +1,120 @@
+{
+ "id": "x:grecja:paradise corfu",
+ "slug": "paradise-corfu",
+ "name": "Paradise Corfu",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Gouvia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/gouvia/paradise-corfu-pl/1965/325706c70ef4e3bbe23b8-244.jpg",
+ "city": "Gouvia",
+ "intro": [
+  "Hotel Paradise Corfu położony jest w miejscowości Gouvia na greckiej wyspie Korfu. Obiekt usytuowany jest w spokojnej okolicy na wzgórzu, otoczony gajem oliwnym i palmowym, z widokiem na Zatokę Govino i Kommeno.",
+  "Kameralny obiekt charakteryzuje się spokojnym otoczeniem przyrody i jest polecany przede wszystkim dla par oraz osób szukających wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w spokojnej okolicy na wzgórzu, około 10 km od portu lotniczego Korfu. Do lokalnych restauracji i barów w centrum Gouvii można dojść w kilka minut. Publiczna, piaszczysto żwirowa plaża oddalona jest o około 750 do 800 metrów, co wymaga 10-13 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe oraz przestronne pokoje wyposażone w klimatyzację, telewizor z dostępem do kanałów satelitarnych oraz łazienkę z suszarką do włosów. Każdy pokój posiada umeblowany balkon z widokiem na morze, ogród lub okolice."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, która serwuje między innymi śniadania w formie bufetu oraz dania kuchni śródziemnomorskiej z widokiem na morze. Goście mogą również korzystać z dostępnego na miejscu baru."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest duży odkryty basen zewnętrzny z widokiem na zatokę, przy którym znajduje się taras słoneczny z leżakami. Obiekt oferuje bezpłatne Wi-Fi oraz wypożyczalnię samochodów."
+  }
+ ],
+ "pros": [
+  "Spokojna okolica w otoczeniu zieleni",
+  "Miła obsługa i dbałość o czystość",
+  "Duży basen z widokiem na zatokę",
+  "Ładne widoki na morze i gaj oliwny"
+ ],
+ "cons": [
+  "Plaża oddalona o około 750-800 metrów",
+  "Lokalizacja na wzgórzu wiążąca się z podejściem pod górę",
+  "Potrzeba odświeżenia niektórych elementów obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 750 do 800 metrów od hotelu, co zajmuje około 10-13 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Korfu im. Ioannisa Kapodistriasa oddalony jest o około 10 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Brak informacji o aquaparku, hotel dysponuje dużym odkrytym basenem zewnętrznym."
+  },
+  {
+   "q": "Dla kogo polecany jest ten hotel?",
+   "a": "Hotel polecany jest dla par i osób szukających spokojnego wypoczynku w otoczeniu przyrody."
+  }
+ ],
+ "address": "Gouvia 490 83, Korfu, Grecja",
+ "adultsOnly": null,
+ "airportKm": 10,
+ "airportName": "Port lotniczy Korfu im. Ioannisa Kapodistriasa (CFU)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Wypożyczalnia samochodów",
+  "Taras słoneczny",
+  "Basen zewnętrzny"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Zatoka Govino / Kommeno",
+ "bars": 1,
+ "beachDistanceM": 775,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe i przestronne pokoje z klimatyzacją, TV satelitarną, łazienką z suszarką i balkonem"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 39.6564334,
+  "lon": 19.8372196,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "loveholidays.com",
+  "reserve-online.net",
+  "google.gr",
+  "expedia.com",
+  "trip.com",
+  "paradisehotelcorfu.gr",
+  "corfugreecehotels.com"
+ ],
+ "updated": "2026-12-11"
+}

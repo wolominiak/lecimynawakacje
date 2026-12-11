@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:kalestesia suites",
+ "slug": "kalestesia-suites",
+ "name": "Kalestesia Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Akrotiri"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/akrotiri/kalestesia-suites/7387/168829e604bd8a6395ffa-244.jpg",
+ "city": "Akrotiri",
+ "intro": [
+  "Kalestesia Suites to kameralny obiekt typu suites położony w malowniczej miejscowości Akrotiri na wyspie Santorini w Grecji. Hotel usytuowany jest na wzgórzu, z którego rozciąga się widok na kalderę i wulkan.",
+  "Obiektywnie jest to miejsce polecane głównie dla par oraz osób szukających spokoju i odpoczynku z dala od zatłoczonych kurortów. Hotel nie jest przeznaczony wyłącznie dla dorosłych i akceptuje rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 350 m od centrum miejscowości Akrotiri oraz ok. 800 m od głównego placu. Obiekt oddalony jest o ok. 12 km od krajowego lotniska na Santorini. W okolicy znajdują się publiczne plaże piaszczysto-żwirowe i wulkaniczne, w tym znana Czerwona Plaża w odległości ok. 3,2 km, a także plaże Kamari, Perissa i Perivolos w promieniu do ok. 10 km. Hotel nie dysponuje własną, prywatną plażą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji indywidualnie udekorowane suity z osobnym salonem. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem lub wanną, suszarkę do włosów, szlafroki, kapcie, zestaw do parzenia kawy i herbaty oraz sejf. Każdy pokój posiada także prywatny balkon lub werandę, a wybrane opcje oferują dodatkowo prywatne jacuzzi lub widok na kalderę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja przy basenie, która serwuje śniadania śródziemnomorskie przygotowywane z ekologicznych produktów, a także lekkie posiłki, przekąski oraz napoje. W hotelu nie obowiązuje klasyczna formuła all inclusive, a oferta żywieniowa opiera się głównie na śniadaniach lub wyżywieniu częściowym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen główny ze strefą dla dzieci oraz widokiem na kalderę, przy którym przygotowano leżaki i parasole. Obiekt oferuje również strefę spa i wellness z masażami, zabiegami na twarz i ciało oraz jacuzzi, a także siłownię. Na terenie całego hotelu można bezpłatnie korzystać z sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Widoki na zachód słońca i kalderę",
+  "Pomocna i miła obsługa",
+  "Kameralna i spokojna atmosfera",
+  "Pyszne śniadania z ekologicznych produktów"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu wymaga korzystania z transportu",
+  "Utrudnione dojście pieszo do głównych atrakcji i plaż",
+  "Brak prywatnej plaży hotelowej"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od najbliższej plaży?",
+   "a": "Najbliższa znana Czerwona Plaża oddalona jest o ok. 3,2 km, a inne popularne plaże znajdują się w promieniu do ok. 10 km od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od krajowego lotniska na Santorini wynosi około 12 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, w obiekcie nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi i posiada basen ze strefą dla najmłodszych, jednak nie oferuje mini klubu ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Akrotiri, 84700 Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "JTR",
+ "amenities": [
+  "basen odkryty",
+  "spa",
+  "jacuzzi",
+  "siłownia",
+  "restauracja",
+  "Wi-Fi",
+  "sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Akrotiri",
+ "bars": 1,
+ "beachDistanceM": 3200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.35,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Suity z osobnym salonem, klimatyzacją, telewizorem, łazienką, zestawem do kawy i herbaty, sejfem oraz balkonem lub werandą"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3589669,
+  "lon": 25.3903083,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "kalestesiasuites.com",
+  "hotelsofsantorini.com",
+  "gtp.gr",
+  "reserve-online.net",
+  "etravels.gr",
+  "hotels.com",
+  "admiral.travel"
+ ],
+ "updated": "2026-12-11"
+}

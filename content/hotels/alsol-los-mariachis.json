@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:alsol los mariachis",
+ "slug": "alsol-los-mariachis",
+ "name": "Alsol Los Mariachis",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 1,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/alsol-los-mariachis-pl/6117/c9a2f80fa4f0a267edb61-244.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Alsol Los Mariachis to kameralny budynek apartamentowy położony w miejscowości Playa del Inglés na Gran Canarii. Obiekt oferuje budżetowe zakwaterowanie w centralnej części kurortu, niedaleko plaży oraz licznych sklepów i miejsc rozrywki.",
+  "Ten 1-gwiazdkowy obiekt o skromnym standardzie dedykowany jest przede wszystkim parom oraz osobom poszukującym ekonomicznego noclegu z własnym wyżywieniem, blisko tętniącego życia nocnego i centrum handlowego Yumbo."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w turystycznej dzielnicy Playa del Inglés, blisko centrum i promenady Paseo Costa Canaria. Do szerokiej, piaszczystej i ogólnodostępnej plaży jest około 250-500 metrów, co zajmuje około 5 minut spacerem. Leżaki i ręczniki na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 14-15 apartamentów z jedną sypialnią o powierzchni około 40 metrów kwadratowych, mieszczących do 3 osób. W skład wyposażenia wchodzi salon z sofą do spania, balkon lub taras, łazienka z prysznicem i suszarką, telewizor, sejf za opłatą oraz w pełni wyposażona kuchnia z lodówką, mikrofalówką, płytą grzewczą, czajnikiem, ekspresem do kawy i tosterem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen czynny przez cały rok oraz bar przybasenowy. Hotel nie posiada krytych basenów, zjeżdżalni, aquaparku, profesjonalnego SPA, siłowni ani dedykowanych obiektów sportowych i animacji."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie oferuje wyżywienia typu All Inclusive i działa w formule we własnym zakresie lub ze śniadaniami. Każdy apartament posiada własną kuchnię umożliwiającą przygotowywanie posiłków, a na miejscu działa bar przekąskowy przy basenie."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i centrum",
+  "Niska cena i budżetowy charakter",
+  "Obecność w pełni wyposażonego aneksu kuchennego",
+  "Otwarty przez cały rok basen",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Skromne, starsze wyposażenie pokoi w standardzie 1-gwiazdkowym",
+  "Ograniczona infrastruktura hotelowa",
+  "Brak wyżywienia w cenie i All Inclusive",
+  "Płatny sejf w pokoju",
+  "Brak animacji, mini klubu i strefy dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży wynosi około 250-500 metrów, czyli około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Gran Canaria jest oddalony o około 26-33 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, dostępny jest jedynie jeden odkryty basen."
+  },
+  {
+   "q": "Czy w pokojach jest dostępna kuchnia?",
+   "a": "Tak, apartamenty posiadają w pełni wyposażoną kuchnię z lodówką, mikrofalówką, płytą grzewczą i ekspresem do kawy."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida de Estados Unidos 14, 35100 Playa del Inglés",
+ "adultsOnly": false,
+ "airportKm": 29.5,
+ "airportName": "Port lotniczy Gran Canaria (LPA)",
+ "amenities": [
+  "basen odkryty",
+  "bar przybasenowy",
+  "Wi-Fi",
+  "aneks kuchenny",
+  "balkon lub taras"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": 1,
+ "beachDistanceM": 375,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "osoby szukające budżetowego zakwaterowania",
+  "podróżujący szukający bliskości życia nocnego"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2000,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartamenty z jedną sypialnią i salonem (ok. 40 m²) z sofą, balkonem lub taras, łazienką i aneksem kuchennym"
+ ],
+ "rooms": 15,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7565,
+  "lon": -15.5714,
+  "src": "web"
+ },
+ "sources": [
+  "agoda.com",
+  "expedia.ie",
+  "grancanaria-hotels.com",
+  "trip.com",
+  "reserving.com",
+  "booking.com",
+  "almosafer.com",
+  "gites.fr"
+ ],
+ "updated": "2026-12-11"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "x:cypr:the ivi mare",
+ "slug": "the-ivi-mare",
+ "name": "The Ivi Mare",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Pafos",
+  "Pafos"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/kypr/zapadni-kypr/pafos/the-ivi-mare-pl/8643/4ab2020f90b1e79e77fb7b62623a4949_1388435-244.jpg",
+ "city": "Pafos",
+ "intro": [
+  "The Ivi Mare to pięciogwiazdkowy hotel położony w miejscowości Pafos w regionie Geroskipou na Cyprze. Obiekt znajduje się w odległości około 3 km od centrum Kato Pafos i portu, bezpośrednio przy nadmorskiej promenadzie.",
+  "Ten nowoczesny obiekt przeznaczony jest wyłącznie dla dorosłych gości od 16. roku życia, co czyni go idealnym wyborem dla par oraz osób szukających spokojnego wypoczynku. Hotel oferuje wysoki standard obsługi, eleganckie wnętrza oraz pakiet Premium All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel oddalony jest o około 60 metrów od publicznej, piaszczysto-żwirowej zatoki oraz nadmorskiej promenady. Obiekt leży około 10-15 km od międzynarodowego lotniska w Pafos. Plaża w pobliżu hotelu jest mniejsza i niezbyt szeroka."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 148 pokoi w sześciokondygnacyjnym budynku głównym, otwartym na przełomie lat 2018 i 2019. W ofercie znajdują się pokoje typu Superior, Deluxe oraz Junior Suites, z których część posiada zewnętrzne jacuzzi lub widok na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działają 3 restauracje: główna bufetowa oraz dwie tematyczne à la carte serwujące kuchnię grecką i azjatycką. Goście mogą korzystać również z 2 barów, w tym baru przy basenie. Formuła Premium All Inclusive obejmuje posiłki, przekąski, napoje alkoholowe i bezalkoholowe oraz codzienne uzupełnianie minibaru."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dużego odkrytego basenu ze słodką wodą i zintegrowanym jacuzzi, krytego basenu podgrzewanego zimą oraz małego basenu typu plunge pool. Hotel oferuje centrum spa z sauną i łaźnią, siłownię oraz lekkie animacje i muzykę na żywo kilka razy w tygodniu."
+  }
+ ],
+ "pros": [
+  "Wysoki standard czystości i nowoczesny wystrój",
+  "Smaczne jedzenie z dostępem do restauracji tematycznych",
+  "Obsługa umożliwiająca zamawianie napojów na leżak przez aplikację",
+  "Hotel tylko dla dorosłych zapewniający spokojny wypoczynek"
+ ],
+ "cons": [
+  "Hałas z ruchliwej ulicy w pokojach od strony lądu",
+  "Mniejsza i niezbyt szeroka plaża bezpośrednio przy obiekcie",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest około 60 metrów od piaszczysto-żwirowej zatoki i nadmorskiej promenady."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Pafos wynosi około 10-15 km."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla dzieci?",
+   "a": "Nie, The Ivi Mare to hotel przeznaczony wyłącznie dla dorosłych w wieku 16+."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  }
+ ],
+ "address": "12 Poseidonos Ave (Theas Aphroditis Avenue), 8204 Pafos, Cypr",
+ "adultsOnly": true,
+ "airportKm": 12.5,
+ "airportName": "Paphos International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen odkryty",
+  "Basen kryty",
+  "Jacuzzi",
+  "Windy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Geroskipou / Pachyammos",
+ "bars": 2,
+ "beachDistanceM": 60,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Junior Suites"
+ ],
+ "rooms": 148,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 34.7402401,
+  "lon": 32.4335872,
+  "src": "osm"
+ },
+ "sources": [
+  "waze.com",
+  "ivimarepaphos.com",
+  "agoda.com",
+  "louishotels.com",
+  "onthebeach.co.uk",
+  "google.co.uk",
+  "trivago.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-11"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "x:wlochy:executive la fiorita",
+ "slug": "executive-la-fiorita",
+ "name": "Executive La Fiorita",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Środkowe wybrzeże Adriatyku",
+  "Rimini"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/stredni-jadranske-pobrezi/rimini/executive-la-fiorita/5056/dd9978e1833f386d380b8-244.jpg",
+ "city": "Rimini",
+ "intro": [
+  "Executive La Fiorita to czterogwiazdkowy hotel położony we Włoszech, w regionie Środkowego wybrzeża Adriatyku, w miejscowości Rimini. Obiekt usytuowany jest w dzielnicy Miramare, bezpośrednio przy piaszczystej plaży oraz nadmorskiej promenadzie.",
+  "Hotel oferuje wypoczynek w przyjaznej atmosferze i jest polecany głównie dla rodzin z dziećmi oraz par. Dogodna lokalizacja blisko lotniska i parku rozrywki Fiabilandia sprawia, że stanowi dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy piaszczystej plaży Miramare, zaledwie kilka kroków od obiektu. W odległości około 1 km znajduje się międzynarodowe lotnisko im. Federico Felliniego w Rimini, natomiast do ścisłego centrum miasta jest około 5-6 km, z dogodnym dojazdem linią transportu Metromare."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się kilkadziesiąt pokoi w wersjach 1-, 2- i 3-osobowych. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem i suszarką, telewizor, sejf, minibar oraz balkon, a część z nich oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej, śródziemnomorskiej i europejskiej, w tym bogate śniadania w formie bufetu. Do dyspozycji gości jest także bar, a w zależności od oferty można wybrać pobyt ze śniadaniami, połówkowym wyżywieniem lub all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest sezonowy odkryty basen zewnętrzny, przy którym znajdują się udogodnienia oraz minizjeżdżalnie wodne dla najmłodszych. W ofercie hotelu znajdują się również sezonowe pakiety animacyjne dla dorosłych i dzieci oraz plac zabaw."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy piaszczystej plaży",
+  "Obfite i smaczne śniadania",
+  "Bardzo miła obsługa hotelowa",
+  "Bliskość parku rozrywki Fiabilandia i lotniska"
+ ],
+ "cons": [
+  "Mniejszy metraż niektórych pokoi",
+  "Ograniczona dostępność miejsc parkingowych",
+  "Serwis plażowy może być płatny dodatkowo w zależności od oferty"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy piaszczystej plaży Miramare, wystarczy zrobić kilka kroków."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska im. Federico Felliniego w Rimini wynosi około 1 km, czyli około 5 minut drogi."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub zjeżdżalnie?",
+   "a": "Tak, obiekt posiada sezonowy odkryty basen z minizjeżdżalniami wodnymi dla dzieci."
+  },
+  {
+   "q": "Czy hotel ma dostęp do internetu Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych przestrzeniach hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany głównie dla rodzin z dziećmi, dla których przygotowano plac zabaw, basen ze zjeżdżalniami oraz sezonowe animacje."
+  }
+ ],
+ "address": "Via Principe Di Piemonte 8, 47931 Rimini (Miramare), Włochy",
+ "adultsOnly": false,
+ "airportKm": 1,
+ "airportName": "Lotnisko im. Federico Felliniego w Rimini (RMI)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Plac zabaw",
+  "Klimatyzacja",
+  "Akceptacja zwierząt",
+  "Winda"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Miramare",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 5.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "wypoczynek blisko plaży"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje 1-, 2- i 3-osobowe (double/twin, triple) z klimatyzacją, łazienką i balkonem"
+ ],
+ "rooms": 46,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 44.031445,
+  "lon": 12.6218629,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "meetselect.com",
+  "wego.com",
+  "booking.com",
+  "trivago.com.au",
+  "hotels-in-it.com",
+  "reserving.com",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-11"
+}

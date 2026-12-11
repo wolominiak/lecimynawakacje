@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:axos hotel apartments",
+ "slug": "axos-hotel-apartments",
+ "name": "Axos Hotel Apartments",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Adelianos Kampos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/adelianos-kampos/axos-hotel-apartments-pl/5172/d2f5ede7491c446564c9c0500a03074d_1-244.jpg",
+ "city": "Rethymno",
+ "intro": [
+  "Axos Hotel Apartments to kameralny, rodzinny obiekt położony na przedmieściach Rethymno, w dzielnicy Adelianos Kampos na Krecie. Obiekt oferuje ekonomiczny wypoczynek w cichej, lecz dobrze skomunikowanej okolicy, będąc dobrą bazą wypadową do zwiedzania wyspy.",
+  "Kompleks charakteryzuje się niską, dwupiętrową zabudową w kształcie litery L, otaczającą basen i ogród. Hotel jest chętnie wybierany zarówno przez pary, jak i przez rodziny z dziećmi szukające spokojnej atmosfery w pobliżu lokalnej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Rethymno, w dzielnicy Adelianos Kampos przy ulicy Maxis Kritis 167. Odległość do publicznej, piaszczystej plaży wynosi około 100-200 metrów, a leżaki i parasole są na niej płatne dodatkowo. Do historycznego centrum Rethymno jest około 6 km, co umożliwia dojazd lokalnymi autobusami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks składa się z 44 pokoi zlokalizowanych w dwupiętrowym budynku. Dostępne są typy pokoi takie jak studio oraz apartamenty (np. Double/Twin, Comfort Family, Superior Family). W każdym pokoju znajduje się indywidualnie sterowana klimatyzacja, balkon lub taras, łazienka z wanną lub prysznicem, telewizor z satelitą, sejf, telefon, lodówka oraz aneks kuchenny z podstawowym wyposażeniem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca dania kuchni greckiej, bar główny oraz bar przy basenie. Hotel oferuje różne warianty wyżywienia, w tym śniadania lub pakiety z posiłkami. Posiłki spożywane są w kameralnej i przyjaznej atmosferze."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji 1 zewnętrzny basen sezonowy ze słodką wodą oraz wydzieloną, mniejszą część dla dzieci. Obiekt nie posiada aquaparku ani zjeżdżalni wodnych, organizuje jednak okazjonalne wieczory tematyczne. Na miejscu dostępna jest wypożyczalnia rowerów i samochodów."
+  }
+ ],
+ "pros": [
+  "Mily, pomocny i rodzinny personel",
+  "Bliskość piaszczystej plaży i sklepów",
+  "Czystość i dobre śniadania",
+  "Aneks kuchenny w pokojach"
+ ],
+ "cons": [
+  "Położenie przy ruchliwej ulicy generujące hałas",
+  "Podstawowy standard wyposażenia",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-200 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Hotel znajduje się około 65-70 km od lotniska w Chanii oraz około 70-75 km od lotniska w Heraklionie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, oferuje natomiast jeden basen zewnętrzny ze słodką wodą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest chętnie odwiedzany przez rodziny z dziećmi i posiada brodzik oraz rodzinną atmosferę."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych strefach takich jak recepcja, basen i bar."
+  }
+ ],
+ "address": "Maxis Kritis 167, Adelianos Kampos, 74100 Rethymno, Kreta, Grecja",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Międzynarodowe lotnisko w Chanii (CHQ)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Wypożyczalnia samochodów",
+  "Wypożyczalnia rowerów",
+  "Sejf",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Adelianos Kampos / Platanes",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "ekonomiczny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1989,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "Apartament Double/Twin",
+  "Comfort Family",
+  "Superior Family"
+ ],
+ "rooms": 44,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.365,
+  "lon": 24.529,
+  "src": "web"
+ },
+ "sources": [
+  "axos-hotel.gr",
+  "thomascook.com",
+  "meetings-conventions.com",
+  "crete-hotels.net",
+  "oyster.com",
+  "google.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-11"
+}

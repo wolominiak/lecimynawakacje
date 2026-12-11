@@ -1,0 +1,114 @@
+{
+ "id": "x:grecja:atlantica amalthia beach resort",
+ "slug": "atlantica-amalthia-beach-resort",
+ "name": "Atlantica Amalthia Beach Resort",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Agia Marina"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/agia-marina/atlantica-amalthia-beach-resort-pl/4677/c449dbfe433cb3d8ac9d0527e7860cef_1-244.jpg",
+ "city": "Agia Marina",
+ "intro": [
+  "Atlantica Amalthia Beach Resort to kameralny obiekt o niskiej zabudowie położony w miejscowości Agia Marina na Krecie. Hotel usytuowany jest bezpośrednio przy piaszczystej plaży wyróżnionej Błękitną Flagą, około 19 km od międzynarodowego lotniska w Chanii.",
+  "Ten czterogwiazdkowy kompleks jest przeznaczony wyłącznie dla osób dorosłych, co zapewnia spokojną i relaksującą atmosferę. Obiekt ze względu na swój charakter i brak udogodnień dla najmłodszych polecany jest przede wszystkim parom oraz osobom szukającym wypoczynku bez dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w malowniczej miejscowości Agia Marina, tuż przy szerokiej piaszczystej plaży z łagodnym wejściem do wody. Jest to plaża publiczna z wydzieloną częścią hotelową oraz serwisem plażowym. Należy pamiętać, że leżaki i parasole na plaży są dodatkowo płatne w wysokości około 5 EUR za sztukę dziennie. Odległość do centrum Chanii wynosi około 9 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 62 pokoje w kameralnym kompleksie budynków. W ofercie znajdują się pokoje typu Deluxe o powierzchni około 20 m² z widokiem na basen lub morze oraz przestronniejsze Junior Suites o powierzchni około 35 m². Wszystkie pokoje są klimatyzowane i wyposażone w telewizor z płaskim ekranem, łazienkę z prysznicem, sejf, minilodówkę, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się trzy baseny zewnętrzne, przy których można wypocząć w otoczeniu leżaków. Hotel nie dysponuje krytymi basenami, basenami podgrzewanymi ani zjeżdżalniami czy aquaparkiem. Dla gości dbających o formę przygotowano salę fitness oraz siłownię, a na miłośników relaksu czeka centrum SPA oferujące różnorodne masaże i zabiegi."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej śniadania, restauracji a la carte/tawerny plażowej oraz barów przy basenie i plaży. Wyżywienie dostępne jest najczęściej w opcji ze śniadaniami lub w wariantach z obiadokolacjami. Na terenie całego obiektu, w tym w pokojach, można korzystać z bezpłatnego dostępu do internetu Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość pięknej, piaszczystej plaży",
+  "Spokojna atmosfera i formuła tylko dla dorosłych",
+  "Wysoka jakość śniadań oraz życzliwy personel",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Leżaki na plaży są dodatkowo płatne",
+  "Brak formuły All Inclusive jako głównej opcji",
+  "Mniejsza powierzchnia standardowych pokoi Deluxe"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy samej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Chanii wynosi około 19 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych (adults only) i nie posiada udogodnień ani animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w ogólnodostępnych miejscach, jak i w pokojach."
+  },
+  {
+   "q": "Czy na terenie obiektu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast trzy baseny zewnętrzne."
+  }
+ ],
+ "address": "Agia Marina, 730 14 Chania, Grecja",
+ "adultsOnly": true,
+ "airportKm": 19,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny zewnętrzne",
+  "Centrum SPA",
+  "Siłownia",
+  "Restauracja a la carte",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agia Marina",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 9,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Deluxe - pokój z widokiem na basen lub morze, ok. 20 m2",
+  "Junior Suites - apartament z widokiem na ogród lub morze, ok. 35 m2 z dodatkową sofą"
+ ],
+ "rooms": 62,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.5173,
+  "lon": 23.9317,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-11"
+}

@@ -1,0 +1,131 @@
+{
+ "id": 10530,
+ "slug": "playa-park-zensation",
+ "name": "Playa Park Zensation",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Fuerteventura",
+  "Corralejo"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/playa-park-zensation-basen-obiekt-1839634380-570-428.jpg",
+ "city": "Corralejo",
+ "intro": [
+  "Playa Park Zensation to nowoczesny aparthotel położony w Corralejo na północnym wybrzeżu Fuerteventury. Kompleks składa się z niskich budynków otoczonych ogrodami i oferuje spokojną atmosferę oraz komfortowe warunki pobytu.",
+  "Obiekt jest polecany głównie dla rodzin z dziećmi oraz par, które szukają relaksu w pobliżu urokliwych plaż i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Corralejo, około 1,5 do 2 kilometrów od ścisłego centrum miasta. Odległość do najbliższej publicznej, piaszczystej plaży wynosi od 300 do 800 metrów. Plaża nie jest prywatna, a leżaki i ręczniki są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, rodzinne, junior suites oraz apartamenty z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, zestaw do parzenia kawy i herbaty, małą lodówkę, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu z pokazami gotowania na żywo oraz restauracja á la carte z przekąskami. Do dyspozycji gości jest również kilka barów, w tym bar przy basenie i na dachu. Formuła All Inclusive obejmuje główne posiłki, przekąski, lody oraz lokalne napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z kilku basenów zewnętrznych, w tym strefy typu infinity na dachu z widokiem. Dla miłośników relaksu przygotowano strefę spa z sauną, masażami i basenem hydroterapeutycznym oraz siłownię. W ofercie znajdują się także animacje, wieczorne show i tenis stołowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych brodzik z mini zjeżdżalniami oraz wodnym placem zabaw. Na terenie hotelu działa również mini klub zapewniający zajęcia dla dzieci."
+  }
+ ],
+ "pros": [
+  "Smaczne i urozmaicone jedzenie",
+  "Świetna strefa basenowa na dachu",
+  "Zadbana czystość na terenie obiektu",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Konieczność przejścia drogi na plażę lub do centrum",
+  "Czasami tłoczno w restauracji w sezonie",
+  "Płatne leżaki i ręczniki na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 300-800 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z lotniska na Fuerteventurze do hotelu wynosi około 40-43 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Hotel nie ma pełnego aquaparku, ale oferuje brodzik dla dzieci z mini zjeżdżalniami i wodnym placem zabaw."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik ze zjeżdżalniami oraz mini klub."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie obiektu."
+  }
+ ],
+ "address": "Calle Lanzarote 4, 35660 Corralejo",
+ "adultsOnly": false,
+ "airportKm": 41.5,
+ "airportName": "Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny",
+  "Basen na dachu",
+  "Restauracje",
+  "Bary",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Corralejo",
+ "bars": 3,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, lodówką i balkonem",
+  "pokoje rodzinne",
+  "junior suites",
+  "apartamenty z jedną sypialnią"
+ ],
+ "rooms": 232,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.7269997,
+  "lon": -13.8630889,
+  "src": "osm"
+ },
+ "sources": [
+  "playaparkcorralejo.com",
+  "trip.com",
+  "onthebeach.co.uk",
+  "hotels-in-fuerteventura.com",
+  "thomascook.com",
+  "mercuryholidays.co.uk",
+  "corralejo.info",
+  "booking.com"
+ ],
+ "updated": "2026-12-11"
+}

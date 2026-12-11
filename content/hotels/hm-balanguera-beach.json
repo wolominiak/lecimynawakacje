@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:hm balanguera beach",
+ "slug": "hm-balanguera-beach",
+ "name": "Hm Balanguera Beach",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Playa de Palma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/playa-de-palma/hm-balanguera-beach-pl/9578/597897449f525ced049c90af170da421_z_zewnatrz-244.jpg",
+ "city": "Palma de Mallorca",
+ "intro": [
+  "Hm Balanguera Beach to obiekt o nowoczesnym, butikowym wystroju w stylu śródziemnomorskim, położony w miejscowości Palma de Mallorca w dzielnicy Playa de Palma. Hotel składa się z jednego głównego budynku i oferuje 129 pokoi. Jest to obiekt przeznaczony wyłącznie dla dorosłych.",
+  "Obiekt znajduje się blisko plaży oraz lokalnych atrakcji, co czyni go dobrym wyborem dla par, grup przyjaciół oraz osób szukających wypoczynku bez dzieci blisko morza i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy ulicy Carrer de Marbella w dzielnicy Playa de Palma, zaledwie 50-200 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do morza. Odległość od lotniska w Palmie wynosi około 5 km, co zapewnia szybki transfer trwający kilkanaście minut. Do stolicy wyspy jest około 10-12 km, a do centrum kurortu około 1 km. Leżaki i parasole na plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny zewnętrzne, z których jeden znajduje się na parterze przy tarasie słonecznym, a drugi na dachu budynku. Basen na dachu posiada taras z widokiem na morze oraz bar. W hotelu dostępna jest także strefa wellness ze spa, sauną, łaźnią parową oraz ofertą masaży, a także sala fitness."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu, w tym wysoko oceniane śniadania, oraz bary przy basenach, w tym bar na dachu z muzyką i DJ-em. Dostępna jest opcja wyżywienia All Inclusive, przy czym należy pamiętać o lokalnych, prawnych ograniczeniach dotyczących liczby napojów alkoholowych wliczanych w pakiet. Hotel nie posiada innych restauracji tematycznych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje 129 jednostek mieszkalnych, w tym pokoje standardowe, pokoje dwuosobowe oraz suity. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, sejf, zestaw do parzenia kawy i herbaty, minibar oraz balkon lub taras. Niektóre wyższe kategorie pokoi posiadają dodatkowo prywatne leżaki."
+  }
+ ],
+ "pros": [
+  "Bardzo blisko plaży i lotniska",
+  "Atrakcyjny basen na dachu z widokiem na morze",
+  "Smaczne posiłki i urozmaicone śniadania",
+  "Nowoczesne, czyste wnętrza"
+ ],
+ "cons": [
+  "Standardowe pokoje bywają małe",
+  "Okolica bywa głośna w sezonie",
+  "Płatne leżaki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 50-200 metrów od hotelu, co zajmuje 2-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska w Palmie wynosi około 5 km, a transfer zajmuje 10-15 minut."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, jest to obiekt typu Adults Only przeznaczony wyłącznie dla dorosłych, bez infrastruktury dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "address": "Carrer de Marbella 35, 07610 Playa de Palma, Majorka, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 5,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Basen na dachu",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de Palma / El Arenal",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "grupy przyjaciół",
+  "dorosłych"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje dwuosobowe",
+  "suity"
+ ],
+ "rooms": 129,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5285,
+  "lon": 2.7423,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "trip.com",
+  "hrs.com",
+  "sembo.com",
+  "smart-travelling.net",
+  "hotels.com",
+  "hotelplanner.com",
+  "hmhotels.com"
+ ],
+ "updated": "2026-12-11"
+}

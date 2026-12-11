@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:catalonia park guell",
+ "slug": "catalonia-park-guell",
+ "name": "Catalonia Park Guell",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/catalonia-park-guell-pl/6322/parkguell-piscina-_1_-244.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "Hotel Catalonia Park Guell to trzygwiazdkowy obiekt miejski położony w Hiszpanii, w Barcelonie, w dzielnicy Gràcia. Znajduje się w okolicach parku Güell oraz stacji metra Vallcarca, co czyni go dobrym punktem wypadowym do zwiedzania miasta.",
+  "Obiekt polecany jest przede wszystkim parom oraz turystom nastawionym na odkrywanie lokalnej architektury i kultury. Hotel nie posiada formuły all inclusive ani typowych udogodnień dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w dzielnicy Gràcia, w pobliżu parku Güell i stacji metra Vallcarca. Adres obiektu to Passeig de la Mare de Déu del Coll, 10. Odległość od historycznego centrum Barcelony wynosi około 3-4 km, natomiast do wybrzeża i miejskich plaż jest około 6-7 km. Należy pamiętać, że obiekt położony jest na wzniesieniu, co wymaga chodzenia pod górę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 141 pokojach mieszczących się w budynku hotelowym goście mają do dyspozycji klimatyzację, telewizor, sejf oraz system audio z technologią Bluetooth. Łazienki wyposażone są w prysznic z deszczownicą, suszarkę do włosów oraz szlafroki. W ofercie znajdują się pokoje typu Premium, Deluxe Family oraz pokoje z prywatnym mini basenem lub tarasem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja oraz bar lub snack bar. Oferta wyżywienia obejmuje zazwyczaj śniadania lub śniadania i obiadokolacje. Hotel nie prowadzi klasycznej formuły all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen na dachu z tarasem słonecznym, z którego roztacza się widok na miasto. W obiekcie nie ma basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Goście mogą korzystać z całodobowej siłowni lub sali fitness, natomiast hotel nie oferuje pełnego zaplecza spa ani animacji."
+  }
+ ],
+ "pros": [
+  "Miła obsługa",
+  "Bardzo dobre śniadania",
+  "Basen na dachu z widokiem na miasto",
+  "Darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu wymagające chodzenia pod górę",
+  "Mniejszy rozmiar pokoi",
+  "Słaba dźwiękoszczelność między pomieszczeniami",
+  "Odległość od plaży wynosząca 6-7 km"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do ogólnodostępnych, piaszczystych plaż miejskich w Barcelonie jest około 6-7 km."
+  },
+  {
+   "q": "Jak daleko znajduje się najbliższe lotnisko?",
+   "a": "Port lotniczy Barcelona-El Prat oddalony jest o około 16-17 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni. Znajduje się tu jedynie odkryty basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani specjalnych udogodnień dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Passeig de la Mare de Déu del Coll, 10, 08023 Barcelona",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Port lotniczy Barcelona-El Prat",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen na dachu",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Gràcia",
+ "bars": 1,
+ "beachDistanceM": 6500,
+ "beachType": "piaszczysta",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "osoby zwiedzające miasto",
+  "turyści nastawieni na architekturę"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1975,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Premium",
+  "Deluxe Family",
+  "Pokoje z prywatnym mini basenem lub tarasem"
+ ],
+ "rooms": 141,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.4141911,
+  "lon": 2.144842,
+  "src": "osm"
+ },
+ "sources": [
+  "barcelona.cat",
+  "google.com",
+  "cataloniahotels.com",
+  "agoda.com",
+  "trivago.com",
+  "hotels.com",
+  "youtube.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-11"
+}

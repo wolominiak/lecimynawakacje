@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:nireas",
+ "slug": "nireas",
+ "name": "Nireas",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Kato Daratso"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/kato-daratso/nireas/064_agrher7jv0_965694.jpg",
+ "city": "Kato Daratso",
+ "intro": [
+  "Hotel Nireas to kameralny obiekt położony w miejscowości Kato Daratso na Kretę, w dzielnicy Nea Kydonia. Kompleks składa się z 27 apartamentów i studiów rozmieszczonych w czterech budynkach na terenie o powierzchni około 5000 metrów kwadratowych. To propozycja dla osób szukających spokojnego wypoczynku z dala od dużych kurortów.",
+  "Obiekt jest polecany głównie parom oraz turystom preferującym samodzielne przygotowywanie posiłków. Dzięki bliskości plaży oraz miasteczka, a także miłej i rodzinnej obsłudze, hotel zapewnia dobre warunki do wypoczynku w tradycyjnym greckim klimacie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 350-400 metrów od publicznej, piaszczystej plaży Agioi Apostoloi, która została wyróżniona Błękitną Flagą i posiada łagodne wejście do wody. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne. Odległość do centrum Chanii wynosi około 4 km, a najbliższe lotnisko w Chanii jest oddalone o 17-18 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są studia oraz apartamenty z jedną sypialnią, przeznaczone dla 3-4 osób. W każdym pokoju znajduje się w pełni wyposażony aneks kuchenny z lodówką, kuchenką, czajnikiem i mikrofalówką, łazienka z prysznicem i suszarką do włosów, telewizor, sejf oraz balkon lub taras. Klimatyzacja oraz dostęp do internetu w pokojach mogą wiązać się z dodatkowymi opłatami."
+  },
+  {
+   "title": "Wyżywienie i gastronomia",
+   "text": "Obiekt oferuje opcje bez wyżywienia w formule samodzielnej z aneksem kuchennym lub śniadania serwowane w formie bufetu kontynentalnego. Na terenie kompleksu działa bar przy basenie, który oferuje napoje, przekąski oraz posiłki. Hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny, przy których zlokalizowany jest bar. Dla aktywnych przygotowano kort tenisowy oraz tenis stołowy. Hotel nie dysponuje strefą spa, siłownią, aquaparkiem, mini klubem ani animacjami."
+  }
+ ],
+ "pros": [
+  "Bliskość pięknej, piaszczystej plaży Agioi Apostoloi",
+  "Miła i rodzinna obsługa oraz czystość",
+  "Zadbane ogrody i spokojna atmosfera",
+  "Aneksy kuchenne w pokojach ułatwiające samodzielne gotowanie"
+ ],
+ "cons": [
+  "Dodatkowe opłaty za klimatyzację w niektórych ofertach",
+  "Skromne zaplecze rekreacyjne bez animacji i aquaparku",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Agioi Apostoloi oddalona jest od hotelu o około 350-400 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Chanii wynosi około 17-18 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje brodzik dla dzieci, jednak brak tu mini klubu, animacji oraz placu zabaw dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych, czyli w recepcji oraz przy barze basenowym."
+  }
+ ],
+ "address": "Main Street, Kato Daratso, 73100 Chania",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Kort tenisowy",
+  "Tenis stołowy",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Nea Kydonia",
+ "bars": 1,
+ "beachDistanceM": 375,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "samodzielne gotowanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia z aneksem kuchennym",
+  "Apartamenty z 1 sypialnią i aneksem kuchennym dla 3-4 osób"
+ ],
+ "rooms": 27,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.5075796,
+  "lon": 23.9774769,
+  "src": "osm"
+ },
+ "sources": [
+  "nireashotel.gr",
+  "thomascook.com",
+  "google.com",
+  "tui.co.uk",
+  "onthebeach.ie",
+  "easyjet.com",
+  "greeka.com",
+  "youtube.com"
+ ],
+ "updated": "2026-12-11"
+}

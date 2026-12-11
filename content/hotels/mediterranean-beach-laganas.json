@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:mediterranean beach",
+ "slug": "mediterranean-beach-laganas",
+ "name": "Mediterranean Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Laganas"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/laganas/mediterranean-beach-pl/4007/161c5955915707e3bd7dedf26320b1aa_8-244.jpg",
+ "city": "Laganas",
+ "intro": [
+  "Mediterranean Beach to pięciogwiazdkowy hotel położony w miejscowości Laganas na wyspie Zakintos w Grecji. Obiekt usytuowany jest bezpośrednio nad Zatoką Laganas i otoczony jest rozległymi ogrodami w stylu tradycyjnej jońskiej wsi.",
+  "Kompleks składa się z kilkunastu dwupiętrowych budynków i bungalowów. Hotel jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku w pobliżu plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej piaszczystej plaży w zatoce Laganas, do której dochodzi się przez teren zielony po przejściu około 50 metrów. Plaża jest publiczna i zorganizowana, a znajdujące się na niej leżaki oraz parasole są płatne dodatkowo. Obiekt oddalony jest o około 5 do 8 kilometrów od międzynarodowego lotniska na Zakintos, co zapewnia dojazd w czasie około 3 do 5 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 113 do 116 pokoi rozlokowanych w dwupiętrowych budynkach. W ofercie znajdują się pokoje standardowe, superior, executive oraz suity rodzinne i z widokiem na morze lub ogród. Każdy pokój wyposażony jest w indywidualnie sterowaną klimatyzację, łazienkę z wanną lub prysznicem, suszarkę, szlafroki, kapcie, telewizor satelitarny, minibar lub lodówkę, sejf, zestaw do parzenia kawy i herbaty oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Thalia, lounge bar Y-Not oraz bar z restauracją à la carte usytuowany przy basenie. Dostępne formy wyżywienia obejmują między innymi śniadania, pakiety ze śniadaniami i obiadokolacjami oraz inne opcje zależne od aktualnych ofert biur podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu z widokiem na morze, w którym wydzielono osobną część dla dzieci, oraz z basenu krytego. Hotel nie posiada zjeżdżalni ani aquaparku. Na terenie obiektu znajduje się również centrum SPA oferujące saunę, łaźnię parową, masaże i zabiegi pielęgnacyjne, a także siłownię z podstawowym sprzętem."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych gościach przygotowano wydzieloną część w basenie zewnętrznym oraz plac zabaw. Hotel oferuje także łagodne animacje i program rozrywkowy, które zależą od oferty sezonowej."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość piaszczystej plaży",
+  "Piękny widok na Zatokę Laganas",
+  "Zadbane ogrody w stylu jońskiej wioski",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Bliskość rozrywkowego centrum Laganas może powodować hałas w sezonie",
+  "Płatne leżaki i parasole na plaży",
+  "Starszy sprzęt w siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 50 metrów od hotelu i prowadzi do niej zejście przez teren zielony."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Międzynarodowy port lotniczny na Zakintos oddalony jest o około 5 do 8 kilometrów, a dojazd samochodem zajmuje około 3 do 5 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji są basen zewnętrzny oraz basen kryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Laganas Beach, Laganas, 291 00 Zakynthos",
+ "adultsOnly": false,
+ "airportKm": 6.5,
+ "airportName": "Port lotniczy Zakintos",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty",
+  "centrum SPA",
+  "siłownia",
+  "Wi-Fi",
+  "plac zabaw",
+  "ogród"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Pantokratoras",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2025,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje superior",
+  "Pokoje executive",
+  "Suity rodzinne i z widokiem na morze lub ogród"
+ ],
+ "rooms": 115,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3997825,
+  "lon": 25.4863437,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "grhotels.gr",
+  "reserve-online.net",
+  "kayak.com",
+  "reserving.com",
+  "google.com",
+  "webzakynthoshotels.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-11"
+}

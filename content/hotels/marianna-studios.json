@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:marianna studios",
+ "slug": "marianna-studios",
+ "name": "Marianna Studios",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kos",
+  "Tigaki"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/kos/tigaki/marianna-studios/8628/2e242ed6dfd46dae559f5-244.jpg",
+ "city": "Tigaki",
+ "intro": [
+  "Marianna Studios to kameralny dwugwiazdkowy obiekt położony w miejscowości Tigaki na greckiej wyspie Kos. Hotel znajduje się w spokojnej okolicy niedaleko słonego jeziora Alikes oraz około 400-500 metrów od centrum miasteczka, otoczony ogrodami z palmami i drzewami oliwnymi.",
+  "Obiekt został otwarty w 1989 roku i odnowiony w 2011 roku. Oferuje budżetowy wypoczynek w niskiej zabudowie dla par oraz osób szukających spokojnego pobytu w otoczeniu przyrody."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy ulicy Kiapoka St. w Tigaki, około 15 km od międzynarodowego lotniska na Kos. Publiczna, piaszczysta plaża Tigaki Beach oddalona jest od obiektu o około 750-950 metrów, a leżaki i parasole są na niej płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 53-56 pokojami w formie studiów oraz apartamentów z jedną sypialnią dla 2-3 osób. W każdym pokoju znajduje się aneks kuchenny z lodówką, czajnikiem, kuchenką i mikrofalą, a także łazienka z prysznicem, telewizor, balkon lub taras oraz płatna dodatkowo klimatyzacja."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen sezonowy z wydzieloną częścią dla dzieci oraz brodzikiem. Wokół basenu dostępna jest ograniczona przestrzeń do wypoczynku. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni, strefy spa, siłowni, mini klubu ani animacji."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Obiekt nie oferuje klasycznej formuły All Inclusive i zapewnia opcje bez wyżywienia lub ze śniadaniami. Goście mogą korzystać z głównego baru Tirbouson Cocktail Bar oraz baru przy basenie Refresh Snack Bar, który serwuje przekąski i napoje."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Czystość w obiekcie",
+  "Spokojna okolica blisko centrum",
+  "Niska cena i budżetowy charakter"
+ ],
+ "cons": [
+  "Konieczność dopłaty za klimatyzację",
+  "Skromne łazienki wymagające odświeżenia",
+  "Ograniczona przestrzeń wokół basenu",
+  "Plaża oddalona o prawie kilometr"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża oddalona jest od obiektu o około 750-950 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Kos wynosi około 15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Bezpłatne Wi-Fi jest dostępne w pomieszczeniach ogólnodostępnych."
+  },
+  {
+   "q": "Czy obiekt posiada formułę All Inclusive?",
+   "a": "Nie, hotel oferuje opcje bez wyżywienia lub ze śniadaniami."
+  }
+ ],
+ "address": "Kiapoka St., Tigaki, 85300",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "KGS",
+ "amenities": [
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "basen odkryty",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tigaki",
+ "bars": 2,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysta",
+ "centerKm": 0.45,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "podróżni budżetowi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1989,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 0,
+ "roomTypes": [
+  "studia z aneksem kuchennym i łazienką",
+  "apartamenty z jedną sypialnią dla 2-3 osób"
+ ],
+ "rooms": 54,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.1892072,
+  "lon": 23.924566,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelskosisland.com",
+  "expedia.com",
+  "broadwaytravel.com",
+  "onthebeach.ie",
+  "haystravel.co.uk",
+  "loveholidays.com",
+  "hotels.com",
+  "jet2holidays.com"
+ ],
+ "updated": "2026-12-11"
+}

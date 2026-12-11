@@ -1,0 +1,127 @@
+{
+ "id": 35100,
+ "slug": "ekati-mare-lifestyle-resort",
+ "name": "Ekati Mare Lifestyle Resort",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Korfu",
+  "Kavos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ekati-mare-lifestyle-resort-basen-824208041-570-428.jpg",
+ "city": "Kavos",
+ "intro": [
+  "Ekati Mare Lifestyle Resort to kameralny obiekt w stylu boho i lifestyle, położony w miejscowości Kavos na południowym krańcu greckiej wyspy Korfu. Kompleks oferuje kilkadziesiąt pokoi i składa się z budynku głównego oraz aneksów.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób, które chcą połączyć wypoczynek w nowoczesnym otoczeniu z bliskością rozrywkowego centrum miasteczka i plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w rejonie St. Peter's Beach w Kavos, około 10 minut spacerem od tętniącego życiem centrum miejscowości. Odległość od najbliższej plaży wynosi 100-200 metrów, czyli około 1-2 minuty spacerem po przejściu przez ulicę do strefy plażowej La Mar Beach Lounge. Plaże w okolicy są piaszczyste i oferują łagodne wejście do morza oraz zaplecze z barem. Odległość do portu lotniczego Korfu wynosi około 45-50 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się od 73 do 94 pokoi, w tym pokoje typu Deluxe, pokoje Premium w budynku aneksowym, suity z opcją Swim-Up z bezpośrednim dostępem do basenu, apartamenty rodzinne oraz wille. Wszystkie jednostki posiadają klimatyzację, telewizor z dostępem do kanałów satelitarnych, minibar, zestaw do parzenia kawy i herbaty, sejf, łazienkę z prysznicem, suszarkę do włosów oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna, która serwuje dania kuchni lokalnej i międzynarodowej, a także bary, w tym bar przy basenie oraz bar na plaży. Dostępne są pakiety ze śniadaniami lub wyżywienie typu HB obejmujące śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny zewnętrzne, z których jeden wyposażony jest w łóżka typu Balinese i sąsiaduje z barem przybasenowym. Hotel nie posiada krytych basenów ani zjeżdżalni. Dla gości przygotowano strefę spa z gabinetem masażu, siłownię oraz ofertę obejmującą okazjonalne animacje, muzykę na żywo i wydarzenia typu happy hour."
+  }
+ ],
+ "pros": [
+  "Nowoczesny styl boho i lifestyle",
+  "Bliskość piaszczystej plaży",
+  "Ładne strefy basenowe i opcje pokoi Swim-Up",
+  "Bezpłatne Wi-Fi w pokojach i miejscach publicznych"
+ ],
+ "cons": [
+  "Pokoje w budynku aneksowym wymagają przejścia przez ulicę",
+  "Bliskość rozrywkowej części Kavos może generować hałas w sezonie",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 100-200 metrów, co zajmuje 1-2 minuty spacerem po przejściu przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko na Korfu oddalone jest o około 45-50 km, a transfer lub dojazd taksówką trwa około 50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, do dyspozycji gości są 2 odkryte baseny."
+  },
+  {
+   "q": "Czy hotel ma bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach publicznych."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only, choć jego styl i charakter mocno przyciągają pary."
+  }
+ ],
+ "address": "St. Peter's Beach, 490 80 Kavos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Port lotniczy Korfu (CFU)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Bar przy basenie",
+  "Bar na plaży",
+  "Sejf",
+  "Klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "St. Peter's Beach / Kavos",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Deluxe",
+  "Pokoje Premium w budynku annex",
+  "Suity, w tym Junior Suite i Swim-Up Suite",
+  "Apartamenty rodzinne",
+  "Wille"
+ ],
+ "rooms": 83,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.3905251,
+  "lon": 20.1064825,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "korfuhotels.com",
+  "bluebaytravel.co.uk",
+  "hoteles.com",
+  "tui.co.uk",
+  "onthebeach.ie",
+  "trip.com",
+  "hotels-corfu.com"
+ ],
+ "updated": "2026-12-11"
+}

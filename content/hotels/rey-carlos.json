@@ -1,0 +1,126 @@
+{
+ "id": 8174,
+ "slug": "rey-carlos",
+ "name": "Rey Carlos",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Gran Canaria",
+  "Playa del Ingles"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/rey-carlos-basen-teren-hotelu-1018092570-570-428.jpg",
+ "city": "Playa del Ingles",
+ "intro": [
+  "Hotel Rey Carlos to obiekt o kameralnym charakterze, usytuowany w popularnej turystycznej miejscowości Playa del Ingles na Gran Canarii. Znajduje się w bliskim sąsiedztwie centrum handlowego CITA oraz niedaleko słynnych wydm Maspalomas.",
+  "Obiektywnie rzecz biorąc, hotel dedykowany jest dla par oraz mniej wymagających turystów, którzy szukają bazy wypadowej do zwiedzania i plażowania. Akceptuje on pobyty rodzinne, choć nie posiada mocno rozbudowanej infrastruktury dziecięcej."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel znajduje się około 300 do 400 metrów od szerokiej, publicznej plaży z jasnym piaskiem, do której można dojść w kilka minut spacerem. Odległość od portu lotniczego wynosi około 27-30 kilometrów, co przekłada się na 25-30 minut jazdy samochodem. Do ścisłego centrum kurortu oraz centrum handlowego Yumbo jest około 1 kilometra."
+  },
+  {
+   "title": "Pokoje i wyposazenie",
+   "text": "Obiekt oferuje ponad 140 do 160 pokoi usytuowanych w jednym zwartym budynku liczącym około 6 pięter. Do dyspozycji gości są pokoje standardowe dwuosobowe oraz suity i apartamenty. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z suszarką, telewizor, minilodówkę, płatny sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyzywienie i gastronomia",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, bar przy basenie oraz bar przekąskowy snack bar. Dostępna formuła All Inclusive obejmuje podstawowe posiłki bufetowe oraz wybrane lokalne napoje i przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden basen zewnętrzny, który w sezonie zimowym jest częściowo podgrzewany. Hotel nie posiada własnego aquaparku ani zjeżdżalni wodnych. W wybrane dni organizowany jest skromny program animacyjny z muzyką na żywo, a na miejscu brak rozbudowanego mini klubu dla dzieci oraz profesjonalnej siłowni."
+  }
+ ],
+ "pros": [
+  "Swietna i centralna lokalizacja blisko plazy",
+  "Bliskosc sklepów i centrów handlowych CITA oraz Yumbo",
+  "Pomocna obsługa hotelowa",
+  "Czesciowo podgrzewany basen w sezonie zimowym"
+ ],
+ "cons": [
+  "Widoczny upływ czasu i starsze umeblowanie pokoi",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Podstawowy standard posiłków",
+  "Brak profesjonalnej siłowni i rozbudowanego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plazy?",
+   "a": "Plaza znajduje się w odległości około 300-400 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak dojechac z lotniska do hotelu?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 27-30 km, a transfer samochodem trwa około 25-30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje sie aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku. Do dyspozycji jest jeden basen zewnętrzny i mały brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada rozbudowanego mini klubu ani specjalnych atrakcji wodnych dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "Avenida de Tirajana 14, 35100 Playa del Inglés",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Port Lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi w strefach ogólnych",
+  "Basen zewnętrzny",
+  "Restauracja główna",
+  "Bar przy basenie",
+  "Snack bar",
+  "Kącik spa / masaże"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "dzielnica turystyczna",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "mniej wymagający turyści",
+  "zwiedzanie i plażowanie"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1974,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2010,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe",
+  "suity",
+  "apartamenty"
+ ],
+ "rooms": 150,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7519874,
+  "lon": -15.5769832,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "grancanaria.com",
+  "hrs.com",
+  "trip.com",
+  "hotels.com",
+  "hotel.info",
+  "travelweekly.com",
+  "google.com"
+ ],
+ "updated": "2026-12-11"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:doramar",
+ "slug": "doramar",
+ "name": "Doramar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Benalmadena"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/benalmadena-costa/doramar-pl/9838/638dc752b2c4c000f68f8-244.jpg",
+ "city": "Benalmádena",
+ "intro": [
+  "Hotel Doramar to obiekt o charakterze apartamentowym położony w Benalmádenie na Costa del Sol, w dzielnicy Benalmádena Costa. Znajduje się w pobliżu portu jachtowego Puerto Marina, około 500 metrów od centrum miejscowości i około 10 km od lotniska w Maladze.",
+  "Obiekt oferuje zakwaterowanie w apartamentach z aneksami kuchennymi i stanowi dobrą bazę wypadową dla par oraz oszczędniejszych podróżnych szukających noclegu w centralnym punkcie kurortu. Hotel akceptuje rodziny z dziećmi, choć nie posiada dedykowanych animacji ani klubów dla najmłodszych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest w bliskiej odległości od portu jachtowego Puerto Marina oraz około 500 metrów od centrum Benalmádeny. Publiczna, piaszczysta plaża oddalona jest o około 150-200 metrów od obiektu. Plaża nie jest prywatna, a leżaki i serwisy plażowe są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt dysponuje 59 pokojami i apartamentami typu 1-bedroom rozmieszczonymi na 7 piętrach w jednym budynku, przy czym ostatni większy remont przeprowadzono w 2005 roku. W każdym apartamencie znajduje się sypialnia z łóżkami pojedynczymi, salon z rozkładaną sofą oraz aneks kuchenny wyposażony w lodówkę, kuchenkę mikrofalową, płytę grzewczą, czajnik i naczynia. Do dyspozycji gości jest także klimatyzacja, łazienka, telewizor z płaskim ekranem oraz płatny sejf."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Obiekt ma charakter apartamentowy i działa w formule bez wyżywienia (self-catering). Na miejscu do dyspozycji gości jest kawiarnia lub bar serwujący przekąski i napoje oraz sklepik. Hotel nie oferuje opcji All Inclusive ani restauracji z pełnym wyżywieniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 zewnętrzny basen, który jest czynny całorocznie. Strefa basenowa jest jednak skromna i niewielka. Hotel nie posiada zjeżdżalni, aquaparku, strefy spa ani profesjonalnej siłowni."
+  }
+ ],
+ "pros": [
+  "Świetna centralna lokalizacja blisko plaży i portu",
+  "Aneks kuchenny w każdym apartamencie",
+  "Darmowe Wi-Fi na terenie całego obiektu",
+  "Czystość i miły personel"
+ ],
+ "cons": [
+  "Skromna i niewielka strefa basenowa",
+  "Starszego typu wystrój i brak większego remontu od 2005 roku",
+  "Brak łóżek małżeńskich - w pokojach są głównie łóżka pojedyncze i dostawki",
+  "Brak opcji wyżywienia All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego w Maladze wynosi około 10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden zewnętrzny basen i nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada dedykowanego mini klubu ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Carril del Siroco 6, 29630 Benalmádena, Málaga",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Port lotniczy w Maladze (AGP)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Aneks kuchenny",
+  "Kawiarnia/bar",
+  "Sklepik"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Benalmádena Costa",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "oszczędniejsi podróżni",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2005,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartament typu 1-bedroom z sypialnią, salonem i aneksem kuchennym"
+ ],
+ "rooms": 59,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.5970677,
+  "lon": -4.5208651,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "thisisbenalmadena.travel",
+  "apartamentosdoramar.com",
+  "onthebeach.ie",
+  "amimagazine.global",
+  "momondo.ie",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-11"
+}
