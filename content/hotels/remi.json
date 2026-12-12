@@ -1,0 +1,125 @@
+{
+ "id": 8055,
+ "slug": "remi",
+ "name": "Remi",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Riwiera Turecka",
+  "Alanya"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/remi-obiekt-budynek-glowny-teren-hotelu-basen-826715789-570-428.jpg",
+ "city": "Alanya",
+ "intro": [
+  "Hotel Remi to skromny, miejski obiekt położony w Alanyi, w dzielnicy Saray, niedaleko słynnej plaży Kleopatry. Ten czterogwiazdkowy hotel oferuje kameralną atmosferę i bazuje na dwóch połączonych, pięciopiętrowych budynkach.",
+  "Obiekt jest polecany głównie parom oraz osobom poszukującym ekonomicznego noclegu blisko miejskich atrakcji, sklepów i zabytków. Ze względu na brak udogodnień dla dzieci oraz bardzo mały teren zewnętrzny, nie jest to najlepszy wybór na rodzinne wakacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w strefie miejskiej Alanyi, co zapewnia bliskość lokalnych atrakcji. Odległość do znanej plaży Kleopatry wynosi około 150-300 metrów. Plaża jest publiczna, piaszczysto-żwirowa, a korzystanie z leżaków i parasoli wiąże się z dodatkowymi opłatami, ponieważ obiekt nie posiada własnej plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe dwuosobowe ulokowane w budynkach z windami. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, sejf, minibar lub lodówkę oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen sezonowy z niewielką przestrzenią wokół. Hotel nie posiada basenu krytego, podgrzewanego, zjeżdżalni ani aquaparku. Do dyspozycji gości jest strefa SPA oferująca saunę, łaźnię turecką i masaże, a także mała siłownia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel dysponuje restauracją główną serwującą dania kuchni tureckiej i międzynarodowej oraz barami, w tym barem przy basenie. Formuła wyżywienia zależy od wybranej oferty i może obejmować opcje od śniadań po All Inclusive."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży Kleopatry i centrum miasta",
+  "Miła i pomocna obsługa",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Czystość utrzymywana na dobrym poziomie"
+ ],
+ "cons": [
+  "Brak prywatnej plaży i bezpłatnych leżaków",
+  "Bardzo mały basen i brak terenu zielonego",
+  "Skromne zaplecze rekreacyjne bez animacji i aquaparku",
+  "Brak udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży Kleopatry wynosi około 150-300 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska Gazipaşa-Alanya wynosi około 40-42 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie jest to obiekt dedykowany rodzinom z dziećmi, ponieważ nie posiada mini klubu, animacji ani placu zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Saray Mahallesi, Pehlivan Sokak No: 10, 07400 Alanya/Antalya, Turcja",
+ "adultsOnly": false,
+ "airportKm": 41,
+ "airportName": "Gazipaşa-Alanya (GZP)",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "łaźnia turecka",
+  "siłownia",
+  "winda",
+  "sejf w pokoju",
+  "minibar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Saray",
+ "bars": 2,
+ "beachDistanceM": 225,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające budżetowego noclegu",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1991,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double Rooms (pokoje standardowe dwuosobowe z klimatyzacją, łazienką, TV, sejfem, minibarem i balkonem)"
+ ],
+ "rooms": 82,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.180953,
+  "lon": 69.7962685,
+  "src": "osm"
+ },
+ "sources": [
+  "yandex.com",
+  "mapy.com",
+  "almosafer.com",
+  "trip.com",
+  "admiral.travel",
+  "hotels.com",
+  "reserving.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-12"
+}

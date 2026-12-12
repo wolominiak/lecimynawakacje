@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:playa surf cbbc",
+ "slug": "playa-surf-cbbc",
+ "name": "Playa Surf Cbbc",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/el-medano/playa-surf-cbbc/1bb24c43f489e438b18ff11f5a74d738_pool_01.jpg",
+ "city": "El Médano",
+ "intro": [
+  "Hotel Playa Surf Cbbc to trzygwiazdkowy obiekt położony w miejscowości El Médano na Teneryfie, usytuowany bezpośrednio przy plaży i na skraju rezerwatu przyrody Montaña Roja. Obiekt mieści się w jednym czteropiętrowym budynku otwartym w 1970 roku i częściowo odnawianym w kolejnych latach.",
+  "Hotel ze względu na swoje położenie oraz zaplecze jest polecany głównie miłośnikom sportów wodnych, takich jak windsurfing i kitesurfing, a także parom i osobom szukającym spokojniejszego wypoczynku z dala od zgiełku dużych kurortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w pierwszej linii brzegowej, bezpośrednio przy najdłuższej naturalnej plaży na Teneryfie - El Médano. Obiekt oddalony jest o około 3 km od najbliższego lotniska Teneryfa Południe, a do ścisłego centrum El Médano można dojść w 5-10 minut spacerem. Plaża jest publiczna i piaszczysta, a leżaki i ręczniki są dostępne dla gości na terenie strefy basenowej oraz solarium."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 75 pokoi typu Standard oraz Superior Double, z których część oferuje widok na morze. Każdy pokój wyposażony jest w łazienkę z prysznicem i suszarką do włosów, telewizor z płaskim ekranem, telefon, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie funkcjonują 2 restauracje, w tym restauracja główna serwująca śniadania oraz restauracja a la carte HITO-257 oferująca dania kuchni śródziemnomorskiej. Na terenie hotelu działają również bary, w tym bar przy basenie z opcją swim-up, bar na plaży oraz salon barowy. Najczęściej dostępne formy wyżywienia to śniadania lub śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 1 zewnętrznego basenu z wodą morską, który nie jest podgrzewany. W hotelu znajduje się sauna, masaże oraz bezpłatna siłownia. Obiekt oferuje także wypożyczalnię rowerów, zamykane pomieszczenie na rowery oraz przechowalnię sprzętu do windsurfingu i kitesurfing za dopłatą."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy piaszczystej plaży",
+  "Bliskość lotniska Teneryfa Południe i centrum miasteczka",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Zaplecze przyjazne miłośnikom sportów wodnych i rowerzystom",
+  "Bardzo miła obsługa i czystość"
+ ],
+ "cons": [
+  "Silne wiatry w regionie uciążliwe dla plażowiczów",
+  "Brak zjeżdżalni, animacji i mini klubu dla dzieci",
+  "Podstawowy standard starszego budynku z 1970 roku",
+  "Brak klasycznej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży El Médano, w pierwszej linii brzegowej."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Teneryfa Południe wynosi około 3 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani zorganizowanych animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Calle Gaviota, s/n (Paseo Ntra. Sra. de las Mercedes de Roja 58), 38612 El Médano, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 3,
+ "airportName": "Port lotniczy Teneryfa Południe",
+ "amenities": [
+  "Wi-Fi",
+  "Sauna",
+  "Masaże",
+  "Siłownia",
+  "Wypożyczalnia rowerów",
+  "Przechowalnia sprzętu sportowego"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "El Médano",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "miłośnicy sportów wodnych",
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1970,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2004,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Superior Double"
+ ],
+ "rooms": 75,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.053,
+  "lon": -16.541,
+  "src": "web"
+ },
+ "sources": [
+  "google.com.ng",
+  "reserving.com",
+  "booking.com",
+  "windcenterplayasurf.com",
+  "agoda.com",
+  "expedia.com",
+  "guestreservations.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-12"
+}

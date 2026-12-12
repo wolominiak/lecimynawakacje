@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:victoria hill",
+ "slug": "victoria-hill",
+ "name": "Victoria Hill",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Dassia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/dassia/victoria-hill-pl/6981/88d4988f9888b8392297066fa11e2f2a_1-244.jpg",
+ "city": "Dassia",
+ "intro": [
+  "Hotel Victoria Hill znajduje się w miejscowości Dassia na greckiej wyspie Korfu, na wzniesieniu otoczonym zielenią. Obiekt położony jest w spokojnej okolicy, niedaleko zatoki Dassia, co czyni go odpowiednią bazą wypadową do zwiedzania okolicy.",
+  "Kameralny obiekt o niskiej zabudowie oferuje podstawowe warunki pobytu. Jest to propozycja polecana głównie dla par oraz osób poszukujących budżetowego i spokojnego wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 700 metrów od publicznej, piaszczysto-żwirowej plaży w miejscowości Dassia. Droga na plażę wymaga spaceru. Plaża nie należy do hotelu, a leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe oraz rodzinne, w tym wybrane warianty z widokiem na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, lodówkę, balkon lub patio oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, bar oraz bar przekąskowy przy basenie. Oferta wyżywienia opiera się zazwyczaj na śniadaniach lub częściowym wyżywieniu, bez rozbudowanego pakietu all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego. Hotel nie posiada zjeżdżalni, aquaparku, basenu krytego, siłowni ani zaplecza spa, a na miejscu nie są prowadzone zorganizowane animacje."
+  }
+ ],
+ "pros": [
+  "Spokojna i zielona okolica",
+  "Miła obsługa",
+  "Dobra baza wypadowa do zwiedzania wyspy",
+  "Kameralna atmosfera"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru",
+  "Skromne, starsze wyposażenie i standard",
+  "Brak bogatego zaplecza rekreacyjnego i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się około 700 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Korfu wynosi około 13-14 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezprzewodowy internet Wi-Fi jest dostępny w wyznaczonych ogólnodostępnych miejscach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji, dlatego jest polecany głównie osobom szukającym spokoju i parom."
+  }
+ ],
+ "address": "Dassia, 490 83 Korfu, Grecja",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Port lotniczy Korfu im. Joannis Kapodistrias",
+ "amenities": [
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Bar przekąskowy",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kato Korakiana",
+ "bars": 2,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1991,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double) z klimatyzacją, lodówką, telewizorem i łazienką",
+  "Pokoje rodzinne (Family Room) z możliwością widoku na morze"
+ ],
+ "rooms": 41,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": -36.8026009,
+  "lon": 145.4226934,
+  "src": "osm"
+ },
+ "sources": [
+  "trip.com",
+  "corfugreecehotels.com",
+  "grhotels.gr",
+  "reserve-online.net",
+  "google.com",
+  "victoriahill.gr",
+  "travelweekly.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-12"
+}

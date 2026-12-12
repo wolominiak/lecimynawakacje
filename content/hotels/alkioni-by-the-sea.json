@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:alkioni by the sea",
+ "slug": "alkioni-by-the-sea",
+ "name": "Alkioni By The Sea",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Siviri"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/siviri/alkioni-by-the-sea/7220/0762f75fb6302f70be1ef-244.jpg",
+ "city": "Siviri",
+ "intro": [
+  "Alkioni By The Sea to kameralny obiekt położony w miejscowości Siviri na półwyspie Kassandra w regionie Chalkidiki w Grecji. Hotel znajduje się bezpośrednio przy nadmorskim deptaku i tuż przy piaszczystej plaży, co zapewnia wygodny dostęp do morza oraz bliskość lokalnych atrakcji.",
+  "Kompleks składa się z 3 budynków oferujących łącznie 47 studiów i apartamentów. Ze względu na spokojną atmosferę, brak animacji oraz obecność w pełni wyposażonych aneksów kuchennych, obiekt polecany jest szczególnie dla rodzin z dziećmi oraz par szukających relaksu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy piaszczystej plaży z łagodnym i płytkim wejściem do morza, stanowiąc pierwszą linię zabudowy. Plaża jest publiczna i zagospodarowana, a leżaki oraz parasole są dostępne najczęściej za zamówienie napoju w barze. Odległość do centrum miejscowości Siviri wynosi około 100-300 metrów, co umożliwia łatwy dostęp do sklepów i tawern."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje zakwaterowanie w 47 jednostkach mieszkalnych, na które składają się studia 2- i 3-osobowe oraz apartamenty 4-osobowe. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, łazienkę z prysznicem lub wanną, moskitiery, suszarkę do włosów oraz balkon lub taras. Do dyspozycji gości jest także aneks kuchenny z lodówką i podstawowym wyposażeniem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu znajduje się restauracja oraz bar, które specjalizują się między innymi w kuchni śródziemnomorskiej i włoskiej, będąc znanymi z serwowania pizzy. Pobyty w hotelu oferowane są zazwyczaj bez wyżywienia z możliwością gotowania we własnym zakresie lub ze śniadaniami kontynentalnymi."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "W obiekcie nie ma strefy spa, profesjonalnej siłwni, zjeżdżalni, aquaparku ani zorganizowanych animacji. W niektórych ofertach obiekt bywa opisywany z niewielkim basenem lub przestrzenią relaksacyjną. Goście mogą korzystać z bezpłatnego Wi-Fi, które jest dostępne głównie w miejscach ogólnodostępnych i na tarasach."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy plaży",
+  "Bliskość centrum miejscowości oraz sklepów i tawern",
+  "Przestronne tarasy i czystość w obiekcie",
+  "Uprzejmi gospodarze"
+ ],
+ "cons": [
+  "Ograniczona liczba miejsc parkingowych",
+  "Brak luksusowych udogodnień hotelowych",
+  "Brak dużego basenu oraz animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, w pierwszej linii zabudowy, z bezpośrednim dostępek z terenu obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Salonikach wynosi około 63-95 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom z dziećmi, choć nie posiada miniklubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne głównie w miejscach ogólnodostępnych i na tarasach."
+  }
+ ],
+ "address": "Siviri 630 77, Grecja",
+ "adultsOnly": false,
+ "airportKm": 79,
+ "airportName": "Lotnisko Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Aneks kuchenny",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia 2-osobowe z klimatyzacją, aneksem kuchennym i balkonem",
+  "Studia 3-osobowe z klimatyzacją, aneksem kuchennym i balkonem",
+  "Apartamenty 4-osobowe z klimatyzacją, aneksem kuchennym i tarasem"
+ ],
+ "rooms": 47,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.037993,
+  "lon": 23.3593275,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.com",
+  "paradisotravel.com",
+  "booking.com",
+  "alkionibythesea.com",
+  "trip.com",
+  "plaja.ro",
+  "gdenamore.com",
+  "alkionibythesea.gr"
+ ],
+ "updated": "2026-12-12"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "x:wlochy:villa igea",
+ "slug": "villa-igea",
+ "name": "Villa Igea",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania",
+  "Sorrento"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/sorrento/villa-igea-pl/6100/83b7a_fotodepliant035-244.jpg",
+ "city": "Sorrento",
+ "intro": [
+  "Villa Igea to kameralny, tradycyjny hotel zlokalizowany w malowniczej miejscowości Sorrento, w regionie Kampania we Włoszech. Obiekt położony jest w zielonej dzielnicy Capo di Sorrento, w pobliżu historycznego terenu archeologicznego Bagni Regina Giovanna oraz zatoki.",
+  "Hotel oferuje spokojną atmosferę i otoczony jest dużym ogrodem, co sprzyja wypoczynkowi. Ze względu na swoje położenie i charakter, obiekt jest chętnie wybierany przez pary oraz turystów poszukujących dogodnej bazy wypadowej do zwiedzania Wybrzeża Amalfi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 2 km od ścisłego centrum Sorrento oraz Piazza Tasso. Tuż przed obiektem usytuowany jest przystanek autobusowy, który ułatwia dojazd do centrum. Najbliższa naturalna, kamienisto-skalista plaża oraz zatoka Bagni Regina Giovanna oddalone są o około 500 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 65 pokoi o klasycznym wystroju, wyposażonych w tradycyjne podłogi z kafelkami oraz drewniane meble. W każdym pokoju znajduje się klimatyzacja, telewizor z satelitą, łazienka z prysznicem lub wanną, suszarka do włosów oraz zestaw kosmetyków. Część pokoi dysponuje balkonem z widokiem na Zatokę Neapolitańską."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni włoskiej i regionalnej oraz bar połączony z tarasem słonecznym. Hotel nie oferuje formuły All Inclusive, a w standardowych ofertach dostępne jest wyżywienie ze śniadaniami lub w formule HB obejmującej śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu sezonowego z tarasem słonecznym i solarium, przy którym działa bar. Obiekt nie posiada pełnowymiarowego centrum SPA, siłowni, krytych basenów ani zjeżdżalni. Dostępne jest bezpłatne Wi-Fi w ogólnodostępnych strefach hotelu."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany dla par oraz osób szukających spokojnego miejsca na wypoczynek i bazy wypadowej do zwiedzania regionu. Hotel nie jest dedykowany rodzinom z dziećmi, ponieważ brak tu animacji, mini klubu oraz strefy dziecięcej. Obiekt nie jest także hotelem tylko dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Miła, rodzinna obsługa",
+  "Czystość w całym obiekcie",
+  "Ładny, duży ogród z basenem",
+  "Przystanek autobusowy tuż przed hotelem"
+ ],
+ "cons": [
+  "Oddalenie od ścisłego centrum miasta",
+  "Pieszy spacer do centrum wąską drogą bywa uciążliwy",
+  "Skromne, głównie słodkie śniadania kontynentalne",
+  "Dodatkowo płatny parking"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od najbliższej plaży?",
+   "a": "Najbliższa naturalna, kamienisto-skalista plaża Bagni Regina Giovanna znajduje się około 500 m od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Neapolu (Napoli-Capodichino) wynosi około 50 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel dysponuje jednym zewnętrznym basenem sezonowym i nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest specjalnie przystosowany dla dzieci, nie ma tu mini klubu, animacji ani dedykowanej strefy dziecięcej."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "Via Capo 96, 80067 Sorrento (NA), Włochy",
+ "adultsOnly": false,
+ "airportKm": 50,
+ "airportName": "Neapol-Capodichino",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Ogród",
+  "Bezpłatne Wi-Fi w ogólnodostępnych miejscach",
+  "Parking płatny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Capo di Sorrento",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "kamienisto-skalista",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje klasyczne z klimatyzacją, telewizorem satelitarnym, łazienką (prysznic lub wanna, suszarka, kosmetyki) oraz opcjonalnym balkonem z widokiem na Zatokę Neapolitańską."
+ ],
+ "rooms": 65,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6288298,
+  "lon": 14.3553096,
+  "src": "osm"
+ },
+ "sources": [
+  "villaigeasorrento.com",
+  "trivago.it",
+  "billabook.com",
+  "booking.com",
+  "topsorrentohotels.com",
+  "hotelsinamalficoast.net",
+  "hrs.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-12"
+}

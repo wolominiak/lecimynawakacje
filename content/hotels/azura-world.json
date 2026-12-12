@@ -1,0 +1,130 @@
+{
+ "id": "x:turcja:azura world",
+ "slug": "azura-world",
+ "name": "Azura World",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Riwiera Turecka",
+  "Avsallar"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/turecko/turecka-riviera/avsallar/azura-world/cf720_azura_world__3_.jpg",
+ "city": "Avsallar",
+ "intro": [
+  "Azura World to nowoczesny obiekt hotelowo-rezydencjalny położony w miejscowości Türkler koło Avsallar w regionie Alanya na Riwierze Tureckiej. Ten pięciogwiazdkowy kompleks został otwarty w 2025 roku i oferuje 188 pokoi w jednym sześciokondygnacyjnym budynku z windami.",
+  "Obiekt jest polecany głównie dla rodzin z dziećmi oraz par poszukujących nowoczesnego standardu i rozbudowanej infrastruktury wodnej. Dzięki bogatemu zapleczu rekreacyjnemu i formule Ultra All Inclusive goście znajdą tu warunki do aktywnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1 km od centrum Avsallar. Obiekt dysponuje prywatną plażą piaszczystą położoną blisko kompleksu, na której goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych. Odległość do lotniska w Antalyi wynosi około 100-103 km, a do portu lotniczego Gazipaşa około 69 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 188 pokoi w typach Deluxe, Superior oraz rodzinne. Każde pomieszczenie wyposażone jest w klimatyzację VRF, telewizor LCD, zestaw do parzenia kawy i herbaty, sejf, minibar, łazienkę z prysznicem, balkon oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotel działa w formule Ultra All Inclusive. Na terenie obiektu znajduje się restauracja główna serwująca posiłki w formie bufetu, restauracje à la carte oferujące dania kuchni międzynarodowej, śródziemnomorskiej i tureckiej oraz kilka barów, w tym przy basenie i na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się baseny zewnętrzne, aquapark ze zjeżdżalniami wodnymi oraz kryty basen, który jest podgrzewany. Miłośnicy aktywności mogą korzystać z w pełni wyposażonej siłowni, tenisa stołowego, rzutkó, sportów wodnych na plaży oraz centrum spa oferującego saunę, łaźnię turecką i masaże."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodziki, strefę dla dzieci oraz mini klub przeznaczony dla dzieci w wieku 4-12 lat. Ponadto w hotelu organizowane są codzienne animacje, programy rozrywkowe oraz mini disco."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i otwarcie w 2025 roku",
+  "Bogata infrastruktura wodna z aquaparkiem",
+  "Formuła Ultra All Inclusive z restauracjami à la carte",
+  "Prywatna piaszczysta plaża blisko obiektu"
+ ],
+ "cons": [
+  "Krótki czas funkcjonowania marki w tym kształcie",
+  "Możliwy tłok w szczycie sezonu",
+  "Spora odległość od lotniska w Antalyi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel posiada prywatną plażę piaszczystą zlokalizowaną blisko obiektu."
+  },
+  {
+   "q": "Jakie są odległości do najbliższych lotnisk?",
+   "a": "Odległość z lotniska w Antalyi wynosi około 100-103 km, a z lotniska w Gazipaşa około 69 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się aquapark ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodziki, strefę dla dzieci, mini klub dla dzieci w wieku 4-12 lat oraz animacje i mini disco."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Türkler, Cumhuriyet Cd. No:10, 07407 Alanya/Antalya",
+ "adultsOnly": false,
+ "airportKm": 103,
+ "airportName": "Antalya (AYT)",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "siłownia",
+  "basen kryty podgrzewany",
+  "baseny zewnętrzne",
+  "aquapark",
+  "mini klub",
+  "restauracje à la carte",
+  "bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Türkler / Avsallar",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2025,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "Pokoje typu Deluxe",
+  "Pokoje typu Superior",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 188,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.6032489,
+  "lon": 31.8081386,
+  "src": "osm"
+ },
+ "sources": [
+  "azuraworldhotel.com",
+  "google.com",
+  "mapy.com",
+  "azuraworld.net",
+  "azuradeluxe.com",
+  "booking.com",
+  "yandex.com"
+ ],
+ "updated": "2026-12-12"
+}

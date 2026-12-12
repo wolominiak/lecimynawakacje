@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:holiday club jardin amadores",
+ "slug": "holiday-club-jardin-amadores",
+ "name": "Holiday Club Jardin Amadores",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa Amadores"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-amadores/holiday-club-jardin-amadores/4457/a549346d8563ec50b663a-244.jpg",
+ "city": "Puerto Rico / Playa Amadores",
+ "intro": [
+  "Holiday Club Jardin Amadores to kameralny obiekt apartamentowy położony na wzgórzu z widokiem na zatokę Playa Amadores na Gran Canarii. Hotel ma charakter spokojnego miejsca z zabudową wbudowaną kaskadowo w zbocze i oferuje niezależny wypoczynek z dala od miejskiego zgiełku.",
+  "Obiekt jest odpowiedni dla par, osób szukających spokoju oraz rodzin z dziećmi, które cenią przestrzeń w pełni wyposażonych apartamentów. Goście mogą liczyć na wspaniałe widoki na Ocean Atlantycki oraz komfortowe warunki pobytu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na wzgórzu w miejscowości Puerto Rico de Gran Canaria, z widokiem na zatokę Playa Amadores. Odległość do publicznej, piaszczystej plaży wynosi około 1,5 km i wymaga pokonania drogi trwającej 15-20 minut spacerem zejściem ze zbocza. Odległość od lotniska na Gran Canarii to około 47-48 km, a do centrum Puerto Rico są 2-3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie kameralnego obiektu znajduje się 27 apartamentów z 1 lub 2 sypialniami oraz ekskluzywny penthouse z prywatnym basenem. Wszystkie pokoje posiadają w pełni wyposażoną kuchnię z płytą grzewczą, mikrofalówką i lodówką, salon z telewizorem, klimatyzację oraz łazienkę z hydromasażem lub jacuzzi. Standardem jest także przestronny taras lub balkon z widokiem na ocean."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 odkryty basen główny oraz wydzielona część dla dzieci z małą zjeżdżalnią wodną, podgrzewane w sezonie zimowym. Obiekt nie posiada klasycznego zaplecza SPA ani siłowni na miejscu, jednak goście mogą korzystać z siłowni, sauny i kortu do squasha w siostrzanym obiekcie Holiday Club Vista Amadores po drugiej stronie ulicy. Na terenie obiektu nie ma animacji ani mini klubu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie działa restauracja, taka jak La Vista, oraz bar lub snack bar serwujące dania kuchni lokalnej i europejskiej. Hotel funkcjonuje w formule aparthotelu z opcją samodzielnego przygotowywania posiłków w dobrze wyposażonych kuchniach apartamentów lub z wybranym pakietem wyżywienia, bez klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na Ocean Atlantycki z tarasów i balkonów",
+  "Duże, czyste i dobrze wyposażone apartamenty z kuchniami",
+  "Cicha i spokojna atmosfera sprzyjająca relaksowi",
+  "Podgrzewane w sezonie zimowym baseny"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu wymagające podejść lub transportu",
+  "Plaża oddalona o ok. 1,5 km, zejście zboczem",
+  "Brak animacji, mini klubu i klasycznego All Inclusive",
+  "Brak pełnego zaplecza SPA w głównym budynku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,5 km, co oznacza spacer trwający 15-20 minut w dół zbocza wzgórza."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Gran Canaria jest oddalony o około 47-48 km, a dojazd samochodem zajmuje 30-40 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku. Znajduje się tu jeden odkryty basen oraz wydzielona część dla dzieci z jedną zjeżdżalnią wodną."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich basen ze zjeżdżalnią oraz przestronne apartamenty, choć nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Calle Montaña Clara 3, 35130 Puerto Rico de Gran Canaria",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "basen podgrzewany",
+  "zjeżdżalnia wodna",
+  "restauracja",
+  "bar",
+  "kuchnia w apartamencie",
+  "jacuzzi / hydromasaż"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa Amadores",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1998,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament z 1 sypialnią",
+  "Apartament z 2 sypialniami",
+  "Penthouse z prywatnym basenem"
+ ],
+ "rooms": 27,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.79131666,
+  "lon": -15.71758333,
+  "src": "web"
+ },
+ "sources": [
+  "rci.co.za",
+  "clubmahindra.com",
+  "tripmasters.com",
+  "booking.com",
+  "expedia.com",
+  "7across.com",
+  "thomascook.com",
+  "holidayclubresorts.com"
+ ],
+ "updated": "2026-12-12"
+}

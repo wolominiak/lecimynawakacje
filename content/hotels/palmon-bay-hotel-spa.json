@@ -1,0 +1,127 @@
+{
+ "id": "x:czarnogora:palmon bay hotel and spa",
+ "slug": "palmon-bay-hotel-spa",
+ "name": "Palmon Bay Hotel & Spa",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Herceg Novi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/herceg-novi/palmon-bay-hotel-a-spa-pl/6833/686a6d789dd69f1da9fe01a091cd7bb8_6-244.jpg",
+ "city": "Herceg Novi",
+ "intro": [
+  "Palmon Bay Hotel & Spa to czterogwiazdkowy obiekt położony w Czarnogórze, w miejscowości Herceg Novi, konkretnie w dzielnicy Igalo. Hotel znajduje się bezpośrednio nad Zatoką Kotorską, tuż przy malowniczej nadmorskiej promenadzie.",
+  "Obiekt oferuje 204 nowoczesne pokoje i apartamenty. Jest to doskonały wybór dla par, osób szukających relaksu w strefie spa oraz rodzin z dziećmi ceniących bliskość morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy nadmorskiej promenadzie w dzielnicy Igalo, w odległości około 2 do 2,5 kilometra od ścisłego centrum Herceg Novi. Prywatna plaża hotelowa z betonowo-żwirowym dostępem oraz platformami do opalania znajduje się zaledwie kilka kroków od budynku. Goście mogą korzystać na niej z bezpłatnych parasoli i leżaków."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 204 pokoje i apartamenty w typach Standard, Superior oraz Suite o powierzchni od około 17 do 37 metrów kwadratowych. Każdy pokój wyposażony jest w klimatyzację, umeblowany balkon z widokiem na morze lub ląd i góry, telewizor z płaskim ekranem, łazienkę z prysznicem, suszarkę do włosów, sejf oraz minibar."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa główna restauracja bufetowa serwująca śniadania i obiadokolacje oraz restauracja á la carte Olive Terrace zlokalizowana na dachu. Do dyspozycji gości są również cztery bary: bar w lobby, bar przy basenie Lemon bar oraz bar na plaży. Standardowe oferty zazwyczaj obejmują śniadania i obiadokolacje lub same śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Kompleks basenowy obejmuje odkryty basen sezonowy wraz z basenem przy plaży oraz kryty basen z naturalną wodą mineralną. Hotel posiada także centrum SPA o powierzchni około 500 metrów kwadratowych z sauną fińską, sauną na podczerwień, łaźnią parową, jacuzzi, grotą solną i gabinetami masażu. Dla aktywnych przygotowano siłownię i centrum fitness."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość morza i prywatnej plaży",
+  "Bardzo dobre zaplecze SPA z wodą mineralną",
+  "Miła i profesjonalna obsługa",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Słabsza izolacja akustyczna w niektórych pokojach",
+  "Ograniczona przestrzeń wokół basenu zewnętrznego w szczycie sezonu",
+  "Brak rozbudowanego programu animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Prywatna plaża hotelowa znajduje się zaledwie kilka kroków od budynku, tuż przy kompleksie basenowym."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko w Tivat jest oddalone o około 25-27 km, a alternatywne lotnisko w Dubrowniku o około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi, choć nie posiada rozbudowanego mini klubu ani masowych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Sava Ilića 7, 85347 Igalo, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "siłownia",
+  "basen kryty",
+  "basen odkryty",
+  "jacuzzi",
+  "sauna",
+  "parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Igalo",
+ "bars": 4,
+ "beachDistanceM": 10,
+ "beachType": "betonowo-żwirowa",
+ "centerKm": 2.25,
+ "goodFor": [
+  "pary",
+  "aktywiści",
+  "rodziny z dziećmi",
+  "klienci biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Suite"
+ ],
+ "rooms": 204,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4533,
+  "lon": 18.5178,
+  "src": "web"
+ },
+ "sources": [
+  "palmonbayspa.com",
+  "trip.com",
+  "davesontheroad.com",
+  "booking.com",
+  "hercegnovi.travel",
+  "expedia.com",
+  "panacomp.net"
+ ],
+ "updated": "2026-12-12"
+}

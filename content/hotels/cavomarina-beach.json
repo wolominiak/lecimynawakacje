@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:cavomarina beach",
+ "slug": "cavomarina-beach",
+ "name": "Cavomarina Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Kavos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/kavos/cavomarina-beach-pl/5818/3164dcb7a66a9c2c39f01-244.jpg",
+ "city": "Kavos",
+ "intro": [
+  "Cavomarina Beach to hotel zlokalizowany w południowej części wyspy Korfu, w miejscowości Kavos. Obiekt leży bezpośrednio przy piaszczystej plaży i tuż obok głównego deptaka, oferując dogodne warunki do wypoczynku.",
+  "Jest to kameralny obiekt przeznaczony wyłącznie dla osób dorosłych (adults only). Hotel dysponuje niespełna 90 pokojami i stanowi dobre miejsce dla par oraz znajomych szukających połączenia relaksu z bliskością lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej strefie plażowej, do której można dojść w kilka kroków. Dla gości przygotowano tam bezpłatne leżaki oraz parasole. Odległość do centrum Kavos wynosi zaledwie 100-200 metrów, co zapewnia łatwy dostęp do głównego deptaka."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 87-88 pokoi mieszczących się w budynku głównym oraz budynkach przyległych. Dostępne są warianty standardowe i superior, pokoje typu swim-up z bezpośrednim dostępem do basenu oraz ekskluzywne penthouses. Każde pomieszczenie wyposażono w klimatyzację, prywatną łazienkę, balkon lub taras, telewizor oraz lodówkę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano basen główny oraz basen typu infinity z widokiem na morze. Na terenie obiektu działa zewnętrzna siłownia ulokowana na dachu oraz strefa spa oferująca masaże. Goście mogą bezpłatnie korzystać z sieci Wi-Fi w całym hotelu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja Venus Beach Restaurant & Bar, która serwuje posiłki w formule głównej oraz a la carte. Dostępny jest także bar oferujący napoje. W zależności od wybranej oferty, pakiety obejmują śniadania lub inne opcje wyżywienia."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia lokalizacja przy prywatnej piaszczystej plaży",
+  "Bliskość tętniącego życiem centrum Kavos",
+  "Formuła tylko dla dorosłych zapewniająca spokój",
+  "Pokoje z bezpośrednim dostępem do basenu"
+ ],
+ "cons": [
+  "Sporadyczne drobne usterki techniczne w pokojach",
+  "Brak zjeżdżalni i aquaparku",
+  "Ograniczona liczba restauracji na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej piaszczystej plaży, wystarczy kilka kroków."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Korfu wynosi około 48-50 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, jest to obiekt typu adults only, przeznaczony wyłącznie dla dorosłych."
+  },
+  {
+   "q": "Czy na miejscu jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, w obiekcie nie ma zjeżdżalni ani aquaparku."
+  }
+ ],
+ "address": "Kavos, Lefkimmi, 490 80 Korfu, Grecja",
+ "adultsOnly": true,
+ "airportKm": 49,
+ "airportName": "Międzynarodowe lotnisko na Korfu",
+ "amenities": [
+  "Wi-Fi",
+  "Plaża",
+  "Basen infinity",
+  "Siłownia",
+  "Spa",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kavos",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.15,
+ "goodFor": [
+  "pary",
+  "znajomi",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje superior",
+  "pokoje swim-up",
+  "penthouses"
+ ],
+ "rooms": 88,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.3853422,
+  "lon": 20.1147049,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "broadwaytravel.com",
+  "expedia.com",
+  "booking.com",
+  "hotels.com",
+  "galaxy.tf",
+  "google.gr",
+  "cavomarina.com"
+ ],
+ "updated": "2026-12-12"
+}

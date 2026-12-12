@@ -1,0 +1,128 @@
+{
+ "id": "x:wlochy:royal continental",
+ "slug": "royal-continental",
+ "name": "Royal Continental",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/neapol/royal-continental/925f853c32015d845d63e.jpg",
+ "city": "Neapol",
+ "intro": [
+  "Hotel Royal Continental to czterogwiazdkowy obiekt o charakterze miejskim i biznesowo-turystycznym, zlokalizowany we Włoszech w regionie Kampania. Położony jest w nadmorskiej dzielnicy Lungomare w Neapolu, bezpośrednio nad Zatoką Neapolityńską i naprzeciwko zabytkowego zamku Castel dell'Ovo.",
+  "Obiekt jest polecany szczególnie dla par, miłośników zwiedzania oraz osób podróżujących służbowo. Dzięki swojej lokalizacji stanowi doskonałą bazę wypadową do poznawania uroków miasta i okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się przy nadmorskiej promenadzie, z widokiem na zamek Castel dell'Ovo. Odległość od międzynarodowego lotniska w Neapolu wynosi około 10-12 km. Obiekt usytuowany jest w strefie nadmorskiej, zaledwie kilka minut drogi pieszo od głównych placów i punktów centralnych miasta."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Kompleks oferuje blisko 400 pokoi i apartamentów w wariantach Classic, Plus, Superior oraz Deluxe, Executive i Suites. Wiele z nich posiada balkon oraz widok na morze. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem lub wanną, sejf oraz minibar."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja panoramiczna serwująca dania kuchni lokalnej, sala śniadaniowa z widokiem na zamek, bar koktajlowy oraz lodówarko-cukiernia. Formy wyżywienia zazwyczaj ograniczają się do śniadań lub opcji ze śniadaniem i obiadokolacją, ponieważ hotel nie oferuje klasycznego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest sezonowy basen na dachu z widokiem na zatokę. Hotel zapewnia również dostęp do zaplecza fitness oraz siłowni. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Doskonała, prestiżowa lokalizacja nad samym morzem",
+  "Wspaniałe widoki z dachu i wybranych pokoi",
+  "Pomocny personel",
+  "Urozmaicone śniadania"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "Mankamenty związane z miejskim zgiełkiem",
+  "Mniejszy metraż pokoi standardowych",
+  "Brak bezpośredniego dostępu do typowej plaży resortowej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Obiekt leży bezpośrednio nadmorską promenadą. Nie ma tu bezpośredniego dostępu do typowej plaży resortowej, jest to okolica miejska z dostępem do brzegu morza i pobliskich miejskich platform kąpielowych."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Hotel znajduje się około 10-12 km od międzynarodowego lotniska w Neapolu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt dysponuje jedynie sezonowym basenem na dachu i nie posiada aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter miejski i biznesowo-turystyczny i nie posiada rozbudowanego zaplecza animacyjnego dla dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Via Partenope 38/44, 80121 Napoli",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Lotnisko Neapol-Capodichino",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Lungomare",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "miejska",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "miłośnicy zwiedzania",
+  "podróże służbowe"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Plus",
+  "Superior",
+  "Deluxe",
+  "Executive",
+  "Suites"
+ ],
+ "rooms": 400,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.8302503,
+  "lon": 14.2469282,
+  "src": "osm"
+ },
+ "sources": [
+  "royalcontinental.it",
+  "mapy.com",
+  "maptons.com",
+  "booking.com",
+  "trip.com",
+  "gate1travel.com",
+  "youtube.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-12"
+}

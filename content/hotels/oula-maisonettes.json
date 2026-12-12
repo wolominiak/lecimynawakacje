@@ -1,0 +1,135 @@
+{
+ "id": "x:grecja:oula maisonettes",
+ "slug": "oula-maisonettes",
+ "name": "Oula Maisonettes",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Kavos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/kavos/oula-maisonettes/8879/9b5daa19747e169fadda8-244.JPG",
+ "city": "Kavos",
+ "intro": [
+  "Oula Maisonettes to kameralny aparthotel położony w miejscowości Kavos w południowej części wyspy Korfu w Grecji. Obiekt oferuje 46 pokoi i domków z aneksami kuchennymi, zapewniając spokojniejszą atmosferę z dala od nocnego zgiełku centrum.",
+  "Hotel jest przyjazny rodzinom i polecany głównie parom oraz osobom szukającym wypoczynku w pobliżu rozrywkowej okolicy. Na miejscu do dyspozycji gości jest basen zewnętrzny, restauracja oraz bar."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Kokkinia w miejscowości Kavos, około 1 km od jej ścisłego centrum, do którego można dojść w około 10 minut spacerem. Odległość od najbliższej publicznej, piaszczystej plaży Kavos wynosi około 900 metrów, natomiast do plaży Arkoudillas jest około 2,7 km. Leżaki i parasole na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 46 pokoi, w tym apartamenty i domki typu maisonettes oraz pokoje standardowe z prywatnymi, umeblowanymi patio. W każdym pokoju znajduje się aneks kuchenny wyposażony m.in. w dużą lodówkę, płytę grzewczą i czajnik elektryczny. Standardowe wyposażenie obejmuje także klimatyzację, telewizor z płaskim ekranem oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt oferuje pobyty bez wyżywienia lub ze śniadaniami. Na terenie znajduje się restauracja serwująca dania kuchni śródziemnomorskiej. Do dyspozycji gości są również bar przy basenie oraz snack bar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 sezonowy basen zewnętrzny z jacuzzi. Strefa wellness obejmuje saunę, a dla gości przygotowano także salę gier. W obiekcie nie ma aquaparku ani dedykowanych animacji."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest polecany głównie parom oraz osobom szukającym spokojniejszego wypoczynku w pobliżu rozrywkowego centrum Kavos. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje rodziny z dziećmi."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera z dala od nocnego zgiełku",
+  "Czysty basen zewnętrzny z jacuzzi",
+  "Pokoje z aneksami kuchennymi",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru",
+  "Skromniejsze wyposażenie części wnętrz",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od publicznej plaży Kavos wynosi około 900 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Korfu wynosi około 30-45 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest natomiast basen zewnętrzny z jacuzzi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, choć nie prowadzi dedykowanych animacji i oferuje pokój gier."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Jak daleko jest do centrum miasta?",
+   "a": "Do ścisłego centrum miejscowości Kavos jest około 1 km, co odpowiada 10 minutom spaceru."
+  }
+ ],
+ "address": "Oula Maisonettes, Kavos, 49080, Grecja",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Port lotniczy Korfu im. Ioannisa Kapodistriasa",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "jacuzzi",
+  "sauna",
+  "restauracja",
+  "bar przy basenie",
+  "snack bar",
+  "sala gier",
+  "aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kokkinia",
+ "bars": 2,
+ "beachDistanceM": 900,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokojniejszego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty/domki (maisonettes) z prywatnym patio i aneksami kuchennymi",
+  "Pokoje standardowe z aneksami kuchennymi, klimatyzacją i łazienką"
+ ],
+ "rooms": 46,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.377644,
+  "lon": 20.11248,
+  "src": "web"
+ },
+ "sources": [
+  "agoda.com",
+  "nedatours.com",
+  "guestreservations.com",
+  "corfugreecehotels.com",
+  "kayak.com",
+  "korfuhotels.com",
+  "expedia.com",
+  "google.com"
+ ],
+ "updated": "2026-12-12"
+}

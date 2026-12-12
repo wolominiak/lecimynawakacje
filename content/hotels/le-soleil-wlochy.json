@@ -1,0 +1,126 @@
+{
+ "id": "x:wlochy:le soleil",
+ "slug": "le-soleil-wlochy",
+ "name": "Le Soleil",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Riwiera Wenecka"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/severni-jadranske-pobrezi/lido-di-jesolo/le-soleil/a4df21bec2b9d77c47a70.jpg",
+ "city": "Lido di Jesolo",
+ "intro": [
+  "Hotel Le Soleil to czterogwiazdkowy obiekt o długiej tradycji, otwarty w 1968 roku, zlokalizowany w miejscowości Lido di Jesolo na Riwierze Weneckiej we Włoszech. Usytuowany jest w dzielnicy Porto di Piave Vecchia, bezpośrednio przy szerokiej, piaszczystej plaży oraz w pobliżu deptaku i Piazza Aurora.",
+  "Obiekt dysponuje 174 pokojami i jest polecany zarówno dla par, jak i dla rodzin z dziećmi. Dzięki bliskości centrum oraz bogatemu zapleczu rekreacyjnemu stanowi wygodną bazę wypadową do zwiedzania regionu i odpoczynku nad morzem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej, piaszczystej plaży, która jest prywatna, a serwis plażowy bywa dodatkowo płatny lub zależny od oferty. W najbliższej okolicy znajduje się deptak, centrum oraz strefa handlowa z licznymi sklepami i kawiarniami. Najbliższe lotnisko w Wenecji jest oddalone o około 35 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 174 pokoi w różnych wariantach, takich jak standardowe, deluxe, prestige czy rodzinne. Wszystkie pomieszczenia są klimatyzowane i wyposażone w minibar, telewizor satelitarny, sejf, łazienkę z prysznicem i bidetem oraz prywatny balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja z tarasem i widokiem na morze, serwująca dania kuchni włoskiej i międzynarodowej. Codzienne śniadania podawane są w formie bogatego bufetu. Goście mogą również korzystać z barów, w tym z baru przy basenie oraz baru typu lounge."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt oferuje trzy baseny zewnętrzne, pełnozakresowe SPA z masażami i zabiegami, a także siłownię. Dodatkowo goście mogą bezpłatnie korzystać z wypożyczalni rowerów oraz darmowego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość piaszczystej plaży",
+  "Bardzo dobre i urozmaicone śniadania",
+  "Wysoki poziom czystości",
+  "Bogate zaplecze SPA i basenowe",
+  "Bliskość centrum i sklepów"
+ ],
+ "cons": [
+  "Ograniczenia i trudności z miejscami parkingowymi",
+  "Płatny serwis plażowy w zależności od oferty",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Wenecja-Marco Polo (VCE), oddalony o około 35 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, hotel oferuje trzy baseny zewnętrzne, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany zarówno dla par, jak i dla rodzin z dziećmi."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Via Treviso 3, 30016 Jesolo (VE), Włochy",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Port lotniczy Wenecja-Marco Polo (VCE)",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "siłownia",
+  "wypożyczalnia rowerów",
+  "baseny zewnętrzne",
+  "restauracja",
+  "bary"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Porto di Piave Vecchia / Lido Ovest",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1968,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "standardowe",
+  "deluxe",
+  "prestige",
+  "rodzinne"
+ ],
+ "rooms": 174,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 45.4927172,
+  "lon": 12.6117616,
+  "src": "osm"
+ },
+ "sources": [
+  "youtube.com",
+  "jesolobeach.com",
+  "plugshare.com",
+  "booking.com",
+  "broadwaytravel.com",
+  "hotellesoleil.it",
+  "expedia.com",
+  "hotelsone.com"
+ ],
+ "updated": "2026-12-12"
+}

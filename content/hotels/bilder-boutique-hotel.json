@@ -1,0 +1,119 @@
+{
+ "id": "x:hiszpania:bilder boutique hotel",
+ "slug": "bilder-boutique-hotel",
+ "name": "Bilder Boutique Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Bilbao i okolice",
+  "Bilbao"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/bilbao/bilbao/bilder-boutique-hotel/521e08f266689d5d0301c.jpg",
+ "city": "Bilbao",
+ "intro": [
+  "Bilder Boutique Hotel położony jest w Hiszpanii, w Bilbao, w dzielnicy Casco Viejo na Starym Mieście. Obiekt znajduje się w ścisłym centrum historycznym, co czyni go doskonałą bazą wypadową do zwiedzania miasta.",
+  "Ten miejski hotel butikowy oferuje 39 pokoi i ma charakter kameralny. Jest polecany głównie dla par oraz osób podróżujących turystycznie lub służbowo na krótkie pobyty."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel znajduje się pod adresem Posta Kalea 3 w Bilbao, w dzielnicy Casco Viejo. Odległość od najbliższego lotniska w Bilbao wynosi około kilkunastu kilometrów. Z uwagi na miejski charakter lokalizacji obiekt nie leży przy plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 39 klimatyzowanych pokoi. W każdym z nich znajduje się telewizor Smart TV, wysokiej jakości pościel oraz prywatna łazienka z prysznicem, suszarką do włosów i bezpłatnym zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja La Palma oraz kawiarnia lub bar. Wyżywienie oferowane jest zazwyczaj w formie śniadań na zamówienie z opcją dokupienia. Hotel nie posiada formuły all inclusive."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "Goście mogą korzystać z darmowego Wi-Fi na terenie obiektu. Hotel nie posiada basenów, aquaparku, strefy spa, profesjonalnej siłowni ani animacji. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, ale nie ma też specjalnych udogodnień dla dzieci."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w sercu Starego Miasta",
+  "Nowoczesny design i wysoka czystość",
+  "Pomocna obsługa",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Brak własnego parkingu przy budynku (konieczność korzystania z parkingu publicznego)",
+  "Brak basenów i strefy spa",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel ma charakter miejski i nie podano informacji o bliskości plaży."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska w Bilbao wynosi około kilkunastu kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, hotel nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji, ponieważ jest to obiekt o charakterze miejskim i butikowym."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Posta Kalea 3 (Calle Correo 3), 48005 Bilbao, Bizkaia",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Bilbao Airport",
+ "amenities": [
+  "darmowe Wi-Fi",
+  "klimatyzacja",
+  "restauracja",
+  "bar",
+  "pokoje dla niepalących"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Casco Viejo",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "krótkie pobyty miejskie",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje klimatyzowane z prywatną łazienką, telewizorem Smart TV i bezpłatnym zestawem kosmetyków"
+ ],
+ "rooms": 39,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.25946,
+  "lon": -2.9234301,
+  "src": "osm"
+ },
+ "sources": [
+  "bilderhotel.com",
+  "google.com.ng",
+  "skyscanner.com",
+  "booking.com",
+  "wanderlog.com"
+ ],
+ "updated": "2026-12-12"
+}

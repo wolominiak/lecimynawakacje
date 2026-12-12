@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:cm mallorca palace",
+ "slug": "cm-mallorca-palace",
+ "name": "Cm Mallorca Palace",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Sa Coma"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/sa-coma/cm-mallorca-palace-pl/1624/94ca11_imageconverter-244.jpg",
+ "city": "Sa Coma",
+ "intro": [
+  "Hotel Cm Mallorca Palace leży w miejscowości Sa Coma na wschodnim wybrzeżu Majorki. Obiekt znajduje się w pobliżu nadmorskiej promenady oraz rezerwatu Punta de n'Amer, w centrum miasteczka blisko sklepów i restauracji.",
+  "Jest to kameralny obiekt o charakterze Adults Only, przeznaczony wyłącznie dla dorosłych. Oferuje spokojną atmosferę, spa oraz wysoki standard obsługi, dzięki czemu jest polecany przede wszystkim dla par."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest położony około 200 do 250 metrów od publicznej, piaszczystej plaży Playa de Sa Coma, do której można dojść w 2 do 3 minut spacerem. Wejście do wody jest łagodne, jednak plaża nie jest prywatna i leżaki oraz parasole są na niej płatne. Odległość od lotniska w Palma de Mallorca wynosi około 60 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 114 pokoi mieszczących się w niskim budynku z wewnętrznym patio. W ofercie znajdują się pokoje dwuosobowe Double lub Twin, pokoje Superior oraz suity. Każdy pokój wyposażony jest w klimatyzację, telewizję satelitarną, telefon, sejf, łazienkę z suszarką do włosów, minibar oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu z show-cookingiem oraz restauracja a la carte specjalizująca się w daniach mięsnych. Dostępne są również bary, w tym bar przy basenie. W zależności od wybranej oferty można wykupić opcję ze śniadaniami, śniadaniami i obiadokolacjami HB lub pakiet All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu w formie laguny otoczonego ogrodem oraz z jednego basenu krytego, który bywa podgrzewany w określonych okresach. Hotel nie posiada aquaparku ani zjeżdżalni. Rozrywka obejmuje spokojne animacje, muzykę na żywo oraz występy wieczorne."
+  },
+  {
+   "title": "Spa i sport",
+   "text": "Obiekty sportowe i relaksacyjne obejmują pełnowymiarową strefę Wellness i Spa z sauną, łaźnią turecką, salonem urody i gabinetem masażu, a także siłownię. Na terenie całego obiektu można korzystać z bezpłatnego połączenia Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Wysoka czystość w całym obiekcie",
+  "Smaczne i urozmaicone posiłki",
+  "Kameralna i spokojna atmosfera dla dorosłych",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Ograniczona liczba leżaków przy basenie w sezonie",
+  "Płatne leżaki i parasole na plaży",
+  "Płatny minibar w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200 - 250 metrów od hotelu, co zajmuje pieszo około 2 - 3 minuty."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość z lotniska w Palma de Mallorca do hotelu wynosi około 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla dorosłych (Adults Only, zazwyczaj od 16. roku życia) i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenida Ses Savines 148, 07560 Sa Coma, Majorka",
+ "adultsOnly": true,
+ "airportKm": 60,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Basen odkryty"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "wschodnie wybrzeże",
+ "bars": 2,
+ "beachDistanceM": 225,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje typu Superior",
+  "Suity"
+ ],
+ "rooms": 114,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5845,
+  "lon": 3.3768,
+  "src": "web"
+ },
+ "sources": [
+  "thomascook.com",
+  "expedia.com",
+  "hotels.com",
+  "mitmagazine.co.uk",
+  "booking.com",
+  "agoda.com",
+  "cmhotels.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-12"
+}

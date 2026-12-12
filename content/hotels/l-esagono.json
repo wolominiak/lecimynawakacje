@@ -1,0 +1,127 @@
+{
+ "id": "x:wlochy:l esagono",
+ "slug": "l-esagono",
+ "name": "L'esagono",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia",
+  "San Teodoro/Puntaldia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/san-teodoro-puntaldia/lesagono/6580/60_imageconverter-php-244.jpg",
+ "city": "San Teodoro",
+ "intro": [
+  "Hotel L'esagono położony jest na Sardynii w miejscowości San Teodoro, w malowniczej zatoce Cala d'Ambra. Obiekt znajduje się bezpośrednio przy plaży i oferuje rozłożysty, zielony teren ogrodowy z pokojami posiadającymi niezależne wejścia.",
+  "Obiekt jest polecany dla par oraz osób szukających spokoju i bliskości natury, które jednocześnie cenią sobie dogodny dostęp do miejskiej infrastruktury. Hotel nie jest obiektem tylko dla dorosłych i zapewnia kameralną atmosferę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy piaszczystej plaży, która miejscami zawiera kamienie i algi. Na miejscu dostępna jest strefa hotelowa z leżakami i parasolami. Do centrum San Teodoro można dojść w około 10-15 minut spacerem."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Pokoje posiadają niezależne wejścia, często z małym ogródkiem. W wyposażeniu znajduje się klimatyzacja, prywatna łazienka z prysznicem i suszarką, telewizor LED z satelitą, mała lodówka, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja à la carte z widokiem na morze serwująca dania kuchni śródziemnomorskiej i lokalnej. Goście mogą korzystać także z baru oraz baru plażowego. Dostępne są oferty ze śniadaniami lub śniadaniami i obiadokolacjami bez opcji All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa zewnętrzne baseny: większy z widokiem na morze i leżakami oraz mniejszy z hydromasażem. Dostępna jest również strefa spa z sauną, łaźnią turecką, wanną z hydromasażem i gabinetami masażu. Miłośnicy aktywności mogą wypożyczyć kajaki lub deski SUP."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano dedykowaną strefę z placem zabaw. Obiekt oferuje przyjazną przestrzeń w otoczeniu ogrobu odpowiednią dla rodzin."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja tuż przy plaży",
+  "Bliskość centrum San Teodoro",
+  "Urokliwy ogród i strefa spa",
+  "Smaczna kuchnia i miła obsługa"
+ ],
+ "cons": [
+  "Kamienie i algi na fragmencie plaży",
+  "Dojście do centrum prowadzi pod górę",
+  "Możliwość hałasu z pobliskiego klubu nocnego w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, wystarczy zaledwie kilka kroków, aby do niej dojść."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Olbia jest oddalony o około 29 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, ale oferuje dwa zewnętrzne baseny, w tym jeden z widokiem na morze, a drugi z hydromasażem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany rodzinom z dziećmi i posiada dla nich plac zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne bezpłatnie."
+  }
+ ],
+ "address": "Via Cala D'Ambra 141, 07052 San Teodoro (OT), Włochy",
+ "adultsOnly": false,
+ "airportKm": 29,
+ "airportName": "Port lotniczy Olbia (Costa Smeralda)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "spa",
+  "bar",
+  "restauracja",
+  "plac zabaw",
+  "wypożyczalnia kajaków"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cala d'Ambra",
+ "bars": 2,
+ "beachDistanceM": 10,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1969,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje z niezależnym wejściem, klimatyzacją, prywatną łazienką z prysznicem i suszarką, telewizorem LED, małą lodówką, sejfem i Wi-Fi."
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.7699736,
+  "lon": 9.6825219,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelesagono.com",
+  "google.com",
+  "trivago.it",
+  "myhotels.sa",
+  "booking.com",
+  "infosanteodoro.com",
+  "snaptrip.com"
+ ],
+ "updated": "2026-12-12"
+}

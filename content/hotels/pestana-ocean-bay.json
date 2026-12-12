@@ -1,0 +1,124 @@
+{
+ "id": "x:portugalia:pestana ocean bay",
+ "slug": "pestana-ocean-bay",
+ "name": "Pestana Ocean Bay",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/funchal/pestana-ocean-bay-pl/5787/ef4790451c6292c096b0ba6b27ba766e_1-244.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Pestana Ocean Bay to czterogwiazdkowy hotel położony w portugalskim Funchal na Maderze, w dzielnicy Sao Martinho. Obiekt usytuowany jest bezpośrednio przy plaży Praia Formosa i oferuje widoki na ocean ze wszystkich pokoi.",
+  "Hotel o kameralnym charakterze jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku w formule All Inclusive blisko oceanu. Obiekt zapewnia dogodne warunki do relaksu, łącząc bliskość natury z łatwym dostępem do miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży Praia Formosa, oddalonej o zaledwie kilkadziesiąt metrów. Jest to publiczna, piaszczysto-zwirowa plaża z ciemnym, wulkanicznym piaskiem oraz otoczeniem skał. Leżaki i parasole na plaży sa platne. Obiekt znajduje się około 4 do 4.5 km od centrum Funchal, do którego kursuje bezpłatny bus hotelowy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W siedmiopiętrowym budynku głównym znajduje się ponad 200 pokoi, w tym typy Studio oraz Suity Junior. Wszystkie jednostki mieszkalne posiadają balkon oraz widok na ocean. Wyposażenie obejmuje łazienkę z wanną lub prysznicem, telewizję kablową, telefon, sejf, małą lodówkę oraz aneks kuchenny."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest jedna restauracja główna serwująca posiłki w formie bufetu oraz dwa bary, w tym bar przy basenie oraz pub Arlequim. Formuła All Inclusive obejmuje śniadania, lunche, kolacje, przekąski, lody oraz lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen dla dorosłych z wydzieloną częścią z jacuzzi oraz brodzik dla dzieci. Goście mogą korzystać ze strefy wellness z sauną i łaźnią turecką, siłowni, placu zabaw oraz pokoju gier z bilardem i tenisem stołowym. W hotelu organizowane są lekkie animacje oraz muzyka na żywo."
+  }
+ ],
+ "pros": [
+  "Położenie tuż przy plaży rzadko spotykane na Maderze",
+  "Widoki na ocean ze wszystkich pokoi",
+  "Bezpłatny bus do centrum Funchal",
+  "Formuła All Inclusive"
+ ],
+ "cons": [
+  "Nieco przestarzały wystrój wnętrz",
+  "Tłoczno w restauracji bufetowej w godzinach szczytu",
+  "Plaża jest publiczna, a leżaki na niej są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Praia Formosa znajduje się zaledwie kilka kroków od hotelu, w odległości około 50-100 metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z portu lotniczego na Maderze wynosi około 23 do 24 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, do dyspozycji jest jeden basen zewnętrzny i brodzik."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Hotel oferuje brodzik oraz plac zabaw, jednak jest polecany głównie dla par i osób szukających spokoju."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Rua Praia Formosa, 9000-275 Funchal",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Cristiano Ronaldo Airport",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Brodzik",
+  "Spa i sauna",
+  "Siłownia",
+  "Wi-Fi",
+  "Bezpłatny bus do centrum",
+  "Restauracja",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "São Martinho",
+ "bars": 2,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 4.2,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "pools": 1,
+ "privateBeach": false,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio Classic Sea View",
+  "Studio Superior Sea View",
+  "Junior Suite"
+ ],
+ "rooms": 218,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.6382557,
+  "lon": -16.9491053,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "oyster.com",
+  "onthebeach.ie",
+  "mapy.com",
+  "teetimes.pt",
+  "travelweekly.com",
+  "hotels.com",
+  "easemytrip.com"
+ ],
+ "updated": "2026-12-12"
+}

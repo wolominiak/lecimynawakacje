@@ -1,0 +1,121 @@
+{
+ "id": "x:grecja:santa helena",
+ "slug": "santa-helena",
+ "name": "Santa Helena",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Ixia i Ialyssos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/ixia-a-ialyssos/santa-helena/9909/40652cabd4971505cdf0f-244.jpg",
+ "city": "Ialyssos",
+ "intro": [
+  "Hotel Santa Helena to kameralny obiekt położony na wyspie Rodos, w miejscowości Ialyssos w Grecji, pod adresem Filerimou 52. Prowadzony przez rodzinę obiekt dysponuje łącznie 22 pokojami rozłożonymi na dwóch kondygnacjach i ma status tylko dla dorosłych, z ograniczeniem wiekowym zazwyczaj od 14 lat.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób szukających spokoju i dobrej bazy wypadowej do zwiedzania całej wyspy. Ze względu na swoje położenie na uboczu, podczas pobytu zalecany jest wynajem samochodu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 1,5 do 2 kilometrów od centrum Ialyssos. Najbliższe międzynarodowe lotnisko na Rodos oddalone jest o około 6 kilometrów. Publiczna plaża piaszczysto-żwirowa lub żwirowa znajduje się około 1,4 do 2,3 kilometra od obiektu i hotel nie posiada własnej plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu superior oraz suity junior. Wszystkie pomieszczenia są wyposażone w klimatyzację, łazienkę, telewizor, lodówkę, bezpłatne Wi-Fi, zestaw do parzenia kawy i herbaty oraz balkon lub taras z widokiem na ogród lub basen."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna, w której serwowane są śniadania kontynentalne lub bufetowe. Do dyspozycji gości pozostaje także bar przy basenie oraz kawiarnia lub bar przekąskowy. Hotel nie funkcjonuje w formule all inclusive i oferuje zazwyczaj wyłącznie śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego odkrytego basenu ze słodką wodą oraz otaczającego go tarasu słonecznego. Obiekt nie posiada zjeżdżalni, aquaparku, krytego basenu, siłowni, strefy spa ani żadnych animacji."
+  }
+ ],
+ "pros": [
+  "Miła, rodzinna obsługa",
+  "Spokojna atmosfera i czystość",
+  "Smaczne śniadania",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Duża odległość od plaży i centrum",
+  "Brak typowej infrastruktury kurortowej",
+  "Brak formuły all inclusive",
+  "Konieczność wynajmu samochodu do wygodnego zwiedzania"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,4 do 2,3 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 6 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel posiada status tylko dla dorosłych, z ograniczeniem wiekowym zazwyczaj od 14 lat."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Filerimou 52, 85101 Ialyssos, Rodos",
+ "adultsOnly": true,
+ "airportKm": 6,
+ "airportName": "Międzynarodowy port lotniczy Rodos (Diagoras - RHO)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ixia/Ialyssos",
+ "bars": 2,
+ "beachDistanceM": 1850,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "aktywnie zwiedzający",
+  "szukający spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje superior z klimatyzacją, łazienką, balkonem lub tarasem, widokiem na ogród lub basen, telewizorem, lodówką, Wi-Fi i zestawem do kawy/herbaty",
+  "suity junior z klimatyzacją, łazienką, balkonem lub tarasem, widokiem na ogród lub basen, telewizorem, lodówką, Wi-Fi i zestawem do kawy/herbaty"
+ ],
+ "rooms": 22,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4060053,
+  "lon": 28.1512142,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelsnest.com",
+  "santahelenahotel.gr",
+  "booking.com",
+  "hotels.com",
+  "google.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-12"
+}

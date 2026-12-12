@@ -1,0 +1,128 @@
+{
+ "id": 270596,
+ "slug": "hyatt-regency-taghazout",
+ "name": "Hyatt Regency Taghazout",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir",
+  "Taghazout"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hyatt-regency-taghazout-plaza-teren-hotelu-obiekt-1837047758-570-428.jpg",
+ "city": "Taghazout",
+ "intro": [
+  "Hyatt Regency Taghazout to nowoczesny, pięciogwiazdkowy hotel otwarty w 2021 roku, położony w malowniczej zatoce Taghazout Bay w Maroku, niedaleko Agadiru. Obiekt oferuje elegancką architekturę, wysoką jakość obsługi oraz spokojną okolicę sprzyjającą relaksowi blisko natury.",
+  "Hotel jest polecany dla par, rodzin z dziećmi, a także miłośników golfa i surfingu. Stanowi doskonałą bazę wypadową do odkrywania uroków regionu, łącząc komfortowe warunki pobytu z szeroką ofertą aktywności sportowych i rekreacyjnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Taghazout Bay przy drodze Route d'Essaouira, w pobliżu pola golfowego Tazegzout oraz ok. 17 km na północ od centrum Agadiru. Piaszczysta plaża oddalona jest o około 1,5 do 2 km od obiektu, a goście mogą skorzystać z bezpłatnego hotelowego busa. Okolica znana jest ze świetnych warunków do uprawiania sportów wodnych i surfingu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 190 nowoczesnych pokoi zlokalizowanych w 5-piętrowym budynku głównym oraz wybrane apartamenty z prywatnymi basenami. Pokoje oferują widok na ocean lub ogród i są wyposażone w klimatyzację, Smart TV, minibar, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 3 baseny zewnętrzne, w tym basen dedykowany dzieciom. Hotel nie posiada klasycznego aquaparku ze zjeżdżalniami, ale zapewnia bogatą ofertę sportową, obejmującą m.in. zajęcia z jogi, pilatesu, korty tenisowe oraz padel. Goście mogą również korzystać z całodobowej siłowni i luksusowego centrum SPA."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Gastronomia obejmuje kilka restauracji serwujących różnorodne dania oraz bary, w tym bar przy basenie i na plaży. Dostępne są oferty ze śniadaniami lub z możliwością dokupienia obiadów i kolacji, przy czym hotel nie stosuje klasycznej formuły All Inclusive znanej z masowych kurortów."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoki standard",
+  "Urozmaicone posiłki",
+  "Spokojna okolica blisko pola golfowego",
+  "Bezpłatny transport na plażę"
+ ],
+ "cons": [
+  "Plaża oddalona od hotelu, wymagany dojazd busem",
+  "Wyższe ceny usług na miejscu",
+  "Brak tradycyjnej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża jest oddalona o około 1,5 do 2 km, a hotel zapewnia dla gości bezpłatny bus."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do międzynarodowego lotniska w Agadirze wynosi około 40 do 43 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, oferuje natomiast 3 baseny zewnętrzne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom, oferuje miniklub dla dzieci oraz basen dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Route d'Essaouira (Km 17), Taghazout Bay, Maroko",
+ "adultsOnly": false,
+ "airportKm": 41.5,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "baseny zewnętrzne",
+  "SPA",
+  "siłownia",
+  "korty tenisowe",
+  "miniklub",
+  "Wi-Fi",
+  "bus na plażę",
+  "restauracje i bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Taghazout Bay",
+ "bars": 3,
+ "beachDistanceM": 1750,
+ "beachType": "piaszczysta",
+ "centerKm": 17,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "fani surfingu",
+  "miłośnicy golfa"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2021,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z widokiem na ocean lub ogród",
+  "Executive Suites",
+  "Terrace Suites z opcjonalnymi prywatnymi basenami"
+ ],
+ "rooms": 190,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.5317602,
+  "lon": -9.6938101,
+  "src": "osm"
+ },
+ "sources": [
+  "infozone.ma",
+  "bizniz.ma",
+  "mapcarta.com",
+  "reserving.com",
+  "britishairways.com",
+  "onthebeach.co.uk",
+  "scribd.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-12"
+}

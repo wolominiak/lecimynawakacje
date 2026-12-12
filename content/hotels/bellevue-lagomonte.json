@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:bellevue lagomonte",
+ "slug": "bellevue-lagomonte",
+ "name": "Bellevue Lagomonte",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Alcudia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/alcudia/bellevue-lagomonte/0afbe46879bad377c923ebe27f6cf107_5.jpg",
+ "city": "Port d’Alcúdia",
+ "intro": [
+  "Hotel Bellevue Lagomonte położony jest w miejscowości Port d'Alcúdia na Majorce, nad brzegiem jeziora Lago Menor. Obiekt oferuje kameralny charakter dzięki prywatnej wysepce połączonej z hotelem i dysponuje około 272 pokojami.",
+  "Obiekt jest chętnie wybierany przez rodziny z dziećmi oraz pary szukające budżetowego wypoczynku. Sezonowy hotel otwarty jest od maja do października i zapewnia m.in. urokliwe położenie oraz darmowy transport na plażę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy nad jeziorem Lago Menor, około 500-1000 metrów od ścisłego centrum Port d'Alcúdia. Szeroka, piaszczysta plaża w zatoce Alcudia oddalona jest o 900-1500 metrów, a hotel zapewnia do niej bezpłatny transport busem. Plaża jest publiczna, a leżaki i ręczniki są tam dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się około 272 pokoi dwuosobowych z możliwością dostawki. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z suszarką do włosów, telewizor oraz telefon. Korzystanie z sejfu oraz telewizji kablowej lub satelitarnej może wiązać się z dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny zewnętrzne, w tym główny przy tarasie oraz drugi na wysepce na jeziorze. Na terenie obiektu nie ma basenów krytych, podgrzewanych ani zjeżdżalni czy aquaparku. Hotel nie posiada również profesjonalnego zaplecza SPA ani klasycznej siłowni, oferuje natomiast bezpłatne Wi-Fi oraz sezonowe animacje."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Wyżywienie opiera się na restauracji głównej serwującej bufet międzynarodowy oraz dwóch barach: przy basenie oraz na wysepce. Formuła All Inclusive obejmuje posiłki w formie bufetu, lokalne napoje bezalkoholowe i alkoholowe oraz przekąski w wyznaczonych godzinach i miejscach."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano wydzieloną część w basenie głównym oraz bezpieczny plac zabaw. W sezonie letnim organizowane są animacje przeznaczone dla całej rodziny."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Smaczne posiłki",
+  "Urokliwe położenie nad jeziorem",
+  "Bezpłatny transport busem na plażę"
+ ],
+ "cons": [
+  "Skromne wyposażenie pokoi",
+  "Ograniczenia godzinowe w formule all inclusive",
+  "Hałas w sezonie turystycznym",
+  "Plaża oddalona od hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 900-1500 metrów od hotelu. Goście mogą korzystać z bezpłatnego transportu busem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Lotnisko w Palma de Mallorca oddalone jest o około 60-65 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi. Oferuje brodzik, plac zabaw oraz animacje w sezonie."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Carrer de l’Estany Petit 8, 07400 Port d’Alcúdia",
+ "adultsOnly": false,
+ "airportKm": 62.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "animacje",
+  "plac zabaw",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Lago Menor",
+ "bars": 2,
+ "beachDistanceM": 1200,
+ "beachType": "piaszczysta",
+ "centerKm": 0.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe z możliwością dostawki, wyposażone w klimatyzację, łazienkę z suszarką, telewizor i telefon."
+ ],
+ "rooms": 272,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.8344863,
+  "lon": 3.1068428,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "booking.com",
+  "youtube.com",
+  "broadwaytravel.com",
+  "h-rez.com",
+  "amimagazine.global",
+  "amimir.com",
+  "bluebayresorts.com"
+ ],
+ "updated": "2026-12-12"
+}

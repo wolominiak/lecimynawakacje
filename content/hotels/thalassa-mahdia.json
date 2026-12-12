@@ -1,0 +1,129 @@
+{
+ "id": 2138,
+ "slug": "thalassa-mahdia",
+ "name": "Thalassa Mahdia",
+ "country": "tunezja",
+ "place": [
+  "Tunezja",
+  "Al-Mahdijja",
+  "Mahdia"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/thalassa-mahdia-basen-obiekt-671021235-570-428.jpg",
+ "city": "Mahdia",
+ "intro": [
+  "Thalassa Mahdia to czterogwiazdkowy hotel położony w Tunezji, w strefie turystycznej miasta Mahdia. Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży nad Morzem Śródziemnym, około 4 km od centrum miejscowości.",
+  "Hotel oferuje 233 pokoje w budynku głównym i charakteryzuje się spokojną atmosferą. Jest polecany parom, rodzinom z dziećmi oraz osobom szukającym wypoczynku połączonego z zabiegami spa i thalassoterapii."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży z drobnym, białym piaskiem. Goście mają do dyspozycji bezpłatne leżaki i parasole. Odległość od centrum Mahdii wynosi około 4 km, a najbliższe lotnisko w Monastirze oddalone jest o ok. 44-45 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są 233 pokoje rozmieszczone na trzech poziomach w głównym budynku, w tym pokoje typu Double z widokiem na ogród lub morze oraz pokoje jednoosobowe. Standardowe wyposażenie obejmuje klimatyzację, telewizję satelitarną, telefon, łazienkę z suszarką do włosów oraz balkon lub taras. Minibar oraz sejf mogą być dodatkowo płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt oferuje formułę All Inclusive, która obejmuje śniadania, obiady i kolacje w formie bufetu, późne śniadania oraz przekąski w wyznaczonych godzinach. Na terenie hotelu działa kilka restauracji, w tym główna bufetowa oraz tematyczne a la carte, a także bary, w tym bar przy plaży lub basenie i dyskoteka."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się sezonowy basen odkryty oraz kryty basen podgrzewany w sezonie zimowym. Goście mogą korzystać z kortów tenisowych, siatkówki plażowej, centrum fitness oraz rozbudowanego centrum thalassoterapii i spa o powierzchni 2000 m2 z sauną, łaźnią turecką i gabinetami zabiegowymi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzielony brodzik, mini klub oraz plac zabaw. W ciągu dnia i wieczorami organizowane są dzienne oraz wieczorne programy animacyjne dedykowane również dzieciom."
+  }
+ ],
+ "pros": [
+  "Piaszczysta, szeroka plaża bezpośrednio przy hotelu",
+  "Duże i dobrze wyposażone centrum spa oraz thalassoterapii",
+  "Urozmaicona formuła All Inclusive z restauracjami tematycznymi",
+  "Udogodnienia i animacje dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Starszy wystrój wnętrz wymagający odświeżenia",
+  "Ograniczenia w działaniu darmowego Wi-Fi",
+  "Dodatkowe opłaty za korzystanie z sejfu i minibaru"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Monastirze wynosi około 44-45 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje brodzik, mini klub, plac zabaw oraz animacje dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, ale dostęp do sieci Wi-Fi jest często płatny dodatkowo lub dostępny w wyznaczonych strefach ogólnodostępnych."
+  },
+  {
+   "q": "Czy w hotelu działa aquapark?",
+   "a": "W faktach nie ma informacji o obecności aquaparku, hotel dysponuje basenem odkrytym, krytym oraz brodzikiem dla dzieci."
+  }
+ ],
+ "address": "Zone Touristique Mahdia - BP 61, 5100 Mahdia, Tunezja",
+ "adultsOnly": false,
+ "airportKm": 44.5,
+ "airportName": "Lotnisko im. Habiba Bourguiby w Monastirze",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "Spa i thalassoterapia",
+  "Wi-Fi",
+  "Korty tenisowe",
+  "Siłownia",
+  "Dyskoteka"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zone Touristique",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy spa"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": 2008,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje typu Double z widokiem na ogród lub morze",
+  "Pokoje jednoosobowe"
+ ],
+ "rooms": 233,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.5294964,
+  "lon": 11.0359251,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "thomascook.com",
+  "thalassa-hotels.com",
+  "geonames.org",
+  "yandex.com",
+  "travelweekly.com",
+  "loveholidays.com",
+  "sembo.com"
+ ],
+ "updated": "2026-12-12"
+}

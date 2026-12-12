@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:hl rondo",
+ "slug": "hl-rondo",
+ "name": "Hl Rondo",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/hl-rondo/8813c5_hotel_exterior.JPG",
+ "city": "Playa del Ingles",
+ "intro": [
+  "Hl Rondo to czterogwiazdkowy hotel położony w centrum miejscowości Playa del Ingles na Gran Canarii. Obiekt znajduje się w centralnej dzielnicy, w pobliżu popularnego centrum handlowego Yumbo.",
+  "Hotel oferuje spokojną atmosferę i jest nastawiony głównie na pary oraz osoby dorosłe, ciesząc się także dużą popularnością wśród społeczności LGBTQ+. Po gruntownym remoncie zakończonym w 2023 roku zapewnia nowoczesne i odnowione wnętrza."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaza",
+   "text": "Hotel lezy w samym centrum Playa del Ingles, około 27 do 32 kilometrów od lotniska Gran Canaria. Do szerokiej, piaszczystej plaży Playa del Ingles z wydmami Maspalomas jest około 1,4 do 2 kilometrów. Plaża jest publiczna, a hotel zapewnia dla swoich gości bezpłatny transport busem. Leżaki i ręczniki na plaży dostępne są za opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 103 do 104 pokoi mieszczących się w jednym pięciokondygnacyjnym budynku głównym. Głównymi typami są odnowione pokoje typu Junior Suite oraz Junior Suite Superior. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, suszarkę do włosów, telewizor satelitarny, minilodówkę, zestaw do kawy i herbaty, sejf, bezpłatne Wi-Fi oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wywizenie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz restauracja a la carte. Do dyspozycji gości są również dwa bary: bar przy basenie oraz bar w lobby. Dostępne formy wyżywienia obejmują śniadania, połowę wyżywienia oraz formułę All Inclusive w wybranych ofertach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu, który jest podgrzewany w sezonie zimowym. W obiekcie znajduje się nowoczesna i dobrze wyposażona siłownia Stark Fitness Club oraz strefa spa i wellness obejmująca sauny, jacuzzi i solarium nudystów FKK. Hotel prowadzi także lekkie dzienne i wieczorne programy rozrywkowe."
+  }
+ ],
+ "pros": [
+  "Swiezo po remoncie z nowoczesnym designem",
+  "Bardzo wysoka jakosc posilkow",
+  "Profesjonalna i mila obsluga",
+  "Swietnie wyposazona silownia",
+  "Bezpłatne i szybkie Wi-Fi"
+ ],
+ "cons": [
+  "Odleglosc od plazy wymagajaca korzystania z busa lub dluższego spaceru",
+  "Lokalizacja w centrum przy ulicy moze generowac miejski halas w pokojach od strony frontowej",
+  "Brak rozbudowanych udogodnien i dedykowanych atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plazy?",
+   "a": "Odleglosc wynosi okolo 1,4 do 2 kilometrow, ale hotel zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odleglosc od lotniska Gran Canaria wynosi okolo 27 do 32 kilometrow."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjezdzalni, a do dyspozycji jest jeden basen zewnetrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt ma charakter kameralny i jest nastawiony głównie na dorosłych. Brak tu dedykowanych, rozbudowanych udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostepne na terenie calego hotelu."
+  }
+ ],
+ "address": "Calle Timple 4, 35100 San Bartolomé de Tirajana",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Lotnisko Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnetrzny",
+  "Silownia",
+  "Spa",
+  "Jacuzzi",
+  "Restauracja",
+  "Bary",
+  "Bus na plaze"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Plaça del Ingles",
+ "bars": 2,
+ "beachDistanceM": 1700,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorosli",
+  "spolecznosc LGBTQ+"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1999,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 2,
+ "roomTypes": [
+  "Junior Suite",
+  "Junior Suite Superior"
+ ],
+ "rooms": 103,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7592,
+  "lon": -15.5756,
+  "src": "web"
+ },
+ "sources": [
+  "hoteleslopez.com",
+  "thomascook.com",
+  "yandex.com",
+  "onthebeach.ie",
+  "hotel.com.au",
+  "travelisto.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-12"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "x:wlochy:gran relais dei nuraghi",
+ "slug": "gran-relais-dei-nuraghi",
+ "name": "Gran Relais Dei Nuraghi",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia",
+  "Baja Sardinia"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/baja-sardinia/gran-relais-dei-nuraghi/12707_www-booking-com-png.jpg",
+ "city": "Baja Sardinia",
+ "intro": [
+  "Hotel Gran Relais Dei Nuraghi leży we Włoszech na Sardynii, w miejscowości Baja Sardinia, nad malowniczą Zatoką Arzachena z widokiem na Archipelag La Maddalena. Ten pięciogwiazdkowy, butikowy obiekt otoczony jest śródziemnomorskim ogrodem i wyróżnia się architekturą inspirowaną tradycyjnymi domami.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych, co zapewnia spokojną i kameralną atmosferę. To doskonały wybór dla par oraz podróżnych szukających luksusowego wypoczynku z dala od zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 5 minut spacerem od prywatnej, wydzielonej części plaży nad Zatoką. W cenie pobytu goście mogą korzystać z bezpłatnych leżaków, parasoli oraz ręczników plażowych. Do centrum miejscowości Baja Sardinia można dojść w około 10 minut pieszo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 33 do 34 pokoi w wersjach Junior Suite z widokiem na ogród, basen lub morze oraz Suites, z których wybrane posiadają prywatne baseny. Pokoje wyposażone są w klimatyzację, łóżka typu Tempur-Pedic lub queen-size, Smart TV, minibar, sejf oraz bezpłatne Wi-Fi. Łazienki wyposażono w suszarki i zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja á la carte Tramonti z tarasem i widokiem na morze, gdzie organizowane są m.in. wieczory z muzyką na żywo. Do dyspozycji gości są także bar główny z tarasem oraz bar przy basenie. Standardowe oferty obejmują zazwyczaj śniadania w formie bufetu lub pakiety ze śniadaniami i kolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 odkryty basen panoramiczny otoczony zielenią. Hotel oferuje również wypożyczalnię rowerów, a w okolicy można uprawiać sporty wodne lub zagrać w golfa. Obiekt nie posiada animacji ani aquaparku ze względu na swój kameralny profil."
+  }
+ ],
+ "pros": [
+  "Niesamowite widoki na Archipelag La Maddalena",
+  "Kameralna i cicha atmosfera butikowego obiektu",
+  "Prywatna plaża z bezpłatnym serwisem w pobliżu",
+  "Bardzo pomocny personel i wysoka czystość"
+ ],
+ "cons": [
+  "Ograniczone zaplecze rozrywkowe wynikające z profilu Adults Only",
+  "Wysokie ceny związane z pięciogwiazdkowym standardem i lokalizacją",
+  "Brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 5 minut spacerem od hotelu i jest to prywatna, wydzielona część z bezpłatnymi leżakami oraz parasolami."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska w Olbii wynosi około 35 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla osób dorosłych, a minimalny wiek gości wynosi 16 lat."
+  },
+  {
+   "q": "Czy na terenie obiektu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Baja Sardinia, 07021 Arzachena SS, Włochy",
+ "adultsOnly": true,
+ "airportKm": 35,
+ "airportName": "Aeroporto di Olbia-Costa Smeralda",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "restauracja",
+  "bary",
+  "wypożyczalnia rowerów",
+  "plaża prywatna"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Arzachena",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "szukający spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite z widokiem na ogród, basen lub morze, część z prywatnym patio lub tarasem",
+  "Suites z wybranymi prywatnymi basenami"
+ ],
+ "rooms": 34,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.144,
+  "lon": 9.467,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "azoresgetaways.com",
+  "guestreservations.com",
+  "charmingsardinia.com",
+  "bajahotels.it",
+  "justsardinia.co.uk",
+  "hotels.com"
+ ],
+ "updated": "2026-12-12"
+}

@@ -1,0 +1,114 @@
+{
+ "id": "x:hiszpania:hovima atlantis",
+ "slug": "hovima-atlantis",
+ "name": "Hovima Atlantis",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/hovima-atlantis-pl/1600/06_mmfc0594outdoorsrm-244.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hovima Atlantis to 4-gwiazdkowy aparthotel położony w miejscowości Costa Adeje na Teneryfie, w dzielnicy Puerto Colón/San Eugenio. Obiekt usytuowany jest blisko mariny i zaledwie kilkaset metrów od piaszczystej plaży.",
+  "Hotel oferuje około 264 pokoje typu studia oraz apartamenty z aneksami kuchennymi. Jest to uniwersalny obiekt odpowiedni zarówno dla par, jak i rodzin z dziećmi, które szukają noclegu z możliwością samodzielnego przygotowywania posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Costa Adeje, około 16-19 km od lotniska Teneryfa Południe. Najbliższa publiczna plaża z wulkanicznym piaskiem oddalona jest o 50-300 metrów. Na plaży leżaki i ręczniki są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 264 pokojami rozmieszczonymi na 6 piętrach. W ofercie znajdują się studia oraz apartamenty z jedną lub dwiema sypialniami. Każdy pokój posiada aneks kuchenny z lodówką, kuchenką mikrofalową, czajnikiem i naczyniami, a także łazienkę z suszarką, TV, płatny sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny, w tym basen dla dzieci oraz basen podgrzewany sezonowo w zimie. Na terenie obiektu nie ma zjeżdżalni ani aquaparku. Goście mogą korzystać ze strefy rekreacyjnej, bilarda i tenisa stołowego."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie hotelu działa bar przy basenie, snack bar oraz bar/lounge. Warto pamiętać, że posiłki główne w niektórych ofertach mogą być realizowane w pobliskim hotelu partnerskim Hovima Panorama. W recepcji i miejscach ogólnodostępnych dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i mariny",
+  "Pokoje z aneksami kuchennymi",
+  "Bliskość sklepów i centrum kurortu",
+  "Pomocny personel i czystość"
+ ],
+ "cons": [
+  "Brak własnej dużej restauracji bufetowej na miejscu w niektórych opcjach",
+  "Leżaki na plaży są dodatkowo płatne",
+  "Problem z zajmowaniem leżaków przy basenie przez gości"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 50-300 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z lotniska Teneryfa Południe wynosi około 16-19 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, choć nie posiada rozbudowanego mini klubu."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w miejscach ogólnodostępnych, takich jak recepcja."
+  }
+ ],
+ "address": "Avenida de Colón 3, 38660 Costa Adeje",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Teneryfa Południe",
+ "amenities": [
+  "Wi-Fi w recepcji",
+  "Basen zewnętrzny",
+  "Basen podgrzewany zimą",
+  "Aneks kuchenny w pokoju",
+  "Bilard",
+  "Tenis stołowy"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Puerto Colón/San Eugenio",
+ "bars": 3,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 0,
+ "roomTypes": [
+  "studia z aneksami kuchennymi",
+  "apartamenty z jedną lub dwiema sypialniami"
+ ],
+ "rooms": 264,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0775,
+  "lon": -16.7371,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-12"
+}

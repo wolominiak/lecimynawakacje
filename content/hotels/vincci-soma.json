@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:vincci soma",
+ "slug": "vincci-soma",
+ "name": "Vincci Soma",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/vincci-soma/3097/31de46d904a67c16638a0-244.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Vincci Soma to czterogwiazdkowy hotel miejski zlokalizowany w Madrycie, w prestiżowej dzielnicy Salamanca przy ulicy Goya. Obiekt znajduje się w ścisłym centrum stolicy Hiszpanii, w pobliżu parku Retiro oraz placu Cibeles. To odpowiednie miejsce na pobyt dla turystów planujących zwiedzanie miasta, par oraz osób podróżujących służbowo.",
+  "Hotel oferuje nowoczesne warunki pobytu oraz dogodny dostęp do komunikacji miejskiej, leżąc tuż obok stacji metra Goya. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i zapewnia podstawowe zaplecze rekreacyjne oraz gastronomiczne dopasowane do profilu miejskiego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel mieści się w Madrycie, w dzielnicy Salamanca pod adresem Calle de Goya, 79. W najbliższym sąsiedztwie znajduje się stacja metra Goya, co ułatwia poruszanie się po mieście. Odległość do najbliższego portu lotniczego Madryt-Barajas wynosi około 11-14 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje jednoosobowe oraz dwuosobowe, w tym warianty z wygodnymi łóżkami typu memory-foam. Każdy pokój wyposażony jest w klimatyzację, łazienkę, telewizor z płaskim ekranem, minibar oraz zestaw do parzenia kawy i herbaty wraz z czajnikiem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar. Ze względu na miejski charakter hotelu, oferta wyżywienia obejmuje zazwyczaj śniadania i w obiekcie nie stosuje się klasycznej formuły all inclusive."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "Goście mogą korzystać z bezpłatnego Wi-Fi dostępnego na terenie całego obiektu. Do dyspozycji odwiedzających oddano również małą salę fitness oraz centrum rekreacyjne."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany głównie parom, osobom podróżującym służbowo oraz turystom nastawionym na zwiedzanie Madrytu. Do atutów należą pomocny personel oraz bezpieczna i dogodna lokalizacja."
+  }
+ ],
+ "pros": [
+  "Znakomita i bezpieczna lokalizacja tuż obok stacji metra Goya",
+  "Czyste i nowoczesne pokoje",
+  "Pomocny personel",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Ograniczone miejsca parkingowe",
+  "Mniejsza przestrzeń w pokojach standardowych",
+  "Brak formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od najbliższego lotniska?",
+   "a": "Odległość z hotelu do portu lotniczego Madryt-Barajas wynosi około 11-14 km."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci lub aquapark?",
+   "a": "Hotel jest obiektem miejskim i nie posiada aquaparku ani specjalnych parków wodnych."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem tylko dla dorosłych."
+  },
+  {
+   "q": "Jakie opcje wyżywienia są dostępne w hotelu?",
+   "a": "Na terenie hotelu działa restauracja i bar, a oferta zazwyczaj obejmuje śniadania - obiekt nie posiada formuły all inclusive."
+  }
+ ],
+ "address": "Calle de Goya, 79, 28001 Madryt, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 12.5,
+ "airportName": "Port lotniczy Madryt-Barajas",
+ "amenities": [
+  "Wi-Fi",
+  "Sala fitness",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Salamanca",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "turyści zwiedzający miasto"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe (Single)",
+  "Pokoje dwuosobowe (Vincci Room / Double) z opcjami z łóżkami typu memory-foam"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4251864,
+  "lon": -3.6780181,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "vinccihoteles.com",
+  "rome2rio.com",
+  "trip.com",
+  "vinccisoma.com",
+  "hotelplanner.com",
+  "hotel-rez.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-12"
+}

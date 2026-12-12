@@ -1,0 +1,123 @@
+{
+ "id": "x:portugalia:hotel do chiado",
+ "slug": "hotel-do-chiado",
+ "name": "Hotel Do Chiado",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/lisabon/lisabon/hotel-do-chiado/4337/6207de9121986d27a2a3ee6871e9029a_quartopremium-244.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Hotel Do Chiado to czterogwiazdkowy obiekt o charakterze miejskim i boutique, zlokalizowany w ścisłym centrum historycznym Lizbony, w dzielnicy Santa Maria Maior. Budynek powstał w ramach renowacji dzielnicy według projektu architekta Álvara Sizy Vieiry i oferuje kameralną atmosferę zaledwie 38 pokoi.",
+  "Obiekt jest dedykowany przede wszystkim parom oraz turystom nastawionym na zwiedzanie miasta, którzy szukają wygodnej bazy wypadowej blisko najważniejszych atrakcji. Ze względu na swój miejski profil i brak zaplecza rekreacyjnego, hotel nie jest typowym obiektem resortowym ani miejscem dostosowanym dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel mieści się przy ulicy Rua Nova do Almada w historycznym centrum Lizbony, z dala od oceanu i typowych plaż resortowych. Najbliższe plaże nadmorskie, takie jak te w rejonie Cascais czy Costa da Caparica, są oddalone o kilkanaście lub kilkadziesiąt kilometrów. Odległość do najbliższego lotniska w Lizbonie wynosi około 10 kilometrów, a czas dojazdu zajmuje mniej więcej 20 minut."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt oferuje 38 pokoi w pięciokondygnacyjnym budynku miejskim. Do dyspozycji gości są typy pokoi takie jak Classic, Superior, Premium oraz Suites, a wybrane z nich posiadają prywatne tarasy lub widok na zamek São Jorge i rzekę Tag. Standardowe wyposażenie obejmuje klimatyzację, telewizor smart TV, ekspres Nespresso, minibar, sejf elektroniczny, bezprzewodowy głośnik Bluetooth oraz łazienkę z prysznicem, szlafrokami, kapciami i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu znajduje się bar na dachu o nazwie Entretanto Rooftop Bar, który serwuje dania kuchni portugalskiej i śródziemnomorskiej oraz koktajle. Oferta wyżywienia w obiekcie ogranicza się zazwyczaj do śniadań i w hotelu nie występuje formuła all inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Hotel nie posiada basenów, aquaparku, strefy spa, siłowni ani zaplecza rekreacyjnego. W całym obiekcie goście mogą korzystać z bezpłatnego połączenia WiFi. Głównym atutem rekreacyjnym budynku jest ogólnodostępny taras na dachu z widokiem na miasto."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja w ścisłym centrum historycznym",
+  "Wspaniałe widoki z tarasu na dachu oraz wybranych pokoi",
+  "Wysoka estetyka wnętrz i butikowy charakter",
+  "Bezpłatne WiFi w całym obiekcie"
+ ],
+ "cons": [
+  "Brak basenów, spa i siłowni",
+  "Duża odległość do najbliższych plaż",
+  "Płatny parking",
+  "Ograniczona oferta gastronomiczna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży w ścisłym centrum historycznym miasta, z dala od oceanu. Najbliższe plaże w rejonie Cascais czy Costa da Caparica są oddalone o kilkanaście lub kilkadziesiąt kilometrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Lotnisko w Lizbonie jest oddalone o około 10 kilometrów, a dojazd zajmuje około 20 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, na terenie obiektu nie ma basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu, animacji ani udogodnień rekreacyjnych dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Rua Nova do Almada 114, 1200-290 Lizbona",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Lotnisko w Lizbonie",
+ "amenities": [
+  "WiFi",
+  "Rooftop bar",
+  "Klimatyzacja",
+  "Ekspres Nespresso",
+  "Sejf",
+  "Minibar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Santa Maria Maior / Chiado",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2012,
+ "restaurants": 0,
+ "roomTypes": [
+  "Classic",
+  "Superior",
+  "Premium",
+  "Suites z prywatnymi tarasami lub widokiem"
+ ],
+ "rooms": 38,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7107197,
+  "lon": -9.1394885,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "travelweekly.com",
+  "hoteldochiado.pt",
+  "guestreservations.com",
+  "lisbonchiadohotel.com"
+ ],
+ "updated": "2026-12-12"
+}

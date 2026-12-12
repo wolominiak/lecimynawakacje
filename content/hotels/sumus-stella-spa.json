@@ -1,0 +1,133 @@
+{
+ "id": "x:hiszpania:sumus stella and spa",
+ "slug": "sumus-stella-spa",
+ "name": "Sumus Stella & Spa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Pineda de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/pineda-de-mar/sumus-stella-a-spa-pl/5190/d461c4051bd8e432f7ca2-244.jpg",
+ "city": "Pineda de Mar",
+ "intro": [
+  "Sumus Stella & Spa to czterogwiazdkowy hotel położony w miejscowości Pineda de Mar na katalońskim wybrzeżu Costa Brava w Hiszpanii. Obiekt znajduje się blisko centrum oraz stacji kolejowej, oferując dogodną bazę wypadową do zwiedzania okolicy.",
+  "Hotel ma charakter relaksacyjny i jest rekomendowany głównie dla dorosłych oraz par szukających spokojnego wypoczynku, a także dla rowerzystów. Obiekt zapewnia komfortowe warunki pobytu oraz nowoczesne zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel oddalony jest od szerokiej, piaszczystej plaży publicznej o około 200-250 metrów, co zajmuje około 4 minut spacerem. Leżaki i parasole na plaży są dodatkowo płatne. Obiekt znajduje się również w odległości około 36-40 km od lotniska w Gironie oraz około 59-62 km od lotniska w Barcelonie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W głównym budynku znajduje się około 185 odnowionych pokoi, które podzielono na kilkanaście kategorii, takich jak Comfort, Essence, Pool View czy Rooftop. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, suszarkę do włosów, zestaw kosmetyków, telewizor, minilodówkę, sejf oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu z daniami kuchni lokalnej i międzynarodowej oraz pokazami gotowania na żywo (show-cooking). Na terenie obiektu działają także bar przy basenie oraz bar lub snack bar. Dostępne są różne warianty wyżywienia, w tym śniadania, obiadokolacje oraz pełne wyżywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen z tarasem słonecznym wyposażonym w leżaki. Goście mogą również korzystać z krytego, podgrzewanego basenu w strefie spa oraz z jacuzzi. Hotel nie posiada zjeżdżalni ani aquaparku, ale oferuje animacje i wieczorne programy rozrywkowe."
+  },
+  {
+   "title": "Spa i sport",
+   "text": "Hotel dysponuje płatną strefą spa dostępną dla osób powyżej 15. roku życia, w której znajduje się sauna, łaźnia turecka, sanarium, prysznice wrażeń i fontanna lodowa. Dla aktywnych przygotowano siłownię oraz salę fitness. Na terenie całego obiektu można bezpłatnie korzystać z sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bardzo wysoki poziom czystości w całym obiekcie",
+  "Miły i wysoko oceniany personel",
+  "Świetna strefa spa oraz relaksacyjna",
+  "Smaczne i urozmaicone posiłki"
+ ],
+ "cons": [
+  "Okresowy hałas z sąsiednich pokoi lub korytarzy",
+  "Ograniczona liczba miejsc przy basenie w sezonie",
+  "Płatny dostęp do strefy spa",
+  "Leżaki i parasole na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200-250 metrów od hotelu, co oznacza około 4 minuty spacerem."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Hotel jest oddalony o około 36-40 km od lotniska w Gironie oraz o około 59-62 km od lotniska w Barcelonie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości jest basen odkryty, kryty basen podgrzewany oraz jacuzzi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter Adults Recommended (rekomendowany dla dorosłych) i jest polecany głównie dla par oraz osób szukających spokoju."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer de les Puntaires, 1, 08397 Pineda de Mar",
+ "adultsOnly": null,
+ "airportKm": 36,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty podgrzewany",
+  "Jacuzzi",
+  "Strefa spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający",
+  "rowerzyści"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Comfort - pokój z klimatyzacją, łazienką i balkonem lub tarasem",
+  "Essence - pokój z klimatyzacją, łazienką i balkonem lub tarasem",
+  "Pool View - pokój z widokiem na basen, klimatyzacją i balkonem",
+  "Rooftop - pokój z klimatyzacją, łazienką i tarasem"
+ ],
+ "rooms": 185,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6245414,
+  "lon": 2.6931944,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "onthebeach.ie",
+  "sumushotels.com",
+  "h-rez.com",
+  "trip.com",
+  "super.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-12"
+}
