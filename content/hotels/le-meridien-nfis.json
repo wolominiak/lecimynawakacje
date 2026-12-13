@@ -1,0 +1,131 @@
+{
+ "id": "x:maroko:le meridien nfis",
+ "slug": "le-meridien-nfis",
+ "name": "Le Meridien Nfis",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Marrakesz"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/maroko/vnitrozemi/marrakesh/le-meridien-nfis/f263baa02d0693d1e4309.jpg",
+ "city": "Marrakesz",
+ "intro": [
+  "Le Meridien Nfis to pięciogwiazdkowy hotel położony w Marrakeszu w Maroku, w dzielnicy Hivernage / Menara przy Avenue Mohammed VI. Obiekt usytuowany jest w głębi lądu na terenie bujnego parku z ogrodami w stylu andaluzyjskim.",
+  "Hotel oferuje spokojną przestrzeń i jest polecany głównie dla par oraz osób szukających wypoczynku miejskiego połączonego ze zwiedzaniem. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w Marrakeszu, około 2,5 do 2,8 kilometra od ścisłego centrum, czyli placu Dżima al-Fina. Międzynarodowe lotnisko w Marrakeszu oddalone jest o około 3 do 4,6 kilometra. Z uwagi na śródlądowe położenie, w okolicy nie ma dostępu do morza ani plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 277 pokoi i apartamentów typu suite. Wyposażenie obejmuje klimatyzację, telewizor, telefon, sejf, minibar lub lodówkę, biurko oraz prywatną łazienkę z wanną i prysznicem. Każdy pokoje posiada także balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny zewnętrzne. Dla gości przygotowano również kort tenisowy, centrum fitness oraz zaplecze relaksacyjne. Hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Spa i wellness",
+   "text": "W strefie spa goście mogą skorzystać z sauny, łaźni parowej oraz licznych zabiegów i masaży. Na terenie obiektu dostępna jest także siłownia oraz bezpłatne Wi-Fi. Hotel oferuje również usługi opieki nad dziećmi za dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działają restauracje oraz bary serwujące między innymi dania kuchni lokalnej. Obiekt nie posiada powszechnej oferty typu All Inclusive i najczęściej proponuje pakiety ze śniadaniami lub śniadaniami i obiadokolacjami."
+  }
+ ],
+ "pros": [
+  "Piękny i duży ogród w stylu andaluzyjskim",
+  "Miła i pomocna obsługa",
+  "Dobra lokalizacja blisko atrakcji miasta",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Dobre zaplecze rekreacyjne ze spa i basenami"
+ ],
+ "cons": [
+  "Brak dostępu do plaży i morza",
+  "Widoczne ślady upływu czasu w niektórych pokojach",
+  "Możliwy miejski zgiełk w okolicy",
+  "Brak oferty All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży w głębi lądu i w pobliżu nie ma plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Lotnisko w Marrakeszu oddalone jest o około 3 do 4,6 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami, posiada natomiast dwa baseny zewnętrzne."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi, choć nie posiada dedykowanego miniklubu (dostępna jest opieka nad dziećmi za dopłatą)."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenue Mohammed VI, Marrakesz 40000, Maroko",
+ "adultsOnly": false,
+ "airportKm": 4,
+ "airportName": "Marrakech-Menara",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "spa",
+  "sauna",
+  "łaźnia parowa",
+  "siłownia",
+  "kort tenisowy",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Hivernage / Menara",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 2.6,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "pokoje standard",
+  "suite z klimatyzacją, telewizorem, sejfem, minibarem i balkonem lub tarasem"
+ ],
+ "rooms": 277,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 31.609,
+  "lon": -8.0021,
+  "src": "web"
+ },
+ "sources": [
+  "marriott.com",
+  "britishairways.com",
+  "mapcarta.com",
+  "adorehotels.com",
+  "meetings-conventions.com",
+  "flyin.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-13"
+}

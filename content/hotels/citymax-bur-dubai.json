@@ -1,0 +1,110 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:citymax bur dubai",
+ "slug": "citymax-bur-dubai",
+ "name": "Citymax Bur Dubai",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/citymax-bur-dubai/citymax_bur_dubai__1_.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Citymax Bur Dubai to trzygwiazdkowy hotel miejski zlokalizowany w historycznej części Dubaju, w dzielnicy Bur Dubai. Obiekt został otwarty w 2010 roku i oferuje 691 pokoi rozmieszczonych w jednym siedmiopiętrowym budynku.",
+  "Hotel jest najczęściej wybierany przez podróżnych budżetowych, osoby nastawione na zwiedzanie miasta oraz gości biznesowych, którzy szukają dogodnej bazy wypadowej blisko stacji metra i sklepów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy Kuwait Street w dzielnicy Bur Dubai, niedaleko zatoki Dubai Creek. Port lotniczy w Dubaju (DXB) oddalony jest o około 10 kilometrów. Obiekt nie posiada własnej plaży i brak jest oficjalnych danych o regularnych bezpłatnych transferach nad morze, a publiczne plaże znajdują się kilkanaście minut jazdy samochodem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe i dwuosobowe. Na standardowe wyposażenie składa się klimatyzacja, telewizor LCD z kanałami satelitarnymi, zestaw do parzenia kawy i herbaty, minilodówka oraz sejf. W łazienkach dostępna jest wanna lub prysznic oraz suszarka do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości są restauracje, w tym CityCafe oraz lokale serwujące dania kuchni indyjskiej, chińskiej i tajskiej, a także kawiarnia i bar. W ofertach można wybrać opcje ze śniadaniami lub wyżywieniem częściowym. Hotel nie oferuje klasycznej formuły All Inclusive znanej z typowych kurortów plażowych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden odkryty basen. Hotel nie dysponuje basenami krytymi, podgrzewanymi ani zjeżdżalniami czy aquaparkiem. Dla aktywnych przygotowano dobrze wyposażoną siłownię oraz klub fitness, a na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Korzystny stosunek jakości do ceny",
+  "Pomocna obsługa",
+  "Dogodna lokalizacja blisko metra i sklepów",
+  "Czystość na terenie obiektu"
+ ],
+ "cons": [
+  "Brak własnej plaży",
+  "Małe rozmiary pokoi",
+  "Zatłoczony basen na dachu",
+  "Hałas z okolicy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel nie ma własnej plaży. Ogólnodostępne plaże w Dubaju są oddalone o kilkanaście minut jazdy samochodem lub taksówką."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy Dubaj (DXB) znajduje się w odległości około 10 km, co stanowi 15-20 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, dostępny jest jedynie jeden basen odkryty na dachu."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Kuwait Street at Mankhool Road, Al Mankhool, Bur Dubai, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Port lotniczy Dubaj (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen odkryty",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bur Dubai",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "publiczna",
+ "centerKm": null,
+ "goodFor": [
+  "podróżni budżetowi",
+  "zwiedzanie miasta",
+  "goście biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2010,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe / dwuosobowe z klimatyzacją, TV, minilodówką i zestawem do parzenia kawy/herbaty"
+ ],
+ "rooms": 691,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2510328,
+  "lon": 55.2920437,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-13"
+}

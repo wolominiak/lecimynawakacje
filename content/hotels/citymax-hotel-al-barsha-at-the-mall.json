@@ -1,0 +1,127 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:citymax hotel al barsha at the mall",
+ "slug": "citymax-hotel-al-barsha-at-the-mall",
+ "name": "Citymax Hotel Al Barsha At The Mall",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/citymax-hotel-al-barsha-at-the-mall/7990ee78debd72eb9827f7fdcc56cefc_195061790-244.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Citymax Hotel Al Barsha At The Mall to trzygwiazdkowy obiekt położony w Dubaju, w dzielnicy Al Barsha, tuż obok centrum handlowego Mall of the Emirates. Hotel mieści się w jednym czternastopiętrowym budynku i składa się z około 376-378 pokoi.",
+  "Obiektywnie jest to propozycja dla osób szukających budżetowego zakwaterowania, par oraz turystów nastawionych przede wszystkim na zakupy i zwiedzanie miasta. Hotel znajduje się w pobliżu stacji metra."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Al Barsha, około 12-15 km od ścisłego centrum Dubaja oraz 22-25 km od międzynarodowego lotniska. Najbliższa piaszczysta plaża (Umm Suqeim Beach) oddalona jest o około 6 km. Jest to plaża publiczna, na którą hotel zapewnia bezpłatny transport busem, natomiast leżaki i ręczniki są płatne lub we własnym zakresie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mają do dyspozycji restaurację główną City Café, kawiarnię Lavazza oraz dwa bary: sportowy i muzyczny. W ofercie znajdują się śniadania, dwa posiłki, pełne wyżywienie lub opcja All Inclusive dostępna w ograniczonym zakresie w wybranych ofertach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden odkryty basen. Hotel nie dysponuje basenami krytymi, podgrzewanymi ani zjeżdżalniami czy aquaparkiem. Do dyspozycji gości jest całodobowa siłownia, a na terenie całego obiektu działa bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje pokoje typu Standard, Twin, Queen oraz Family. Każdy pokój wyposażony jest w klimatyzację, telewizor LED, zestaw do parzenia kawy i herbaty, minilodówkę, sejf oraz łazienkę z prysznicem i suszarką do włosów."
+  }
+ ],
+ "pros": [
+  "Bliskość stacji metra i Mall of the Emirates",
+  "Dobra relacja jakości do ceny",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Basen na dachu budynku"
+ ],
+ "cons": [
+  "Duża odległość od plaży (ok. 6 km)",
+  "Mała powierzchnia pokoi",
+  "Brak terenu zielonego wokół hotelu",
+  "Potencjalny hałas z okolicznych klubów i ulicy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 6 km, a hotel zapewnia na nią bezpłatny transport busikiem."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 22-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu, animacji ani specjalnego zaplecza dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Al Barsha Road, Al Barsha 1, Dubai",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen dachowy",
+  "Siłownia 24h",
+  "Transport na plażę",
+  "Restauracja główna",
+  "Kawiarnia",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Al Barsha",
+ "bars": 2,
+ "beachDistanceM": 6000,
+ "beachType": "piaszczysta",
+ "centerKm": 13.5,
+ "goodFor": [
+  "zakupy",
+  "zwiedzanie",
+  "budżetowy wypoczynek",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2010,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Twin",
+  "Queen",
+  "Family"
+ ],
+ "rooms": 377,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 25.1152834,
+  "lon": 55.2038822,
+  "src": "osm"
+ },
+ "sources": [
+  "citymaxhotels.com",
+  "google.com.ng",
+  "agoda.com",
+  "makemytrip.com",
+  "booking.com",
+  "kayak.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-13"
+}

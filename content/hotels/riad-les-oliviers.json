@@ -1,0 +1,125 @@
+{
+ "id": 32795,
+ "slug": "riad-les-oliviers",
+ "name": "Riad Les Oliviers",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Marrakesz-Safi",
+  "Marrakesz"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001779714-570-428.jpg",
+ "city": "Marrakesz",
+ "intro": [
+  "Riad Les Oliviers to kameralny, trzygwiazdkowy obiekt usytuowany w Maroku, w śródlądowym mieście Marrakesz. Hotel znajduje się w dzielnicy Medina, w bezpośrednim sąsiedztwie Pałacu Bahia.",
+  "Tradycyjna zabudowa typu riad z wewnętrznym dziedzińcem nadaje mu wyjątkowy charakter. Obiekt jest polecany głównie dla par oraz turystów, którzy planują aktywne zwiedzanie miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w Marrakeszu w dzielnicy Medina, pod adresem 47 et 48 rue de la Bahia, niedaleko Pałacu Bahia. Do centrum miasta na plac Dżami al-Fina można dojść w około 10 minut spacerem. Obiekt znajduje się w śródlądowym mieście, co oznacza brak dostępu do morza i plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 15 pokoi rozmieszczonych na dwóch kondygnacjach. W ofercie znajdują się pokoje dwuosobowe, suity oraz pokoje czteroosobowe. Każdy pokój został wyposażony w klimatyzację, prywatną łazienkę oraz bezpłatny dostęp do internetu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu mieści się jedna restauracja oraz kawiarnia lub bar. Codziennie rano dla gości przygotowywane są śniadania w formie bufetu. Pozostałe posiłki można spożywać w restauracji na miejscu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen, w tym dodatkowy basen zlokalizowany na dachu lub tarasie. Hotel nie posiada zjeżdżalni, aquaparku ani krytych basenów. Dla gości przygotowano strefę spa z tradycyjnym hammamem."
+  }
+ ],
+ "pros": [
+  "Świetna i spokojna lokalizacja w dzielnicy Medina",
+  "Bliskość głównych atrakcji i Pałacu Bahia",
+  "Pomocny personel",
+  "Urokliwy wystrój w stylu tradycyjnego riadu",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Brak dostępu do morza i plaży",
+  "Czasem występująca wilgoć w pokojach na parterze",
+  "Wysokie ceny zabiegów w hotelowym spa",
+  "Brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel znajduje się w śródlądowym mieście Marrakesz i nie ma dostępu do morza ani plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Obiekt jest oddalony o około 7,2 km od lotniska w Marrakeszu Aeroport de Marrakech-Menara."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel dysponuje jedynie odkrytym basenem oraz basenem na dachu. Obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatny dostęp do internetu Wi-Fi jest dostępny zarówno w pokojach, jak i w ogólnodostępnych miejscach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest obiektem tylko dla dorosłych i oferuje m.in. opcję opieki nad dziećmi, choć polecany jest głównie dla par i turystów zwiedzających miasto."
+  }
+ ],
+ "address": "47 et 48 rue de la Bahia, Marrakesz, Maroko",
+ "adultsOnly": false,
+ "airportKm": 7.2,
+ "airportName": "Aeroport de Marrakech-Menara",
+ "amenities": [
+  "basen odkryty",
+  "basen na dachu",
+  "restauracja",
+  "bar/kawiarnia",
+  "spa",
+  "tradycyjny hammam",
+  "wi-fi",
+  "opieka nad dziećmi"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Medina",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Double) z klimatyzacją, prywatną łazienką i internetem",
+  "suity (Suite) z klimatyzacją, prywatną łazienką i internetem",
+  "pokoje czteroosobowe (Quad) z klimatyzacją, prywatną łazienką i internetem"
+ ],
+ "rooms": 15,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 31.6225737,
+  "lon": -7.9820755,
+  "src": "osm"
+ },
+ "sources": [
+  "almosafer.com",
+  "hotels.com",
+  "trip.com",
+  "riadlesoliviers.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-13"
+}

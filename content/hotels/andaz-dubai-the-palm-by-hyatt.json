@@ -1,0 +1,125 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:andaz dubai the palm by hyatt",
+ "slug": "andaz-dubai-the-palm-by-hyatt",
+ "name": "Andaz Dubai The Palm By Hyatt",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/andaz-dubai-the-palm-by-hyatt/a_andaz_the_palm__18_-244.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Andaz Dubai The Palm By Hyatt to nowoczesny, designerski hotel butikowy położony na sztucznej wyspie Palm Jumeirah w Zjednoczonych Emiratach Arabskich. Obiekt znajduje się na pniu wyspy, bezpośrednio naprzeciwko centrum handlowego Nakheel Mall, co zapewnia łatwy dostęp do miejskich atrakcji.",
+  "Hotel oferuje wypoczynek o wysokim standardzie, łącząc miejski styl z dostępem do plaży. Jest polecany przede wszystkim parom oraz rodzinom szukającym luksusowych wakacji w nowoczesnym otoczeniu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej części pnia wyspy Palm Jumeirah, ok. 33 km od lotniska w Dubaju. Goście mają dostęp do piaszczystej plaży wyposażonej w bezpłatne leżaki, parasole i ręczniki, do której można dojść krótkim spacerem lub skorzystać z transferu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajdują się pokoje typu Standard, Deluxe oraz przestronniejsze apartamenty Suites i Family Suites. Każdy z nich wyposażono w klimatyzację, telewizor Smart TV, zestaw do parzenia kawy i herbaty, sejf, bezpłatne Wi-Fi oraz nowoczesną łazienkę z kosmetykami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest kilka zróżnicowanych restauracji i barów, w tym restauracja główna The Locale serwująca dania kuchni międzynarodowej. Standardowe oferty obejmują śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się odkryty basen infinity z widokiem oraz basen na dachu z wybranymi strefami tylko dla dorosłych. Obiekt nie posiada aquaparku, ale oferuje centrum fitness oraz zaplecze spa z sauną i gabinetami zabiegowymi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko Nakheel Mall i atrakcji Palm Jumeirah",
+  "Nowoczesny i unikalny design wnętrz",
+  "Wysoka jakość śniadań",
+  "Basen infinity i basen na dachu"
+ ],
+ "cons": [
+  "Specyficzny dojazd i wejście do hotelu",
+  "Plaża wymaga przejścia lub dojazdu",
+  "Brak aquaparku na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości krótkiego spaceru lub jest dostępna za pomocą transferu organizowanego przez hotel."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju (DXB) wynosi około 33 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel posiada udogodnienia rodzinne oraz dedykowane apartamenty rodzinne."
+  }
+ ],
+ "address": "Palm Jumeirah, P.O. Box 390068, Dubaj",
+ "adultsOnly": false,
+ "airportKm": 33,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Basen odkryty",
+  "Basen na dachu",
+  "Restauracje",
+  "Bary",
+  "Plaża"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Palm Jumeirah",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Standard",
+  "Deluxe",
+  "Suites",
+  "Family Suites"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.113,
+  "lon": 55.141,
+  "src": "web"
+ },
+ "sources": [
+  "hyatt.com",
+  "clickandbook.com",
+  "skyscanner.com",
+  "flightgpt.in",
+  "inspiredluxuryescapes.com",
+  "expedia.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-13"
+}

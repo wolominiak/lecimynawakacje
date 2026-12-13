@@ -1,0 +1,125 @@
+{
+ "id": 265158,
+ "slug": "riad-star",
+ "name": "Riad Star",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Marrakesz-Safi",
+  "Marrakesz"
+ ],
+ "stars": 0,
+ "photo": "/no-index/hotel/riad-star-basen-1782547838-570-428.jpg",
+ "city": "Marrakesz",
+ "intro": [
+  "Hotel Riad Star to urokliwy, butikowy obiekt zlokalizowany w sercu zabytkowej Mediny w Marrakeszu, w Maroku. Ten tradycyjny budynek z wewnętrznymi dziedzińcami i tarasem na dachu łączy historyczny klimat dawnego domu z kameralną atmosferą.",
+  "Obiekt jest dedykowany dla par, rodzin z dziećmi oraz osób podróżujących indywidualnie, które poszukują spokojnego i autentycznego miejsca w pobliżu najważniejszych atrakcji turystycznych miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w śródlądowym mieście Marrakesz, w historycznej dzielnicy Medina, w pobliżu muzeum w Marrakeszu oraz szkoły koranicznej Ben Youssef. Odległość od ścisłego centrum, czyli placu Jemaa el-Fnaa, to około 10-12 minut spacerem. Najbliższe lotnisko w Marrakeszu oddalone jest o około 5 do 5,1 km. Obiekt nie posiada dostępu do plaży, morza ani oceanu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 13 pokoi dwuosobowych, podzielonych na wersje Superior, Medina Rooms, Junior Suites oraz pełne Suite. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem lub wanną, telewizor z płaskim ekranem, sejf, minilodówkę, suszarkę do włosów oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu znajduje się jadalnia, w której serwowane są śniadania oraz tradycyjne potrawy kuchni marokańskiej przygotowywane na zamówienie. Hotel nie działa w formule all inclusive, ale w cenę noclegu wliczone jest śniadanie oraz nielimitowana miętowa herbata. Dodatkowo w obiekcie organizowana jest szkoła gotowania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na wewnętrznym dziedzińcu znajduje się jeden mały basen zanurzeniowy, który jest niepodgrzewany i posiada opcjonalnie zsuwany dach nad patio. Goście mogą korzystać z gabinetu masażu oraz tradycyjnego hammamu. Hotel nie oferuje siłowni, zjeżdżalni, aquaparku, mini klubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Wyjątkowy, klimatyczny wystrój nawiązujący do historii miejsca",
+  "Bardzo pomocny i życzliwy personel",
+  "Doskonałe tradycyjne śniadania",
+  "Świetna lokalizacja blisko głównych atrakcji Mediny"
+ ],
+ "cons": [
+  "Trudna do samodzielnego znalezienia lokalizacja w labiryncie uliczek",
+  "Głośny i zatłoczony zgiełk otaczającego miasta poza murami riadu",
+  "Bardzo mały rozmiar basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest w śródlądowym mieście Marrakesz i nie ma dostępu do plaży, morza ani oceanu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od najbliższego portu lotniczego Marrakesz-Menara wynosi około 5-5,1 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni. Znajduje się tu tylko jeden mały basen zanurzeniowy."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi, choć nie posiada dedykowanych stref dziecięcych, mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "13 Derb Alailich, Kaat Benahid, Marrakesz, Maroko",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Port lotniczy Marrakesz-Menara",
+ "amenities": [
+  "Wi-Fi",
+  "Hammam",
+  "Gabinet masażu",
+  "Taras na dachu",
+  "Szkoła gotowania"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Medina",
+ "bars": 0,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "podróżujący indywidualnie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe Superior",
+  "Medina Rooms",
+  "Junior Suites",
+  "pełne Suite"
+ ],
+ "rooms": 13,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 31.6314612,
+  "lon": -7.9852782,
+  "src": "osm"
+ },
+ "sources": [
+  "visitmarrakech.com",
+  "hipmarrakech.com",
+  "riadstar.com",
+  "lawrenceofmorocco.com",
+  "hotels.com",
+  "planetofhotels.com",
+  "google.com",
+  "marrakech-riad.co.uk"
+ ],
+ "updated": "2026-12-13"
+}

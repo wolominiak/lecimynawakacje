@@ -1,0 +1,126 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:citymax hotel al barsha",
+ "slug": "citymax-hotel-al-barsha",
+ "name": "Citymax Hotel Al Barsha",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/citymax-hotel-al-barsha-spojene-arabske-emiraty/56ddd5e7a4a93589a3dfa217811c3b2f_193973069-244.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Citymax Hotel Al Barsha to trzygwiazdkowy, nowoczesny hotel położony w Dubaju, w dynamicznej dzielnicy Al Barsha. Obiekt znajduje się w pobliżu centrum handlowego Mall of the Emirates oraz stacji metra, co czyni go dobrą bazą wypadową do zwiedzania miasta i robienia zakupów.",
+  "Hotel oferuje kilkaset klimatyzowanych pokoi, zaplecze gastronomiczne oraz zewnętrzny basen. Jest to obiekt o charakterze miejskim i budżetowym, polecany głównie parom, osobom podróżującym służbowo oraz turystom nastawionym na aktywne spędzanie czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Al Barsha, bardzo blisko stacji metra i centrum handlowego Mall of the Emirates. Odległość od międzynarodowego lotniska w Dubaju wynosi około 26 km, a do ścisłego centrum miasta jest około 12-15 km. Obiekt nie posiada własnej plaży, a najbliższe plaže publiczne, takie jak Umm Suqeim Beach oraz Kite Beach, oddalone są o około 6,6-7,6 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Standard w konfiguracji Twin lub Queen oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem, zestaw do parzenia kawy i herbaty, małą lodówkę lub minibar oraz sejf."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz kawiarnia Lavazza. Goście mogą korzystać także z barów, w tym music baru i sports baru. Oferty pobytu zazwyczaj obejmują śniadania, z opcją dokupienia obiadokolacji lub pełnego wyżywienia, bez klasycznego pakietu all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen, zlokalizowany na dachu lub tarasie budynku. Hotel oferuje całodobową siłownię. Obiekt nie posiada zjeżdżalni, aquaparku, krytego basenu ani rozbudowanego centrum SPA."
+  }
+ ],
+ "pros": [
+  "Bardzo blisko stacji metra i centrum handlowego Mall of the Emirates",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Całodobowa siłownia",
+  "Przystępna cena i wysoki poziom czystości"
+ ],
+ "cons": [
+  "Duża odległość od plaży (ok. 6,6-7,6 km)",
+  "Brak bezpośredniego dostępu do morza i prywatnej plaży",
+  "Brak typowo kurortowego terenu wokół hotelu",
+  "Brak klasycznego pakietu all inclusive oraz udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od najbliższej plaży?",
+   "a": "Najbliższe publiczne plaże, Umm Suqeim Beach oraz Kite Beach, znajdują się około 6,6-7,6 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju (DXB) wynosi około 26 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden zewnętrzny basen i nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, przez co jest polecany głównie parom, osobom podróżującym służbowo oraz turystom budżetowym."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Al Barsha 1, Al Barsha Road, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia 24h",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bary",
+  "Kawiarnia",
+  "Sejf w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Al Barsha",
+ "bars": 2,
+ "beachDistanceM": 6600,
+ "beachType": "piaszczysta",
+ "centerKm": 13.5,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "budżetowi turyści",
+  "zakupy i zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Twin/Queen",
+  "Family"
+ ],
+ "rooms": 378,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 25.1142018,
+  "lon": 55.2021317,
+  "src": "osm"
+ },
+ "sources": [
+  "maptons.com",
+  "citymaxhotels.com",
+  "almosafer.com",
+  "agoda.com",
+  "kayak.com",
+  "booking.com",
+  "expedia.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-13"
+}

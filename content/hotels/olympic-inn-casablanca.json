@@ -1,0 +1,123 @@
+{
+ "id": 272343,
+ "slug": "olympic-inn-casablanca",
+ "name": "Olympic Inn Casablanca",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Casablanca-Sattat",
+  "Casablanca"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001789318-570-428.jpg",
+ "city": "Casablanca",
+ "intro": [
+  "Olympic Inn Casablanca to hotel o standardzie 3 gwiazdek, który mieści się w historycznym budynku w centrum Casablanki, w dzielnicy Sidi Belyout. Obiekt został otwarty w 2024 roku i oferuje 56 pokoi zlokalizowanych w gwarnej, handlowej okolicy.",
+  "Hotel jest przeznaczony głównie dla par oraz osób podróżujących w celach turystycznych lub biznesowych, które chcą zwiedzać miasto. Obiekt nie posiada udogodnień typowo plażowych ani basenów, skupiając się na funkcjonalnym pobycie w miejskim klimacie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w centrum handlowym i historycznym Casablanki, w dzielnicy Sidi Belyout pod adresem 25-35 Angle Rues Oudjari & Abdellah El Médiouni. Odległość od międzynarodowego lotniska Casablanca-Mohammed V wynosi około 29 kilometrów. Najbliższa plaża, Ain Diab, jest oddalona o około 7,8 km, a obiekt nie dysponuje własną plażą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 56 pokoi w wersjach standardowych oraz rodzinnych. Każde pomieszczenie jest klimatyzowane i wyposażone w telewizor z kanałami satelitarnymi, sejf, biurko oraz telefon. W łazienkach znajduje się wanna lub prysznic oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni lokalnej, francuskiej oraz włoskiej. Hotel nie oferuje formuły All Inclusive. W zależności od wybranej oferty, goście mogą skorzystać ze śniadań kontynentalnych lub halal, które są płatne dodatkowo."
+  },
+  {
+   "title": "Udogodnienia i rekreacja",
+   "text": "Obiekt zapewnia bezpłatne Wi-Fi na terenie całego budynku oraz darmowy parking dla gości. Hotel nie posiada basenów, strefy spa, siłowni, zjeżdżalni ani animacji czy mini klubu dla dzieci. Ze względu na brak zaplecza rekreacyjnego, oferta skierowana jest głównie do osób aktywnych nastawionych na zwiedzanie."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja w centrum historycznym i handlowym blisko zabytków",
+  "Pomocny personel i wysoki poziom czystości",
+  "Bezpłatne Wi-Fi oraz darmowy parking dla gości",
+  "Nowoczesny obiekt otwarty w 2024 roku"
+ ],
+ "cons": [
+  "Położenie w ruchliwej i głośnej okolicy handlowo-hurtowej",
+  "Duża odległość od plaży (ok. 7,8 km) i brak plaży hotelowej",
+  "Brak basenu, strefy spa oraz siłowni",
+  "Śniadania są skromniejsze i płatne dodatkowo, brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża Ain Diab znajduje się w odległości około 7,8 km od obiektu. Hotel nie posiada własnej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do międzynarodowego lotniska Casablanca-Mohammed V wynosi około 29 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub baseny?",
+   "a": "Nie, obiekt nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel oferuje pokoje rodzinne, jednak nie posiada mini klubu, animacji ani basenów dla dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "25-35 Angle Rues Oudjari & Abdellah El Médiouni, 20250 Casablanca",
+ "adultsOnly": false,
+ "airportKm": 29,
+ "airportName": "Casablanca-Mohammed V",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Parking",
+  "Restauracja",
+  "Klimatyzacja",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sidi Belyout",
+ "bars": 0,
+ "beachDistanceM": 7800,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróżni zwiedzający miasto"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2024,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, telewizorem satelitarnym, sejfem, biurkiem, telefonem i łazienką",
+  "Pokoje rodzinne z klimatyzacją, telewizorem satelitarnym, sejfem, biurkiem, telefonem i łazienką"
+ ],
+ "rooms": 56,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 33.5937786,
+  "lon": -7.6117102,
+  "src": "osm"
+ },
+ "sources": [
+  "inn.ma",
+  "booking.com",
+  "trip.com",
+  "infozone.ma",
+  "caribbeanbluebook.com",
+  "loger.ma",
+  "google.com.ng",
+  "hotels.com"
+ ],
+ "updated": "2026-12-13"
+}

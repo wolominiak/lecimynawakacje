@@ -1,0 +1,123 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:copthorne downtown",
+ "slug": "copthorne-downtown",
+ "name": "Copthorne Downtown",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Abu Dhabi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-abu-dhabi/abu-dhabi/copthorne-downtown-pl/3821/d1ca801c64b1a8701c2b-244.jpeg",
+ "city": "Abu Dhabi",
+ "intro": [
+  "Hotel Copthorne Downtown to 4-gwiazdkowy obiekt miejski położony w ścisłym centrum Abu Zabi, w pobliżu nadmorskiej promenady Corniche oraz dzielnicy Downtown. Budynek funkcjonuje od 1980 roku, a jego ostatni większy remont przeprowadzono w 2016 roku.",
+  "Obiekt jest dedykowany głównie dla osób podróżujących służbowo oraz par zwiedzających miasto. Hotel oferuje miejską infrastrukturę bez typowych udogodnień kurortowych czy animacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Abu Zabi, około 35-38 km od międzynarodowego lotniska AUH, do którego dojazd zajmuje około 30 minut. Odległość od publicznej plaży Abu Dhabi Public Beach wynosi około 4 km. Jest to plaża piaszczysta i miejska, a w standardowej ofercie brak dedykowanej strefy hotelowej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 16-piętrowym wieżowcu znajduje się 241 pokoi. Do dyspozycji gości są pokoje standardowe oraz suity. Wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, telewizor, minibar, sejf oraz zestaw do parzenia kawy i herbaty, natomiast wyższe kategorie posiadają dodatkowo aneksy kuchenne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracje, w tym główna restauracja La Piazza oraz Seventh Avenue Restaurant and Cafe, a także bar EMJAY. W ofercie nie ma popularnej formuły All Inclusive, a posiłki są serwowane najczęściej w formie śniadań, HB lub FB."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenu zewnętrznego oraz basenu krytego. W obiekcie działa centrum spa oferujące saunę i masaże oraz siłownia. Hotel nie posiada aquaparku, zjeżdżalni, animacji ani dedykowanej infrastruktury dla dzieci."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja w centrum blisko sklepów i atrakcji",
+  "Miła i pomocna obsługa",
+  "Czyste pokoje",
+  "Dostępne spa i siłownia"
+ ],
+ "cons": [
+  "Starszy budynek wymagający miejscami odświeżenia",
+  "Duża odległość od plaży (ok. 4 km)",
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak infrastruktury wakacyjnej, typu animacje czy baseny resortowe"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Odległość od publicznej plaży Abu Dhabi Public Beach wynosi około 4 km."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Abu Zabi wynosi około 35-38 km, a transfer trwa ok. 30 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani zjeżdżalni, dlatego jest polecany głównie parom i osobom podróżującym służbowo."
+  }
+ ],
+ "address": "Zayed The First Street (Electra Street), PO Box 32430, Abu Dhabi",
+ "adultsOnly": false,
+ "airportKm": 36.5,
+ "airportName": "Abu Dhabi International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen kryty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Downtown",
+ "bars": 1,
+ "beachDistanceM": 4000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1980,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje standardowe",
+  "suity z aneksami kuchennymi"
+ ],
+ "rooms": 241,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 24.4889426,
+  "lon": 54.3682137,
+  "src": "osm"
+ },
+ "sources": [
+  "millenniumhotels.com",
+  "kompastour.com",
+  "yandex.com",
+  "mapcarta.com",
+  "h-rez.com",
+  "travelweekly.com",
+  "abudhabi-hotels-ae.com",
+  "2gis.ae"
+ ],
+ "updated": "2026-12-13"
+}

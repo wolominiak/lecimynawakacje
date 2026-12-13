@@ -1,0 +1,133 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:atlantis the royal dubai",
+ "slug": "atlantis-the-royal-dubai",
+ "name": "Atlantis The Royal Dubai",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/atlantis-the-royal-dubai-spojene-arabske-emiraty/b_atlantis_royal__12_.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Atlantis The Royal Dubai to luksusowy, nowoczesny kompleks hotelowy otwarty na przełomie 2022 i 2023 roku. Obiekt znajduje się w Zjednoczonych Emiratach Arabskich, na zewnętrznym półksiężycu słynnej sztucznej wyspy Palm Jumeirah w Dubaju.",
+  "Kompleks charakteryzuje się unikalną architekturą o kaskadowej zabudowie i oferuje około 795 pokoi oraz suite'ów. Hotel jest polecany przede wszystkim dla par szukających ekskluzywności oraz zamożniejszych rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży. Goście mogą bezpłatnie korzystać z dostępnych na miejscu leżaków, parasoli oraz ręczników plażowych. Odległość od międzynarodowego lotniska w Dubaju wynosi około 38-40 km, a od lotniska Al Maktoum około 27 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 795 pokoi i apartamentów w różnych wariantach, takich jak Deluxe, Seascape, Palmscape oraz luksusowe Suites i Penthouses z prywatnymi basenami. Każdy pokój wyposażony jest w klimatyzację, telewizję satelitarną, minibar, zestaw do parzenia kawy i herbaty, sejf, balkon lub taras oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilkanaście restauracji i barów, w tym lokale prowadzone przez znanych szefów kuchni, takich jak Heston Blumenthal czy José Andrés. Standardowe oferty biur podróży obejmują najczęściej śniadania lub śniadania z obiadokolacją, a hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji liczne baseny zewnętrzne, w tym słynny basen infinity Cloud 22 na dachu na wysokości 90 metrów. W cenie pobytu zawarty jest nielimitowany wstęp do sąsiedniego parku wodnego Aquaventure World. Dla klientów przygotowano również luksusowe centrum AWAKEN Spa & Wellness oraz nowoczesną siłownię AWAKEN Fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt przyjmuje rodziny z dziećmi i nie jest hotelem przeznaczonym wyłącznie dla dorosłych. Najmłodsi goście mogą korzystać z dedykowanego klubu dla dzieci o nazwie Atlantis Explorers Club. Dodatkową atrakcją dla rodzin jest bezpłatny i nielimitowany dostęp do pobliskiego parku wodnego Aquaventure World."
+  }
+ ],
+ "pros": [
+  "Unikalna architektura i kaskadowa budowa",
+  "Światowej klasy restauracje znanych szefów kuchni",
+  "Nielimitowany wstęp do parku wodnego Aquaventure World",
+  "Wysoki standard obsługi i niesamowite widoki"
+ ],
+ "cons": [
+  "Bardzo wysokie ceny na miejscu",
+  "Dodatkowe opłaty za wstęp do niektórych ekskluzywnych klubów basenowych",
+  "Brak klasycznej formuły All Inclusive w standardowej ofercie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 38-40 km, a od lotniska Al Maktoum około 27 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, goście mają w cenie nielimitowany wstęp do sąsiedniego parku wodnego Aquaventure World."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje klub dla dzieci Atlantis Explorers Club oraz dostęp do parku wodnego."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Crescent Rd, Palm Jumeirah, Dubai",
+ "adultsOnly": false,
+ "airportKm": 38,
+ "airportName": "Dubaj (DXB)",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny zewnętrzne",
+  "Basen infinity na dachu",
+  "Park wodny Aquaventure",
+  "Spa i Wellness",
+  "Siłownia",
+  "Klub dla dzieci",
+  "Restauracje i bary",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": true,
+ "area": "Palm Jumeirah",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 25,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "luksusowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2022,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 12,
+ "roomTypes": [
+  "Deluxe",
+  "Seascape",
+  "Palmscape",
+  "Suites",
+  "Penthouses"
+ ],
+ "rooms": 795,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.137842,
+  "lon": 55.1273367,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "trip.com",
+  "classicvacations.com",
+  "theluxurytravelexpert.com",
+  "beachcombertours.uk",
+  "luxurydubai.us",
+  "wikipedia.org",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-13"
+}
