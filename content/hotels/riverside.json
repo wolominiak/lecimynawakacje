@@ -1,0 +1,129 @@
+{
+ "id": "x:bulgaria:riverside",
+ "slug": "riverside",
+ "name": "Riverside",
+ "country": "bulgaria",
+ "place": [
+  "bulgaria",
+  "Bansko"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/bulharsko/vnitrozemi/bansko/riverside/6e640a9641735f86970a267a8fd9e4f7_284197824.jpg",
+ "city": "Bansko",
+ "intro": [
+  "Hotel Riverside leży w Bułgarii, w kurorcie narciarskim Bansko, usytuowany u podnóża gór Piryn przy ulicy Glazne w pobliżu rzeki. Obiekt mieści się w głównym budynku hotelowym, który został otwarty w 1990 roku i od tamtej pory był poddawany renowacjom.",
+  "Ten górski obiekt jest polecany przede wszystkim dla miłośników sportów zimowych, par oraz rodzin z dziećmi szukających spokojnego wypoczynku w otoczeniu natury. Hotel oferuje dogodną lokalizację niedaleko ścisłego centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się zaledwie około 350 metrów od ścisłego centrum Bansko, co pozwala na dotarcie do głównego placu w około 3 minuty spacerem. Najbliższe lotnisko w Sofii jest oddalone o około 160 km. Ze względu na górski charakter miejscowości, obiekt nie posiada plaży."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje typu Silver, Gold, Pokoje Rodzinne oraz dwupoziomowe apartamenty typu Maisonette. Standardowe wyposażenie obejmuje telewizor z płaskim ekranem i kanałami kablowymi, zestaw do parzenia kawy i herbaty, minibar, prywatną łazienkę oraz bezpłatne szlafroki, suszarkę i przybory toaletowe. Wybrane pokoje posiadają balkon oraz widok na góry."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej oraz bar w lobby wyposażony w kominek. W ofercie dostępne są pakiety ze śniadaniami lub śniadaniami i obiadokolacjami w formule HB, bez tradycyjnego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Goście mogą korzystać z krytego basenu z podgrzewaną wodą oraz rozbudowanego centrum SPA o powierzchni około 1580 m2. W strefie wellness dostępne są sauny, łaźnia parowa oraz gabinety masażu. Dla dbających o kondycję przygotowano również siłownię."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano mini klub oraz dedykowany pokój gier. W obiekcie nie organizuje się regularnych animacji dla gości."
+  }
+ ],
+ "pros": [
+  "Bliskość ścisłego centrum miasta",
+  "Rozbudowane centrum SPA z basenem",
+  "Bezpłatny transport do stacji gondoli",
+  "Dostęp do darmowego Wi-Fi"
+ ],
+ "cons": [
+  "Brak tradycyjnej formy All Inclusive",
+  "Uwagi dotyczące czystości dywanów i pomieszczeń",
+  "Wyposażenie wymagające odświeżenia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel jest obiektem górskim i nie posiada plaży."
+  },
+  {
+   "q": "Jak daleko znajduje się lotnisko?",
+   "a": "Port lotniczy w Sofii jest oddalony o około 160 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami, posiada natomiast kryty basen."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, dla dzieci przygotowano mini klub oraz pokój gier."
+  },
+  {
+   "q": "Czy na terenie hotelu działa internet?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Glazne 37B, Bansko, Bułgaria",
+ "adultsOnly": false,
+ "airportKm": 160,
+ "airportName": "Port lotniczy Sofia (SOF)",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Siłownia",
+  "Basen kryty",
+  "Skibus",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "góry Piryn",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.35,
+ "goodFor": [
+  "narciarze",
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1990,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje Silver",
+  "pokoje Gold",
+  "pokoje Rodzinne",
+  "apartamenty Maisonette"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.8398925,
+  "lon": 23.4855708,
+  "src": "osm"
+ },
+ "sources": [
+  "riverside-bansko.com",
+  "riversidebansko.bg",
+  "expedia.com",
+  "kayak.com",
+  "trip.com",
+  "booking.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-13"
+}

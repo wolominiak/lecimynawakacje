@@ -1,0 +1,121 @@
+{
+ "id": 271968,
+ "slug": "radisson-residences-taghazout-bay",
+ "name": "Radisson Residences Taghazout Bay",
+ "country": "maroko",
+ "place": [
+  "Maroko",
+  "Agadir",
+  "Taghazout"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001776279-570-428.jpg",
+ "city": "Taghazout",
+ "intro": [
+  "Radisson Residences Taghazout Bay to obiekt o nowoczesnym charakterze, otwarty w 2023 roku w Maroku, w miejscowości Taghazout. Kompleks składa się z dwunastu budynków mieszkalnych o niskiej zabudowie rozlokowanych na terenie turystycznym Taghazout Bay.",
+  "Obiekt polecany jest przede wszystkim dla rodzin z dziećmi, grup przyjaciół oraz osób szukających spokojnego wypoczynku połączonego z golfem lub surfingiem. Rezydencja oferuje kameralną atmosferę i przestronne apartamenty z własnym zapleczem kuchennym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w regionie Agadir-Ida-Ou Tanane, około 3 do 5 kilometrów od centrum miejscowości Taghazout. Do piaszczystej plaży w Taghazout Bay jest kilka minut drogi, a goście mogą skorzystać z darmowego transportu zapewnianego przez hotel. Dostęp do udogodnień plażowych zapewniony jest na sąsiadującej plaży partnerskiego obiektu Radisson Blu Resort."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 208 apartamentów z dwiema lub trzema sypialniami, z których roztacza się widok na ogród lub ocean. Każdy lokal posiada klimatyzację, salon, prywatny balkon lub taras oraz łazienkę. Do dyspozycji gości jest także w pełni wyposażona kuchnia z lodówką, piekarnikiem i płytą kuchenną."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie rezydencji działa restauracja oraz bar przy basenie. Wśród opcji wyżywienia dostępne są między innymi śniadania, a dzięki w pełni wyposażonym kuchniom w apartamentach posiłki można przygotowywać samodzielnie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa zewnętrzne baseny sezonowe. Obiekt oferuje kort do padla, ścieżki do biegania oraz dostęp do pobliskiego spa o nazwie Asenfo by Cinq Mondes. Na terenie rezydencji działa bezpłatne Wi-Fi, a ze względu na kameralny charakter brak tu masowych programów animacyjnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i nie jest hotelem przeznaczonym wyłącznie dla dorosłych. Na najmłodszych czeka dedykowana strefa dla dzieci w postaci kid's area."
+  }
+ ],
+ "pros": [
+  "Nowoczesne, przestronne i czyste apartamenty",
+  "W pełni wyposażone kuchnie w pokojach",
+  "Spokojna i kameralna atmosfera",
+  "Bezpłatny transport busem na plażę"
+ ],
+ "cons": [
+  "Mniejszy wybór dań w restauracji śniadaniowej",
+  "Wolniej działająca obsługa w niektórych momentach",
+  "Brak bezpośredniego położenia tuż przy plaży",
+  "Brak zjeżdżalni i dużego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do plaży w Taghazout Bay jest kilka minut drogi, a hotel zapewnia dla gości darmowy transport shuttle busem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Agadirze wynosi około 40-50 km, co stanowi około 1 godzinę jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, do dyspozycji są natomiast dwa zewnętrzne baseny sezonowe."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom i posiada specjalną strefę dla dzieci, choć nie jest obiektem wyłącznie dla dorosłych."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, na terenie całego obiektu goście mogą korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Station Touristique de Taghazout Bay, Km 17 Route d'Essaouira, 80750 Taghazout",
+ "adultsOnly": false,
+ "airportKm": 45,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Kort do padla",
+  "Kuchnia w pokoju",
+  "Bus na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Taghazout Bay",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "grupy przyjaciół",
+  "fani surfingu",
+  "fani golfa"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2023,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Two-Bedroom Apartment - apartament z dwiema sypialniami, salonem, łazienką, balkonem lub tarasem oraz kuchnią",
+  "Three-Bedroom Apartment - apartament z trzema sypialniami, salonem, łazienką, balkonem lub tarasem oraz kuchnią"
+ ],
+ "rooms": 208,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.54,
+  "lon": -9.7,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-13"
+}

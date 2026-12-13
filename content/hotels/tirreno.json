@@ -1,0 +1,124 @@
+{
+ "id": "x:wlochy:tirreno",
+ "slug": "tirreno",
+ "name": "Tirreno",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kalabria",
+  "Tropea"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kalabrie/tropea/tirreno/4e283bf2a65ddb4e30956c7bdfe39ab5_110-big.jpg",
+ "city": "Parghelia",
+ "intro": [
+  "Hotel Tirreno leży w miejscowości Parghelia w regionie Kalabria we Włoszech, zajmując malownicze wzgórze z widokiem na Zatokę Tyrreńską. Obiekt znajduje się w odległości około jednego kilometra od centrum Tropei i oferuje kameralną atmosferę w otoczeniu zieleni.",
+  "Kompleks składa się z około pięćdziesięciu pokoi rozmieszczonych w kilkupoziomowych budynkach. Hotel dedykowany jest przede wszystkim parom oraz osobom poszukującym spokojnego wypoczynku z dala od miejskiego zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest na stromym wzgórzu, skąd roztaczają się widoki na morze oraz wulkan Stromboli. Do piaszczystej plaży położonej w zatoce między klifami jest około 500 do 600 metrów. Na plaży goście mogą korzystać z bezpłatnych parasoli i leżaków."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, rodzinne, junior suite oraz suite. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor LCD ze satelitą, sejf, minibar, łazienkę z suszarką oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni tradycyjnej i lokalnej oraz bar przy basenie. Dostępne formy wyżywienia obejmują śniadania oraz połżywienie w postaci śniadań i obiadokolacji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen z wydzieloną częścią hydromasażową i brodzikiem dla dzieci. W obiekcie brak jest pełnowymiarowego SPA, siłowni, zjeżdżalni oraz krytego basenu. Oferta animacyjna ma charakter ograniczony i kameralny."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na morze i wulkan Stromboli",
+  "Prywatna plaża z bezpłatnymi leżakami i parasolami",
+  "Bezpłatny bus dowóz na plażę i do centrum",
+  "Darmowe Wi-Fi w ogólnodostępnych miejscach i pokojach"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu z dużą ilością podejść i schodów",
+  "Brak pełnowymiarowego SPA i siłowni",
+  "Ograniczone i kameralne animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość wynosi około 500-600 metrów, a na plażę można dojechać bezpłatnym busem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe lotnisko to Lamezia Terme (SUF), oddalone o około 50 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  },
+  {
+   "q": "Jakie wyżywienie jest oferowane?",
+   "a": "Hotel oferuje wyżywienie w formule ze śniadaniami lub połżywieniem obejmującym śniadania i obiadokolacje."
+  }
+ ],
+ "address": "Via Cervo S. Antonio (Contrada Cervo), 89861 Parghelia / Tropea (VV)",
+ "adultsOnly": null,
+ "airportKm": 50,
+ "airportName": "Lamezia Terme",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "hydromasaż",
+  "restauracja",
+  "bar",
+  "bus na plażę",
+  "plaża prywatna"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Parghelia / Tropea",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne",
+  "junior suite",
+  "suite"
+ ],
+ "rooms": 50,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.8949341,
+  "lon": 12.4823515,
+  "src": "osm"
+ },
+ "sources": [
+  "thomascook.com",
+  "tui.co.uk",
+  "tirrenohotel.it",
+  "booking.com",
+  "hostelsclub.com",
+  "trivago.it"
+ ],
+ "updated": "2026-12-13"
+}

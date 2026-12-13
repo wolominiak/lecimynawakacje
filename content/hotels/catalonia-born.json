@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:catalonia born",
+ "slug": "catalonia-born",
+ "name": "Catalonia Born",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/catalonia-born-pl/3937/3d3ea71209059609813ee7eecf6a27f0_1-244.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "Catalonia Born to czterogwiazdkowy hotel miejski zlokalizowany w Hiszpanii, w historycznym centrum Barcelony. Obiekt mieści się w w pełni odrestaurowanym, dziewiętnastowiecznym budynku dawnej fabryki tekstylnej z wewnętrznym dziedzińcem i oferuje około 90 pokoi.",
+  "Hotel ma charakter typowo miejski i jest polecany przede wszystkim dla par oraz turystów nastawionych na zwiedzanie miasta i kulturę. Obiekt nie posiada udogodnień typowo plażowych czy animacji, stanowiąc dobrą bazę wypadową do poznawania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum miejskim Barcelony, w dzielnicy Ciutat Vella, dokładniej w rejonie El Born. Obiekt jest oddalony o około 1 km od Plaça de Catalunya oraz blisko Łuku Triumfalnego. Odległość od międzynarodowego lotniska Barcelona-El Prat wynosi około 15 do 25 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, dwuosobowe typu Double lub Superior, pokoje rodzinne i trzyosobowe oraz suity, z których niektóre posiadają prywatny taras. Wyposażenie obejmuje klimatyzację, łazienkę z marmurowym wykończeniem z wanną lub prysznicem, telewizor satelitarny, sejf, minibar oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa gastrobar oraz bar przekąskowy, które oferują dania kuchni śródziemnomorskiej oraz śniadania w formie bufetu. Standardem w ofercie są pobyty ze śniadaniem lub bez wyżywienia, bez formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden mały, sezonowy basen zewnętrzny usytuowany na dachu, któremu towarzyszy taras słoneczny z leżakami. Hotel oferuje także małą salę fitness, natomiast nie posiada pełnego zaplecza SPA, animacji, zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w modnej dzielnicy El Born blisko Łuku Triumfalnego",
+  "Basen na dachu z tarasem słonecznym",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Pomocny personel i wysoka czystość"
+ ],
+ "cons": [
+  "Mniejszy rozmiar niektórych pokoi",
+  "Podstawowe zaplecze rekreacyjne typowe dla hotelu miejskiego",
+  "Odległość od miejskich plaż licząca kilka kilometrów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży w ścisłym centrum miejskim, a od miejskich plaż, takich jak Barceloneta, dzieli go kilka kilometrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym portem lotniczym jest międzynarodowe lotnisko Barcelona-El Prat, oddalone o około 15-25 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada stref dla dzieci, miniklubu ani animacji, dlatego jest polecany głównie dla dorosłych i par."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer del Rec Comtal, 16-18, 08003 Barcelona",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Barcelona-El Prat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen na dachu",
+  "Siłownia",
+  "Gastrobar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ciutat Vella / El Born",
+ "bars": 1,
+ "beachDistanceM": 3000,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2002,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje dwuosobowe Double / Superior",
+  "Pokoje rodzinne / trzyosobowe",
+  "Suity z opcjonalnym prywatnym tarasem"
+ ],
+ "rooms": 90,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3897214,
+  "lon": 2.1803111,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "oyster.com",
+  "travelweekly.com",
+  "cataloniahotels.com",
+  "guestreservations.com",
+  "hotels-in-catalonia.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-13"
+}

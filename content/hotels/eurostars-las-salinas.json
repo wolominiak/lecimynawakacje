@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:eurostars las salinas",
+ "slug": "eurostars-las-salinas",
+ "name": "Eurostars Las Salinas",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Caleta de Fuste"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/caleta-de-fuste/eurostars-las-salinas-pl/5444/a19f39ffeb561c9f3a60865eda847882_1-244.jpg",
+ "city": "Caleta de Fuste",
+ "intro": [
+  "Eurostars Las Salinas to czterogwiazdkowy hotel położony w miejscowości Caleta de Fuste na Fuerteventurze, zaledwie 7-10 km od lotniska. Obiekt znajduje się w dzielnicy Costa Caleta, bezpośrednio przy promenadzie i naprzeciwko piaszczystej plaży.",
+  "Kompleks oferuje 223 pokoje w postaci nowoczesnego budynku głównego z suwitami oraz prywatnych willi. Hotel jest przyjazny rodzinom z dziećmi oraz parami szukającym wypoczynku blisko plaży i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 100-300 metrów od publicznej, piaszczystej plaży Playa del Castillo z łagodnym wejściem do wody. Plaża nie jest własnością hotelu, a leżaki oraz parasole są tam płatne. Obiekt leży również około 1 km od centrum Caleta de Fuste."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 223 jednostek mieszkalnych, w tym przestronne Junior Suite z sypialnią, salonem oraz aneksem kuchennym z lodówką i mikrofalówką. Do dyspozycji gości są także wille z dwoma sypialniami i prywatnym basenem. Wszystkie pokoje wyposażono w klimatyzację, łazienkę z suszarką, TV satelitarną, sejf, telefon oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu, bar przy basenie oraz lounge bar. Formuła all inclusive obejmuje śniadania, obiady, kolacje, wybrane przekąski oraz lokalne napoje alkoholowe i bezalkoholowe zazwyczaj do godziny 23:00."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z trzech odkrytych basenów, w tym jednego ze słoną wodą i wydzieloną sekcją dla dzieci, które nie są podgrzewane. W strefie spa znajduje się kryty, podgrzewany basen, sauna, łaźnia turecka, jacuzzi oraz oferta masaży. Hotel dysponuje również siłownią, kortem tenisowym i kortem do squasha."
+  },
+  {
+   "title": "Dla dzieci i rozrywka",
+   "text": "Z myślą o najmłodszych przygotowano plac zabaw oraz mini klub. Hotel zapewnia także program animacyjny obejmujący zajęcia w ciągu dnia oraz wieczorne atrakcje, takie jak muzyka na żywo, karaoke czy animacje sportowe."
+  }
+ ],
+ "pros": [
+  "Bardzo duża powierzchnia pokoi i suwitów",
+  "Bliskość plaży i centrum miejscowości",
+  "Pomocny personel",
+  "Bogate zaplecze sportowe i rekreacyjne"
+ ],
+ "cons": [
+  "Widoczne ślady zużycia niektórych elementów wyposażenia",
+  "Okresowy hałas przelatujących samolotów z pobliskiego lotniska",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 100-300 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczny Fuerteventura oddalony jest o około 7-10 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje plac zabaw, mini klub oraz brodzik."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest internet Wi-Fi."
+  }
+ ],
+ "address": "Paseo Marítimo, s/n, 35610 Caleta de Fuste",
+ "adultsOnly": false,
+ "airportKm": 8.5,
+ "airportName": "Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny odkryte",
+  "Basen kryty",
+  "Spa i wellness",
+  "Siłownia",
+  "Kort tenisowy",
+  "Kort do squasha",
+  "Plac zabaw",
+  "Mini klub",
+  "Restauracja bufetowa",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Caleta",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite z sypialnią, salonem i aneksem kuchennym",
+  "Wille z 2 sypialniami i prywatnym basenem"
+ ],
+ "rooms": 223,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.3933072,
+  "lon": -13.8608941,
+  "src": "osm"
+ },
+ "sources": [
+  "vivehotels.com",
+  "gites.fr",
+  "myhotels.sa",
+  "google.com",
+  "fuerteventurahotelsmix.com",
+  "agoda.com",
+  "onthebeach.ie",
+  "trivago.com"
+ ],
+ "updated": "2026-12-13"
+}

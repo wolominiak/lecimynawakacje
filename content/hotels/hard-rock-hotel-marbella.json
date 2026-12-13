@@ -1,0 +1,137 @@
+{
+ "id": "x:hiszpania:hard rock hotel marbella",
+ "slug": "hard-rock-hotel-marbella",
+ "name": "Hard Rock Hotel Marbella",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Marbella"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/marbella/hard-rock-hotel-marbella/4348/2dcf333d5cb0cf00b118d-244.jpg",
+ "city": "Marbella",
+ "intro": [
+  "Hard Rock Hotel Marbella to czterogwiazdkowy obiekt położony w popularnym kurorcie Marbella na Costa del Sol, w malowniczej dzielnicy Nueva Andalucía. Hotel wyróżnia się energicznym, muzycznym klimatem i unikalnym wystrojem nawiązującym do rockowej historii.",
+  "Obiekt jest chętnie wybierany przez pary, grupy przyjaciół oraz rodziny z dziećmi, które szukają rozrywki i bliskości atrakcji słynnego portu jachtowego Puerto Banús."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Nueva Andalucía, w bezpośrednim sąsiedztwie portu jachtowego Puerto Banús. Odległość do najbliższej publicznej, piaszczystej plaży wynosi około 650 metrów, co pozwala na dotarcie do niej krótkim spacerem. Lotnisko w Maladze oddalone jest o około 47 do 60 km, a centrum Marbelli znajduje się w odległości 6 do 7 km od obiektu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks składa się z dwóch budynków oferujących łącznie ponad 380 pokoi. Do dyspozycji gości są m.in. pokoje typu Classic, Deluxe Terrace, Studio Suite Gold oraz Rock Suite Platinum. Każdy pokój wyposażony jest w klimatyzację, telewizor, minibar lub lodówkę, zestaw do parzenia kawy i herbaty, sejf, łazienkę z suszarką do włosów oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Sessions serwująca posiłki w formule show-cooking oraz restauracja à la carte Suena Chido. Goście mogą korzystać także z trzech barów, w tym Eden Pool Bar oraz Sun Society zlokalizowanego na dachu. W ofertach dostępne są wyżywienia typu śniadania (BB) oraz częściowe wyżywienie (HB), hotel nie oferuje standardowej formy All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny zewnętrzne, w tym basen główny oraz basen na dachu z barem. Obiekt nie posiada basenów krytych ani zjeżdżalni wodnych. Dla aktywnych przygotowano w pełni wyposażoną siłownię Body Rock oraz strefę Rock Spa z sauną, łaźnią parową i gabinetami masażu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel akceptuje rodziny z dziećmi i nie jest obiektem typu adults only. Dla najmłodszych gości przygotowano wydzieloną strefę oraz sezonowy mini klub i animacje. Muzyczny charakter obiektu zapewnia również rozrywkę w postaci regularnych występów na żywo i imprez tematycznych."
+  }
+ ],
+ "pros": [
+  "świetna i tętniąca życiem atmosfera z muzycznym klimatem",
+  "bardzo dobre śniadania oraz czystość w całym obiekcie",
+  "bliskość plaży oraz portu jachtowego Puerto Banús",
+  "miła obsługa i unikalny wystrój z memorabiliami muzycznymi"
+ ],
+ "cons": [
+  "wyższe ceny usług",
+  "mniejszy rozmiar standardowych pokoi w relacji do ceny",
+  "potencjalny hałas z ulicy w niektórych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do piaszczystej plaży wynosi około 650 metrów, co umożliwia dotarcie tam krótkim spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Lotnisko w Maladze jest oddalone od hotelu o około 47 do 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi, oferując dla nich sezonowy mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy dostępna jest formuła All Inclusive?",
+   "a": "Nie, w ofertach biur podróży dostępne są śniadania (BB) lub śniadania z obiadokolacjami (HB)."
+  }
+ ],
+ "address": "Urbanización Nueva Andalucía, s/n, 29660 Marbella, Málaga, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 53.5,
+ "airportName": "Lotnisko w Maladze",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen na dachu",
+  "siłownia",
+  "spa",
+  "restauracja",
+  "bary",
+  "muzyka na żywo",
+  "mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Nueva Andalucía",
+ "bars": 3,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysta",
+ "centerKm": 6.5,
+ "goodFor": [
+  "pary",
+  "grupy przyjaciół",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1973,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 2,
+ "roomTypes": [
+  "Classic",
+  "Deluxe Terrace",
+  "Studio Suite Gold",
+  "Rock Suite Platinum"
+ ],
+ "rooms": 384,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4895039,
+  "lon": -4.961485,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "palladiumhotelgroup.com",
+  "familytraveller.com",
+  "hardrock.com",
+  "guestreservations.com",
+  "google.ie",
+  "travelweekly.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-13"
+}

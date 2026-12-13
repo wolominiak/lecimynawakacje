@@ -1,0 +1,132 @@
+{
+ "id": "x:grecja:kouros village",
+ "slug": "kouros-village",
+ "name": "Kouros Village",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Perissa"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/perissa/kouros-village-pl/1933/1a42302822d037b428fa39430fad3004_13-244.jpg",
+ "city": "Perissa",
+ "intro": [
+  "Hotel Kouros Village leży w miejscowości Perissa na południowo-wschodnim wybrzeżu Santorini. Ten kameralny, butikowy obiekt wyróżnia się tradycyjną, cykladzką architekturą w odcieniach bieli i błękitu.",
+  "Obiekt jest przeznaczony wyłącznie dla dorosłych, co zapewnia spokojną atmosferę idealną dla par. W pobliżu hotelu znajdują się liczne tawerny, sklepy oraz słynna plaża z czarnym piaskiem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 110 do 150 metrów od publicznej, szerokiej plaży z czarnym, wulkanicznym piaskiem. Dojście na plażę zajmuje zaledwie 2 do 5 minut spacerem. Plaża nie jest prywatna, a leżaki i parasole są płatne u lokalnych operatorów, natomiast hotel zapewnia ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 35 pokoi, w tym m.in. warianty dwuosobowe, superior, trzyosobowe, deluxe oraz junior suites z zewnętrznym jacuzzi lub widokiem na morze. Pokoje są klimatyzowane i wyposażone w telewizor, sejf, zestaw do parzenia kawy i herbaty, łazienkę z prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja serwująca dania kuchni greckiej i międzynarodowej oraz bar przy basenie i snack bar. W ofercie biur podróży dostępne są śniadania serwowane w formie bogatego bufetu. Obiekt nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze słodką wodą oraz mała strefa spa z masażami i łaźnią parową. Na terenie obiektu nie ma krytych ani podgrzewanych basenów, zjeżdżalni wodnych, aquaparku ani profesjonalnej siłowni. Goście mogą korzystać z bezpłatnego Wi-Fi w całym hotelu."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest dedykowany wyłącznie dla dorosłych, a minimalny wiek gości to 16 lat. To idealny wybór dla par oraz osób szukających spokojnego wypoczynku w butikowym klimacie. Ze względu na profil obiektu brak tu animacji, mini klubu oraz udogodnień dla dzieci."
+  }
+ ],
+ "pros": [
+  "Wyjątkowo życzliwy i pomocny personel",
+  "Doskonałej jakości śniadania w formie bufetu",
+  "Wysoka czystość w całym obiekcie",
+  "Bliskość plaży i lokalnych restauracji",
+  "Kameralna, spokojna atmosfera bez dzieci"
+ ],
+ "cons": [
+  "Bardzo małe, kompaktowe pokoje",
+  "Niewielka strefa basenowa z małą liczbą leżaków",
+  "Płatne leżaki na publicznej plaży",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 110-150 metrów od hotelu, co zajmuje 2-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Santorini jest oddalone o około 13 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni, dostępny jest jeden odkryty basen ze słodką wodą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla dorosłych, a minimalny wiek gości to 16 lat."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Perissa, 847 03 Santorini, Greece",
+ "adultsOnly": true,
+ "airportKm": 13,
+ "airportName": "Santorini International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "spa",
+  "restauracja",
+  "bar przy basenie",
+  "ręczniki plażowe"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Perissa",
+ "bars": 1,
+ "beachDistanceM": 130,
+ "beachType": "piaszczysta",
+ "centerKm": 0.15,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1993,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (cosy/standard)",
+  "pokoje superior",
+  "pokoje trzyosobowe",
+  "pokoje deluxe",
+  "junior suites z jacuzzi lub widokiem na morze"
+ ],
+ "rooms": 35,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3533,
+  "lon": 25.4744,
+  "src": "web"
+ },
+ "sources": [
+  "kourosvillagehotel.com",
+  "tripbase.com",
+  "agoda.com",
+  "santorinibesthotels.com",
+  "booking.com",
+  "perissa.net",
+  "hotels.com"
+ ],
+ "updated": "2026-12-13"
+}

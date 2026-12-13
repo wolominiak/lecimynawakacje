@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:skyview",
+ "slug": "skyview",
+ "name": "Skyview",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/skyview/cc9c13372dba21941762ea481a0b4f18_hotel-244.JPG",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Skyview to kameralny obiekt o charakterze aparthotelu położony w malowniczej miejscowości Puerto de la Cruz na Teneryfie. Na gości czeka łącznie około 121-122 pokoi i apartamentów rozmieszczonych na 6 kondygnacjach. Obiekt oferuje standardowe zaplecze z bezpłatnym Wi-Fi oraz basenem zewnętrznym na dachu z tarasem słonecznym.",
+  "Ten dwugwiazdkowy hotel jest rekomendowany przede wszystkim parom oraz niezależnym podróżnym szukającym dogodnej bazy wypadowej do zwiedzania północnej części wyspy. Dzięki wyposażonym aneksom kuchennym w pokojach sprawdzi się również u osób preferujących samodzielne przygotowywanie posiłków. Obiekt nie jest nastawiony na rodziny z dziećmi ze względu na brak animacji i mini klubu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w odległości około 200-300 metrów od publicznej, piaszczystej plaży Playa Jardín z czarnym wulkanicznym piaskiem. Do ścisłego centrum miejscowości, w tym placu Plaza del Charco, można dojść w około 10 minut spacerem. Najbliższe lotnisko Tenerife Norte oddalone jest o około 27-30 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje typu Executive oraz apartamenty z prywatnymi balkonami. Każdy pokój wyposażony jest w aneks kuchenny z lodówką, kuchenką lub mikrofalą, naczyniami oraz ekspresem do kawy lub czajnikiem. Do dyspozycji gości pozostaje także telewizor z płaskim ekranem, część wypoczynkowa oraz łazienka z prysznicem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel dysponuje restauracją bufetową oferującą śniadania oraz opcję połowy wyżywienia, a także restauracją lub barem KONVIEW. Obiekt nie posiada klasycznej oferty typu All Inclusive i stawia na wyżywienie częściowe lub samodzielne gotowanie. Brakowało tu również tradycyjnego zaplecza resortowego."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden zewnętrzny basen ze słodką wodą, który umiejscowiony jest na dachu budynku wraz z tarasem słonecznym. Na terenie obiektu nie ma strefy spa, profesjonalnej siłowni ani typowych sportów hotelowych. W obiekcie zapewniono natomiast bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży Playa Jardín oraz centrum miasta",
+  "Pokoje z aneksami kuchennymi i balkonami",
+  "Basen na dachu z tarasem słonecznym",
+  "Widoki na wulkan Teide",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Brak parkingu bezpośrednio przy budynku",
+  "Brak udogodnień resortowych typu spa czy animacje",
+  "Brak opcji All Inclusive",
+  "Plaża jest publiczna i brak bezpłatnych leżaków"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Około 200 do 300 metrów dzieli obiekt od publicznej plaży Playa Jardín."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższe lotnisko to Tenerife Norte, oddalone o około 27-30 km, co stanowi około 33 minuty jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, placu zabaw, mini klubu ani animacji, dlatego jest polecany głównie dorosłym i parom."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Avenida Fernández Perdigón 8, 38400 Puerto de la Cruz",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Lotnisko Tenerife Norte",
+ "amenities": [
+  "Wi-Fi",
+  "Aneks kuchenny w pokoju",
+  "Basen na dachu",
+  "Taras słoneczny",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Puerto de la Cruz",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta z czarnym wulkanicznym piaskiem",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "niezależni podróżni",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje typu Executive z aneksem kuchennym i balkonem",
+  "Apartamenty z aneksem kuchennym i balkonem"
+ ],
+ "rooms": 121,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4124583,
+  "lon": -16.5561987,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels.com",
+  "onthebeach.ie",
+  "billabook.com",
+  "livvohotels.com",
+  "skyviewhoteltenerife.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-13"
+}

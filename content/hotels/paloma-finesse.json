@@ -1,0 +1,133 @@
+{
+ "id": "x:turcja:paloma finesse",
+ "slug": "paloma-finesse",
+ "name": "Paloma Finesse",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Riwiera Turecka",
+  "Titreyengol"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/turecko/turecka-riviera/titreyengol/paloma-finesse-turecko/b00517e6bce585dae0e44e8b88955675_15084931-252.jpg",
+ "city": "Side",
+ "intro": [
+  "Paloma Finesse to pięciogwiazdkowy hotel położony w Turcji, w miejscowości Manavgat/Side, w dzielnicy Titreyengol/Sorgun. Obiekt usytuowany jest bezpośrednio przy prywatnej plaży, w otoczeniu zieleni.",
+  "Hotel oferuje nowoczesny standard wypoczynku i jest przeznaczony głównie dla rodzin z dziećmi oraz par. Na gości czeka bogate zaplecze sportowo-rekreacyjne, dostęp do pobliskiego parku wodnego oraz formuła Luxury Ultra All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczysto-żwirowej plaży, gdzie goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników. Odległość do centrum Side lub Manavgat wynosi około 6 km, natomiast najbliższe lotnisko w Antalyi oddalone jest o około 75 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 299 pokojami zlokalizowanymi w nowoczesnych pawilonach o niskiej zabudowie. W ofercie znajdują się pokoje typu Studio, Family oraz Large Family, a także opcje typu Swim-up z bezpośrednim dostępem do basenu. Wszystkie wyposażone są w klimatyzację, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła Luxury Ultra All Inclusive obejmuje posiłki w restauracji głównej, dania w restauracjach à la carte oraz przekąski w barach, w tym przy basenie i na plaży. Pakiet zawiera wybrane napoje lokalne i importowane oraz codziennie uzupełniany minibar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest główny basen zewnętrzny o powierzchni około 1100 m2, osobny basen dla dzieci oraz brodzik dla niemowląt. Dodatkowo goście mają zapewniony dostęp do dużego parku wodnego Palomaqua. Na terenie hotelu znajduje się również centrum SPA, siłownia, korty tenisowe oraz boisko do siatkówki plażowej."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano mini klub The Play House dla dzieci w wieku 4-12 lat oraz klub C.R.E.W. dla nastolatków w wieku 13-16 lat. Na terenie obiektu działa także plac zabaw, mini disco oraz organizowane są regularne animacje i programy rozrywkowe."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość prywatnej plaży",
+  "Nowoczesny design po gruntownej rozbudowie w 2019 roku",
+  "Bogate zaplecze dla dzieci i dostęp do parku wodnego Palomaqua",
+  "Formuła Luxury Ultra All Inclusive z dużym wyborem potraw",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Wyższe ceny pobytu",
+  "Możliwy tłok w szczycie sezonu",
+  "Odległość od lotniska wynosząca około 75 km"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczysto-żwirowej plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Lotnisko w Antalyi jest oddalone o około 75 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Goście mają zapewniony dostęp do pobliskiego, dużego parku wodnego Palomaqua."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje mini klub, klub dla nastolatków, plac zabaw, brodzik oraz regularne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Sorgun Mah. Acısu Mevkii Sk. No: 24, 07601 Manavgat/Antalya",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Port lotniczy Antalya",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Park wodny",
+  "Centrum SPA",
+  "Siłownia",
+  "Korty tenisowe",
+  "Mini klub",
+  "Parking"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Sorgun / Titreyengol",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 6,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1990,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": 2019,
+ "restaurants": 2,
+ "roomTypes": [
+  "Studio",
+  "Family",
+  "Large Family",
+  "Swim-up z bezpośrednim dostępem do basenu"
+ ],
+ "rooms": 299,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.7541064,
+  "lon": 31.4417103,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "fibula.rs",
+  "palomahotels.com",
+  "pac.ru",
+  "expedia.com",
+  "hotels.com",
+  "booking.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-13"
+}

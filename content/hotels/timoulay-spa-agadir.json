@@ -1,0 +1,124 @@
+{
+ "id": "x:maroko:timoulay and spa agadir",
+ "slug": "timoulay-spa-agadir",
+ "name": "Timoulay & Spa Agadir",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/maroko/atlantske-pobrezi/agadir/timoulay-a-spa-agadir/12ff970d76722025899a771712ff3df5_1-244.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Timoulay & Spa Agadir to kameralny, czterogwiazdkowy hotel usytuowany w marokańskim Agadirze, w spokojnej dzielnicy Cite Founty. Obiekt wyróżnia się unikalną architekturą w stylu art deco, łączącą nowoczesny design z tradycyjną kulturą berberyjską.",
+  "Ten czteropiętrowy hotel dysponuje zaledwie 58 pokojami, co zapewnia intymną atmosferę bez tłumów. Obiekt jest polecany przede wszystkim dla par oraz osób poszukujących ciszy i relaksu, a nie dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 2,5-3 km od centrum Agadiru oraz około 22-25 km od lotniska Agadir-Al Massira. Piaszczysta, publiczna plaża oddalona jest od obiektu o około 300-500 metrów, co odpowiada 5-10 minutom spaceru. Plaża nie jest prywatna."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 58 pokoi rozmieszczonych w kameralnym budynku. Obiekt oferuje pokoje typu standard, deluxe oraz suity. Każdy pokój wyposażony jest w klimatyzację, telewizor Smart TV, minilodówkę, sejf, łazienkę oraz balkon lub taras z widokiem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Ajour, która serwuje dania kuchni lokalnej i międzynarodowej. Ponadto goście mogą korzystać z barów i snack barów zlokalizowanych przy basenie. W opiniach gości szczególnie chwalone są smaczne śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ogrodu znajduje się jeden duży, odkryty basen ze słoną wodą. Hotel nie posiada zjeżdżalni, aquaparku ani głośnych animacji. Dla miłośników relaksu przygotowano strefę spa z hammamem, gabinetem masażu oraz salę fitness."
+  }
+ ],
+ "pros": [
+  "kameralna atmosfera i niewielka liczba pokoi",
+  "miła obsługa i wysoka czystość",
+  "smaczne śniadania",
+  "spokojna strefa spa z hammamem i masażami"
+ ],
+ "cons": [
+  "odległość od plaży (ok. 300-500 m)",
+  "starsze i nieco przestarzałe wyposażenie pokoi",
+  "brak udogodnień i atrakcji dla dzieci",
+  "brak prywatnej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-500 metrów od hotelu, co zajmuje pieszo około 5-10 minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z lotniska Agadir-Al Massira wynosi około 22-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu znajduje się tylko jeden duży odkryty basen ze słoną wodą, bez zjeżdżalni i aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest nastawiony na rodziny z dziećmi - nie posiada mini klubu, animacji ani rozbudowanej strefy dziecięcej."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Cité Founty F6, Baie des Palmiers, 80000 Agadir, Maroko",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "spa",
+  "hammam",
+  "siłownia",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cité Founty",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2006,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "standard",
+  "deluxe",
+  "suity"
+ ],
+ "rooms": 58,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.39672,
+  "lon": -9.59394,
+  "src": "web"
+ },
+ "sources": [
+  "travelweekly.com",
+  "mapcarta.com",
+  "google.com",
+  "britishairways.com",
+  "hotels.com",
+  "booking.com",
+  "oyster.com"
+ ],
+ "updated": "2026-12-13"
+}

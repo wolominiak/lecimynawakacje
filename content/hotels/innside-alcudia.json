@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:innside alcudia",
+ "slug": "innside-alcudia",
+ "name": "Innside Alcudia",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Alcudia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/alcudia/innside-alcudia-pl/9538/0dad4e2ae71627d72910a7c3ace35133_pool-244.jpg",
+ "city": "Port d’Alcúdia",
+ "intro": [
+  "Hotel Innside Alcudia to nowoczesny kompleks zlokalizowany w miejscowości Port d’Alcúdia na Majorce, w pobliżu malowniczej zatoki Alcúdia. Obiekt oferuje około 275 pokoi i znajduje się w odległości krótkiego spaceru od szerokiej, piaszczystej plaży.",
+  "Obiekt jest polecany dla par oraz rodzin z dziećmi, które szukają wypoczynku w pobliżu morza. Hotel nie jest przeznaczony wyłącznie dla dorosłych i zapewnia udogodnienia dla najmłodszych, takie jak mini klub czy animacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 100-150 metrów od szerokiej, piaszczystej plaży z drobnym piaskiem i łagodnym wejściem do wody, do której można dojść w kilka minut. Plaża jest publiczna, a leżaki i parasole są na niej płatne, jednak w hotelu dostępne są ręczniki plażowe. Odległość do starego miasta w Alcúdii wynosi około 3 km, natomiast lotnisko w Palmie de Mallorca oddalone jest o 45-60 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 275 nowoczesnych pokoi, w tym m.in. standardowe pokoje The INNSiDE Room, pokoje z widokiem na basen Pool View oraz przestronniejsze lofty The Loft z aneksem kuchennym obejmującym mikrofalówkę, czajnik i lodówkę. Każdy pokój wyposażony jest w klimatyzację, telewizor z Chromecastem, sejf, łazienkę z prysznicem ze deszczownicą, suszarkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca dania kuchni lokalnej i międzynarodowej w formie bufetu z tarasem, restauracja włoska oraz bar przy basenie. Obiekt oferuje różne warianty wyżywienia, w tym śniadania, obiadokolacje oraz opcję All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny zewnętrzne, które nie są podgrzewane i otwarte są sezonowo. Hotel nie posiada basenu krytego ani zjeżdżalni czy aquaparku. Goście mogą korzystać z całodobowej siłowni, a na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany do pobytu z dziećmi, oferując specjalną strefę oraz mini klub. Dla najmłodszych organizowane są codzienne animacje, obejmujące między innymi gry i zabawy w wodzie."
+  }
+ ],
+ "pros": [
+  "Bliskość szerokiej, piaszczystej plaży",
+  "Nowoczesny design i czystość w obiekcie",
+  "Smaczne posiłki i urozmaicone opcje wyżywienia",
+  "Udogodnienia i animacje dla dzieci",
+  "Całodobowa siłownia i bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Brak własnego hotelowego parkingu",
+  "Hałas w pokojach od strony frontowej",
+  "Brak basenu krytego oraz zjeżdżalni",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 100-150 metrów od hotelu, co oznacza kilkuminutowy spacer."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Palma de Mallorca jest oddalony o około 45-60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Do dyspozycji gości są dwa odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich mini klub, strefę dziecięcą oraz codzienne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avda. Pere Mas i Reus, s/n, 07400 Port d’Alcúdia, Mallorca, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 52.5,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Restauracja główna",
+  "Restauracja włoska",
+  "Bar przy basenie",
+  "Ręczniki plażowe"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Port d’Alcúdia",
+ "bars": 1,
+ "beachDistanceM": 125,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "The INNSiDE Room - pokój standardowy",
+  "Pool View - pokój z widokiem na basen",
+  "The Loft - przestronniejszy loft z aneksem kuchennym (mikrofalówka, czajnik, lodówka/minibar)"
+ ],
+ "rooms": 275,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.8407,
+  "lon": 3.1205,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-13"
+}

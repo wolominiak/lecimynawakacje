@@ -1,0 +1,127 @@
+{
+ "id": "x:wlochy:middle town palace",
+ "slug": "middle-town-palace",
+ "name": "Middle Town Palace",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kalabria",
+  "Tropea"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kalabrie/tropea/middle-town-palace/9dd0ff5650124ba774a7fc2a6c060669_558666498.jpg",
+ "city": "Tropea",
+ "intro": [
+  "Middle Town Palace to nowoczesny obiekt o charakterze boutique hotelu i apartamentów, zlokalizowany w malowniczym mieście Tropea w regionie Kalabria we Włoszech. Hotel położony jest około 1-2 km od historycznego centrum miejscowości oraz niespełna kilometr od piaszczystego wybrzeża.",
+  "Obiekt jest polecany głównie dla par, osób szukających wypoczynku w mieście oraz podróżników zwiedzających region. Dzięki zróżnicowanej ofercie pokoi i apartamentów, hotel akceptuje również rodziny z dziećmi, choć nie posiada dedykowanej infrastruktury typowo dziecięcej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy ulicy Via Giordano Bruno w Tropei, około 1-2 km od historycznego centrum, do którego można dotrzeć podczas krótkiego spaceru lub dojazdu. Odległość do najbliższej plaży, takiej jak Lido Blanca Beach czy Lido Alex, wynosi około 850 metrów do 1 kilometra. Plaża w okolicy jest ogólnodostępna, a obiekt nie posiada własnej, wyłączonej strefy plażowej z darmowymi leżakami w standardzie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano różnorodne typy pokoi, w tym pokoje dwuosobowe typu Double lub Twin, a także wersje City, Design, Business, Exclusive oraz wybrane apartamenty wyposażone w aneks kuchenny. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, sejf, minibar, balkon lub taras oraz bezpłatne połączenie Wi-Fi. Budynek charakteryzuje się nowoczesnym wystrojem i czystością."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje pobyty ze śniadaniami i nie posiada klasycznej, rozbudowanej formuły All Inclusive. Śniadania serwowane są w sali na tarasie dachowym, skąd roztacza się widok na morze, a goście chwalą je za obfitość i urozmaicenie. Na terenie obiektu znajduje się również bar lub kawiarnia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu nie ma basenów, zjeżdżalni, aquaparku ani pełnego centrum SPA czy profesjonalnej siłowni. Goście mogą jednak korzystać z ogrodu oraz tarasu słonecznego. Hotel nie prowadzi również żadnych animacji ani programu rozrywkowego."
+  }
+ ],
+ "pros": [
+  "Obfite i urozmaicone śniadania na tarasie dachowym z widokiem na morze",
+  "Nowoczesny wystrój i wysoki poziom czystości",
+  "Darmowe Wi-Fi na terenie obiektu",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru",
+  "Ograniczona przestrzeń manewrowa na parkingu",
+  "Słaba izolacja akustyczna między pokojami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 850 metrów do 1 kilometra."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest port lotniczy Lamezia Terme (SUF)."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, obiekt nie dysponuje basenami, zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień dla najmłodszych, takich jak mini klub czy plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, w hotelu można korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "address": "Via Giordano Bruno, Tropea, Kalabria, Włochy",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Lamezia Terme (SUF)",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Ogród",
+  "Taras słoneczny",
+  "Taras dachowy ze salą śniadaniową",
+  "Bar/kawiarnia"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tropea",
+ "bars": 1,
+ "beachDistanceM": 925,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku w mieście",
+  "podróżnicy zwiedzający region",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje City",
+  "Pokoje Design",
+  "Pokoje Business",
+  "Pokoje Exclusive",
+  "Apartamenty z aneksem kuchennym"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 50.8207929,
+  "lon": -0.1434287,
+  "src": "osm"
+ },
+ "sources": [
+  "bookstaygo.com",
+  "hotels-in-it.com",
+  "trivago.com",
+  "middletownpalacetropea.com",
+  "airbnb.com",
+  "booking.com",
+  "expedia.ae"
+ ],
+ "updated": "2026-12-13"
+}

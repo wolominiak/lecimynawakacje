@@ -1,0 +1,135 @@
+{
+ "id": "x:hiszpania:hotel drago park by pierre and vacances",
+ "slug": "hotel-drago-park-by-pierre-vacances",
+ "name": "Hotel Drago Park By Pierre & Vacances",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Costa Calma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/costa-calma/hotel-drago-park-by-pierre-a-vacances/1ea_club_drago_park18-244.jpg",
+ "city": "Costa Calma",
+ "intro": [
+  "Hotel Drago Park By Pierre & Vacances to czterogwiazdkowy obiekt resortowy otoczony ogrodami, położony w miejscowości Costa Calma na Fuerteventurze. Obiektywnie to propozycja dla osób szukających wypoczynku w spokojnej okolicy, w tradycyjnym hiszpańskim klimacie.",
+  "Obiekt jest polecany głównie dla rodzin z dziećmi oraz par szukających budżetowego wypoczynku. Dzięki bogatemu zapleczu rekreacyjnemu i animacjom każdy znajdzie tu zajęcie dla siebie, zarówno dorosli, jak i najmłodsi goście."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się pod adresem Calle Punta Pesebre 5, ok. 1-2 km od centrum Costa Calma. Odległość od plaży wynosi około 1,5 do 3 km, jednak hotel zapewnia gościom bezpłatny bus na słynną plażę Sotavento. Plaża w okolicy jest piaszczysta i publiczna, a leżaki oraz ręczniki są na niej płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości oddano 219 pokoi, w tym pokoje standardowe oraz rodzinne wersje Superior Family. Każdy pokój posiada klimatyzację, telewizor, łazienkę z prysznicem lub wanną oraz suszarką, a także balkon lub taras. Z opcji dodatkowo płatnych w pokojach dostępny jest sejf."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie działają restauracje bufetowe oferujące dania kuchni międzynarodowej oraz kilka barów, w tym bar przy basenie i dyskoteka z muzyką na żywo. Do wyboru są różne warianty wyżywienia, w tym popularna opcja All Inclusive oraz Half Board Plus."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się odkryty basen, który jest podgrzewany w sezonie zimowym. Dla miłośników aktywnego wypoczynku przygotowano siłownię, kort do squasha, boiska sportowe, a także zaplecze do tenisa stołowego i bilarda. W wyznaczonych strefach obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest w pełni przyjazny rodzinom i nie jest obiektem tylko dla dorosłych. Dla najmłodszych przygotowano wydzieloną część w basenie, plac zabaw oraz miniklub. Dodatkową atrakcją są codziane animacje organizowane przez zespół hotelowy."
+  }
+ ],
+ "pros": [
+  "Darmowy transport busem na słynną plażę Sotavento",
+  "Urozmaicone animacje dla dzieci i dorosłych",
+  "Miła i pomocna obsługa",
+  "Dostępność opcji All Inclusive"
+ ],
+ "cons": [
+  "Oddalenie od samej linii brzegowej i plaży",
+  "Powtarzalność serwowanych dań",
+  "Konieczność odświeżenia niektórych pomieszczeń i uwagi co do czystości"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,5 do 3 km od hotelu, ale dla gości organizowany jest bezpłatny bus na plażę Sotavento."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Fuerteventura (FUE) jest oddalone o około 60 km, a czas dojazdu wynosi mniej więcej godzinę."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje dla nich miniklub, plac zabaw, brodzik oraz codzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach hotelu."
+  },
+  {
+   "q": "Czy basen jest podgrzewany?",
+   "a": "Tak, odkryty basen jest podgrzewany w sezonie zimowym."
+  }
+ ],
+ "address": "Calle Punta Pesebre 5, 35627 Costa Calma",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Fuerteventura (FUE)",
+ "amenities": [
+  "basen odkryty",
+  "basen podgrzewany zimą",
+  "miniklub",
+  "plac zabaw",
+  "siłownia",
+  "kort do squasha",
+  "boiska sportowe",
+  "tenis stołowy",
+  "bilard",
+  "dyskoteka",
+  "Wi-Fi w strefach wspólnych",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Calma",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne",
+  "pokoje Superior Family"
+ ],
+ "rooms": 219,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.163,
+  "lon": -14.223,
+  "src": "web"
+ },
+ "sources": [
+  "partoomaps.co",
+  "google.es",
+  "guestreservations.com",
+  "tripmasters.com",
+  "pierreetvacances.com",
+  "fuerteventurahotelsmix.com",
+  "thomascook.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-13"
+}

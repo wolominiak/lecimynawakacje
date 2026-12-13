@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:alone",
+ "slug": "alone",
+ "name": "Alone",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/alone/54558d_imageconverter.jpg",
+ "city": "Finestrat",
+ "intro": [
+  "Hotel Alone znajduje się w malowniczej okolicy Costa Blanca w Hiszpanii, w dzielnicy Cala de Finestrat tuż obok Benidormu. Obiekt oferuje kameralną atmosferę i budżetowe warunki wypoczynku dla osób ceniących bliskość morza i lokalnych atrakcji.",
+  "Obiekt działa od 1969 roku i przeszedł remont w 2015 roku. Posiada 112 pokoi rozlokowanych w 8-piętrowym budynku i jest odpowiednim wyborem zarówno dla par, jak i dla rodzin z dziećmi szukających sprawdzonego miejsca na urlop."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 350 metrów od publicznej, piaszczystej plaży Cala de Finestrat, do której można dojść w około 10 minut spacerem. Odległość od ścisłego centrum Benidormu wynosi około 2-3 kilometry, a najbliższe lotnisko w Alicante oddalone jest o 45-65 km. W okolicy znajdują się liczne sklepy i punkty usługowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 112 pokoi 2-osobowych z możliwością dostawki, 3-osobowych oraz rodzinnych. Każdy pokój wyposażony jest w klimatyzację lub ogrzewanie centralne, łazienkę z prysznicem, telewizor satelitarny, telefon oraz balkon lub taras. Płatny jest sejf znajdujący się w pokoju."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen ze słodką wodą, jacuzzi oraz zjeżdżalnia wodna. Goście mogą korzystać także z basenów i kortu tenisowego w sąsiednim hotelu Tropic Relax, który znajduje się naprzeciwko. Dla aktywnych przygotowano siłownię oraz program animacyjny obejmujący gry, pokazy i tańce."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Hotelowa restauracja główna serwuje dania kuchni hiszpańskiej i międzynarodowej w formie bufetu. Dostępne są różne warianty wyżywienia, w tym śniadania, śniadania i obiadokolacje, pełne wyżywienie oraz All Inclusive, a napoje i przekąski podawane są w barze przy basenie. Na terenie obiektu działa bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko plaży i sklepów",
+  "Smaczne posiłki w formie bufetu",
+  "Miła i pomocna obsługa",
+  "Dostęp do udogodnień w sąsiednim hotelu"
+ ],
+ "cons": [
+  "Skromniejsze wyposażenie pokoi",
+  "Hałas w szczycie sezonu",
+  "Ograniczona przestrzeń wokół basenu",
+  "Leżaki i parasole na plaży są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Cala de Finestrat znajduje się około 350 metrów od hotelu, co oznacza około 10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Alicante wynosi około 45-65 km."
+  },
+  {
+   "q": "Czy w hotelu jest zjeżdżalnia wodna?",
+   "a": "Tak, na terenie obiektu znajduje się zjeżdżalnia wodna oraz odkryty basen ze słodką wodą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich plac zabaw oraz program animacyjny."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych miejscach na terenie hotelu."
+  }
+ ],
+ "address": "Av. de la Marina Baixa, 23, 03509 Finestrat, Alicante, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Aeropuerto de Alicante-Elche",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Jacuzzi",
+  "Zjeżdżalnia wodna",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Plac zabaw",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Cala de Finestrat",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1969,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje 2-osobowe z możliwością dostawki",
+  "Pokoje 3-osobowe",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 112,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5311325,
+  "lon": -0.1682986,
+  "src": "osm"
+ },
+ "sources": [
+  "medsur-hoteles.com",
+  "lastminute.com",
+  "google.com.bz",
+  "reserving.com",
+  "thomascook.com",
+  "booking.com",
+  "thebenidormguide.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-13"
+}

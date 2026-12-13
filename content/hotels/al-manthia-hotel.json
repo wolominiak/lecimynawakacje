@@ -1,0 +1,121 @@
+{
+ "id": "x:wlochy:al manthia hotel",
+ "slug": "al-manthia-hotel",
+ "name": "Al Manthia Hotel",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Rzym i okolice",
+  "Rzym"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/rim/rim/al-manthia-hotel/83e73b1c998fe8d6b2488f4c279ab400_budynek.jpg",
+ "city": "Rzym",
+ "intro": [
+  "Al Manthia Hotel to historyczny, XIX-wieczny obiekt położony w ścisłym centrum Rzymu, w dzielnicy Rione Trevi. Hotel znajduje się w pobliżu Piazza Barberini, Fontanny di Trevi oraz Schodów Hiszpańskich, oferując łatwy dostęp do najważniejszych zabytków i stacji metra Barberini.",
+  "Obiektywnie jest to typowy hotel miejski o kameralnym charakterze, dedykowany głównie turystom, parom oraz osobom podróżującym służbowo. Hotel nie posiada rozbudowanego zaplecza rekreacyjnego, bazując przede wszystkim na swojej znakomitej lokalizacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie",
+   "text": "Hotel mieści się w samej stolicy Włoch, w dzielnicy historycznej Rione Trevi, pod adresem Via dei Giardini, 35B. W najbliższej okolicy znajduje się stacja metra Barberini oraz kluczowe atrakcje turystyczne, takie jak Fontanna di Trevi i Schody Hiszpańskie. Ze względu na położenie w śródlądowym mieście, obiekt nie ma dostępu do plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Standard Double, Superior, Triple, Quadruple oraz Junior Duplex i Suite, mieszczące się w XIX-wiecznym budynku głównym. Wnętrza zostały niedawno odnowione i wyposażone w klimatyzację, telewizor z płaskim ekranem i kanałami satelitarnymi, minibar oraz sejf. W łazienkach na gości czeka suszarka do włosów i zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje salę śniadaniową, na której serwowane są posiłki w formie bufetu kontynentalnego. Hotel nie posiada formuły all inclusive ani własnych restauracji obiadowo-kolacyjnych i barów, funkcjonując jako typowy obiekt miejski ze śniadaniem."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest rekomendowany parom, turystom pragnącym zwiedzać rzymskie zabytki oraz osobom podróżującym w celach służbowych. Obiekt akceptuje zwierzęta domowe, jednak ze względu na brak zaplecza dla dzieci nie jest nastawiony na rodziny z najmłodszymi pociechami."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja blisko zabytków",
+  "Bliskość stacji metra Barberini",
+  "Czyste, niedawno odnowione pokoje",
+  "Dostępne darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Mała powierzchnia niektórych pokoi",
+  "Schody przy wejściu utrudniające wniesienie bagażu",
+  "Cienkie ściany i słaba izolacja akustyczna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się w śródlądowym Rzymie, więc w bezpośredniej okolicy nie ma dostępu do plaży ani morza."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe porty lotnicze to Rzym-Fiumicino (FCO) oraz Rzym-Ciampino (CIA), położone w odległości kilkunastu lub kilkudziesięciu kilometrów od ścisłego centrum."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, jako hotel miejski obiekt nie posiada basenów, aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, animacji ani mini klubu, jednak akceptuje rodziny z dziećmi."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Via dei Giardini, 35B, 00184 Rzym, Włochy",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Rzym-Fiumicino (FCO) / Rzym-Ciampino (CIA)",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Winda",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rione Trevi / Centrum",
+ "bars": 0,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1800,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double",
+  "Superior",
+  "Triple",
+  "Quadruple",
+  "Junior Duplex / Suite"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "almanthiahotel.com",
+  "sonder.com",
+  "trivago.com",
+  "kayak.com",
+  "booking.com",
+  "hotels.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-13"
+}

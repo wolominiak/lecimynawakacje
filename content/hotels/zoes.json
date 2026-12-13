@@ -1,0 +1,131 @@
+{
+ "id": "x:grecja:zoes",
+ "slug": "zoes",
+ "name": "Zoes",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/ladiko/zoes-pl/5107/50106_1hotelexterior4-244.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Hotel Zoes to kameralny i rodzinny obiekt o niskiej zabudowie, który znajduje się w greckiej miejscowości Faliraki, w urokliwej okolicy Ladiko na wyspie Rodos. Obiekt został otwarty w 2000 roku, a w 2023 roku przeszedł ostatni większy remont. Otoczony jest ogrodami i oferuje około 48-58 pokoi, co zapewnia spokojną atmosferę podczas urlopu.",
+  "Obiekt jest chętnie odwiedzany zarówno przez pary szukające spokojnego wypoczynku, jak i przez rodziny z dziećmi. Dzięki swojej lokalizacji stanowi dobrą bazę wypadową do zwiedzania wyspy, a także do korzystania z pobliskich, znanych zatok i plaż."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Ladiko, około 1-1,5 km od centrum Faliraki. Do słynnych plaż Ladiko Beach oraz zatoki Anthony Quinn Bay jest około 750-900 metrów, co zajmuje około 15 minut spacerem. Plaże te są publiczne, piaszczysto-żwirowe i skaliste, a leżaki oraz ręczniki są na nich dodatkowo płatne, ponieważ hotel nie posiada własnej plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Superior, Suite oraz ekskluzywne pokoje Swim-up z bezpośrednim dostępem do basenu. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor z płaskim ekranem, sejf, czajnik elektryczny lub zestaw do kawy i herbaty, lodówkę oraz łazienkę z prysznicem i suszarką do włosów. Do dyspozycji gości jest także balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna, która serwuje śniadania w formie bufetu oraz dania kuchni greckiej i wegetariańskiej. Do dyspozycji gości jest również bar przy basenie. W zależności od wybranej oferty można zarezerwować pobyt ze śniadaniami lub w formule All Inclusive w kameralnym zakresie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden duży basen zewnętrzny ze słodką wodą. Hotel nie posiada basenu krytego, podgrzewanego ani zjeżdżalni wodnych. Na terenie obiektu nie ma profesjonalnego centrum SPA ani rozbudowanej siłowni, choć dostępna jest niewielka strefa fitness ze sprzętem do ćwiczeń."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzieloną sekcję lub brodzik przy głównym basenie. Na terenie obiektu znajduje się również mały plac zabaw. Hotel nie prowadzi rozbudowanych animacji ani mini klubu."
+  }
+ ],
+ "pros": [
+  "Kameralna i rodzinna atmosfera",
+  "Bliskość pięknych zatok Ladiko i Anthony Quinn",
+  "Dobra baza wypadowa do zwiedzania wyspy",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Pokoje typu Swim-up z dostępem do basenu"
+ ],
+ "cons": [
+  "Plaża oddalona o 750-900 metrów",
+  "Brak bezpośredniego położenia przy plaży",
+  "Polożenie nieco na uboczu, co utrudnia poruszanie się bez samochodu",
+  "Brak rozbudowanych animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na plażę Ladiko lub do zatoki Anthony Quinn Bay wynosi około 750-900 metrów, co zajmuje około 15 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko na Rodos (RHO) jest oddalone o około 15-20 km, a dojazd samochodem zajmuje około 20-25 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni wodnych ani aquaparku. Do dyspozycji gości jest jeden duży basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest chętnie odwiedzany przez rodziny z dziećmi i oferuje dla nich brodzik oraz mały plac zabaw, jednak nie prowadzi rozbudowanych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Faliraki-Ladiko, 85105 Rodos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Lotnisko na Rodos (RHO)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "klimatyzacja",
+  "restauracja",
+  "bar przy basenie",
+  "plac zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ladiko, Faliraki",
+ "bars": 1,
+ "beachDistanceM": 825,
+ "beachType": "piaszczysto-żwirowo-skalista",
+ "centerKm": 1.25,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające spokoju",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje typu Superior",
+  "Pokoje typu Suite",
+  "Pokoje Swim-up z bezpośrednim dostępem do basenu"
+ ],
+ "rooms": 53,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.321378,
+  "lon": 28.1936586,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "expedia.com",
+  "travel-rhodes.com",
+  "hotels.com",
+  "agoda.com",
+  "guestreservations.com",
+  "loveholidays.com",
+  "hotels-rhodes.net"
+ ],
+ "updated": "2026-12-13"
+}

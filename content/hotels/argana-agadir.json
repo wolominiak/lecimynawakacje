@@ -1,0 +1,129 @@
+{
+ "id": "x:maroko:argana agadir",
+ "slug": "argana-agadir",
+ "name": "Argana Agadir",
+ "country": "maroko",
+ "place": [
+  "maroko",
+  "Agadir"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/maroko/atlantske-pobrezi/agadir/argana-agadir-pl/2009/fd0_hotel-argana__10_-263.jpg",
+ "city": "Agadir",
+ "intro": [
+  "Hotel Argana Agadir to czterogwiazdkowy obiekt usytuowany w marokańskim Agadirze przy Boulevard Mohamed V. Hotel posiada tradycyjną architekturę i oferuje 234 pokoje rozmieszczone na 4 piętrach z windami. Obiektywnie zlokalizowany blisko centrum i plaży, stanowi dobrą bazę wypadową.",
+  "Obiekt jest polecany dla par oraz osób szukających wypoczynku w pobliżu miejskich atrakcji. Hotel nie jest obiektem tylko dla dorosłych i przyjmuje gości z dziećmi, zapewniając im plac zabaw oraz odkryte baseny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy Boulevard Mohamed V w Agadirze, około 500 metrów od centrum miasteczka. Odległość do publicznej, piaszczystej plaży wynosi około 300 metrów, a hotel zapewnia bezpłatny dostęp do wydzielonej strefy plażowej. Odległość od lotniska Agadir-Al Massira to około 6-7 km, a dojazd zajmuje około 25 minut samochodem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 234 pokoi w budynku z windami. W ofercie znajdują się pokoje typu Standard w wersjach jednoosobowych i dwuosobowych oraz pokoje rodzinne i suity. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon z widokiem na basen, ogród lub morze, telewizor satelitarny, łazienkę z wanną lub prysznicem, sejf oraz lodówkę lub mini-bar."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje główne i tematyczne, w tym restauracja międzynarodowa L'Arganier oraz lokal z kuchnią marokańską. Goście mogą korzystać również z barów, takich jak snack bar. Oficjalne źródła nie podają szczegółowego opisu pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji odkryte baseny zewnętrzne. W obiekcie nie ma aquaparku ani zjeżdżalni, a dane nie informują o basenie krytym czy podgrzewanym. Hotel oferuje wieczorne programy animacyjne oraz dyskotekę lub klub nocny na swoim terenie."
+  },
+  {
+   "title": "Sport, SPA i udogodnienia",
+   "text": "W strefie relaksu znajduje się centrum SPA oferujące saunę, łaźnię turecką czyli hammam, masaże oraz jacuzzi. Dla aktywnych przygotowano siłownię. Na terenie całego obiektu, w tym w pokojach, dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży oddalonej o około 300 metrów",
+  "Niewielka odległość od centrum miasta",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Bogate zaplecze SPA z sauną i hammamem"
+ ],
+ "cons": [
+  "Hałas dochodzący nocą z okolic basenu lub dyskoteki",
+  "Brak aquaparku i zjeżdżalni",
+  "Brak szczegółowych informacji o pakiecie All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od lotniska Agadir-Al Massira wynosi około 6-7 km, a transfer trwa około 25 minut."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, na terenie hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, dla najmłodszych przygotowano plac zabaw, choć brak szczegółowych danych o mini klubie."
+  }
+ ],
+ "address": "B P 93, Boulevard Mohamed V, Agadir 80000",
+ "adultsOnly": false,
+ "airportKm": 6.5,
+ "airportName": "Agadir-Al Massira",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Sauna",
+  "Hammam",
+  "Jacuzzi",
+  "Siłownia",
+  "Winda",
+  "Dyskoteka"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Boulevard Mohamed V",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "wypoczynek blisko centrum"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard Single - klimatyzacja, balkon, łazienka, TV, sejf, lodówka",
+  "Standard Double/Twin - klimatyzacja, balkon, łazienka, TV, sejf, lodówka",
+  "Pokoje rodzinne i suity - klimatyzacja, balkon, łazienka, TV, sejf, lodówka"
+ ],
+ "rooms": 234,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 30.41359,
+  "lon": -9.5979581,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "morocco-hotels24.com",
+  "mapy.com",
+  "travelweekly.com",
+  "mitmagazine.co.uk",
+  "google.com.ng",
+  "expedia.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-13"
+}

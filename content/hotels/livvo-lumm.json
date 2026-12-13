@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:livvo lumm",
+ "slug": "livvo-lumm",
+ "name": "Livvo Lumm",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Las Palmas"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/las-palmas/livvo-lumm/c1c_galeri-elhotel-01.jpg",
+ "city": "Las Palmas de Gran Canaria",
+ "intro": [
+  "Livvo Lumm to nowoczesny hotel o miejskim charakterze, położony w dzielnicy finansowo-kulturalnej w Las Palmas na Gran Canarii. Obiekt znajduje się bezpośrednio przy parku Santa Catalina i stanowi świetną bazę wypadową do zwiedzania miasta oraz całej wyspy.",
+  "Hotel jest polecany głównie dla par oraz osób szukających noclegu w miejskiej scenerii. Obiekt nie posiada typowego zaplecza resortowego ani animacji, oferując kameralną atmosferę i wygodne warunki w otoczeniu miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 25 km od lotniska w Las Palmas. Do publicznej, szerokiej i piaszczystej plaży Las Canteras jest około 700-750 metrów. Plaża posiada łagodne zejście do morza, a leżaki, parasole i materace są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje pokoje typu Standard o powierzchni około 22 m² oraz Superior o powierzchni około 26 m². W każdym pokoju znajduje się indywidualnie sterowana klimatyzacja, łazienka z prysznicem i suszarką, telewizja satelitarna, sejf oraz bezpłatne Wi-Fi. Do dyspozycji gości jest także ekspres do kawy, czajnik, żelazko i menu poduszkowe."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja GastroLumm serwująca dania w formie bufetu oraz kuchnię lokalną i międzynarodową. Do dyspozycji gości są dwa bary: w lobby oraz SkyLumm na dachu. Hotel nie oferuje formuły All Inclusive, a dostępne standardowo wyżywienie obejmuje śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden zewnętrzny basen zlokalizowany na dachu budynku, który posiada możliwość regulacji temperatury wody. W obiekcie znajduje się również centrum fitness dla osób chcących zadbać o formę. Hotel nie dysponuje pełnowymiarową strefą spa, zjeżdżalniami ani aquaparkiem."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoki standard",
+  "Taras i basen na dachu z widokiem",
+  "Dobra lokalizacja blisko parku Santa Catalina",
+  "Bezpłatne Wi-Fi w pokojach i na terenie"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia przy plaży",
+  "Brak formuły All Inclusive",
+  "Skromniejsze zaplecze resortowe bez animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży Las Canteras jest około 700-750 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska w Las Palmas wynosi około 25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji, dlatego jest polecany głównie dla dorosłych i par."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Calle Simón Bolívar 7, 35007 Las Palmas de Gran Canaria",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Lotnisko Las Palmas",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "siłownia",
+  "winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica finansowo-kulturalna przy parku Santa Catalina",
+ "bars": 2,
+ "beachDistanceM": 725,
+ "beachType": "piaszczysta",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard (ok. 22 m2)",
+  "Superior (ok. 26 m2)"
+ ],
+ "rooms": 88,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.1394919,
+  "lon": -15.4301264,
+  "src": "osm"
+ },
+ "sources": [
+  "livvohotels.com",
+  "travelplanet.pl",
+  "google.com",
+  "booking.com",
+  "iziwakacje.pl",
+  "lummhotel.com",
+  "traveligo.pl",
+  "itaka.pl"
+ ],
+ "updated": "2026-12-13"
+}
