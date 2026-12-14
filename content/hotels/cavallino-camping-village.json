@@ -1,0 +1,132 @@
+{
+ "id": "x:wlochy:cavallino camping village",
+ "slug": "cavallino-camping-village",
+ "name": "Cavallino Camping Village",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Riwiera Wenecka"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/severni-jadranske-pobrezi/cavallino/cavallino-camping-village/31bff4182be2223a9d80169cca3d4128_1.jpg",
+ "city": "Cavallino-Treporti",
+ "intro": [
+  "Cavallino Camping Village to nowoczesny ośrodek wypoczynkowy położony na półwyspie Cavallino w regionie Riwiera Wenecka. Obiekt otoczony jest lasem piniowym i drzewami oliwnymi, oferując gościom wypoczynek blisko natury w formie domków mobilnych oraz parcelacji.",
+  "Hotel jest polecany przede wszystkim dla rodzin z dziećmi oraz osób poszukujących aktywnego wypoczynku w otoczeniu przyrody, a także stanowi dogodną bazę wypadową do zwiedzania pobliskiej Wenecji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Ośrodek znajduje się w miejscowości Cavallino-Treporti przy ulicy Via delle Batterie 164, około 2,8 km od centrum miasta. Odległość do najbliższego lotniska w Wenecji wynosi około 43-46 km. Piaszczysta plaża oddalona jest o około 400 m i prowadzi do niej droga lokalna, a samo wejście do morza jest łagodne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu do dyspozycji gości jest basen zewnętrzny, wanna z hydromasażem oraz park wodny ze zjeżdżalniami. Miłośnicy aktywnego wypoczynku mogą skorzystać z siłowni, strefy spa, minigolfa oraz wypożyczalni rowerów. W ośrodku dostępne są również animacje dla różnych grup wiekowych."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Baza gastronomiczna obiektu obejmuje restaurację, bar oraz bar przekąskowy (snack-bar). Ośrodek nie oferuje klasycznej formuły all inclusive, a pobyt zazwyczaj rezerwowany jest bez wyżywienia lub z opcją dokupienia posiłków."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Zakwaterowanie odbywa się w nowoczesnych domkach mobilnych z klimatyzacją, które przeznaczone są dla różnej liczby osób. Każdy domek wyposażony jest w patio, prywatną łazienkę, lodówkę oraz aneks kuchenny z jadalnią, przy czym dokładne wyposażenie zależy od wybranego wariantu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest dobrze przygotowany na pobyt najmłodszych gości. Do ich dyspozycji oddano strefę wodną ze zjeżdżalniami, plac zabaw, pokój gier, miniklub oraz urozmaicony program animacyjny."
+  }
+ ],
+ "pros": [
+  "Bogata infrastruktura dla dzieci i park wodny",
+  "Bliskość piaszczystej plaży",
+  "Otoczenie lasu piniowego i drzew oliwnych",
+  "Dogodna baza wypadowa do Wenecji"
+ ],
+ "cons": [
+  "Dodatkowe opłaty za klimatyzację, pościel i ręczniki",
+  "Płatny dostęp do Wi-Fi w niektórych typach zakwaterowania",
+  "Plaża częściowo publiczna z płatnymi leżakami i parasolami"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 400 m od obiektu i prowadzi do niej droga lokalna."
+  },
+  {
+   "q": "Jakie lotnisko jest najbliżej ośrodka?",
+   "a": "Najbliższym portem lotniczym jest port lotniczy Wenecja-Marco Polo (VCE), oddalony o ok. 43-46 km."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu dostępny jest park wodny ze zjeżdżalniami oraz basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje miniklub, plac zabaw, pokój gier oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest połączenie Wi-Fi, przy czym w niektórych typach zakwaterowania może ono wiązać się z dodatkowymi opłatami."
+  }
+ ],
+ "address": "Via delle Batterie 164, 30013 Cavallino-Treporti (VE), Włochy",
+ "adultsOnly": false,
+ "airportKm": 44.5,
+ "airportName": "Port lotniczy Wenecja-Marco Polo (VCE)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Park wodny",
+  "Zjeżdżalnie",
+  "Wanna z hydromasażem",
+  "Strefa spa",
+  "Siłownia",
+  "Mini golf",
+  "Wypożyczalnia rowerów",
+  "Restauracja",
+  "Bar",
+  "Snack-bar",
+  "Plac zabaw",
+  "Pokój gier",
+  "Miniklub",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Półwysep Cavallino, Riwiera Wenecka",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 2.8,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "osoby szukające wypoczynku blisko natury"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Klimatyzowane domki mobilne z patio, prywatną łazienką, lodówką oraz aneks kuchenny z jadalnią"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 45.4558828,
+  "lon": 12.500324,
+  "src": "osm"
+ },
+ "sources": [
+  "pitchup.com",
+  "itaka.pl",
+  "planetofhotels.com",
+  "mapy.com",
+  "booking.com",
+  "bungalow.it"
+ ],
+ "updated": "2026-12-14"
+}

@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:vincci via 66",
+ "slug": "vincci-via-66",
+ "name": "Vincci Via 66",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/vincci-via-66/1034/31de46d904a67c16638a0-244.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Vincci Via 66 to czterogwiazdkowy hotel miejski położony w samym sercu Madrytu, przy słynnej alei Gran Via oraz niedaleko Plaza de Espana. Obiekt mieści się w jednym budynku, którego motywem przewodnim jest nawiązanie do teatru, co nadaje mu unikalny charakter w zabytkowej, śródmiejskiej zabudowie.",
+  "Hotel jest przeznaczony głównie dla par oraz osób podróżujących w celach turystycznych lub biznesowych. Ze względu na swoją miejską lokalizację i brak typowo resortowych udogodnień, obiekt nie posiada stref rekreacyjnych dla dzieci, basenów ani formuły all inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum stolicy Hiszpanii, w dzielnicy Centro przy ulicy Calle Gran Via 66. Odległość od najbliższego portu lotniczego Madryt-Barajas wynosi około 13 kilometrów. Obiekt jest położony z dala od morza i nie posiada dostępu do plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się od 116 do 126 pokoi rozmieszczonych w jednym budynku. Do wyboru są pokoje jednoosobowe, dwuosobowe w wersjach standard, classic i superior, a także pokoje typu executive i premier, w tym opcje przystosowane dla osób o ograniczonej mobilności. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, sejf, minibar, zestaw do parzenia kawy i herbaty, menu poduszek oraz nowoczesną łazienkę."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja oraz bar lub salonik koktajlowy. Codziennie rano serwowane są śniadania, w ramach których dostępne są również produkty dla osób z celiakią. Hotel nie oferuje formuły wyżywienia all inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Do dyspozycji gości oddano bezpłatne Wi-Fi oraz siłownię i centrum fitness. Hotel nie posiada basenów, aquaparku, animacji ani strefy dla dzieci. Na terenie obiektu funkcjonuje natomiast sezonowy taras na dachu, z którego roztacza się widok na miasto."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum przy alei Gran Via",
+  "Bardzo pomocny personel",
+  "Wysoki poziom czystości",
+  "Stylowe wnętrza nawiązujące do teatru",
+  "Sezonowy taras na dachu z widokiem na miasto"
+ ],
+ "cons": [
+  "Brak basenu",
+  "Brak dostępu do plaży",
+  "Brak udogodnień i animacji dla dzieci",
+  "Brak formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży w śródmieściu Madrytu i nie ma dostępu do morza ani plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od portu lotniczego Madryt-Barajas wynosi około 13 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie dysponuje basenami ani aquaparkiem."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu, animacji ani udogodnień typowych dla rodzin z dziećmi."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy dostępna jest siłownia?",
+   "a": "Tak, na terenie obiektu znajduje się siłownia i centrum fitness."
+  }
+ ],
+ "address": "Calle Gran Vía 66, 28013 Madryt, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 13,
+ "airportName": "Port lotniczy Madryt-Barajas",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Taras na dachu",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże turystyczne",
+  "podróże biznesowe"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe standardowe, classic i superior",
+  "Pokoje executive",
+  "Pokoje premier",
+  "Pokoje przystosowane dla osób o ograniczonej mobilności"
+ ],
+ "rooms": 121,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4224166,
+  "lon": -3.7087901,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "guestreservations.com",
+  "vinccivia66.com",
+  "vinccihoteles.com",
+  "kayak.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-14"
+}

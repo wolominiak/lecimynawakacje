@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:akti toroni boutique hotel",
+ "slug": "akti-toroni-boutique-hotel",
+ "name": "Akti Toroni Boutique Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/toroni/akti-toroni-boutique-hotel/9b29_hotel_exterior_2.JPG",
+ "city": "Toroni",
+ "intro": [
+  "Akti Toroni Boutique Hotel położony jest w Grecji na półwyspie Sithonia w miejscowości Toroni. Ten kameralny, czterogwiazdkowy obiekt znajduje się tuż przy piaszczystej plaży w zatoce Toroni.",
+  "Kompleks oferuje 39 pokoi podzielonych na dwie części. Jest to odpowiedni wybór dla par oraz rodzin z dziećmi, które poszukują spokojnego wypoczynku blisko lokalnych tawern."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy piaszczystej plaży, w pierwszej linii brzegowej, bez konieczności przechodzenia przez ulicę. Plaża jest częściowo wydzielona dla gości, a leżaki i parasole są dostępne bezpłatnie w cenie pobytu. Ręczniki plażowe można odebrać za kaucją. Obiekt znajduje się w sercu miejscowości Toroni, niedaleko centrum i lokalnych tawern."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W skład kompleksu wchodzi 39 jednostek mieszkalnych, na które składa się 26 studiów w starszym, odnowionym budynku oraz 13 apartamentów i suit w nowszej części. Pokoje wyposażono w klimatyzację, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty oraz łazienkę z prysznicem, szlafrokami i kosmetykami. Studia posiadają aneksy kuchenne z lodówką, a nowsze suity system Smart Room."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen, który bywa podgrzewany w zależności od pogody, z bezpłatnymi leżakami i parasolami wokół. Na terenie obiektu działa centrum spa oferujące saunę, łaźnię turecką i masaże, a także sala fitness. Goście mogą bezpłatnie korzystać z Wi-Fi na terenie całego hotelu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano zewnętrzny plac zabaw oraz miniklub działający jako przedszkole z animatorem. W ofercie hotelowej nie ma zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "świetna lokalizacja tuż przy plaży",
+  "bezpłatne leżaki na plaży",
+  "czyste i nowoczesne wnętrza nowych suit",
+  "pomocny personel"
+ ],
+ "cons": [
+  "starsza część hotelu bywa uznawana za przestarzałą",
+  "pojedyncze uwagi do serwisu sprzątającego",
+  "drobne problemy techniczne w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel leży bezpośrednio przy piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od portu lotniczego Saloniki wynosi około 130 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje plac zabaw oraz miniklub."
+  },
+  {
+   "q": "Czy dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Toroni Sithonias, 63072 Toroni, Grecja",
+ "adultsOnly": false,
+ "airportKm": 130,
+ "airportName": "Port lotniczy Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "spa",
+  "sauna",
+  "łaźnia turecka",
+  "siłownia",
+  "plac zabaw",
+  "miniklub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Sithonia",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym",
+  "Junior Suite",
+  "Executive Suite",
+  "Luxury Family Suite"
+ ],
+ "rooms": 39,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9882,
+  "lon": 23.9065,
+  "src": "web"
+ },
+ "sources": [
+  "aktitoroni-hotel.gr",
+  "booking.com",
+  "reserve-online.net",
+  "trivago.com",
+  "kayak.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-14"
+}

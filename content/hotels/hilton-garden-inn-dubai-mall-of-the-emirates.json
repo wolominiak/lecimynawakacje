@@ -1,0 +1,132 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:hilton garden inn dubai mall of the emirates",
+ "slug": "hilton-garden-inn-dubai-mall-of-the-emirates",
+ "name": "Hilton Garden Inn Dubai Mall Of The Emirates",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/hilton-garden-inn-dubai-mall-of-the-emirates/6923/5232aa0cb79fdb1351cbcef71db548be_6-244.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Hilton Garden Inn Dubai Mall Of The Emirates położony jest w Zjednoczonych Emiratach Arabskich, w Dubaju, w dzielnicy Al Barsha przy Mall Avenue. Obiekt znajduje się w bezpośrednim sąsiedztwie popularnego centrum handlowego Mall of the Emirates.",
+  "Ten nowoczesny obiekt ze szklaną fasadą dysponuje 370 pokojami. Hotel jest polecany głównie parom, rodzinom oraz osobom podróżującym służbowo lub nastawionym na zakupy i zwiedzanie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w dzielnicy Al Barsha tuż obok Mall of the Emirates oraz blisko stacji metra. Odległość od międzynarodowego lotniska w Dubaju wynosi około 26-28 km. Do ścisłego centrum, w tym do Downtown Dubai i Burj Khalifa, jest około 15 km."
+  },
+  {
+   "title": "Plaża i transport",
+   "text": "Obiekt nie leży bezpośrednio przy morzu, a odległość do najbliższej publicznej, piaszczystej plaży wynosi kilkanaście kilometrów. Goście mogą skorzystać z bezpłatnego transportu w postaci autobusu wahadłowego (shuttle bus) zapewnianego przez hotel na plażę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 370 nowoczesnych pokoi. W ofercie znajdują się pokoje typu Standard z łóżkiem typu King lub Twin, pokoje rodzinne w formie pokoi łączonych oraz apartamenty One Bedroom Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, biurko oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 zewnętrzny basen typu infinity, który jest podgrzewany lub chłodzony w zależności od panującego sezonu. W strefie rekreacyjnej goście mogą korzystać z całodobowej siłowni oraz strefy spa oferującej gabinet zabiegowy i masaże. Hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne hotelu składa się z restauracji głównej, w której serwowane są między innymi dobre śniadania, oraz z barów. Obiekt oferuje standardowe zaplecze do spożywania posiłków na miejscu."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko centrum handlowego i metra",
+  "Czystosc i mila obsluga",
+  "Bezpłatny transport na plaże",
+  "Dobra baza dla osób nastawionych na zakupy i zwiedzanie",
+  "Dobre śniadania"
+ ],
+ "cons": [
+  "Brak własnej plaży na miejscu",
+  "Duża odległość od plaży wymagająca dojazdu",
+  "Okresowe zacienienie basenu przez budynki",
+  "Możliwy hałas z pobliskich placów budowy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższa publiczna plaża piaszczysta znajduje się w odległości kilkunastu kilometrów, ale hotel zapewnia bezpłatny transport na plażę."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 26-28 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni. Znajduje się tam 1 zewnętrzny basen typu infinity."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi, choć nie posiada dedykowanego mini klubu."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "22nd Street, Al Barsha, PO Box 393971, Dubaj",
+ "adultsOnly": false,
+ "airportKm": 27,
+ "airportName": "Międzynarodowy port lotniczy Dubaj",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "Spa",
+  "Restauracja",
+  "Bar",
+  "Shuttle bus na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Al Barsha",
+ "bars": 1,
+ "beachDistanceM": 12000,
+ "beachType": "piaszczysta",
+ "centerKm": 15,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "podróże służbowe",
+  "zakupy i zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje typu Standard (King/Twin)",
+  "Pokoje rodzinne (Connecting Rooms)",
+  "Apartamenty (One Bedroom Suite)"
+ ],
+ "rooms": 370,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.115,
+  "lon": 55.201,
+  "src": "web"
+ },
+ "sources": [
+  "hilton.com",
+  "britishairways.com",
+  "flightgpt.in",
+  "visitdubai.com",
+  "kayak.com",
+  "trivago.com",
+  "2gis.ae",
+  "expedia.com"
+ ],
+ "updated": "2026-12-14"
+}

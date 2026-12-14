@@ -1,0 +1,134 @@
+{
+ "id": "x:hiszpania:suite villa maria",
+ "slug": "suite-villa-maria",
+ "name": "Suite Villa Maria",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/suite-villa-maria/4837fc11060c4781e5c4d.jpg",
+ "city": "Adeje",
+ "intro": [
+  "Hotel Suite Villa Maria położony jest na Teneryfie w miejscowości Adeje, w dzielnicy Costa Adeje i La Caleta. Ten pięciogwiazdkowy obiekt ma kameralny charakter i składa się z kompleksu luksusowych, jedno- i dwupiętrowych willi rozmieszczonych w spokojnej okolicy.",
+  "Obiekt jest polecany dla rodzin z dziećmi, par, miłośników golfa oraz osób szukających spokojnego wypoczynku o wysokim standardzie. W sąsiedztwie hotelu znajduje się pole golfowe oraz ośrodek treningowy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 25 km od lotniska Tenerife Sur. Do najbliższej publicznej, piaszczystej plaży jest około 900-1000 metrów, co zajmuje około 15 minut spacerem. Goście mogą korzystać z bezpłatnego busa hotelowego kursującego do plaży oraz centrum handlowego Plaza del Duque."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 78 przestronnych willi jedno-, dwu- i trzypokojowych. Wybrane willowe domki posiadają prywatne jacuzzi lub mały basen na tarasie. Każda jednostka wyposażona jest w salon, aneks kuchenny, łazienkę oraz umeblowany taras lub ogródek."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna oraz a la carte La Torre, serwująca dania kuchni lokalnej i międzynarodowej. Dostępne są również bar przy basenie oraz bar w części centralnej. W ofercie znajduje się wyżywienie w formule ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 2-3 basenów zewnętrznych, z których wybrane są podgrzewane w sezonie zimowym. W ofercie rekreacyjnej znajduje się centrum spa z sauną i gabinetami zabiegowymi, siłownia oraz sala fitness. Na terenie całego obiektu działa bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel przygotował udogodnienia dla najmłodszych, takie jak basen dla dzieci, plac zabaw oraz miniklub. Dla dzieci organizowane są również zajęcia animacyjne i nadzorowane. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i chętnie gości rodziny."
+  }
+ ],
+ "pros": [
+  "Przestronne i czyste willowe domki z prywatnymi kuchniami",
+  "Spokojna okolica i piękny widok na ocean i góry",
+  "Wysoka jakość obsługi i miła atmosfera",
+  "Bezpłatny transport busem do plaży i centrum handlowego"
+ ],
+ "cons": [
+  "Położenie na wzgórzu z dala od bezpośredniego sąsiedztwa plaży",
+  "Brak klasycznego programu All Inclusive",
+  "Wyższe ceny usług na miejscu",
+  "Leżaki i ręczniki na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 900-1000 metrów od hotelu, co stanowi około 15 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska Tenerife Sur wynosi około 25 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje m.in. basen dla dzieci, miniklub oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Av. de los Acantilados s/n, 38679 Adeje, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny zewnętrzne",
+  "Restauracja",
+  "Bary",
+  "Bus na plażę",
+  "Jacuzzi w wybranich willach"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Adeje / La Caleta",
+ "bars": 2,
+ "beachDistanceM": 950,
+ "beachType": "piaszczysta",
+ "centerKm": 3.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "miłośníci golfa",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2011,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Wille 1-pokojowe z aneksem kuchennym i tarasem",
+  "Wille 2-pokojowe z aneksem kuchennym i tarasem",
+  "Wille 3-pokojowe z aneksem kuchennym i tarasem",
+  "Wille z prywatnym jacuzzi lub małym basenem"
+ ],
+ "rooms": 78,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.1071043,
+  "lon": -16.7502188,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "hotelsuitevillamaria.es",
+  "google.com",
+  "booking.com",
+  "oyster.com",
+  "travelocity.com",
+  "hotelplanner.com",
+  "outofbounds.se"
+ ],
+ "updated": "2026-12-14"
+}

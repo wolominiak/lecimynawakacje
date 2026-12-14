@@ -1,0 +1,127 @@
+{
+ "id": "x:turcja:sui resort by oz hotels",
+ "slug": "sui-resort-by-oz-hotels",
+ "name": "Sui Resort By Oz Hotels",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Riwiera Turecka",
+  "Okurcular"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/turecko/turecka-riviera/okurcular/sui-resort-by-oz-hotels/f73d0b085ae0cdb9bc77bc1b69ba4c8b_sui__3_.jpg",
+ "city": "Okurcular",
+ "intro": [
+  "Sui Resort By Oz Hotels to pięciogwiazdkowy obiekt położony w miejscowości Okurcular na Riwierze Tureckiej, niedaleko wybrzeża Morza Śródziemnego. Hotel otwarty w 2016 roku składa się z budynku głównego oraz aneksu, zajmując zwartą, kompaktową powierzchnię około 9000 m2.",
+  "Obiekt jest chętnie wybierany przez pary oraz rodziny z dziećmi, które szukają wypoczynku w spokojniejszej okolicy. Goście mają do dyspozycji zaplecze rekreacyjne, strefę basenową z aquaparkiem oraz bogatą formułę wyżywienia All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 95-98 km od lotniska w Antalyi oraz około 30 km od centrum Alanyi. Do prywatnej, piaszczysto-żwirowej plaży oddalonej o około 500 m można dojść pieszo lub skorzystać z bezpłatnego, regularnie kursującego busa hotelowego. Na miejscu na gości czeka wydzielona strefa z bezpłatnymi leżakami, parasolami, ręcznikami oraz barem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano ponad 300 pokoi zlokalizowanych w budynku głównym oraz aneksie. W ofercie znajdują się pokoje standardowe o powierzchni około 25 m2, pokoje przystosowane dla osób z niepełnosprawnościami oraz dwupokojowe pokoje rodzinne mające około 45 m2. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizję satelitarną, sejf, zestaw do parzenia kawy i herbaty, minibar, balkon oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt działa w formule All Inclusive, która obejmuje śniadania, obiady, kolacje w formie bufetu, przekąski w ciągu dnia oraz lokalne napoje. Poza restauracją główną goście mogą korzystać z restauracji a'la carte, takich jak włoska, ottomańska czy rybna, które wymagają wcześniejszej rezerwacji. Na terenie hotelu działa także kilka barów, w tym bar w lobby, bar przy basenie oraz bar na plaży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się główny basen zewnętrzny, kryty basen mieszczący się w strefie SPA oraz park wodny z trzema zjeżdżalniami dla dorosłych czynnymi w określonych godzinach. Centrum SPA i wellness oferuje łaźnię turecką, saunę, łaźnię parową oraz szeroki wybór masaży i zabiegów. Dla miłośników aktywnego wypoczynku przygotowano siłownię oraz dzienne i wieczorne animacje."
+  }
+ ],
+ "pros": [
+  "Smaczne i urozmaicone posiłki",
+  "Bezpłatne Wi-Fi na terenie całego hotelu",
+  "Park wodny ze zjeżdżalniami",
+  "Bezpłatny bus dowożący na plażę"
+ ],
+ "cons": [
+  "Kompaktowy i mały teren zewnętrzny",
+  "Konieczność dojeżdżania busem na plażę",
+  "Znaczna odległość od lotniska w Antalyi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 500 m od hotelu i można na nią dojść pieszo lub dojechać bezpłatnym busem hotelowym."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Odległość od lotniska w Antalyi wynosi około 95-98 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny z trzema zjeżdżalniami dla dorosłych, które są czynne w wyznaczonych godzinach."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu, w tym w pokojach i na plaży."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje infrastrukturę dla rodzin, w tym baseny dla dzieci, mini klub oraz animacje."
+  }
+ ],
+ "address": "Okurcalar Mah. 1001 Sokak No:2, 07415 Alanya/Antalya",
+ "adultsOnly": false,
+ "airportKm": 96.5,
+ "airportName": "Lotnisko Antalya",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Aquapark",
+  "SPA",
+  "Siłownia",
+  "Restauracje a'la carte",
+  "Bary",
+  "Plaża prywatna",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Okurcular",
+ "bars": 3,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2016,
+ "pools": 4,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "Pokoje standardowe (ok. 25 m2)",
+  "Pokoje rodzinne dwupokojowe (ok. 45 m2)"
+ ],
+ "rooms": 305,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.678,
+  "lon": 31.674,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "ozhotels.com.tr",
+  "coral.ge",
+  "thomascook.com",
+  "reserving.com",
+  "filesusr.com",
+  "fibula.co.rs",
+  "sno.com"
+ ],
+ "updated": "2026-12-14"
+}

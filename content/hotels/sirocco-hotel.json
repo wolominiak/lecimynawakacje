@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:sirocco hotel",
+ "slug": "sirocco-hotel",
+ "name": "Sirocco Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Kavos"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/kavos/sirocco-hotel-pl/779a52baefad0e546d1ad.jpg",
+ "city": "Kavos",
+ "intro": [
+  "Sirocco Hotel to kameralny aparthotel położony w południowej części wyspy Korfu, w miejscowości Kavos. Obiekt usytuowany jest w spokojniejszej okolicy, z dala od hałaśliwego centrum imprezowego, co zapewnia dogodne warunki do wypoczynku.",
+  "Hotel oferuje podstawowe warunki zakwaterowania w standardzie 2 gwiazdek i jest polecany głównie dla par oraz osób szukających niedrogiego noclegu blisko morza. Na gości czeka 30 pokoi, basen oraz bezpośrednia bliskość plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy morzu, a publiczna, piaszczysta plaża oddalona jest o zaledwie kilkaset metrów, czyli kilka minut spacerem. Odległość do centrum miejscowości Kavos wynosi około 1 km, co pozwala na dotarcie tam pieszo w ciągu 10-15 minut. Międzynarodowe lotnisko na Korfu oddalone jest o około 44-45 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 30 pokojami rozmieszczonymi na 2 piętrach, które obejmują studia oraz apartamenty dwuosobowe lub typu twin. W każdym pokoju znajduje się klimatyzacja, prywatna łazienka z prysznicem, balkon z widokiem na morze oraz bezpłatne Wi-Fi. Dodatkowo do dyspozycji gości jest aneks kuchenny wyposażony w lodówkę i płytę grzewczą, a także biurko i sejf."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni greckiej oraz owoce morza, a także bar przekąskowy i bar przy basenie. W ofercie dostępne są śniadania kontynentalne, w formie bufetu lub w wersji angielskiej bądź irlandzkiej. Obiekt działa jako aparthotel i brak pełnych informacji o dostępności formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest sezonowy basen zewnętrzny z tarasem słonecznym, z którego roztacza się widok na morze. Hotel nie posiada zjeżdżalni, aquaparku, strefy spa ani profesjonalnej siłowni. Na miejscu nie są prowadzone animacje ani zajęcia w mini klubie dla dzieci."
+  }
+ ],
+ "pros": [
+  "Spokojna lokalizacja blisko plaży i morza",
+  "Pokoje z aneksem kuchennym i balkonem",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych",
+  "Miła i pomocna obsługa",
+  "Dobre widoki na morze z terenu obiektu"
+ ],
+ "cons": [
+  "Skromne wyposażenie standardowe odpowiadające 2 gwiazdkom",
+  "Brak rozbudowanej infrastruktury rekreacyjnej i animacji",
+  "Brak pełnej formuły All Inclusive",
+  "Doiście do centrum Kavos zajmuje ponad 10 minut"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości kilku minut spacerem, około 100-200 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Korfu wynosi około 44-45 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel nie dysponuje mini klubem ani animacjami dla dzieci."
+  }
+ ],
+ "address": "Kavos, Lefkimmi, 49080 Korfu, Grecja",
+ "adultsOnly": false,
+ "airportKm": 44.5,
+ "airportName": "Lotnisko Korfu",
+ "amenities": [
+  "Wi-Fi",
+  "Parking",
+  "Basen zewnętrzny",
+  "Bar przy basenie",
+  "Snack bar",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kavos",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio / apartament dwuosobowy lub typu twin z klimatyzacją, aneksem kuchennym i balkonem"
+ ],
+ "rooms": 30,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7393832,
+  "lon": 20.9021924,
+  "src": "osm"
+ },
+ "sources": [
+  "lastminute.com",
+  "corfutouristservices.gr",
+  "agoda.com",
+  "hrs.com",
+  "korfuhotels.com",
+  "booking.com",
+  "hotels.com",
+  "travelmyth.co.uk"
+ ],
+ "updated": "2026-12-14"
+}

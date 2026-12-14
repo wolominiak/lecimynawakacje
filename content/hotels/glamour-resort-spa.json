@@ -1,0 +1,137 @@
+{
+ "id": "x:turcja:glamour resort and spa",
+ "slug": "glamour-resort-spa",
+ "name": "Glamour Resort & Spa",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Riwiera Turecka",
+  "Colakli"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/turecko/turecka-riviera/colakli/glamour-resort-a-spa-pl/6401/1_glamour_resort__20_-252.jpg",
+ "city": "Çolakli",
+ "intro": [
+  "Glamour Resort & Spa to pięciogwiazdkowy obiekt zlokalizowany w miejscowości Çolakli na Riwierze Tureckiej. Hotel o nowoczesnej architekturze z 2016 roku oferuje komfortowe warunki wypoczynku w głównym, kilkunastokondygnacyjnym budynku.",
+  "Obiekt jest polecany głównie dla rodzin z dziećmi oraz par szukających relaksu. Na gości czeka rozbudowana infrastruktura rekreacyjna, urozmaicona oferta gastronomiczna oraz bezpłatny dostęp do prywatnej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 50-55 kilometrów od międzynarodowego lotniska w Antalyi oraz 12 kilometrów od centrum Side. Prywatna, piaszczysta plaża wyróżniona Błękitną Flagą oddalona jest o około 350 metrów, a na jej teren kursuje bezpłatny bus hotelowy. Na plaży goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano od 250 do 264 pokoi w różnych wariantach, w tym standardowe, ekonomiczne, rodzinne oraz maisonette. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, bezpłatny minibar, zestaw do parzenia kawy i herbaty, balkon, łazienkę z prysznicem i suszarką, sejf oraz szlafroki i kapcie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła obejmuje restaurację główną serwującą posiłki w formie bufetu, restauracje a la carte ze specjałami włoskimi i orientalnymi oraz kawiarnię lub cukiernię. Napoje i przekąski dostępne są w barze w lobby, barze przy basenie oraz w barze na plaży. Pakiet zawiera śniadania, obiady, kolacje, przekąski oraz lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny zewnętrzne oraz kryty basen podgrzewany sezonowo. Dla miłośników aktywnego wypoczynku przygotowano siłownię, łaźnię turecką, saunę, łaźnię parową oraz animacje sportowe, takie jak aerobik czy siatkówka plażowa. Za dodatkową opłatą można skorzystać z masaży i zabiegów kosmetycznych w strefie spa."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Najmłodsi goście mają do dyspozycji dedykowany basen ze zjeżdżalniami i miniaquaparkiem. Hotel oferuje również mini klub dla dzieci w wieku od 4 do 12 lat, plac zabaw oraz codzienne animacje obejmujące między innymi mini disco."
+  }
+ ],
+ "pros": [
+  "Smaczne i urozmaicone jedzenie",
+  "Czystość na terenie całego obiektu",
+  "Miła i pomocna obsługa",
+  "Zadbana, prywatna plaża z bezpłatnym busem"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dojścia lub skorzystania z busa",
+  "Mniejsza powierzchnia zielona w porównaniu do rozległych kompleksów klubowych"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 350 metrów od hotelu i kursuje na nią bezpłatny bus."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Antalyi wynosi około 50-55 kilometrów."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Tak, na terenie obiektu znajduje się basen dla dzieci ze zjeżdżalniami i miniaquaparkiem."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w ogólnodostępnych strefach lobby."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany głównie dla rodzin z dziećmi i oferuje mini klub, plac zabaw, animacje oraz basen ze zjeżdżalniami."
+  }
+ ],
+ "address": "Çolaklı Mahallesi, Turizm Caddesi No:37, 07550 Manavgat/Antalya",
+ "adultsOnly": false,
+ "airportKm": 52.5,
+ "airportName": "Antalya",
+ "amenities": [
+  "Plaża prywatna",
+  "Leżaki i parasole",
+  "Bus na plażę",
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Zjeżdżalnie",
+  "Mini klub",
+  "Plac zabaw",
+  "Restauracja główna",
+  "Restauracje a la carte",
+  "Bary",
+  "Cukiernia",
+  "Spa i hammam",
+  "Siłownia",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Side/Manavgat",
+ "bars": 3,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 12,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2016,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje ekonomiczne",
+  "pokoje rodzinne",
+  "pokoje typu maisonette"
+ ],
+ "rooms": 257,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.8190854,
+  "lon": 31.3131238,
+  "src": "osm"
+ },
+ "sources": [
+  "yandex.com",
+  "meetings-conventions.com",
+  "eurosava.com",
+  "google.com",
+  "skytravel.jp",
+  "broadwaytravel.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-14"
+}

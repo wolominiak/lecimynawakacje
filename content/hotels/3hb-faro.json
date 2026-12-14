@@ -1,0 +1,130 @@
+{
+ "id": 79273,
+ "slug": "3hb-faro",
+ "name": "3HB Faro",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Faro"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001801541-570-428.jpg",
+ "city": "Faro",
+ "intro": [
+  "3HB Faro to nowoczesny hotel miejski w stylu urban-chic, położony w ścisłym, historycznym centrum Faro przy deptaku w regionie Algarve w Portugalii. Obiekt oferuje kameralną atmosferę i komfortowy wypoczynek w sercu miejskiej zabudowy.",
+  "Hotel jest polecany głównie dla par, osób szukających wypoczynku miejskiego oraz zwiedzających region Algarve. Ze względu na swój miejski charakter nie posiada typowych udogodnień dla dzieci, takich jak animacje czy mini klub."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum starego miasta i dzielnicy handlowej, przy deptaku, co uniemożliwia bezpośredni dojazd samochodem pod same drzwi wejściowe. Do najbliższych piaszczystych, publicznych plaż w rejonie laguny Ria Formosa jest około 7-8 km. Plaża nie jest prywatna i można się na nią dostać drogą lądową lub promem z pobliskiej przystani."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny: odkryty basen typu infinity na dachu z widokiem na miasto i lagunę oraz kryty, podgrzewany basen w strefie spa. Na dachu mieści się również bar przy basenie. Obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają dwie restauracje: gourmet Hábito na dachu oraz włoska Forno Nero. Goście mogą również korzystać z baru przy basenie na dachu. Oferta gastronomiczna nie występuje w formule All Inclusive i standardowo obejmuje śniadania lub wyżywienie częściowe."
+  },
+  {
+   "title": "Spa i sport",
+   "text": "Hotel zapewnia pełnowymiarową strefę spa wyposażoną w saunę, łaźnię turecką, prysznice wrażeń oraz gabinety zabiegowe. Dla aktywnych przygotowano siłownię z profesjonalnym sprzętem marki Technogym. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 104 pokojami, w tym pokojami standardowymi oraz suitami, z których wybrane posiadają prywatne jacuzzi. W każdym pokoju znajduje się klimatyzacja, telewizor smart TV, ekspres do kawy Nespresso, głośnik Bluetooth marki Marshall, minibar, zestaw kosmetyków oraz balkon."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w ścisłym centrum miasta",
+  "Spektakularny basen infinity na dachu z widokiem",
+  "Wysoka czystość i nowoczesny design",
+  "Pełnowymiarowa strefa spa i siłownia"
+ ],
+ "cons": [
+  "Brak własnej plaży przy hotelu",
+  "Brak bezpośredniego dojazdu samochodem pod drzwi",
+  "Brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do najbliższych piaszczystych plaż w rejonie laguny Ria Formosa jest około 7-8 km."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Faro wynosi około 8-11 km, co stanowi około 15 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter miejski i butikowy, nie posiada mini klubu, animacji ani typowych udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Rua Vasco da Gama, 33, 8000-442 Faro",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Lotnisko Faro",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Basen kryty podgrzewany",
+  "Spa",
+  "Siłownia",
+  "Restauracje",
+  "Bary",
+  "Ręczniki plażowe/basenowe"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare miasto / centrum",
+ "bars": 1,
+ "beachDistanceM": 7500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pory",
+  "wypoczynek miejski",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, smart TV, ekspresem Nespresso, głośnikiem Bluetooth, minibarem, zestawem kosmetyków i balkonem",
+  "Suity z prywatnym jacuzzi oraz standardowym wyposażeniem"
+ ],
+ "rooms": 104,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0165832,
+  "lon": -7.9330054,
+  "src": "osm"
+ },
+ "sources": [
+  "algarvepromotion.pt",
+  "3hb.com",
+  "travelweekly.com",
+  "google.com.gh",
+  "britishairways.com",
+  "trip.com",
+  "tripmasters.com",
+  "tur4all.com"
+ ],
+ "updated": "2026-12-14"
+}

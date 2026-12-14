@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:parque bali",
+ "slug": "parque-bali",
+ "name": "Parque Bali",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Maspalomas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/maspalomas/parque-bali/7257/745125ee6625c2e8f878eacddb9df874_img_4561-244.jpg",
+ "city": "Maspalomas",
+ "intro": [
+  "Parque Bali to trwgwiazdkowy kompleks położony w miejscowości Maspalomas w regionie Sonnenland na Gran Canarii w Hiszpanii. Obiekt ma kameralny charakter i składa się z 83 bungalowów otoczonych zielonym ogrodem.",
+  "Hotel jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają spokojnego i budżetowego wypoczynku z możliwością samodzielnego przygotowywania posiłków w aneksach kuchennych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w sercu miejscowości Maspalomas, około 30 km od lotniska Gran Canaria. Do publicznej, piaszczystej plaży przy słynnych wydmach jest około 2 km. Plaża nie jest własnością hotelu, a leżaki i ręczniki plażowe nie są wliczone w cenę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji funkcjonalne bungalowy z jedną sypialnią oraz salonem z rozkładaną sofą. Każdy z nich posiada aneks kuchenny wyposażony w lodówkę, przybory i ekspres do kawy, a także łazienkę z prysznicem, taras, telewizor oraz klimatyzację w wybranych jednostkach."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie kompleksu działa restauracja główna oraz bar przy basenie. Dostępne opcje wyżywienia zależą od wybranej oferty i obejmują śniadania, połowę wyżywienia lub formułę all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen, który w sezonie zimowym jest częściowo podgrzewany. Dla miłośników aktywnego wypoczynku przygotowano kort tenisowy, tenis stołowy, bilard, małą siłownię oraz saunę. W obiekcie można korzystać z płatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Spokojna i zielona okolica",
+  "Funkcjonalne aneksy kuchenne w bungalowach",
+  "Miła obsługa",
+  "Kameralna atmosfera w formie bungalowów"
+ ],
+ "cons": [
+  "Odległość ok. 2 km od plaży",
+  "Skromne wyposażenie pokoi",
+  "Monotonne posiłki przy dłuższych pobytach",
+  "Płatne Wi-Fi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej, piaszczystej plaży w Maspalomas jest około 2 km."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Gran Canaria wynosi około 30 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje brodzik oraz plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, ale jest ono płatne."
+  }
+ ],
+ "address": "Avenida Ttoo Thomson 2, 35200 San Bartolomé de Tirajana",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Gran Canaria",
+ "amenities": [
+  "Basen odkryty",
+  "Basen podgrzewany",
+  "Brodzik dla dzieci",
+  "Plac zabaw",
+  "Restauracja",
+  "Bar",
+  "Kort tenisowy",
+  "Tenis stołowy",
+  "Bilard",
+  "Siłownia",
+  "Sauna",
+  "Wi-Fi płatne",
+  "Klimatyzacja"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Sonnenland",
+ "bars": 1,
+ "beachDistanceM": 2000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "bungalowy z 1 sypialnią, salonem, aneksem kuchennym, łazienką i tarasem"
+ ],
+ "rooms": 83,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7551701,
+  "lon": -15.6001667,
+  "src": "web"
+ },
+ "sources": [
+  "parquebali.es",
+  "mapcarta.com",
+  "maptons.com",
+  "thomascook.com",
+  "zoover.nl",
+  "booking.com",
+  "wakacje.pl"
+ ],
+ "updated": "2026-12-14"
+}

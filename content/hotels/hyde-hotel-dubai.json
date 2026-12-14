@@ -1,0 +1,125 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:hyde hotel dubai",
+ "slug": "hyde-hotel-dubai",
+ "name": "Hyde Hotel Dubai",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/hyde-hotel-dubai/158d281f1c6bfdccbd37ca16488612f5_pool__copy_.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hyde Hotel Dubai to 5-gwiazdkowy hotel miejski położony w Dubaju, w dzielnicy Business Bay, bezpośrednio nad Kanałem Wodnym. Obiekt mieści się w nowoczesnym, 23-piętrowym budynku i oferuje 277 pokoi oraz apartamentów z widokami na miasto lub kanał.",
+  "Hotel charakteryzuje się butikowym i nowoczesnym designem, stanowiąc świetną bazę wypadową na miejski wyjazd typu city break. Obiekt jest chętnie wybierany przede wszystkim przez pary i osoby dorosłe szukające wysokiego standardu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centralnej części Dubaju, około 3-4 km od wieżowca Burj Khalifa i centrum handlowego Dubai Mall. Obiekt nie leży bezpośrednio przy plaży, lecz goście mogą korzystać z bezpłatnego transportu oraz wstępu do partnerskiego Ninive Beach Club na plaży J1 Beach. Na plaży goście mają do dyspozycji piaszczyste wybrzeże oraz bezpłatne leżaki, parasole i ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje 277 pokojami i apartamentami rozmieszczonymi w jednym 23-piętrowym budynku. Główne kategorie to między innymi pokoje General Admission oraz apartamenty All Access Suites i Rockstar Suites. Każdy pokój wyposażony jest w prywatny balkon z widokiem na miasto lub kanał, klimatyzację, telewizor LED, sejf, minibar, zestaw do parzenia kawy i herbaty, żelazko oraz łazienkę z wanną i oddzielnym prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje kilka restauracji i kawiarni, w tym restauracja Occo z kuchnią śródziemnomorską, japońska Katsuya oraz kawiarnia Frankies. Dostępne opcje wyżywienia obejmują śniadania, połwyżywienie oraz pełne wyżywienie, które często bazują na menu szefa kuchni. W hotelu nie ma klasycznej formuły All Inclusive znanej z kurortów wakacyjnych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden główny basen typu infinity ulokowany na dachu budynku, z którego roztacza się widok na miasto. Hotel nie posiada dedykowanego aquaparku ani zjeżdżalni wodnych. Na miejscu działa luksusowa strefa spa oferująca zabiegi i saunę oraz całodobowa, nowoczesna siłownia."
+  }
+ ],
+ "pros": [
+  "Świetny basen infinity na dachu z widokiem na miasto",
+  "Nowoczesny design i wysoka jakość obsługi",
+  "Bezpłatny transport i wstęp do partnerskiego klubu plażowego",
+  "Bliska odległość od centrum i Burj Khalifa"
+ ],
+ "cons": [
+  "Brak plaży bezpośrednio przy hotelu",
+  "Wyższe ceny dodatkowych usług na miejscu",
+  "Brak klasycznej oferty All Inclusive oraz rozbudowanych animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel nie leży bezpośrednio przy plaży, ale zapewnia bezpłatny transport oraz wstęp do partnerskiego Ninive Beach Club na plaży J1 Beach."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od Międzynarodowego Lotniska w Dubaju wynosi około 20 km, a dojazd taksówką trwa mniej więcej 20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma dedykowanego aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje opcję opieki nad dziećmi, jednak ze względu na swój butikowy i miejski charakter profil obiektu skierowany jest głównie do dorosłych i par."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Marasi Drive, Business Bay, PO Box 51964, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Międzynarodowe Lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "basen na dachu",
+  "spa",
+  "siłownia",
+  "restauracje",
+  "bary",
+  "Wi-Fi",
+  "shuttle bus na plażę",
+  "obsługa dla dzieci"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Business Bay",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "piaszczysta",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "city break"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "General Admission - pokój z balkonem, klimatyzacją, telewizorem, sejfem, minibarem i łazienką",
+  "All Access Suites / Rockstar Suites - apartament z balkonem, klimatyzacją, telewizorem, sejfem, minibarem i łazienką"
+ ],
+ "rooms": 277,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.1856,
+  "lon": 55.2678,
+  "src": "web"
+ },
+ "sources": [
+  "google.co.in",
+  "travelweekly.com",
+  "hydehotels.com",
+  "almosafer.com",
+  "trip.com",
+  "emirates.com",
+  "expedia.com",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-14"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "x:hiszpania:iberostar selection playa de muro village",
+ "slug": "iberostar-selection-playa-de-muro-village",
+ "name": "Iberostar Selection Playa De Muro Village",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Playa de Muro"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/playa-de-muro/iberostar-selection-playa-de-muro-village-pl/6261/f42fd286a0af72896805da8920eb8934_safsafasf-244.jpg",
+ "city": "Playa de Muro",
+ "intro": [
+  "Iberostar Selection Playa De Muro Village to pięciogwiazdkowy hotel położony w miejscowości Muro na Majorce. Obiekt charakteryzuje się niską, śródziemnomorską zabudową otoczoną lasem piniowym.",
+  "Hotel jest polecany dla rodzin z dziećmi, par oraz pasjonatów kolarstwa. Oferuje bogatą infrastrukturę rekreacyjną oraz bezpośredni dostęp do piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej plaży z jasnym piaskiem i łagodnym wejściem do wody. Plaża jest publiczna i w standardzie nie ma na niej bezpłatnych leżaków hotelowych, ale dostępne są ręczniki plażowe. Odległość od lotniska w Palmie de Mallorca wynosi około 60-65 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 190 pokoi w niskich budynkach. W ofercie znajdują się pokoje typu Double Superior, pokoje rodzinne oraz suity. Wyposażenie obejmuje klimatyzację, telewizję satelitarną, minibar, sejf, łazienkę z prysznicem, balkon lub taras, ekspres do kawy oraz menu poduszek."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilka restauracji, w tym restauracje bufetowe i z daniami z grilla, a także bary. Goście mogą wybierać spośród różnych opcji wyżywienia, takich jak All Inclusive oraz śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym baseny dla dzieci oraz zjeżdżalnie wodne, a także kryty, podgrzewany basen. Hotel oferuje również centrum Spa Sensations z sauną i zabiegami, w pełni wyposażoną siłownię, korty tenisowe oraz profesjonalne zaplecze dla rowerzystów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest mocno zorientowany na rodziny z dziećmi i oferuje dla najmłodszych program Star Camp, plac zabaw oraz mini klub. W ciągu dnia organizowany jest bogaty program animacji dla dzieci oraz dorosłych."
+  }
+ ],
+ "pros": [
+  "Znakomita, bezpośrednia lokalizacja przy pięknej plaży",
+  "Wysoka jakość posiłków i świetne bufety",
+  "Bogata infrastruktura dla dzieci i animacje",
+  "Profesjonalne zaplecze dla rowerzystów"
+ ],
+ "cons": [
+  "Hałas w sezonie ze względu na dużą liczbę rodzin z dziećmi",
+  "Brak bezpłatnych leżaków na publicznej plaży",
+  "Chłodna woda w basenach zewnętrznych poza ścisłym latem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy szerokiej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska w Palmie de Mallorca wynosi około 60-65 kilometrów, co daje około 45-50 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu są zjeżdżalnie lub aquapark?",
+   "a": "Tak, na terenie obiektu znajdują się baseny zewnętrzne ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest silnie zorientowany rodzinnie i oferuje mini klub, program Star Camp, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Avenida de la Albufera 6, 07458 Playa de Muro",
+ "adultsOnly": false,
+ "airportKm": 62.5,
+ "airportName": "Palma de Mallorca Son Sant Joan",
+ "amenities": [
+  "baseny zewnętrzne",
+  "basen kryty podgrzewany",
+  "zjeżdżalnie wodne",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "przechowalnia rowerów",
+  "mini klub",
+  "plac zabaw",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Playa de Muro",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 3.7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "pasjonaci kolarstwa"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": null,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": null,
+ "roomTypes": [
+  "Double Superior",
+  "Family Room",
+  "Suite"
+ ],
+ "rooms": 190,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.8055542,
+  "lon": 3.118418,
+  "src": "osm"
+ },
+ "sources": [
+  "impt.io",
+  "google.com",
+  "kayak.com",
+  "iberostar.com",
+  "britishairways.com",
+  "trivago.com",
+  "amimagazine.global",
+  "trip.com"
+ ],
+ "updated": "2026-12-14"
+}

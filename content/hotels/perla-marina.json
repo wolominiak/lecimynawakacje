@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:perla marina",
+ "slug": "perla-marina",
+ "name": "Perla Marina",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Nerja"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/nerja/perla-marina-pl/3451/fed70f6a87b22eba79bad28458ba8605_1-244.JPG",
+ "city": "Nerja",
+ "intro": [
+  "Hotel Perla Marina zlokalizowany jest w malowniczej miejscowości Nerja na Costa del Sol w Hiszpanii. Obiekt usytuowany jest tuż przy nadmorskiej promenadzie, w sąsiedztwie publicznej plaży oraz niedaleko ścisłego centrum miasta.",
+  "Kompleks składa się z dwóch budynków i oferuje kameralny charakter, będąc dobrym wyborem dla par oraz osób szukających spokojnego wypoczynku w pobliżu lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy nadmorskiej promenadzie, około 100 metrów od publicznej, piaszczysto-żwirowej plaży La Torrecilla. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej dodatkowo płatne. Do punktu widokowego Balcón de Europa w ścisłym centrum Nerji można dojść w około 10 do 15 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 197 pokoi w budynkach połączonych podziemnym przejściem. W ofercie znajdują się pokoje jednoosobowe, dwuosobowe z opcją widoku na morze oraz apartamenty. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką do włosów, telewizor, bezpłatny sejf, minilodówkę, czajnik oraz w części przypadków balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja bufetowa serwująca dania kuchni śródziemnomorskiej i lokalnej oraz bar z tarasem nadmorskim. Dostępne opcje wyżywienia obejmują śniadania lub śniadania z obiadokolacją, bez szerokiej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 2 basenów zewnętrznych, w tym z basenu infinity na dachu połączonego z jacuzzi, oraz małego basenu dla dzieci. Obiekt nie posiada zjeżdżalni ani aquaparku. W wyznaczonych strefach dostępne są również sauna i łaźnia parowa, a w wybrane wieczory organizowane są okazjonalne animacje, takie jak muzyka na żywo czy wieczory flamenco."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i centrum miasteczka",
+  "Basen na dachu z pięknymi widokami i jacuzzi",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Czystość i miła obsługa"
+ ],
+ "cons": [
+  "Ograniczona liczba leżaków przy basenach",
+  "Niewielka przestrzeń do przechowywania rzeczy w pokojach",
+  "Płatny parking oraz dodatkowo płatne leżaki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 100 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy w Malagze oddalony jest o około 60 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, oferuje natomiast dwa baseny zewnętrzne."
+  },
+  {
+   "q": "Czy obiekt oferuje bezpłatny dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany głównie dla par i osób szukających spokoju, ale posiada mały basen dla dzieci."
+  }
+ ],
+ "address": "Calle Mérida 15, 29780 Nerja, Málaga, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Port lotniczy Malaga",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Jacuzzi",
+  "Sauna",
+  "Łaźnia parowa",
+  "Restauracja",
+  "Bar",
+  "Bezpłatny sejf"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "La Torrecilla",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2004,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (w tym z widokiem na morze)",
+  "Suity / apartamenty"
+ ],
+ "rooms": 197,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.7417897,
+  "lon": -3.8852277,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "onthebeach.ie",
+  "trivago.com",
+  "guestreservations.com",
+  "hotelperlamarina.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-14"
+}

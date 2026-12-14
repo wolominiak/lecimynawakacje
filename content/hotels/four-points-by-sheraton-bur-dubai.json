@@ -1,0 +1,125 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:four points by sheraton bur dubai",
+ "slug": "four-points-by-sheraton-bur-dubai",
+ "name": "Four Points By Sheraton Bur Dubai",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/four-points-by-sheraton-bur-dubai/xterior_0556_hor_wide-244.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Four Points By Sheraton Bur Dubai to nowoczesny hotel miejski położony w historycznym centrum Dubaj w Zjednoczonych Emiratach Arabskich. Obiekt oferuje komfortowe warunki zakwaterowania w sercu dzielnicy Bur Dubai, w pobliżu ważnych punktów miasta.",
+  "Hotel jest polecany głównie turystom nastawionym na zwiedzanie oraz podróżnym biznesowym. Ze względu na swój miejski charakter i położenie z dala od wybrzeża, stanowi dobrą bazę wypadową do poznawania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Bur Dubai, około 6-8 km od międzynarodowego lotniska w Dubaju. Obiekt leży z dala od wybrzeża, a do publicznej piaszczystej plaży trzeba dojechać samochodem lub skorzystać z bezpłatnego, cyklicznego transportu busem organizowanego przez hotel."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W nowoczesnym budynku miejskim znajduje się około 244-250 pokoi. Goście mogą wybierać spośród pokoi typu Classic, Studio oraz suit, z których wybrane posiadają aneks kuchenny. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf oraz łazienkę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny na dachu, który jest podgrzewany lub klimatyzowany, z wydzieloną częścią dla dzieci oraz barem. Na terenie obiektu nie ma aquaparku ani animacji, ale działa centrum fitness, sauna oraz łaźnia."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie hotelu działają restauracje i bary, w tym lokal serwujący dania kuchni północnoindyjskiej z muzyką na żywo. Obiekt zapewnia bezpłatne Wi-Fi na swoim terenie oraz pomocną obsługę."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Czystość w całym obiekcie",
+  "Smaczna kuchnia indyjska i dobre śniadania",
+  "Bezpłatny transport na plażę i do centrów handlowych"
+ ],
+ "cons": [
+  "Miejski charakter bez bezpośredniego dostępu do morza",
+  "Oddalenie od stacji metra wymagające spaceru",
+  "Miejscami widoczne ślady zużycia wystroju w starszych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel jest obiektem miejskim położonym z dala od wybrzeża. Dojazd na publiczną plażę zajmuje kilkadziesiąt minut, a hotel zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 6-8 km, co daje około 15 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku. Do dyspozycji gości jest natomiast zewnętrzny basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji, ale na basenie wydzielono część dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Mankhool Road / Sheikh Sabah Al-Ahmad Al-Jaber Al-Sabah Street 4C, Bur Dubai, Dubaj",
+ "adultsOnly": false,
+ "airportKm": 7,
+ "airportName": "Dubaj (DXB)",
+ "amenities": [
+  "basen na dachu",
+  "siłownia",
+  "sauna",
+  "łaźnia hammam",
+  "restauracja",
+  "bar przy basenie",
+  "darmowy transport na plażę",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bur Dubai",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "piaszczysta",
+ "centerKm": 2.6,
+ "goodFor": [
+  "zwiedzanie",
+  "podróże służbowe"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Studio",
+  "Suita 1-pokojowa z aneksem kuchennym"
+ ],
+ "rooms": 247,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2577347,
+  "lon": 55.2996683,
+  "src": "osm"
+ },
+ "sources": [
+  "marriott.com",
+  "google.com",
+  "britishairways.com",
+  "trivago.com",
+  "travelweekly.com",
+  "emirates.com",
+  "2gis.ae",
+  "makemytrip.com"
+ ],
+ "updated": "2026-12-14"
+}

@@ -1,0 +1,126 @@
+{
+ "id": 25252,
+ "slug": "arion-samos",
+ "name": "Arion (Samos)",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Samos",
+  "Kokkari"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/arion-samos-basen-209020-570-428.jpg",
+ "city": "Kokkari",
+ "intro": [
+  "Hotel Arion to obiekt o standardzie 4 gwiazdek położony w malowniczej miejscowości Kokkari na północnym wybrzeżu greckiej wyspy Samos. Kompleks składa się z budynku głównego i bungalowów otoczonych zielonymi ogrodami, oferując spokojny wypoczynek w otoczeniu przyrody.",
+  "Obiekt jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają kameralnej atmosfery i pięknych widoków na morze oraz góry. Hotel zapewnia dogodną bazę wypadową do zwiedzania okolicy i korzystania z lokalnych plaż."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości 22 do 25 km od międzynarodowego lotniska na Samos. Do centrum miejscowości Kokkari jest około 1,5 do 2 km, a obiekt zapewnia swoim gościom bezpłatny bus do centrum i w rejon plaż. Publiczna, żwirowo-kamienista plaża oddalona jest o 200 do 600 metrów, a leżaki oraz parasole są tam płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Do dyspozycji gości jest łącznie 108 pokoi zlokalizowanych w budynku głównym oraz w bungalowach. W ofercie znajdują się pokoje jednoosobowe, dwuosobowe z opcją dostawki oraz rodzinne i trzyosobowe, z widokiem na morze, ogród lub góry. Każdy pokój posiada klimatyzację, balkon lub taras, lodówkę, sejf, telewizor oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen ze słodką wodą oraz wydzielona sekcja brodzika dla najmłodszych. Goście mogą korzystać z siłowni, tenisa stołowego, wypożyczalni rowerów oraz płatnej sauny. W sezonie raz w tygodniu organizowany jest grecki wieczór z muzyką na żywo i tańcami."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania kuchni greckiej i międzynarodowej, a także bar przy basenie oraz bar typu snack. Dostępne formy wyżywienia obejmują zazwyczaj śniadania lub śniadania i obiadokolacje."
+  }
+ ],
+ "pros": [
+  "Piękne widoki na morze i góry",
+  "Utrzymany w czystości teren i życzliwy personel",
+  "Dostępny bus hotelowy do centrum i plaż",
+  "Spokojna okolica w otoczeniu przyrody"
+ ],
+ "cons": [
+  "Konieczność dojeżdżania lub dłuższego dojścia na piechotę do plaży i centrum",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 200 do 600 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska na Samos wynosi około 22 do 25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, na terenie znajduje się 1 basen ze słodką wodą."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i posiada brodzik dla najmłodszych, choć nie jest to typowy obiekt rozrywkowy."
+  }
+ ],
+ "address": "Kokkari 831 00, Grecja",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "SMI",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "siłownia",
+  "sauna",
+  "wypożyczalnia rowerów",
+  "tenis stołowy",
+  "bus do centrum"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kokkari",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe z możliwością dostawki",
+  "Pokoje rodzinne / trzyosobowe z widokiem na morze, ogród lub góry"
+ ],
+ "rooms": 108,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7790126,
+  "lon": 26.8772752,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "arion-hotel.com",
+  "travelyalla.com",
+  "visit.guide",
+  "planetofhotels.com",
+  "onthebeach.ie",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-14"
+}

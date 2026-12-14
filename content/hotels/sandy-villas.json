@@ -1,0 +1,120 @@
+{
+ "id": "x:grecja:sandy villas",
+ "slug": "sandy-villas",
+ "name": "Sandy Villas",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Korfu",
+  "Agios Georgios"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/korfu/agios-georgios/sandy-villas/269bc5f0759f0efa42592.JPG",
+ "city": "Agios Georgios",
+ "intro": [
+  "Hotel Sandy Villas położony jest w miejscowości Agios Georgios na południowym Korfu w Grecji, w sąsiedztwie chronionego ekosystemu Natura i jeziora Korission. Ten pięciogwiazdkowy, butikowy obiekt oferuje kameralny i relaksacyjny charakter z niską zabudową zatopioną w ogrodach.",
+  "Obiekt jest częściowo profilowany jako przyjazny dorosłym i polecany przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku w wyższym standardzie. Goście mają do dyspozycji od 76 do 92 pokoi i sufitów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Agios Georgios, w odległości kilkudziesięciu do kilkuset metrów od plaży, szacunkowo około 800 metrów lub z krótkim dostępem w ramach infrastruktury współdzielonej z hotelem siostrzanym. Piaszczysta plaża została wyróżniona Błękitną Flagą i oferuje dostęp do leżaków, parasoli oraz ręczników plażowych. Odległość do najbliższego lokalnego centrum kurortu wynosi kilkaset metrów w pieszym zasięgu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Superior z widokiem na basen lub bezpośrednim wejściem do basenu typu swim-up, Junior Suites z dostępem do basenu dzielonego, Grand Suites oraz wille z prywatnym basenem. Wszystkie pokoje wyposażone są w klimatyzację, telewizję satelitarną, zestaw do parzenia kawy i herbaty, sejf, łazienkę z prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje serwujące dania kuchni śródziemnomorskiej i międzynarodowej oraz bary, w tym dedykowany bar koktajlowy. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Kompleks dysponuje kilkoma odkrytymi basenami zewnętrznymi, w tym basenami typu sharing pool i swim-up przy wybranej bazie pokoi. Do dyspozycji gości jest także strefa spa z sauną i zabiegami, centrum fitness, siłownia oraz kort tenisowy. Zaplecze sportowe i animacyjne jest powiązane z infrastrukturą sąsiedniego resortu sieciowego."
+  }
+ ],
+ "pros": [
+  "Wysoki standard nowoczesnych sufitów z prywatnymi lub dzielonymi basenami",
+  "Spokojna okolica w pobliżu jeziora Korission i ekosystemu Natura",
+  "Bliskość piaszczystej plaży wyróżnionej Błękitną Flagą",
+  "Bezpłatny dostęp do sieci Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Kwestia powiązania organizacyjnego z większym hotelem siostrzanym przy korzystaniu z infrastruktury ogólnej",
+  "Odległość od plaży szacowana na około 800 metrów"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości kilkudziesięciu do kilkuset metrów od hotelu, szacunkowo około 800 m."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Korfu im. Joannis Kapodistrias wynosi około 27-30 km."
+  },
+  {
+   "q": "Czy hotel posiada dostęp do internetu?",
+   "a": "Tak, na terenie całego obiektu dostępna jest bezpłatna sieć Wi-Fi."
+  },
+  {
+   "q": "Dla kogo przeznaczony jest ten obiekt?",
+   "a": "Hotel jest polecany przede wszystkim dla par oraz osób szukających spokojnego wypoczynku, a także jest częściowo profilowany jako przyjazny dorosłym."
+  }
+ ],
+ "address": "Agios Georgios, 49080 Korfu, Grecja",
+ "adultsOnly": null,
+ "airportKm": 28.5,
+ "airportName": "Port lotniczy Korfu im. Joannis Kapodistrias",
+ "amenities": [
+  "Wi-Fi",
+  "Strefa SPA",
+  "Sauna",
+  "Siłownia",
+  "Kort tenisowy",
+  "Bar koktajlowy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Argirades",
+ "bars": 2,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior",
+  "Junior Suites",
+  "Grand Suites",
+  "Wille z prywatnym basenem"
+ ],
+ "rooms": 84,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3568612,
+  "lon": 25.468692,
+  "src": "osm"
+ },
+ "sources": [
+  "rizosresorts.com",
+  "corfugreecehotels.com",
+  "agoda.com",
+  "inspiredluxuryescapes.com",
+  "coral.ge",
+  "hotels.com",
+  "youtube.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-14"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:paradise park fun lifestyle",
+ "slug": "paradise-park-fun-lifestyle",
+ "name": "Paradise Park Fun Lifestyle",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Los Cristianos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/los-cristianos/paradise-park-fun-lifestyle-pl/5031/6001f47385a1e639b47a995fa8c96c61_sdfds-244.jpg",
+ "city": "Los Cristianos",
+ "intro": [
+  "Paradise Park Fun Lifestyle to czterogwiazdkowy hotel położony w miejscowości Los Cristianos na Teneryfie, w spokojnej dzielnicy Oasis del Sur. Kompleks składa się z kilku budynków otoczonych ogrodami i oferuje około 370-378 pokoi.",
+  "Obiekt jest przyjazny rodzinom z dziećmi, a jednocześnie zapewnia strefy dedykowane dorosłym, co czyni go dobrym wyborem zarówno dla par, jak i dla rodzin szukających wypoczynku w tej części wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1-1,5 km od centrum Los Cristianos i około 15-18 km od lotniska Teneryfa Południe. Do najbliższej piaszczystej plaży jest około 1-2 km, co zajmuje około 15-20 minut spacerem. Plaża jest publiczna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, pokoje rodzinne z aneksem kuchennym i sofą oraz suity. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor z płaskim ekranem, sejf, minibar lub lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 5 basenów zewnętrznych, w tym wybrane podgrzewane w sezonie zimowym oraz basen będący strefą tylko dla dorosłych. Goście mogą korzystać także z jacuzzi na tarasie dachowym, małej siłwni, kortu tenisowego oraz centrum SPA z sauną i łaźnią turecką."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje restaurację główną serwującą posiłki w formie bufetu z wieczorami tematycznymi, a także bary przy basenie i bar na dachu. Formuła All Inclusive obejmuje główne posiłki oraz wybrane napoje i przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzieloną strefę dla dzieci oraz mini klub. Na terenie hotelu organizowane są również codzienne animacje i program rozrywkowy zarówno dla dzieci, jak i dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Urozmaicone i smaczne jedzenie",
+  "Duża liczba basenów i taras dachowy z widokami",
+  "Czystość i miła obsługa",
+  "Bogate zaplecze SPA i rekreacyjne"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru",
+  "Położenie na wzniesieniu oznaczające powrót pod górę",
+  "Plaża jest publiczna i leżaki na niej są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 1-2 km, co zajmuje pieszo około 15-20 minut."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Hotel znajduje się około 15-18 km od lotniska Teneryfa Południe (TFS)."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Tak, obiekt oferuje mini klub, strefę dla dzieci oraz codzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel jest przyjazny rodzinom, choć posiada również dedykowane strefy tylko dla dorosłych."
+  }
+ ],
+ "address": "Calle Hawai 2, 38650 Los Cristianos, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Teneryfa Południe (TFS)",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Siłwnia",
+  "Jacuzzi",
+  "Kort tenisowy",
+  "Animacje",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Oasis del Sur",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 1.25,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 5,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje rodzinne (Family Rooms z aneksem kuchennym i sofą)",
+  "Suity (Junior Suites)"
+ ],
+ "rooms": 374,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0573,
+  "lon": -16.7145,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "guestreservations.com",
+  "oyster.com",
+  "google.com.ng",
+  "booking.com",
+  "accesscard.online"
+ ],
+ "updated": "2026-12-14"
+}

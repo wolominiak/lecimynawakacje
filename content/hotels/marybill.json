@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:marybill",
+ "slug": "marybill",
+ "name": "Marybill",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Perissa"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/perissa/marybill/el_marybill_perissa_6-png.jpg",
+ "city": "Perissa",
+ "intro": [
+  "Marybill to kameralny, rodzinny obiekt położony w miejscowości Perissa na malowniczej wyspie Santorini w Grecji. Hotel ma charakter tradycyjny i zachowuje styl cykladzki, oferując łącznie 26 pokoi dla swoich gości.",
+  "Obiekt zlokalizowany jest w samym centrum miasteczka, co zapewnia łatwy dostęp do lokalnych sklepów, restauracji i przystanku autobusowego. Hotel jest polecany dla par, osób szukających niedrogiego wypoczynku oraz samodzielnych podróżników."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum miejscowości Perissa przy głównej ulicy, a odległość do najbliższego lotniska Santorini wynosi około 13 km. Słynna czarna plaża w Perissa z wulkanicznym piaskiem i żwirkiem oddalona jest o około 100-350 metrów, do której można dojść w kilka minut spacerem. Plaża jest ogólnodostępna i niehotelowa, a leżaki oraz parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe i rodzinne. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, telewizor, lodówkę oraz sejf. Standardem jest także balkon lub taras oraz codzienne sprzątanie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja oraz bar. Goście mogą korzystać ze śniadań serwowanych w formie bufetu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się jeden zewnętrzny basen sezonowy z tarasem słonecznym. Obiekt nie posiada krytych ani podgrzewanych basenów, aquaparku, profesjonalnego centrum SPA ani siłowni."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum i blisko plaży",
+  "Miła i pomocna obsługa",
+  "Wysoki poziom czystości",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Skromniejsze lub starsze wyposażenie niektórych elementów",
+  "Podstawowy wybór potraw na śniadanie",
+  "Brak aquaparku, animacji i mini klubu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100 do 350 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Santorini jest oddalony o około 13 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi, choć nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu jest darmowe Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne bezpłatnie."
+  }
+ ],
+ "address": "Main Road, Perissa, Thira 847 03, Grecja",
+ "adultsOnly": false,
+ "airportKm": 13,
+ "airportName": "Port lotniczy Santorini",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Perissa",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "samodzielni podróżnicy"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 26,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.3543293,
+  "lon": 25.4695359,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "marybill-hotel.com",
+  "hotelsofsantorini.com",
+  "sunshine.co.uk",
+  "agoda.com",
+  "booking.com",
+  "guestreservations.com",
+  "expedia.ca"
+ ],
+ "updated": "2026-12-14"
+}
