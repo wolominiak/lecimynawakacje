@@ -1,0 +1,134 @@
+{
+ "id": "x:hiszpania:club mac",
+ "slug": "club-mac",
+ "name": "Club Mac",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Alcudia"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/alcudia/club-mac-pl/9452/5056b_vista-aerea__1_-244.jpg",
+ "city": "Alcúdia",
+ "intro": [
+  "Club Mac to rozległy, rodzinny kompleks hotelowy położony w hiszpańskiej miejscowości Alcúdia na Majorce, niedaleko rezerwatu mokradeł S'Albufera. Obiekt zajmuje teren o powierzchni około 100 000 metrów kwadratowych i otoczony jest dwoma naturalnymi jeziorami.",
+  "Hotel składa się z trzech głównych budynków i oferuje ponad tysiąc pokoi. Ze względu na bogatą infrastrukturę rekreacyjną oraz darmowy wstęp do pobliskiego parku wodnego, miejsce to jest kierowane przede wszystkim do rodzin z dziećmi szukających budżetowego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 900 do 1000 metrów od szerokiej, piaszczystej plaży Alcudia z łagodnym wejściem do wody. Plaża jest publiczna, a leżaki i parasole są na niej płatne. W sezonie hotel zapewnia bezpłatny, cykliczny bus dowożący gości nad morze. Do ścisłego centrum portowego Alcudii oraz starówki jest około 1 kilometra."
+  },
+  {
+   "title": "Baseny i park wodny",
+   "text": "Do dyspozycji gości jest 8 do 9 odkrytych basenów zewnętrznych o różnej wielkości, w tym brodziki dla dzieci i baseny ze zjeżdżalniami. Dodatkowo goście mają zapewniony bezpłatny wstęp do sąsiadującego parku wodnego z rzeką i zjeżdżalniami. W obiekcie nie ma basenów krytych ani podgrzewanych."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie kompleksu działają trzy główne restauracje bufetowe przypisane do poszczególnych budynków oraz bary przy basenach. Formuła All Inclusive obejmuje śniadania, obiady i kolacje w formie bufetu, przekąski w wyznaczonych godzinach oraz lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Dla dzieci i atrakcje",
+   "text": "Obiekt oferuje rozbudowany program animacyjny dla dzieci i dorosłych trwający przez cały dzień i wieczorem. Dla najmłodszych przygotowano mini klub, plac zabaw oraz strefę rozrywki Fun World. Do dyspozycji gości są również korty tenisowe, minigolf, siatkówka plażowa i siłownia."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Kompleks dysponuje pokojami standardowymi oraz odnowionymi pokojami typu Premium. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, TV satelitarną, telefon, małą lodówkę, czajnik, suszarkę do włosów oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Mnóstwo atrakcji dla dzieci",
+  "Bezpłatny wstęp do parku wodnego",
+  "Urozmaicone posiłki w formule All Inclusive",
+  "Bezpłatny bus na plażę w sezonie",
+  "Duży teren spacerowy"
+ ],
+ "cons": [
+  "Duży hałas i tłumy w szczycie sezonu",
+  "Starszy standard pokoi standardowych",
+  "Odległość od plaży wymagająca spaceru lub dojazdu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 900-1000 metrów od hotelu. W sezonie kursuje bezpłatny bus hotelowy."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z lotniska w Palma de Mallorca wynosi około 60 km, co stanowi około 45 do 50 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Tak, goście mają bezpłatny wstęp do sąsiadującego parku wodnego ze zjeżdżalniami i rzeką."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, to obiekt o profilu typowo rodzinnym z licznymi atrakcjami, mini klubem, placem zabaw i brodzikami."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne. W pokojach standardowych może wymagać dodatkowej opłaty, natomiast w pokojach Premium jest w cenie."
+  }
+ ],
+ "address": "Av. Tucà, s/n, 07410 Alcúdia, Illes Balears, Spain",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Baseny odkryte",
+  "Park wodny",
+  "Restauracje bufetowe",
+  "Bary przy basenach",
+  "Mini klub",
+  "Plac zabaw",
+  "Siłownia",
+  "Korty tenisowe",
+  "Minigolf",
+  "SPA",
+  "Wi-Fi",
+  "Bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Port d’Alcúdia",
+ "bars": null,
+ "beachDistanceM": 950,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 9,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, łazienką, TV, lodówką i czajnikiem",
+  "Odnowione pokoje typu Premium z łóżkami piętrowymi lub sofami dla dzieci"
+ ],
+ "rooms": 1024,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.8399398,
+  "lon": 3.1121022,
+  "src": "osm"
+ },
+ "sources": [
+  "clubmac.es",
+  "google.com",
+  "dnatatravel.com",
+  "hotels.com",
+  "thomascook.com",
+  "hotelalcudia.net",
+  "kayak.com",
+  "oyster.com"
+ ],
+ "updated": "2026-12-15"
+}

@@ -1,0 +1,131 @@
+{
+ "id": 28871,
+ "slug": "sheraton-abu-dhabi",
+ "name": "Sheraton Abu Dhabi",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Abu Dhabi"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/sheraton-abu-dhabi-teren-hotelu-obiekt-plaza-1620191294-570-428.jpg",
+ "city": "Abu Dhabi",
+ "intro": [
+  "Sheraton Abu Dhabi to miejski resort plażowy położony w stolicy Zjednoczonych Emiratów Arabskich, przy słynnej promenadzie Corniche Road nad Zatoką Perską. Obiekt znajduje się w ścisłym centrum miasta, co ułatwia dostęp do dzielnic biznesowych i handlowych, a od międzynarodowego lotniska dzieli go około 30 km.",
+  "Hotel oferuje wypoczynek zarówno dla par, jak i rodzin z dziećmi oraz osób podróżujących służbowo. Goście mają do dyspozycji prywatną plażę, rozbudowane zaplecze kulinarne, baseny oraz liczne udogodnienia rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Corniche, bezpośrednio przy prywatnej, piaszczystej plaży nad wodami zatoki i laguny. Goście mogą bezpłatnie korzystać z leżaków, parasoli, kabin plażowych oraz ręczników. Odległość od międzynarodowego lotniska wynosi około 29-30 km, a obiekt znajduje się około 3 km od centrum miasta."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 8-piętrowym budynku znajduje się 279 pokoi i suit w różnych wariantach, takich jak Classic, Resort View, City View oraz pokoje typu Club z dostępem do salonu Club Lounge. Każdy pokój wyposażony jest w klimatyzację, łóżka Sheraton Signature Bed, telewizor satelitarny, minibar, zestaw do parzenia kawy i herbaty, balkon oraz łazienkę z osobną wanną i prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje 6 lokali gastronomicznych i barów, w tym restauracja główna bufetowa Flavours, restauracja śródziemnomorska i francuska Le Bistrot, pub brytyjski Tavern oraz bary przy basenie i na plaży. Dostępne są pakiety All Inclusive obejmujące posiłki i napoje na terenie resortu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 odkryte baseny, w tym podgrzewane baseny i laguny oraz basen dedykowany dzieciom. Hotelowe centrum spa oferuje zabiegi, masaże, sauny i jacuzzi, a przez całą dobę otwarte jest centrum fitness z zajęciami jogi. Na terenie resortu znajduje się również kort tenisowy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i nie jest hotelem tylko dla dorosłych. Najmłodsi mogą korzystać z dedykowanego basenu, klubu dla dzieci Kids Club oraz zewnętrznego placu zabaw."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja przy promenadzie Corniche i blisko centrum",
+  "Bezpośredni dostęp do prywatnej, piaszczystej plaży",
+  "Bardzo miła i pomocna obsługa",
+  "Bogate zaplecze kulinarne i opcja All Inclusive"
+ ],
+ "cons": [
+  "Miejscami widoczne ślady upływu czasu ze względu na starszą konstrukcję budynku",
+  "Mniejsza plaża o charakterze zatokowym",
+  "Możliwość występowania hałasu związanego z miejskim otoczeniem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel posiada prywatną, piaszczystą plażę zlokalizowaną bezpośrednio przy obiekcie."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska w Abu Dhabi do hotelu wynosi około 29-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma dużego aquaparku ani zjeżdżalni, są natomiast 3 odkryte baseny i laguny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich klub Kids Club, plac zabaw oraz brodzik."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest bezpłatne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w pokojach oraz na terenie całego hotelu."
+  }
+ ],
+ "address": "Corniche Road, Abu Dhabi, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Międzynarodowy port lotniczy Abu Dhabi",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny odkryte",
+  "Spa i sauny",
+  "Siłownia 24h",
+  "Klub dla dzieci",
+  "Restauracje i bary",
+  "Kort tenisowy",
+  "WiFi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Corniche",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "podróże służbowe"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1979,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Classic",
+  "Resort View",
+  "City View",
+  "Club"
+ ],
+ "rooms": 279,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 24.500419,
+  "lon": 54.3685774,
+  "src": "osm"
+ },
+ "sources": [
+  "britishairways.com",
+  "locate.place",
+  "booking.com",
+  "marriott.com",
+  "hotels.com",
+  "google.com",
+  "h-rez.com",
+  "sheratonabudhabihotelandresort.com"
+ ],
+ "updated": "2026-12-15"
+}

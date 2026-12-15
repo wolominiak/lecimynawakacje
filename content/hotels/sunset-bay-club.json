@@ -1,0 +1,134 @@
+{
+ "id": "x:hiszpania:sunset bay club",
+ "slug": "sunset-bay-club",
+ "name": "Sunset Bay Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/sunset-bay-club/unset_bay_club_adeje4-png.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel Sunset Bay Club położony jest w miejscowości Costa Adeje na Teneryfie, w dzielnicy Torviscas Bajo. Ten trwający w urokliwym otoczeniu kompleks niskiej zabudowy oferuje zakwaterowanie w apartamentach z aneksem kuchennym i jest polecany głównie dla rodzin z dziećmi oraz par.",
+  "Obiekt znajduje się niedaleko piaszczystej plaży oraz centrum handlowego i rozrywkowego kurortu. Zapewnia spokojną atmosferę, dostęp do basenów oraz codzienne lekkie animacje, stanowiąc dogodną bazę wypadową do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 300-500 metrów od publicznej, piaszczystej plaży Fañabé lub Torviscas. Plaża nie jest prywatna, a leżaki oraz parasole są tam płatne. W bliskiej odległości od obiektu zlokalizowane jest centrum handlowe i rozrywkowe kurortu Costa Adeje."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada 206 pokoi, które zostały poddane większemu remontowi zimą 2017 roku. Goście mają do dyspozycji studia oraz apartamenty z jedną, dwiema lub trzema sypialniami. W każdym pokoju znajduje się klimatyzacja, telewizor, balkon lub taras oraz w pełni wyposażony aneks kuchenny."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny, z których jeden jest podgrzewany. Dla gości przygotowano także siłownię, wannę z hydromasażem oraz pokój gier ze stołem do tenisa i bilardem. Wokół budynków rozciągają się subtropikalne ogrody."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt funkcjonuje głównie jako aparthotel z opcją własnego wyżywienia, a dostępne formy posiłków zależą od oferty biura podróży. Na miejscu działa restauracja serwująca dania w formie bufetu, bar przy basenie oraz snack bar."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzielony brodzik dla dzieci oraz plac zabaw. W ramach oferty prowadzone są również codzienne, lekkie animacje i aktywności dedykowane rodzinom."
+  }
+ ],
+ "pros": [
+  "Przestronne i dobrze wyposażone pokoje",
+  "Czystość na terenie całego obiektu",
+  "Bliskość plaży oraz centrum kurortu",
+  "Miła i pomocna obsługa",
+  "Darmowe Wi-Fi w pokojach i obszarach ogólnodostępnych"
+ ],
+ "cons": [
+  "Brak tradycyjnego, bogatego All Inclusive",
+  "Płatne leżaki i parasole na plaży",
+  "Dodatkowa opłata za sejf w pokoju",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300 do 500 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z lotniska Reina Sofía (Tenerife South) wynosi około 17-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, plac zabaw oraz codzienne lekkie animacje."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "Calle Antonio Navarro 1, 38660 Adeje, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 18.5,
+ "airportName": "Tenerife South (Reina Sofia)",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "jacuzzi",
+  "pokój gier",
+  "ogród",
+  "restauracja bufetowa",
+  "bar przy basenie",
+  "snack bar"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Torviscas Bajo, Costa Adeje",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "wypoczynek z własnym wyżywieniem"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "Apartament z 1 sypialnią",
+  "Apartament z 2 sypialniami",
+  "Apartament z 3 sypialniami"
+ ],
+ "rooms": 206,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0834281,
+  "lon": -16.7312087,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "hotelplanner.com",
+  "hrs.com",
+  "booking.com",
+  "tenerife-resorts.co.uk",
+  "onthebeach.co.uk",
+  "expedia.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-15"
+}

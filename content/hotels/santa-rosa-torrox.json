@@ -1,0 +1,115 @@
+{
+ "id": "x:hiszpania:santa rosa torrox",
+ "slug": "santa-rosa-torrox",
+ "name": "Santa Rosa Torrox",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Torrox"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/torrox/santa-rosa-torrox/ae0dc90e2a584e3c71b28.jpg",
+ "city": "Torrox",
+ "intro": [
+  "Hotel Santa Rosa Torrox to kameralny obiekt usytuowany w miejscowości Torrox, w malowniczej dzielnicy El Morche na wybrzeżu Costa del Sol w Hiszpanii. Budynek posiada tradycyjną zabudowę, taras słoneczny oraz ogród, co tworzy spokojne i sprzyjające relaksowi otoczenie.",
+  "Obiekt oferuje 41 pokoi i ze względu na swój charakter oraz brak intensywnych animacji jest polecany głównie parom oraz osobom szukającym wypoczynku z dala od miejskiego zgiełku. Hotel nie jest obiektem wyłącznie dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy publicznej piaszczystej plaży El Morche nad Morzem Śródziemnym, od której dzieli go zaledwie kilka kroków. W przylegającym do obiektu ogrodzie hotelowym dostępne są leżaki oraz hamaki dla gości. Najbliższe lotnisko w Maladze oddalone jest o około 45 do 58 kilometrów, natomiast do ścisłego centrum miejscowości Torrox jest około 5 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jednoosobowe, dwuosobowe, suity oraz pokoje rodzinne. Każdy z nich wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów, telewizor z satelitą, bezpłatne Wi-Fi oraz prywatny balkon lub taras. Część pomieszczeń oferuje widok na morze lub góry."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest restauracja główna, w której serwowane są śniadania w formie bufetu, a także bar i kawiarnia. Istnieje możliwość dokupienia opcji z obiadokolacjami lub pełnym wyżywieniem. Hotel w standardowych ofertach nie posiada formuły typowego All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen, a w zależności od sezonu dostępne są wzmianki o basenie krytym lub zewnętrznym. Hotel nie posiada dużego aquaparku, oferuje natomiast podstawową strefę relaksacyjną z ogrodem i tarasem na dachu."
+  }
+ ],
+ "pros": [
+  "Piękny widok na morze",
+  "Bezpośrednia bliskość plaży",
+  "Czystość i uprzejmy personel",
+  "Kameralna atmosfera"
+ ],
+ "cons": [
+  "Monotonne lub skromne śniadania",
+  "Ubogie życie nocne w okolicy",
+  "Brak rozrywki wieczorami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się bezpośrednio przy hotelu, zaledwie kilka kroków od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Maladze wynosi około 45-58 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku, do dyspozycji gości jest basen odkryty oraz strefa relaksacyjna z ogrodem."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, w hotelu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt oferuje formułę All Inclusive?",
+   "a": "Nie, standardowe oferty obejmują zazwyczaj śniadania z możliwością dokupienia obiadokolacji lub pełnego wyżywienia."
+  }
+ ],
+ "address": "Ctra. Málaga-Almería, 125, 29793 Torrox Costa / El Morche, Malaga, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 51.5,
+ "airportName": "Malaga",
+ "amenities": [
+  "Wi-Fi",
+  "Parking",
+  "Recepcja 24h",
+  "Ogród",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "El Morche",
+ "bars": 1,
+ "beachDistanceM": 10,
+ "beachType": "piaszczysta",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe",
+  "Suity",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 41,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 36.7396195,
+  "lon": -3.9960192,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-15"
+}

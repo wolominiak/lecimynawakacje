@@ -1,0 +1,125 @@
+{
+ "id": 35590,
+ "slug": "mistral",
+ "name": "Mistral",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Słoneczny Brzeg",
+  "Nesebyr"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/mistral-budynek-glowny-825721631-570-428.jpg",
+ "city": "Nesebyr",
+ "intro": [
+  "Hotel Mistral zlokalizowany jest w bułgarskim Nesebyrze, w dzielnicy Nowe Miasto, tuż przy nadmorskiej promenadzie łączącej historyczny Nesebyr ze Słonecznym Brzegiem. Obiekt ma kameralny i nowoczesny charakter, oferując gościom spokojny wypoczynek w dogodnym punkcie turystycznym.",
+  "Obiekt jest polecany dla par oraz rodzin z dziećmi, które szukają spokojniejszego zakwaterowania blisko zabytków, sklepów oraz plaży, a jednocześnie cenią sobie domową atmosferę i dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy nadmorskiej promenadzie, około 200 do 300 metrów od ścisłego centrum Nowego Nesebaru oraz około 1 km od Starego Miasta. Publiczna, piaszczysta plaża oddalona jest o 500 do 600 metrów od obiektu. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jedno-, dwu- i trzyosobowe oraz przestronne apartamenty. Każdy pokój wyposażony jest w klimatyzację, telewizor, prywatną łazienkę z prysznicem i suszarką, minibar lub lodówkę oraz balkon. Wybrane pokoje posiadają również praktyczny aneks kuchenny."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa stylowa restauracja oraz kawiarnia lub bar, w których serwowane są dania kuchni bułgarskiej oraz domowe posiłki. Standard oferty opiera się głównie na śniadaniach (BB) lub śniadaniach i obiadokolacjach (HB). Hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Sport i rekreacja",
+   "text": "Goście mogą korzystać z bezpłatnych rowerów oraz bezpłatnego Wi-Fi dostępnego w pomieszczeniach. Hotel nie dysponuje dużym zewnętrznym aquaparkiem ani rozbudowaną strefą rekreacyjną z wieloma basenami. Ze względu na swój kameralny profil, obiekt nie prowadzi głośnych animacji dla dorosłych czy dzieci."
+  }
+ ],
+ "pros": [
+  "Doskonała i spokojna lokalizacja pomiędzy Nowym a Starym Nesebyrem",
+  "Czyste pokoje i miła obsługa",
+  "Smaczne domowe posiłki w restauracji",
+  "Dostęp do bezpłatnych rowerów dla gości"
+ ],
+ "cons": [
+  "Ograniczone miejsca parkingowe w szczycie sezonu",
+  "Brak dużego zaplecza rekreacyjnego i basenu z atrakcjami",
+  "Ryzyko hałasu w pokojach od strony ruchliwszej ulicy",
+  "Plaża oddalona o kilkaset metrów i bez bezpłatnych leżaków"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej, piaszczystej plaży wynosi około 500 do 600 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Burgas oddalone jest od hotelu o około 25 do 27 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub duży basen?",
+   "a": "Nie, hotel nie dysponuje dużym zewnętrznym aquaparkiem ani rozbudowaną strefą basenową."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pomieszczeniach hotelowych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin szukających spokojniejszego wypoczynku blisko zabytków i plaży, choć nie posiada dużego miniklubu ani głośnych animacji."
+  }
+ ],
+ "address": "ul. Han Krum 22, 8230 Nesebyr",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Burgas",
+ "amenities": [
+  "Wi-Fi",
+  "rowery",
+  "klimatyzacja",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Nowe Miasto",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": null,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe",
+  "pokoje trzyosobowe",
+  "apartamenty"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 37.9395232,
+  "lon": 23.6608949,
+  "src": "osm"
+ },
+ "sources": [
+  "mistralholidays.eu",
+  "rooms.bg",
+  "hotels-burgas.com",
+  "travelplanet.pl",
+  "sunny-beach-hotel.com",
+  "booking.com",
+  "trip.com",
+  "trivago.co.uk"
+ ],
+ "updated": "2026-12-15"
+}

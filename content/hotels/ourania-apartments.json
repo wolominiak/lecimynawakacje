@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:ourania apartments",
+ "slug": "ourania-apartments",
+ "name": "Ourania Apartments",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Gouves"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/gouves/ourania-apartments-pl/8063/2_untitled_panorama1b-244.jpg",
+ "city": "Gouves",
+ "intro": [
+  "Ourania Apartments to urokliwy, kameralny kompleks położony w miejscowości Kato Gouves na greckiej Crecie. Hotel ma charakter tradycyjnej wioski, otoczonej zielonym śródziemnomorskim ogrodem i składa się z 57 apartamentów oraz studiów.",
+  "Obiekt jest polecany dla par, rodzin z dziećmi oraz wszystkich osób, które szukają spokojnego wypoczynku w rodzinnym klimacie z dala od dużych kurortów. Obiekt oferuje wygodne warunki do samodzielnego gotowania oraz relaksu blisko morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 300 do 600 metrów od publicznej, piaszczystej plaży w zatoce, do której można dojść w około 5 minut spacerem. Odległość od międzynarodowego lotniska w Heraklionie wynosi około 15 do 17 km, natomiast do centrum kurortu Gouves jest około 1,1 do 2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Studio Superior, Apartament Superior z jedną sypialnią oraz Rodzinny Apartament z dwiema sypialniami. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z lodówką, czajnikiem elektrycznym i tosterem, a także łazienkę z prysznicem, telewizor z satelitą, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen sezonowy z tarasem słonecznym, przy którym umieszczono leżaki. Hotel nie posiada basenu krytego, podgrzewanego ani zjeżdżalni wodnych. Dla gości organizowane są cykliczne wieczory greckie oraz quizy."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest odpowiedni dla rodzin z dziećmi, które cenią spokojną atmosferę i kameralne otoczenie. Na terenie obiektu nie ma jednak dedykowanego mini klubu ani rozbudowanej infrastruktury animacyjnej najmłodszych."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i zadbane ogrody",
+  "Czystość i pomocny personel",
+  "Pokoje z aneksami kuchennymi",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Konieczność przejścia krótkiego odcinka drogi na plażę",
+  "Brak dużej infrastruktury animacyjnej",
+  "Płatne leżaki i parasole na plaży",
+  "Brak klasycznej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-600 metrów od hotelu, co zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Heraklionie wynosi około 15-17 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi, choć nie posiada dedykowanego mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "ul. Epidavrou, 700 14 Gouves",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Basen odkryty",
+  "Zabiegi spa",
+  "Bezpłatne Wi-Fi",
+  "Aneks kuchenny",
+  "Sejf w pokoju",
+  "Bar przekąskowy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kato Gouves",
+ "bars": 2,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1980,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studio Superior",
+  "Apartament Superior z jedną sypialnią",
+  "Rodzinny Apartament z dwiema sypialniami"
+ ],
+ "rooms": 57,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "britishairways.com",
+  "trip.com",
+  "hotel-rez.com",
+  "planetofhotels.com",
+  "tui.co.uk",
+  "ourania-apts.gr",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-15"
+}

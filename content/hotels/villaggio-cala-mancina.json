@@ -1,0 +1,123 @@
+{
+ "id": "x:wlochy:villaggio cala mancina",
+ "slug": "villaggio-cala-mancina",
+ "name": "Villaggio Cala Mancina",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/san-vito-lo-capo/villaggio-cala-mancina/bde33773d6f8ce5ad47fe.jpg",
+ "city": "San Vito Lo Capo",
+ "intro": [
+  "Villaggio Cala Mancina to kompleks o charakterze rezydencjonalnym, położony we włoskiej Sycylii, w miejscowości San Vito Lo Capo. Obiekt znajduje się w pobliżu portu jachtowego oraz zatoki Cala Mancina, otoczony ogrodem i lasem piniowym.",
+  "Ten klimatyczny ośdek w niskiej zabudowie typu bungalow jest dedykowany głównie rodzinom z dziećmi oraz parom, które cenią sobie niezależność dzięki apartamentom z aneksami kuchennymi oraz dogodną bliskość plaży i miasteczka."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w San Vito Lo Capo przy ulicy Via Eboli, w odległości kilku minut spacerem od ścisłego centrum miejscowości. Publiczna plaża z białym piaskiem i łagodnym wejściem do wody znajduje się około 300-700 metrów od obiektu. Goście mogą korzystać ze zniżek na partnerskiej części plaży, gdzie leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Ośrodek dysponuje około 73-75 apartamentami umieszczonymi w niskich budynkach. W ofercie znajdują się studia oraz apartamenty dwu-, trzy- i czteropokojowe przeznaczone dla maksymalnie sześciu osób. Każdy lokal wyposażony jest w klimatyzację, prywatną łazienkę, telewizor, lodówkę oraz aneks kuchenny z naczeniami i kuchenką, a także balkon, taras lub ogródek."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie kompleksu działa bar przy basenie. Oferty pobytu dostępne są w wariancie bez wyżywienia, ze śniadaniami lub z obiadokolacjami (HB), przy czym posiłki serwowane są w sąsiednim obiekcie partnerskim Hotel Panoramic. Hotel nie oferuje formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen z tarasem słonecznym oraz leżakami. W sezonie letnim, od czerwca do września, organizowany jest program animacyjny dla dorosłych i najmłodszych. Obiekt nie posiada krytego basenu, podgrzewanej wody, zjeżdżalni, SPA ani krytej siłowni."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży i centrum miasteczka",
+  "Zielone otoczenie i spokojna atmosfera",
+  "Apartamenty z aneksami kuchennymi",
+  "Pomocna obsługa i czystość"
+ ],
+ "cons": [
+  "Brak formuły All Inclusive i restauracji na terenie obiektu",
+  "Płatny serwis plażowy na partnerskiej plaży",
+  "Brak krytego basenu, siłowni i centrum SPA"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-700 metrów, co odpowiada kilku minutom spaceru."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe porty lotnicze to Trapani oddalone o 60-70 km oraz Palermo oddalone o 90-100 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu znajduje się jeden odkryty basen, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi i oferuje w sezonie letnim mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach obiektu."
+  }
+ ],
+ "address": "Via Eboli, 31, 91010 San Vito Lo Capo (TP)",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Trapani (TPS)",
+ "amenities": [
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Bezpłatne Wi-Fi w strefach wspólnych",
+  "Ogród",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Cala Mancina",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Studio",
+  "Apartament 2-pokojowy",
+  "Apartament 3-pokojowy",
+  "Apartament 4-pokojowy"
+ ],
+ "rooms": 74,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.1801862,
+  "lon": 12.7284151,
+  "src": "osm"
+ },
+ "sources": [
+  "multierice.it",
+  "westofsicily.com",
+  "hotels.com",
+  "google.com.bz",
+  "easemytrip.com",
+  "booking.com",
+  "guestreservations.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-15"
+}

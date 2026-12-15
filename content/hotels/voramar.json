@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:voramar",
+ "slug": "voramar",
+ "name": "Voramar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Cala Millor"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/cala-millor/voramar/31f28f16770b37019293a.jpg",
+ "city": "Cala Millor",
+ "intro": [
+  "Hotel Voramar leży w hiszpańskiej miejscowości Cala Millor na Majorce, tuż przy nadmorskiej promenadzie oraz zatoce Cala Millor. Jest to czterokondygnacyjny obiekt oferujący 68 pokoi, charakteryzujący się kameralną atmosferą i bezpośrednim sąsiedztwem morza.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób szukających spokojnego wypoczynku blisko plaży i miejskich atrakcji. Hotel nie jest przeznaczony wyłącznie dla dorosłych, jednak ze względu na skromne zaplecze rekreacyjne nie jest typowym obiektem dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości zaledwie około 4 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do wody. Obiekt leży bezpośrednio przy nadmorskiej promenadzie, blisko centralnej części miejscowości oraz strefy handlowo-usługowej. Plaża nie jest prywatna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe w wariantach z widokiem na morze lub boczkiem na morze, a także pokoje rodzinne. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów, telewizor z satelitarnymi kanałami, bezpłatny sejf, małą lodówkę oraz balkon lub taras w większości pomieszczeń."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja bufetowa z pokazami gotowania na żywo czyli show-cooking oraz bar i kawiarnia zlokalizowane przy promenadzie. Oferty pobytu bazują głównie na śniadaniach lub śniadaniach z obiadokolacją, a w standardowej ofercie biur podróży nie ma pełnego programu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "W hotelu nie ma tradycyjnego basenu zewnętrznego na poziomie terenu ani basenu krytego. Na dachu budynku znajduje się taras słoneczny wyposażony w jacuzzi. Dla gości przygotowano również strefę wellness obejmującą saunę, łaźnię turecką i masaże oraz małą salę fitness."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy plaży i promenadzie",
+  "Bliskość centralnej części miejscowości oraz sklepów",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Strefa wellness z sauną, łaźnią i jacuzzi na dachu",
+  "Pokoje z opcją widoku na morze"
+ ],
+ "cons": [
+  "Brak tradycyjnego basenu zewnętrznego na poziomie terenu",
+  "Brak prywatnej plaży i dodatkowo płatne leżaki",
+  "Brak programu All Inclusive w standardowej ofercie",
+  "Skromne zaplecze rekreacyjne bez ogrodu i udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel jest położony bezpośrednio przy plaży, w odległości zaledwie około 4 metrów od brzegu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Palma de Mallorca jest oddalony od hotelu o około 69 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen lub aquapark?",
+   "a": "Hotel nie posiada tradycyjnego basenu zewnętrznego, zjeżdżalni ani aquaparku, ale na dachu budynku dostępny jest taras słoneczny z jacuzzi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani dedykowanych basenów dla dzieci, dlatego nie jest typowym obiektem familijnym."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Calle Binicanella 2, 07560 Cala Millor",
+ "adultsOnly": false,
+ "airportKm": 69,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Sauna",
+  "Łaźnia turecka",
+  "Masaże",
+  "Sala fitness",
+  "Jacuzzi na dachu",
+  "Sejf w pokoju",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cala Millor",
+ "bars": 1,
+ "beachDistanceM": 4,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający",
+  "bliskość plaży"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe Twin/Double (także z widokiem na morze lub boczkiem na morze)",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 68,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.6020328,
+  "lon": 3.3853626,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "youtube.com",
+  "hotelvoramarmallorca.es",
+  "booking.com",
+  "hotelscombined.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-15"
+}

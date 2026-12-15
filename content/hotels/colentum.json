@@ -1,0 +1,116 @@
+{
+ "id": 14520,
+ "slug": "colentum",
+ "name": "Colentum",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Murter"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001431226-570-428.jpg",
+ "city": "Murter",
+ "intro": [
+  "Hotel Colentum to obiekt o standardzie 3 gwiazdek, zlokalizowany w miejscowości Murter na chorwackiej wyspie Murter. Hotel leży w malowniczej okolicy Betina/Slanica, tuż obok słynnej piaszczysto-żwirowej zatoki Slanica i otoczony jest sosnowym lasem.",
+  "Obiekt składa się z budynków hotelowych oferujących łącznie 78 pokoi. Ze względu na swoje położenie blisko plaży oraz kameralny charakter, hotel polecany jest głównie parom oraz rodzinom szukającym niedrogiego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się zaledwie kilka kroków (ok. 50-100 m) od publicznej, piaszczysto-żwirowej plaży w zatoce Slanica, gdzie w okolicy występują także strefy skaliste. W szczycie sezonu plaża bywa mocno oblegana, a leżaki i ręczniki są dodatkowo płatne. Odległość od ścisłego centrum Murter wynosi około 1-1,5 km, co pozwala na dojście tam w 10-15 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 78 pokoi dwuosobowych, z możliwością dostawki oraz rodzinnych, ulokowanych w części od strony parku lub od strony morza. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, sejf, telefon, minibar oraz balkon w zależności od wybranego wariantu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się zewnętrzny basen typu infinity oraz wydzielona mała część dla dzieci w formie brodzika. Hotel nie posiada krytych basenów ani zjeżdżalni. Dla gości przygotowano saunę oraz kort tenisowy, a w okolicy popularnością cieszą się sporty wodne i nurkowanie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja główna serwująca posiłki w formie bufetu oraz bar lub snack bar przy plaży i basenie. Oferta wyżywienia obejmuje zazwyczaj śniadania lub śniadania i obiadokolacje, a hotel nie oferuje klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż koło plaży Slanica",
+  "Otoczenie zieleni i sosnowego lasu",
+  "Bliskość miasteczka Murter",
+  "Dostępne bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Starsza infrastruktura wymagająca odświeżenia",
+  "Dość małe pokoje",
+  "Zatłoczona plaża w szczycie sezonu",
+  "Dodatkowe opłaty za parking i leżaki"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się zaledwie ok. 50-100 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Zadar, oddalony o około 66-70 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel dysponuje tylko zewnętrznym basenem z brodzikiem dla dzieci, brak tu zjeżdżalni i aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach i pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany rodzinom, posiada brodzik, jednak animacje i mini-klub są ograniczone."
+  }
+ ],
+ "address": "Put Slanice 24, 22243 Murter, Chorwacja",
+ "adultsOnly": false,
+ "airportKm": 68,
+ "airportName": "Port lotniczy Zadar",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Sauna",
+  "Kort tenisowy",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Betina/Slanica",
+ "bars": 1,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "niedrogi wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe",
+  "Pokoje z możliwością dostawki",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 78,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 43.8172335,
+  "lon": 15.5799657,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-15"
+}

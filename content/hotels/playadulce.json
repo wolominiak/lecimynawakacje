@@ -1,0 +1,124 @@
+{
+ "id": 21040,
+ "slug": "playadulce",
+ "name": "Playadulce",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Costa Almeria"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/playadulce-basen-1724231005-570-428.jpg",
+ "city": "Aguadulce",
+ "intro": [
+  "Hotel Playadulce położony jest w miejscowości Aguadulce na hiszpańskiej Costa Almeria, bezpośrednio przy nadmorskiej promenadzie. Obiekt funkcjonuje w jednym głównym budynku otoczonym ogrodami i oferuje 237 pokoi o różnym standardzie.",
+  "Obiekt ma charakter rodzinny i doskonale sprawdzi się na wypoczynek z dziećmi lub we dwoje. Goście mogą korzystać z bogatej infrastruktury rekreacyjnej oraz bliskości morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 100 metrów od publicznej, piaszczystej plaży z domieszką żwirku, od której dzieli go jedynie nadmorska promenada. Do centrum miejscowości Aguadulce jest stąd około 1 kilometra. Najbliższe lotnisko w Almerii oddalone jest o 18 do 22 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 237 pokojach zlokalizowanych w głównym budynku goście mają do dyspozycji opcje takie jak pokoje dwuosobowe Twin oraz suity junior. Każdy pokój wyposażony jest w klimatyzację, telewizję satelitarną, telefon, łazienkę z suszarką, a także balkon lub taras. Korzystanie z minibaru oraz sejfu wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano basen zewnętrzny oraz kryty basen podgrzewany w sezonie zimowym. Na terenie obiektu działa również strefa spa, kort tenisowy i minigolf za dodatkową opłatą. W wyznaczonych przestrzeniach ogólnodostępnych można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano basen ze zjeżdżalniami wodnymi oraz miniklub. Hotel zapewnia również bogaty program animacyjny zarówno dla dzieci, jak i dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży i promenady",
+  "Basen ze zjeżdżalniami dla dzieci",
+  "Urozmaicone posiłki",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Płatne leżaki i parasole na plaży",
+  "Dodatkowe opłaty za sejf i minibar w pokoju",
+  "Płatny kort tenisowy i minigolf"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 100 metrów od hotelu i jest oddzielona od niego nadmorską promenadą."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego w Almerii wynosi około 18-22 km."
+  },
+  {
+   "q": "Czy w hotelu są zjeżdżalnie dla dzieci?",
+   "a": "Tak, na terenie obiektu znajduje się basen dla dzieci ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel ma profil rodzinny, oferuje miniklub, animacje oraz basen ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych ogólnodostępnych przestrzeniach."
+  }
+ ],
+ "address": "Paseo del Palmeral, s/n, 04720 Aguadulce, Almería",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Aeropuerto de Almería",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty",
+  "zjeżdżalnie wodne",
+  "spa",
+  "kort tenisowy",
+  "minigolf",
+  "Wi-Fi",
+  "restauracja",
+  "bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Aguadulce",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta z domieszką żwirku",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1962,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Twin) z klimatyzacją, TV, łazienką i balkonem",
+  "suity junior (Junior Suite) z klimatyzacją, TV, łazienką i balkonem"
+ ],
+ "rooms": 237,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.806999,
+  "lon": -2.5741311,
+  "src": "osm"
+ },
+ "sources": [
+  "andalucia.org",
+  "senatorhr.com",
+  "hotel.info",
+  "onthebeach.ie",
+  "agoda.com",
+  "meetings-conventions.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-15"
+}

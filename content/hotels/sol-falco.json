@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:sol falco",
+ "slug": "sol-falco",
+ "name": "Sol Falco",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Minorka"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/menorca/cala-n-bosch/sol-falco/3240/4b1_amtses0zpg_965556-244.jpg",
+ "city": "Cala'n Bosch",
+ "intro": [
+  "Hotel Sol Falco położony jest w miejscowości Cala'n Bosch na Minorce, w dzielnicy Son Xoriguer. Kompleks składa się z kilkunastu niskich budynków w stylu śródziemnomorskim, które otoczone są rozległymi ogrodami.",
+  "Obiekt jest mocno profilowany rodzinnie i stanowi doskonały wybór dla rodzin z dziećmi oraz miłośników aktywnego wypoczynku. Oferuje bogatą infrastrukturę rekreacyjną, w tym liczne baseny oraz udogodnienia dla rowerzystów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 250 metrów od publicznej, piaszczystej plaży Son Xoriguer. Plaża nie jest prywatna, a leżaki oraz parasole są na niej płatne. Obiekt oddalony jest o około 800 metrów od centrum i mariny w Cala'n Bosch oraz o 10 km od historycznego miasteczka Ciutadella."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest od 7 do 8 odkrytych basenów ze słoną i słodką wodą oraz specjalna strefa Splash ze zjeżdżalniami dla dzieci. Na terenie obiektu działa również siłownia, kort do siatkówki plażowej oraz pokój gier. Hotel posiada zaplecze dla rowerzystów ze sklepem i serwisem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu oraz z kilku barów, w tym baru przekąskowego i baru przy basenie. Formuła All Inclusive obejmuje główne posiłki, przekąski oraz wybrane napoje bezalkoholowe i lokalne napoje alkoholowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest bardzo dobrze przygotowany na pobyt najmłodszych gości. Oferuje bogaty program animacyjny, kluby dziecięce Kidsdom podzielone na grupy wiekowe oraz zewnętrzny plac zabaw. Dodatkową atrakcją jest strefa Splash ze zjeżdżalniami wodnymi."
+  }
+ ],
+ "pros": [
+  "Duża liczba basenów i strefa Splash ze zjeżdżalniami",
+  "Bogaty program animacyjny i kluby dla dzieci",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Udogodnienia dla miłośników wycieczek rowerowych"
+ ],
+ "cons": [
+  "Plaża jest publiczna i leżaki na niej są płatne",
+  "Mankamenty w czystości części wspólnych",
+  "Monotonne lub letnie posiłki w restauracji głównej w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel oddalony jest o około 250 metrów od publicznej plaży Son Xoriguer."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Menorce w Mahón wynosi około 50-55 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "W hotelu nie ma klasycznego aquaparku, ale dostępna jest specjalna strefa Splash dla dzieci ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest mocno profilowany pod kątem rodzin z dziećmi i oferuje kluby dziecięce, animacje, plac zabaw oraz baseny ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Playa de Son Xoriguer, 07660 Ciutadella de Menorca",
+ "adultsOnly": false,
+ "airportKm": 52.5,
+ "airportName": "Lotnisko Mahón",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Pokój gier",
+  "Sklep rowerowy",
+  "Serwis rowerowy",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Son Xoriguer",
+ "bars": 3,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "rowerzyści"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1987,
+ "pools": 8,
+ "privateBeach": false,
+ "renovated": 2002,
+ "restaurants": 1,
+ "roomTypes": [
+  "Single",
+  "Double/Twin",
+  "Family Room",
+  "Suite"
+ ],
+ "rooms": 450,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9286501,
+  "lon": 3.8435752,
+  "src": "osm"
+ },
+ "sources": [
+  "melia.com",
+  "mapcarta.com",
+  "guestreservations.com",
+  "onthebeach.ie",
+  "travelweekly.com",
+  "booking.com",
+  "expedia.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-15"
+}

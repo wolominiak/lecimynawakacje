@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:bianco olympico",
+ "slug": "bianco-olympico",
+ "name": "Bianco Olympico",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Metamorphosi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/metamorfosi/bianco-olympico-pl/6366dd81b96b557651b26.jpg",
+ "city": "Metamorfosi",
+ "intro": [
+  "Hotel Bianco Olympico położony jest w malowniczej miejscowości Vatopedi na półwyspie Sithonia w regionie Chalkidiki w Grecji. Obiekt znajduje się w spokojnej okolicy otoczonej gajami oliwnymi, co sprzyja wyciszeniu i relaksowi z dala od miejskiego zgiełku.",
+  "Kameralny kompleks składa się z niskich budynków i jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku. Bliskość natury, miła obsługa oraz grecka gościnność tworzą idealne warunki do leniwego urlopu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 80 km od portu lotniczego w Salonikach, a do najbliższego centrum miejscowości jest około 2,5 km. Publiczna, piaszczysto-żwirowa plaża oddalona jest o 100-150 metrów, do której można dojść w kilka minut spacerem. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe Classic, superior oraz rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z prysznicem, zestaw kosmetyków, lodówkę oraz balkon lub taras z widokiem na morze lub ogród."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się główna restauracja bufetowa serwująca dania kuchni greckiej i śródziemnomorskiej oraz bar przy basenie. Formuła All Inclusive obejmuje posiłki w formie bufetu, wybrane lokalne napoje oraz przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden główny basen zewnętrzny ze słodką wodą oraz wydzielona część dla dzieci. W obiekcie nie ma basenów podgrzewanych, zjeżdżalni ani aquaparku. Goście mogą również korzystać z boiska wielofunkcyjnego do tenisa lub koszykówki."
+  }
+ ],
+ "pros": [
+  "Smaczne jedzenie w restauracji głównej",
+  "Miła i uczynna obsługa hotelowa",
+  "Malownicza i spokojna okolica w gajach oliwnych",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Skromniejsze wyposażenie niektórych łazienek",
+  "Dodatkowe opłaty za leżaki na plaży",
+  "Duża odległość od większych miast i sklepów",
+  "Brak aquaparku i podgrzewanych basenów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-150 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy w Salonikach oddalony jest o około 80 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w ogólnodostępnych strefach, jak i w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest kameralny i spokojny, posiada wydzieloną część dla dzieci w basenie, ale nie oferuje rozbudowanych atrakcji typowych dla dużych ośrodków rodzinnych."
+  }
+ ],
+ "address": "Paralia Vatopedi, 630 71 Sithonia, Chalkidiki, Grecja",
+ "adultsOnly": false,
+ "airportKm": 80,
+ "airportName": "Port lotniczy Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja bufetowa",
+  "Bar przy basenie",
+  "Boisko wielofunkcyjne",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sithonia, Vatopedi",
+ "bars": 1,
+ "beachDistanceM": 125,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (Classic) z klimatyzacją, telewizorem, łazienką i balkonem",
+  "Pokoje superior z klimatyzacją, telewizorem, łazienką i balkonem",
+  "Pokoje rodzinne z klimatyzacją, telewizorem, łazienką i balkonem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.235,
+  "lon": 23.518,
+  "src": "web"
+ },
+ "sources": [
+  "reserve-online.net",
+  "grhotels.gr",
+  "hotelbrain.com",
+  "hotels.com",
+  "agoda.com",
+  "kayak.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-15"
+}

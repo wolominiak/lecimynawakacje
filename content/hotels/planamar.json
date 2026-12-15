@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:planamar",
+ "slug": "planamar",
+ "name": "Planamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Malgrat de Mar"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/malgrat-de-mar/planamar-pl/6395/-inclusive-malgrat903-244.jpg",
+ "city": "Malgrat de Mar",
+ "intro": [
+  "Hotel Planamar położony jest w Malgrat de Mar przy nadmorskiej promenadzie na Costa Brava. Obiekt mieści się w jednym głównym budynku i od momentu otwarcia w 1965 roku funkcjonuje jako miejsce na budżetowy wypoczynek.",
+  "Obiekt jest przyjazny rodzinom i nie jest przeznaczony wyłącznie dla dorosłych. Dobra lokalizacja blisko plaży oraz centrum sprawia, że chętnie wybierają go zarówno pary, jak i rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się zaledwie około 50 metrów od szerokiej, piaszczystej plaży ze złotym piaskiem. Plaża jest ogólnodostępna, a leżaki i parasole są na niej płatne. W odległości krótkiego spaceru od obiektu znajduje się stacja kolejowa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Twin, Single, Triple oraz Family w wersjach Standard i Comfort. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z suszarką do włosów, sejf oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu z opcjami dietetycznymi. Do dyspozycji gości są także bar przy basenie oraz bar lub kawiarnia. Formuła All Inclusive obejmuje posiłki bufetowe oraz lokalne napoje i przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się zewnętrzny basen. Hotel nie posiada zjeżdżalni ani aquaparku. Dla gości przygotowano program animacyjny."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano mini klub dla dzieci. Hotel oferuje także program animacyjny, a dzięki swojej lokalizacji i profilowi jest polecany dla rodzin z dziećmi."
+  }
+ ],
+ "pros": [
+  "Znakomita bliskość plaży",
+  "Bliskość centrum i stacji kolejowej",
+  "Miła obsługa",
+  "Dobre warunki dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Starsze wnętrza wymagające odświeżenia",
+  "Cienkie ściany i słaba izolacja akustyczna",
+  "Brak prywatnej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się zaledwie około 50 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to port lotniczy Barcelona-El Prat oddalony o około 75-80 km lub lotnisko Girona oddalone o około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, na terenie znajduje się basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, oferuje mini klub dla dzieci oraz program animacyjny."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Passeig Marítim, 10, 08380 Malgrat de Mar, Barcelona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 77.5,
+ "airportName": "Barcelona-El Prat (BCN)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "restauracja",
+  "bary",
+  "mini klub",
+  "program animacyjny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.4,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1965,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Twin",
+  "Single",
+  "Triple",
+  "Family (Standard/Comfort)"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6401765,
+  "lon": 2.736633,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "trivago.com",
+  "htophotels.com",
+  "hrs.com",
+  "hotels.com",
+  "booking.com",
+  "expedia.com",
+  "planamar.com"
+ ],
+ "updated": "2026-12-15"
+}

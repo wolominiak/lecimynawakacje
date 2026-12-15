@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:klayman diamond aparthotel",
+ "slug": "klayman-diamond-aparthotel",
+ "name": "Klayman Diamond Aparthotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Playa de la Arena - Los Gigantes"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/playa-de-la-arena-los-gigantes/klayman-diamond-aparthotel-pl/4859/mageconverter-php-16-244.jpeg",
+ "city": "Santiago del Teide",
+ "intro": [
+  "Klayman Diamond Aparthotel zlokalizowany jest na zachodnim wybrzeżu Teneryfy, w miejscowości Santiago del Teide, w dzielnicy Puerto de Santiago i w pobliżu malowniczych klifów Los Gigantes. Obiekt oferuje zakwaterowanie w kameralnej atmosferze i stanowi doskonałą bazę wypadową do zwiedzania okolicy.",
+  "Hotel dysponuje zaledwie 35 przestronnymi apartamentami, co zapewnia spokojny wypoczynek bez zgiełku typowego dla wielkich kurortów. Obiekt jest chętnie wybierany przez pary oraz osoby szukające relaksu z dala od masowej turystyki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 250 metrów od publicznej plaży Los Gigantes o nazwie Playa de Los Guíos. W okolicy ulokowana jest również czarna, wulkaniczna plaża Playa de la Arena. Plaża jest publiczna i piaszczysta, z ciemnym piaskiem wulkanicznym, a leżaki i parasole można wynająć za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano przestronne apartamenty, głównie typu One-Bedroom. Każdy pokój wyposażony jest w klimatyzację, umeblowany taras lub balkon z widokiem na ocean i klify oraz salon z telewizorem satelitarnym. Goście mogą korzystać z w pełni wyposażonego aneksu kuchennego z lodówką, płytą grzewczą i mikrofalówką oraz prywatnej łazienki."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Obiekt nie działa w tradycyjnej formule all inclusive, stawiając na samodzielne przygotowywanie posiłków lub opcję ze śniadaniami serwowanymi w formie bufetu. Na miejscu działa także bar przekąskowy i kawiarnia przy basenie. Oferta gastronomiczna jest kameralna i dostosowana do profilu apartamentowego."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen zewnętrzny otoczony solarium z dostępnymi leżakami i parasolami. Hotel nie posiada aquaparku, zjeżdżalni ani bogatego zaplecza animacyjnego. Do dyspozycji gości jest natomiast sauna oraz strefa relaksu."
+  }
+ ],
+ "pros": [
+  "wspaniałe widoki na ocean i klify z tarasów",
+  "wysoki poziom czystości w całym obiekcie",
+  "bardzo miła i pomocna obsługa",
+  "dobrze wyposażone aneksy kuchenne w pokojach"
+ ],
+ "cons": [
+  "położenie na stromym wzniesieniu utrudniające powrót z plaży",
+  "brak dedykowanych miejsc parkingowych na terenie hotelu",
+  "brak tradycyjnej formuły all inclusive i ograniczone zaplecze gastronomiczne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Najbliższa publiczna plaża Playa de Los Guíos znajduje się około 250 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest na najbliższe lotnisko?",
+   "a": "Odległość od lotniska Tenerife Sur wynosi około 35-40 km, a transfer trwa około 40-45 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami, na terenie znajduje się jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, a jego profil jest nastawiony bardziej na spokojny wypoczynek par."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Calle Tabaiba 5, 38683 Acantilados de Los Gigantes, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "solarium",
+  "sauna",
+  "taras słoneczny",
+  "bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Puerto de Santiago / Acantilado de Los Gigantes",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta (ciemny piasek wulkaniczny)",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "baza wypadowa"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "One-Bedroom Apartment z aneksem kuchennym, klimatyzacją, salonem oraz balkonem lub tarasem"
+ ],
+ "rooms": 35,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.2415,
+  "lon": -16.8405,
+  "src": "web"
+ },
+ "sources": [
+  "expedia.com",
+  "vrbo.com",
+  "klaymanaparthotels.com",
+  "google.com.au",
+  "thomascook.com",
+  "booking.com",
+  "guestreservations.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-15"
+}

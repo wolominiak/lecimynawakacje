@@ -1,0 +1,119 @@
+{
+ "id": "x:hiszpania:livvo los calderones",
+ "slug": "livvo-los-calderones",
+ "name": "Livvo Los Calderones",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Maspalomas"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/maspalomas/livvo-los-calderones/7073/0e098092be4cc98e5d599-244.jpg",
+ "city": "Maspalomas",
+ "intro": [
+  "Livvo Los Calderones to kameralny, czterogwiazdkowy hotel położony w miejscowości Maspalomas na Gran Canarii. Obiekt wyróżnia się niską zabudową w formie dwupoziomowych apartamentów otoczonych zielenią, co zapewnia kameralną i spokojną atmosferę z dala od zgiełku.",
+  "Hotel jest przeznaczony wyłącznie dla dorosłych gości, którzy szukają relaksu w cichej okolicy. Ze względu na swój charakter i brak infrastruktury dziecięcej, obiekt polecany jest przede wszystkim dla par oraz osób ceniących spokój."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Maspalomas, w pobliżu pola golfowego oraz rezerwatu słynnych wydm. Odległość do publicznej, piaszczystej plaży wynosi około 1,5 do 2 kilometrow. Plaża nie jest prywatna i nie ma tam dedykowanego serwisu plażowego z hotelowymi leżakami. Do lotniska na wyspie jest około 33 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 78 pokoi, które mają formę dwupoziomowych apartamentów o powierzchni od 31 do 35 metrów kwadratowych. Na dole znajduje się salon, a na piętrze sypialnia, co wiąże się z obecnością stromych schodów wewnątrz pokoju. Wyposażenie obejmuje klimatyzację, telewizory, minibar, zestaw do parzenia kawy oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu oraz z baru przy basenie. W ofercie znajdują się głównie śniadania lub śniadania z obiadokolacją, przy czym napoje do kolacji są dodatkowo płatne. Hotel nie posiada w swojej ofercie klasycznego pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen, który w sezonie jest podgrzewany. Na terenie obiektu działa strefa spa z jacuzzi, sauną oraz ofertą masaży, a także siłownia. Hotel nie oferuje animacji, zjeżdżalni ani aquaparku, stawiając w pełni na spokojny wypoczynek."
+  }
+ ],
+ "pros": [
+  "Spokojna i kameralna atmosfera",
+  "Przestronne, dwupoziomowe apartamenty",
+  "Miła i pomocna obsługa",
+  "Dobre zaplecze spa i siłownia",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Duża odległość do plaży wymagająca dojazdu lub dłuższego spaceru",
+  "Strome schody wewnątrz dwupoziomowych pokoi",
+  "Brak klasycznej oferty All Inclusive",
+  "Napoje do kolacji w opcji HB są płatne dodatkowo",
+  "Dodatkowe opłaty za korzystanie z sejfu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Maspalomas oraz wydmy oddalone są o około 1,5 do 2 km od obiektu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Odległość z portu lotniczego Gran Canaria do hotelu wynosi około 33 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, obiekt jest przeznaczony wyłącznie dla dorosłych i nie posiada infrastruktury dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu znajduje się basen zewnętrzny, ale brak tu zjeżdżalni i aquaparku."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenida Touroperador Air Marín 2, 35100 Maspalomas",
+ "adultsOnly": true,
+ "airportKm": 33,
+ "airportName": "Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Jacuzzi",
+  "Sauna",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen podgrzewany"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "pobliże pola golfowego i rezerwatu wydm",
+ "bars": 2,
+ "beachDistanceM": 1750,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1991,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2003,
+ "restaurants": 2,
+ "roomTypes": [
+  "Economy Suite (ok. 31-35 m2, dwupoziomowy, klimatyzacja, TV, minibar, taras)",
+  "Standard Suite (ok. 31-35 m2, dwupoziomowy, klimatyzacja, TV, minibar, taras)",
+  "Pool View Suite (ok. 31-35 m2, dwupoziomowy, widok na basen, klimatyzacja, TV, minibar, taras)"
+ ],
+ "rooms": 78,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.755,
+  "lon": -15.584,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-15"
+}

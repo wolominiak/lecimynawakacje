@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:barcelo marbella",
+ "slug": "barcelo-marbella",
+ "name": "Barcelo Marbella",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Estepona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/estepona/barcelo-marbella-pl/4106/64cabc7676c62436c406a3c53fc5e073_1-244.jpg",
+ "city": "Marbella",
+ "intro": [
+  "Barcelo Marbella to czterogwiazdkowy hotel usytuowany w Hiszpanii na Costa del Sol, w malowniczej okolicy San Pedro de Alcántara w urbanizacji Guadalmina Alta. Obiekt wyróżnia się architekturą w stylu kolonialnym i oferuje spokojny wypoczynek w sąsiedztwie pól golfowych. Hotel dysponuje 206 pokojami rozlokowanymi na pięciu piętrach.",
+  "Obiekt jest odpowiedni dla par, miłośników golfa oraz osób szukających spokojnego wypoczynku, a także przyjmuje rodziny z dziećmi. Dzięki szerokiej gamie udogodnień i różnym opcjom wyżywienia zapewnia komfortowe warunki pobytu dla każdego typu podróżnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 3 km od najbliższej publicznej i piaszczystej plaży Playa de San Pedro de Alcántara, do której można dojechać samochodem w około 6 minut. Obiekt znajduje się w odległości około 40-50 km od międzynarodowego lotniska w Malagzie. Centrum San Pedro de Alcántara oraz Marbella i Puerto Banús oddalone są o kilka kilometrów. Bezpośrednie sąsiedztwo pola golfowego Guadalmina Golf stanowi dodatkowy atut dla fanów tego sportu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 206 pokoi w budynku z 2004 roku. W ofercie znajdują się pokoje typu Superior, pokoje rodzinne oraz suity, z których część oferuje widok na basen lub pole golfowe oraz jacuzzi lub hydromasaż. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, minibar, sejf, łazienkę z suszarką i zestawem kosmetyków oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt zapewnia różnorodne opcje wyżywienia, w tym śniadania, półwyżywienie oraz pakiety All Inclusive. Na terenie hotelu działa restauracja Mediterráneo oraz bary, w tym bar zlokalizowany bezpośrednio przy basenie. Posiłki charakteryzują się smakiem i wysoką jakością."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego, sezonowego basenu oraz tarasu słonecznego. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Na miłośników relaksu czeka centrum spa z sauną oraz ofertą zabiegów i masaży, a dla aktywnych przygotowano siłownię i klub fitness."
+  }
+ ],
+ "pros": [
+  "Wysoka jakość obsługi i czystość w obiekcie",
+  "Smaczne posiłki w ramach restauracji i barów",
+  "Spokojna okolica w sąsiedztwie pól golfowych",
+  "Dobre zaplecze spa i fitness"
+ ],
+ "cons": [
+  "Duża odległość od plaży wymagająca transportu",
+  "Oddalenie od ścisłego centrum miasta",
+  "Słabsza dźwiękoszczelność pokoi",
+  "Brak darmowych leżaków i ręczników na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży wynosi około 3 km, co zajmuje około 6 minut jazdy samochodem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Malagzie wynosi około 40-50 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, oferuje natomiast basen zewnętrzny."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci i rodzin?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje m.in. pokoje rodzinne."
+  }
+ ],
+ "address": "C/ José Luis de Casso, s/n, 29670 San Pedro de Alcántara, Marbella, Malaga",
+ "adultsOnly": false,
+ "airportKm": 45,
+ "airportName": "Malaga",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Siłwnia",
+  "Wi-Fi",
+  "Restauracja",
+  "Bary",
+  "Taras słoneczny",
+  "Bliskość pola golfowego"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Guadalmina Alta",
+ "bars": 2,
+ "beachDistanceM": 3000,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "miłośnicy golfa",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 2004,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje typu Superior",
+  "Pokoje rodzinne",
+  "Suity z jacuzzi lub widokiem"
+ ],
+ "rooms": 206,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.483564,
+  "lon": -5.0065981,
+  "src": "osm"
+ },
+ "sources": [
+  "easemytrip.com",
+  "businesstravelnews.com",
+  "trivago.ie",
+  "google.com",
+  "google.com.ng",
+  "barcelo.com",
+  "travelweekly.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-15"
+}

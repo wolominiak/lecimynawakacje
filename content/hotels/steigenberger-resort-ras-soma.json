@@ -1,0 +1,132 @@
+{
+ "id": "x:egipt:steigenberger resort ras soma",
+ "slug": "steigenberger-resort-ras-soma",
+ "name": "Steigenberger Resort Ras Soma",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Hurghada",
+  "Safaga"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-hurghada/safaga/steigenberger-resort-ras-soma/rning_overview__copy_.jpg",
+ "city": "Safaga",
+ "intro": [
+  "Steigenberger Resort Ras Soma to nowoczesny pięciogwiazdkowy kompleks hotelowy położony w Egipcie, w regionie Morza Czerwonego, bezpośrednio w malowniczej zatoce Ras Soma w Safadze. Obiekt otwarty w 2021 roku oferuje 409 pokojów, w tym suity i prywatne willowe budynki, usytuowane w nowoczesnym kompleksie budynków głównych i rezydencji.",
+  "Hotel jest polecany dla par, rodzin z dziećmi oraz miłośników sportów wodnych, takich jak kitesurfing czy nurkowanie. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i zapewnia dogodne warunki do wypoczynku zarówno dla osób szukających spokoju, jak i aktywnych podróżnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w zatoce Ras Soma, około 55 km na południe od międzynarodowego lotniska w Hurghadzie oraz w takiej samej odległości od centrum Hurghady. Obiekt usytuowany jest bezpośrednio przy prywatnej, piaszczystej plaży. Na miejscu goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 409 pokoi, w tym pokoje typu Superior, Deluxe Family, suity executive z prywatnymi basenami oraz wille. Standardowe wyposażenie każdego pokoju obejmuje klimatyzację, telewizor satelitarny, zestaw do parzenia kawy i herbaty, minibar, sejf oraz balkon lub taras. W łazienkach znajduje się prysznic lub wanna, suszarka do włosów, szlafroki oraz kapcie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotel oferuje wyżywienie w ramach pakietu All Inclusive, który obejmuje śniadania, obiady i kolacje w formie bufetu, późne śniadania, popołudniową herbatę oraz przekąski. Goście mają do dyspozycji restaurację główną Kahramana oraz kilka restauracji à la carte serwujących m.in. dania kuchni azjatyckiej i orientalnej. Napoje bezalkoholowe i alkoholowe oraz codziennie uzupełniany minibar są zawarte w ofercie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa duże baseny zewnętrzne o wymiarach olimpijskich, które są podgrzewane w sezonie zimowym. Dla gości przygotowano centrum spa Mivida Spa z sauną i łaźnią turecką, salon piękności, siłownię, korty tenisowe oraz boisko wielofunkcyjne. Na plaży funkcjonuje centrum nurkowe i sportów wodnych oferujące windsurfing oraz kitesurfing."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych dedykowany basen zewnętrzny. Na terenie hotelu działa miniklub oraz przygotowano plac zabaw. Dodatkowo dla gości w każdym wieku organizowane są codzienne animacje i urozmaicony program rozrywkowy."
+  }
+ ],
+ "pros": [
+  "Wysoki standard czystości",
+  "Smaczne i różnorodne jedzenie",
+  "Piękna i spokojna prywatna plaża",
+  "Nowoczesne zaplecze basenowe i sportowe",
+  "Pomocna obsługa hotelowa"
+ ],
+ "cons": [
+  "Znaczna odległość od centrum Hurghady",
+  "Wysokie ceny usług dodatkowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Hurghadzie wynosi około 55 km."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Tak, obiekt oferuje basen dla dzieci, miniklub, plac zabaw oraz codzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy w obiekcie znajduje się siłownia i spa?",
+   "a": "Tak, hotel dysponuje centrum spa Mivida Spa, sauną, łaźnią turecką oraz miejscami do fitnessu."
+  }
+ ],
+ "address": "Safaga Road, 55 KM, Ras Soma, Safaga, Egipt",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Lotnisko w Hurghadzie",
+ "amenities": [
+  "Prywatna plaża",
+  "Wi-Fi",
+  "Baseny olimpijskie",
+  "Centrum SPA",
+  "Siłownia",
+  "Centrum nurkowe i sportów wodnych",
+  "Korty tenisowe",
+  "Miniklub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Ras Soma / Safaga",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 55,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy sportów wodnych"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2021,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Superior",
+  "Deluxe Family",
+  "Suity executive z prywatnymi basenami",
+  "Wille"
+ ],
+ "rooms": 409,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 26.863468,
+  "lon": 33.9612329,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "yandex.com",
+  "mapcarta.com",
+  "jazhotels.com",
+  "intourist.ru",
+  "hrewards.com",
+  "travelocity.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-15"
+}
