@@ -1,0 +1,129 @@
+{
+ "id": 25781,
+ "slug": "jw-marriott-marquis",
+ "name": "JW Marriott Marquis",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/jw-marriott-marquis-basen-1469650178-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "JW Marriott Marquis to luksusowy hotel miejski położony w Dubaju, w dzielnicy Business Bay, bezpośrednio przy bulwarze Dubai Water Canal. Składa się z dwóch nowoczesnych, 72-piętrowych wieżowców, które oferują eleganckie warunki pobytu.",
+  "Obiekt jest dedykowany głównie klientom biznesowym, parom oraz osobom poszukującym luksusu i wspaniałych widoków na miasto. Hotel przyjmuje również rodziny z dziećmi, choć ma wyraźnie miejski charakter."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się przy ruchliwej arterii Sheikh Zayed Road, w strefie biznesowej niedaleko Burj Khalifa i Dubai Mall. Do najbliższej piaszczystej plaży publicznej jest około 4,5 km. Plaża nie jest prywatna, a obiekt nie posiada własnego odcinka nad morzem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 1608 pokojami rozmieszczonymi w dwóch wieżach. Do wyboru są pokoje typu Deluxe, Executive oraz ekskluzywne suity. Wszystkie pomieszczenia wyposażono w klimatyzację, marmurowe łazienki z wanną i prysznicem, telewizor, sejf, minibar, zestaw do kawy i herbaty, żelazko oraz bezpłatne WiFi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilkanaście restauracji i barów serwujących dania kuchni międzynarodowej, tajskiej, indyjskiej, japońskiej oraz steki. Wśród lokali znajduje się także słynny bar Vault na 71. i 72. piętrze. Hotel nie oferuje klasycznej formuły All Inclusive, a posiłki serwowane są najczęściej w opcji ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest duży odkryty basen usytuowany na podium. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Na miłośników relaksu i aktywności czeka ekskluzywne Saray Spa oraz nowoczesna, całodobowa siłownia."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt nie jest nastawiony typowo na turystykę rodzinną. W ofercie brak dedykowanego miniklubu dla dzieci oraz klasycznych animacji. Rodziny z dziećmi mogą jednak korzystać ze standardowych udogodnień hotelowych."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na miasto z wysokich pięter",
+  "Bardzo bogaty wybór restauracji i barów",
+  "Wysoka jakość obsługi i elegancki design",
+  "Nowoczesna siłownia i ekskluzywne spa"
+ ],
+ "cons": [
+  "Duża odległość od plaży (ok. 4,5 km)",
+  "Brak bezpośredniego otoczenia spacerowego przy ruchliwej ulicy",
+  "Brak formuły All Inclusive",
+  "Brak udogodnień i miniklubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży piaszczystej jest około 4,5 km. Plaża nie jest własnością hotelu."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Hotel znajduje się około 19 km od międzynarodowego lotniska w Dubaju (DXB)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami, posiada natomiast duży odkryty basen."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak dominują tu goście biznesowi i pary, a obiekt nie posiada miniklubu ani animacji."
+  }
+ ],
+ "address": "Sheikh Zayed Road, Business Bay, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Basen odkryty",
+  "Spa",
+  "Siłownia",
+  "Wiele restauracji i barów",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Business Bay",
+ "bars": 10,
+ "beachDistanceM": 4500,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "klienci biznesowi",
+  "luksusowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2012,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2026,
+ "restaurants": 10,
+ "roomTypes": [
+  "Deluxe",
+  "Executive",
+  "Suite"
+ ],
+ "rooms": 1608,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.1860659,
+  "lon": 55.2583835,
+  "src": "osm"
+ },
+ "sources": [
+  "wikipedia.org",
+  "marriott.com",
+  "edarabia.com",
+  "onthebeach.co.uk",
+  "rome2rio.com",
+  "oyster.com",
+  "propsearch.ae",
+  "liloneoftheashes.com"
+ ],
+ "updated": "2026-12-16"
+}

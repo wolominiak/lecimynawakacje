@@ -1,0 +1,129 @@
+{
+ "id": 23085,
+ "slug": "stella-gardens-resort-spa-ex-stella-di-mare-gardens",
+ "name": "Stella Gardens Resort & Spa (ex Stella Di Mare Gardens)",
+ "country": "egipt",
+ "place": [
+  "Egipt",
+  "Hurghada",
+  "Makadi Bay"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/stella-gardens-resort-spa-ex-stella-di-mare-gardens-aquapark-1814165779-570-428.jpg",
+ "city": "Hurghada",
+ "intro": [
+  "Stella Gardens Resort & Spa to pięciogwiazdkowy kompleks położony w malowniczej zatoce Makadi Bay w Egipcie. Obiekt otoczony jest rozległymi, zadbanymi ogrodami i składa się z budynków głównych oraz trzypiętrowych bungalowów.",
+  "Hotel oferuje bogate zaplecze rekreacyjne z licznymi basenami i aquaparkiem, dzięki czemu jest chętnie wybierany przez rodziny z dziećmi oraz pary szukające wypoczynku z dala od zgiełku centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w drugiej linii brzegowej, a odległość do piaszczystej plaży siostrzanego hotelu Stella Beach Resort wynosi około 700-900 metrów. Dla gości kursuje bezpłatny bus hotelowy. Na plaży znajduje się rafa koralowa, a wejście do morza jest możliwe z brzegu lub pomostu, przy czym zalecane jest obuwie ochronne. Leżaki, parasole i ręczniki na plaży są bezpłatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest ponad 700 pokoi, w tym pokoje standardowe, rodzinne oraz typu Suite. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną i suszarką do włosów, telewizję satelitarną, sejf oraz balkon lub taras z widokiem na basen lub ogród. Minibar w pokoju jest dodatkowo płatny."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Formuła All Inclusive obejmuje posiłki w formie bufetu w restauracji głównej oraz lokalne napoje alkoholowe i bezalkoholowe w wyznaczonych godzinach i barach. Na terenie obiektu działają także restauracje à la carte serwujące potrawy kuchni włoskiej, indyjskiej oraz chińskiej lub libańskiej, do których wymagana jest wcześniejsza rezerwacja."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się kilka odkrytych basenów, w tym podgrzewane w sezonie zimowym, oraz park wodny ze zjeżdżalniami. Goście mogą bezpłatnie korzystać z siłowni, kortów tenisowych, siatkówki plażowej, tenisa stołowego, minigolfa czy bilarda. Dostępne jest również centrum SPA oferujące masaże i saunę."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany dla rodzin z dziećmi, oferując dla najmłodszych brodziki, mini klub oraz dzienne i wieczorne animacje. Kompleks dysponuje także parkiem wodnym ze zjeżdżalniami, które zapewniają rozrywkę dla całej rodziny."
+  }
+ ],
+ "pros": [
+  "Duży, zadbany teren zielony i ogrody",
+  "Bogate zaplecze z aquaparkiem i basenami",
+  "Smaczne jedzenie w restauracjach tematycznych",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Oddalenie od plaży wymagające korzystania z busa",
+  "Starszy wystrój niektórych wnętrz",
+  "Nachalni sprzedawcy usług dodatkowych na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się w drugiej linii brzegowej, około 700-900 metrów od plaży. Goście mogą korzystać z bezpłatnego busa hotelowego."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko w Hurghadzie oddalone jest od hotelu o około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje m.in. brodziki, mini klub, animacje oraz aquapark."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne w wyznaczonych strefach ogólnodostępnych."
+  }
+ ],
+ "address": "Hurghada 1, Red Sea Governorate 84511",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Lotnisko Hurghada",
+ "amenities": [
+  "baseny odkryte",
+  "aquapark",
+  "SPA",
+  "sauna",
+  "siłownia",
+  "korty tenisowe",
+  "minigolf",
+  "dyskoteka",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Makadi Bay",
+ "bars": 3,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 32.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, łazienką i balkonem lub tarasem",
+  "pokoje rodzinne (Family Rooms)",
+  "pokoje typu Suite"
+ ],
+ "rooms": 700,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 26.9803422,
+  "lon": 33.9047617,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "google.com",
+  "mapy.com",
+  "icar.ro",
+  "joinup.kz",
+  "booking.com"
+ ],
+ "updated": "2026-12-16"
+}

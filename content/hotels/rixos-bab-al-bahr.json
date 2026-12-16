@@ -1,0 +1,132 @@
+{
+ "id": 25029,
+ "slug": "rixos-bab-al-bahr",
+ "name": "Rixos Bab Al Bahr",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Ras al-Khaimah",
+  "Marjan Island"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/rixos-bab-al-bahr-teren-hotelu-1473239549-570-428.jpg",
+ "city": "Ras al-Khaimah",
+ "intro": [
+  "Rixos Bab Al Bahr leży w Zjednoczonych Emiratach Arabskich na sztucznej wyspie Al Marjan Island w Ras al-Khaimah, bezpośrednio przy piaszczystej plaży. Kompleks o charakterze wypoczynkowym składa się z połączonych budynków o piramidalnej architekturze.",
+  "Obiekt oferuje formułę Ultra All Inclusive i bogatą infrastrukturę rozrywkową oraz sportową. Hotel jest dedykowany rodzinom z dziećmi, parom oraz osobom szukającym urozmaiconego wypoczynku w jednym miejscu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na sztucznej wyspie Al Marjan Island w dzielnicy Jazeerat Al Marjan, bezpośrednio przy prywatnej, piaszczystej plaży z drobnym, jasnym piaskiem i łagodnym wejściem do wody. Odległość od międzynarodowego lotniska w Dubaju wynosi około 70-80 km, natomiast od lotniska w Ras al-Khaimah to około 12-15 mil. Do centrum miasta Ras al-Khaimah jest około 25 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 715-766 pokojami i suitami z widokiem na ogród, basen lub morze. Dostępne są typy pokoi takie jak Superior, Deluxe, Premium oraz Suity. Standardowe wyposażenie obejmuje klimatyzację, telewizor, zestaw do parzenia kawy i herbaty, sejf, minibar, łazienkę oraz bezpłatny internet."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilkanaście punktów gastronomicznych, w tym restauracja bufetowa Seven Heights oraz restauracje a la carte serwujące dania kuchni azjatyckiej, włoskiej, tureckiej, owoce morza oraz steki. Formuła Ultra All Inclusive obejmuje posiłki w formie bufetu, wybrane restauracje a la carte oraz szeroki wybór napojów alkoholowych i bezalkoholowych w wyznaczonych barach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest łącznie około 8 basenów zewnętrznych, w tym baseny główne, basen ze zjeżdżalniami i aquaparkiem dla dzieci oraz basen typu infinity przeznaczony tylko dla dorosłych. W ofercie sportowej znajduje się w pełni wyposażona siłownia, centrum SPA Avitane Spa z basenami relaksacyjnymi, korty tenisowe, boiska oraz zajęcia z jogi i fitnessu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano basen ze zjeżdżalniami oraz aquapark. Na terenie obiektu funkcjonuje klub dla dzieci Rixy Kids Club oraz specjalna strefa przeznaczona dla nastolatków. Hotel zapewnia również dedykowane programy animacyjne."
+  }
+ ],
+ "pros": [
+  "bogata oferta gastronomiczna z dużą liczbą restauracji",
+  "piękna, szeroka plaża z drobnym piaskiem",
+  "duża liczba basenów i aquapark dla dzieci",
+  "urozmaicone animacje i program rozrywkowy"
+ ],
+ "cons": [
+  "duża liczba gości w szczycie sezonu prowadząca do tłumów",
+  "problemy ze znalezieniem wolnych leżaków rano",
+  "momentami głośna muzyka w strefach aktywności"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Od międzynarodowego lotniska w Dubaju dzieli hotel odległość około 70-80 km, a od lotniska w Ras al-Khaimah około 12-15 mil."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się basen ze zjeżdżalniami i aquapark dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest mocno nastawiony na rodziny z dziećmi i oferuje klub Rixy Kids Club, strefę dla nastolatków oraz aquapark."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Street# 11 Al Marjan Island, PO Box 14744",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "baseny zewnętrzne",
+  "aquapark",
+  "centrum SPA",
+  "siłownia",
+  "korty tenisowe",
+  "Wi-Fi",
+  "klub dla dzieci",
+  "strefa tylko dla dorosłych"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Al Marjan Island",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 25,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "wypoczynek all-inclusive"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2014,
+ "pools": 8,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 14,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Premium",
+  "Suity"
+ ],
+ "rooms": 740,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.662445,
+  "lon": 55.7499029,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "aluxurytravelblog.com",
+  "rixos.com",
+  "mapy.com",
+  "maptons.com",
+  "expedia.com",
+  "travelweekly.com",
+  "meetings-conventions.com"
+ ],
+ "updated": "2026-12-16"
+}

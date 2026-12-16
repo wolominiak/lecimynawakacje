@@ -1,0 +1,127 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:marina byblos",
+ "slug": "marina-byblos",
+ "name": "Marina Byblos",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/marina-byblos/2647/60e5396b4289d1aa5d6203787ab7a634_exterior-244.JPG",
+ "city": "Dubaj",
+ "intro": [
+  "Marina Byblos to czterogwiazdkowy hotel położony w Zjednoczonych Emiratach Arabskich, w dynamicznej dzielnicy Dubai Marina. Obiekt mieści się w jednym nowoczesnym budynku tuż przy malowniczej zatoce i oferuje łącznie 184 pokoje oraz suity.",
+  "Hotel ma charakter miejski i jest polecany głównie dla par oraz osób szukających aktywnego wypoczynku, życia nocnego i bliskości metra. Ze względu na ograniczoną infrastrukturę dla najmłodszych nie jest to typowy obiekt rodzinny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Dubaju, w dzielnicy Dubai Marina, pod adresem 20 Al Hubob Street, w pobliżu stacji metra DMCC. Odległość do międzynarodowego lotniska w Dubaju DXB wynosi około 36 km. Do ogólnodostępnej, piaszczystej plaży Jumeirah Beach jest około 900-950 metrów, co zajmuje około 5-10 minut spacerem. Plaża nie jest prywatna, a leżaki oraz ręczniki są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Goście mają do dyspozycji 184 pokoje mieszczące się w jednym nowoczesnym budynku. W ofercie znajdują się pokoje typu Deluxe, Executive oraz suity, takie jak Aquamarine. Każdy pokój został wyposażony w klimatyzację, łazienkę z wanną lub prysznicem, telewizor LCD, sejf, minibar oraz zestaw przeznaczony do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden odkryty, panoramiczny basen z regulowaną temperaturą wody. Obiekt nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości oddano zaplecze relaksacyjne i sportowe, w tym spa, salę fitness, saunę oraz łaźnię parową."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa kilka punktów gastronomicznych i barów, w tym restauracje serwujące dania kuchni międzynarodowej, pub w stylu brytyjskim, kawiarnia, bar przy basenie oraz klub nocny. Standardowe oferty nie zawierają formuły All Inclusive, a najczęściej spotykanymi opcjami są śniadania lub śniadania i obiadokolacje."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w Dubai Marina blisko stacji metra",
+  "Basen na dachu z pięknym widokiem",
+  "Bliskość restauracji, sklepów i życia nocnego",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Brak własnej, hotelowej plaży",
+  "Głośniejsza okolica ze względu na miejski charakter",
+  "Brak udogodnień i animacji dla dzieci",
+  "Brak formuły All Inclusive w standardowej ofercie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 900-950 metrów od hotelu, co odpowiada 5-10 minutom spaceru."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska w Dubaju DXB wynosi około 36 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, na dachu znajduje się jeden basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani udogodnień dla najmłodszych, dlatego jest polecany głównie parom."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "20 Al Hubob St, Dubai Marina, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 36,
+ "airportName": "Międzynarodowy port lotniczy Dubaj (DXB)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen na dachu",
+  "Spa",
+  "Siłownia",
+  "Sauna",
+  "Łaźnia parowa",
+  "Restauracje",
+  "Bary",
+  "Klub nocny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Dubai Marina",
+ "bars": 3,
+ "beachDistanceM": 950,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Deluxe (Double/Twin)",
+  "Executive",
+  "Suity (np. Aquamarine)"
+ ],
+ "rooms": 184,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.071197,
+  "lon": 55.1350264,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "onthebeach.co.uk",
+  "marinabybloshotel.com",
+  "google.com.gh",
+  "propsearch.ae",
+  "hotels.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-16"
+}

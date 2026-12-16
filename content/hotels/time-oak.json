@@ -1,0 +1,124 @@
+{
+ "id": 260711,
+ "slug": "time-oak",
+ "name": "Time Oak",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/time-oak-obiekt-1783211517-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Time Oak położony jest w Dubaju, w dynamicznej dzielnicy Barsha Heights (Tecom), niedaleko centrum handlowego Mall of the Emirates. Obiekt ma charakter miejski i mieści się w 14-kondygnacyjnym budynku oddanym do użytku w 2008 roku.",
+  "Obiekt jest polecany głównie podróżnym poszukującym noclegu blisko biznesowych i handlowych części miasta oraz osobom zwiedzającym Dubaj. Hotel nie leży bezpośrednio przy plaży i nie oferuje klasycznej formuły All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Barsha Heights w Dubaju, niedaleko stacji metra oraz centrum handlowego Mall of the Emirates. Odległość do najbliższego międzynarodowego lotniska DXB wynosi około 26-30 km. Obiekt nie leży bezpośrednio przy plaży, a najbliższe publiczne plaże piaszczyste, takie jak Marina Beach czy Kite Beach, znajdują się w odległości 3-5 km i wymagają kilku minut jazdy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 14-kondygnacyjnym budynku znajduje się łącznie 216 pokoi i apartamentów. Goście mogą wybierać spośród pokoi typu standard oraz przestronnych apartamentów jedno-, dwu- i trzypokojowych. Wyposażenie obejmuje klimatyzację, telewizor, sejf, czajnik oraz zestaw do parzenia kawy i herbaty, a wyższe kategorie posiadają także aneksy kuchenne i pralki."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa kilka punktów gastronomicznych, w tym restauracja Lemonia serwująca dania kuchni międzynarodowej, a także bary. Oferta wyżywienia obejmuje najczęściej śniadania lub wybrane posiłki. Hotel nie posiada szerokiej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen oraz oddzielny brodzik dla dzieci. Obiekt nie posiada zjeżdżalni ani aquaparku. Na terenie hotelu funkcjonuje strefa spa z zabiegami i masażami, sauna, łaźnia parowa oraz całodobowa siłownia."
+  }
+ ],
+ "pros": [
+  "Przestronne pokoje i apartamenty",
+  "Dogodna lokalizacja blisko stacji metra",
+  "Miła obsługa",
+  "Dostęp do siłowni i strefy spa"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Oznaki zużycia wyposażenia w niektórych miejscach",
+  "Brak klasycznej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel nie leży przy plaży. Do najbliższych publicznych plaż miejskich, takich jak Marina Beach czy Kite Beach, jest około 3-5 km."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Dubaju?",
+   "a": "Odległość od najbliższego międzynarodowego lotniska DXB wynosi około 26-30 km, co stanowi około 25-30 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu znajduje się odkryty basen i brodzik, ale brak aquaparku i zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada brodzik dla dzieci, jednak nie oferuje dedykowanego mini klubu ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Abdulla Omran Tayram St, Al Thanyah 1, Barsha Heights, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 28,
+ "airportName": "Dubaj (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "spa",
+  "siłownia",
+  "sauna",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Barsha Heights (Tecom)",
+ "bars": 2,
+ "beachDistanceM": 4000,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "zwiedzanie",
+  "pobyt biznesowy",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2008,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje typu standard",
+  "apartamenty jedno-, dwu- i trzypokojowe (suites)"
+ ],
+ "rooms": 216,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.09653,
+  "lon": 55.1724894,
+  "src": "osm"
+ },
+ "sources": [
+  "google.ie",
+  "expedia.com",
+  "agoda.com",
+  "timehotels.com",
+  "makemytrip.com",
+  "booking.com",
+  "hotels.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-16"
+}

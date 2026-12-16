@@ -1,0 +1,121 @@
+{
+ "id": 79312,
+ "slug": "hyatt-place-al-rigga",
+ "name": "Hyatt Place - Al Rigga",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/hyatt-place-al-rigga-obiekt-1692731576-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hyatt Place - Al Rigga to nowoczesny, czterogwiazdkowy hotel położony w Zjednoczonych Emiratach Arabskich, w historycznym centrum handlowo-biznesowym Dubaju, na terenie dzielnicy Deira. Obiekt mieści się w jednym siedmiopiętrowym budynku oddanym do użytku w 2014 roku i dysponuje łącznie 210 pokojami.",
+  "Hotel ma charakter typowo miejski, dlatego polecany jest przede wszystkim turystom nastawionym na zwiedzanie miasta, zakupy oraz osobom podróżującym w celach służbowych. Obiekt nie jest nastawiony na typowy wypoczynek plażowy, ale stanowi dobrą bazę wypadową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w dzielnicy Deira, w okolicy Al Rigga / Al Muraqabat, tuż obok stacji metra Al Rigga. Międzynarodowy port lotniczy w Dubaju DXB oddalony jest o około 5-7 km, co zajmuje 10-15 minut jazdy samochodem. Hotel nie leży przy plaży, a do publicznej plaży Al Mamzar Beach Park jest około 15 minut jazdy. Plaże w okolicy są piaszczyste i publiczne, a leżaki oraz parasole są tam płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W siedmiopiętrowym budynku znajduje się 210 pokoi o różnym standardzie. Do dyspozycji gości są pokoje standardowe typu King lub Twin, pokoje z sofą oraz pokoje łączone. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, sejf, minilodówkę, zestaw do parzenia kawy i herbaty oraz łazienkę z prysznicem lub wanną i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracje główne oraz à la carte, w tym Focus Restaurant oraz El Barrio. Ze względu na miejski charakter hotelu, w ofercie najczęściej występują śniadania, opcje z wyżywieniem HB czyli śniadania i obiadokolacje, a także FB, natomiast klasyczna formuła All Inclusive występuje rzadziej."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu, który w zależności od sezonu jest podgrzewany lub chłodzony. W obiekcie działa centrum spa oferujące zabiegi i masaże oraz całodobowa siłownia StayFit Gym. Hotel nie posiada zjeżdżalni, aquaparku, dedykowanego mini klubu dla dzieci ani animacji."
+  }
+ ],
+ "pros": [
+  "Bliskość stacji metra Al Rigga ułatwiająca poruszanie się po mieście",
+  "Niska odległość od międzynarodowego lotniska w Dubaju",
+  "Dobra baza wypadowa do zwiedzania i robienia zakupów",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Całodobowa siłownia i centrum spa"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Ruchliwa i głośna okolica miejska",
+  "Brak animacji, aquaparku oraz mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel nie leży przy plaży. Do publicznej plaży Al Mamzar Beach Park jest około 15 minut jazdy samochodem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Międzynarodowy port lotniczy w Dubaju DXB oddalony jest o około 5-7 km, co stanowi 10-15 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter miejski i biznesowy, nie posiada dedykowanego mini klubu dla dzieci, animacji ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "34 Al Rigga Rd, Deira, Dubaj, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 6,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju DXB",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Centrum spa",
+  "Całodobowa siłownia",
+  "Basen odkryty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Deira",
+ "bars": null,
+ "beachDistanceM": 15000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "zwiedzanie miasta",
+  "zakupy",
+  "klienci biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2014,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe King lub Twin",
+  "Pokoje z sofą",
+  "Pokoje łączone Connecting Rooms"
+ ],
+ "rooms": 210,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.268765,
+  "lon": 55.305323,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hyatt.com",
+  "booking.com",
+  "travelweekly.com",
+  "2gis.ae",
+  "expedia.com"
+ ],
+ "updated": "2026-12-16"
+}

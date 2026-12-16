@@ -1,0 +1,130 @@
+{
+ "id": 21012,
+ "slug": "tivoli-marina-vilamoura",
+ "name": "Tivoli Marina Vilamoura",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Algarve",
+  "Vilamoura"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/tivoli-marina-vilamoura-teren-hotelu-obiekt-845251429-570-428.jpg",
+ "city": "Vilamoura",
+ "intro": [
+  "Tivoli Marina Vilamoura to pięciogwiazdkowy hotel położony w południowej Portugalii, w regionie Algarve. Obiekt usytuowany jest w ścisłym centrum miejscowości Vilamoura, tuż przy tętniącym życiem porcie jachtowym oraz w bezpośrednim sąsiedztwie piaszczystej plaży.",
+  "Hotel oferuje eleganckie warunki wypoczynku o wysokim standardzie. Jest to obiekt chętnie wybierany przez pary, miłośników golfa, osoby szukające relaksu w pobliżu morza oraz gości biznesowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy marinie w Vilamouria, w odległości około 25-27 km od międzynarodowego lotniska w Faro. Piaszczysta plaża oddalona jest o zaledwie 150-200 metrów i można do niej dojść w kilka minut spacerem. Goście mają do dyspozycji wydzieloną strefę plażową z leżakami i ręcznikami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 383 pokojami rozmieszczonymi w eleganckim, kilkudziesięciopiętrowym budynku głównym, który przechodził renowację w latach 2018-2023. Do wyboru są pokoje typu Deluxe, Premium oraz Suite z widokiem na ocean lub marinę. Każdy pokój posiada klimatyzację, balkon, telewizor, minibar, sejf oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka restauracji i barów, w tym steakhouse oraz lokale serwujące dania kuchni śródziemnomorskiej. Standardowa oferta biur podróży obejmuje najczęściej śniadania lub śniadania z obiadokolacją. Obiekt nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów odkrytych otoczonych ogrodami o powierzchni 9000 m2 oraz basen kryty. Hotel nie posiada zjeżdżalni ani aquaparku. Na terenie obiektu znajduje się luksusowa strefa spa, siłownia, sauna oraz jacuzzi, a w okolicy dostępne są liczne pola golfowe."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja przy samej marinie i blisko plaży",
+  "Elegancki standard i profesjonalna obsługa",
+  "Smaczne i urozmaicone śniadania",
+  "Bogate zaplecze sportowo-rekreacyjne i spa"
+ ],
+ "cons": [
+  "Wysokie ceny usług dodatkowych na miejscu",
+  "Tłoczno w sezonie letnim",
+  "Brak formuły All Inclusive",
+  "Brak zjeżdżalni i aquaparku dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości 150-200 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z lotniska w Faro wynosi około 25-27 km, a transfer trwa w przybliżeniu 30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast kilka basenów odkrytych i krytych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest przystosowany dla rodzin z dziećmi i oferuje udogodnienia oraz opiekę na życzenie, jednak brak tu typowych atrakcji dla najmłodszych, takich jak park wodny."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Marina de Vilamoura, 8125-901 Vilamoura, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 27,
+ "airportName": "Port lotniczy Faro",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Baseny odkryte",
+  "Restauracje",
+  "Bary",
+  "Centrum kongresowe",
+  "Strefa plażowa"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Marina de Vilamoura",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "miłośnicy golfa",
+  "klienci biznesowi",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1987,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 3,
+ "roomTypes": [
+  "Deluxe",
+  "Premium",
+  "Suite"
+ ],
+ "rooms": 383,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.0743595,
+  "lon": -8.1202792,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "amazonaws.com",
+  "hotel-rez.com",
+  "faroairporttransfersalgarve.com",
+  "expedia.com",
+  "cvent.com",
+  "booking.com",
+  "classicvacations.com"
+ ],
+ "updated": "2026-12-16"
+}

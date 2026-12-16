@@ -1,0 +1,126 @@
+{
+ "id": 38152,
+ "slug": "riu-dubai",
+ "name": "RIU Dubai",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/riu-dubai-obiekt-budynek-glowny-basen-1006403717-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "RIU Dubai to duży i nowoczesny hotel otwarty w 2020 roku, zlokalizowany w Zjednoczonych Emiratach Arabskich, w dzielnicy Dubai Islands. Obiekt leży bezpośrednio przy piaszczystej zatoce i oferuje 800 pokoi w rozległym budynku głównym.",
+  "Hotel funkcjonuje w formule all inclusive i jest dedykowany głównie rodzinom z dziećmi oraz parom szukającym urozmaiconego wypoczynku. Oferuje bogate zaplecze rekreacyjne z własnym parkiem wodnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Dubai Islands (dawniej Deira Islands), bezpośrednio przy szerokiej, piaszczystej zatoce. Odległość do międzynarodowego lotniska w Dubaju wynosi około 15 do 20 km, natomiast do ścisłego centrum jest około 12 do 15 km. Na miejscu goście mogą bezpłatnie korzystać z leżaków i ręczników plażowych."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna z bufetem oraz restauracje tematyczne serwujące dania kuchni azjatyckiej, włoskiej i libańskiej. Na terenie obiektu działa także kilka barów, w tym bary przy basenach z opcją swim-up oraz bar całodobowy. Formuła all inclusive 24h obejmuje posiłki, przekąski oraz napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ośrodka znajdują się 3 duże baseny zewnętrzne dla dorosłych oraz park wodny Splash Water World ze zjeżdżalniami. Dla aktywnych przygotowano siłownię oraz centrum fitness. Dostępna jest również strefa SPA z zabiegami płatnymi dodatkowo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano 2 brodziki oraz miniklub RiuLand. Cała rodzina może korzystać z dziennych i wieczornych programów animacyjnych, występów oraz muzyki na żywo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje 800 pokojami w rozległym budynku. W ofercie znajdują się pokoje standardowe, rodzinne oraz suity, z których większość posiada widok na morze. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem, zestaw do parzenia kawy i herbaty, sejf oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Bogata oferta formuły all inclusive",
+  "Park wodny ze zjeżdżalniami na terenie hotelu",
+  "Bezpośredni dostęp do piaszczystej plaży",
+  "Smaczne posiłki w restauracjach tematycznych"
+ ],
+ "cons": [
+  "Oddalenie od głównej, turystycznej części Dubaju",
+  "Konieczność dojazdów taksówką lub komunikacją do centrum",
+  "Duże obłożenie hotelu w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest usytuowany bezpośrednio przy piaszczystej zatoce i plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 15 do 20 km."
+  },
+  {
+   "q": "Czy na terenie hotelu jest park wodny?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny Splash Water World ze zjeżdżalniami dla dorosłych i dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje miniklub RiuLand, brodziki, animacje oraz park wodny."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Dubai Islands, Deira, Dubaj",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Park wodny",
+  "Siłownia",
+  "SPA",
+  "Leżaki i ręczniki plażowe"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Dubai Islands",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 13.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2020,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, TV, łazienką, sejfem i balkonem lub tarasem",
+  "Pokoje rodzinne",
+  "Suity"
+ ],
+ "rooms": 800,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.300504,
+  "lon": 55.3070422,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "hospitalitynet.org",
+  "tuigroup.com",
+  "propsearch.ae",
+  "ttgasia.com",
+  "dubainight.com",
+  "riu.com",
+  "hotelnewsresource.com"
+ ],
+ "updated": "2026-12-16"
+}

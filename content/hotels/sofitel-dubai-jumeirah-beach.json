@@ -1,0 +1,129 @@
+{
+ "id": 24413,
+ "slug": "sofitel-dubai-jumeirah-beach",
+ "name": "Sofitel Dubai Jumeirah Beach",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/sofitel-dubai-jumeirah-beach-basen-1467160715-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Sofitel Dubai Jumeirah Beach to pięciogwiazdkowy hotel położony w Dubaju, w popularnej dzielnicy Jumeirah Beach Residence. Obiekt usytuowany jest tuż przy nadmorskiej promenadzie The Walk oraz strefie rekreacyjnej The Beach. Hotel mieści się w trzydziestodwupiętrowym budynku i oferuje 444 pokoje oraz suity.",
+  "Obiekt jest polecany dla par, osób podróżujących służbowo oraz miłośników życia miejskiego i zakupów. Hotel nie jest obiektem typu tylko dla dorosłych. W obiekcie obowiązuje zazwyczaj wyżywienie ze śniadaniami, połowę wyżywienia lub pełnym wyżywieniem, bez klasycznej oferty All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Jumeirah Beach Residence przy promenadzie The Walk w Dubaju. Odległość od międzynarodowego lotniska w Dubaju wynosi około 30 km, a od ścisłego centrum miasta również około 30 km. Publiczna, piaszczysta plaża nad Zatoką Perską oddalona jest o kilkaset metrów, czyli około 150-300 metrów spacerem. Leżaki i ręczniki na plaży są dostępne najczęściej komercyjnie lub za opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 444 pokoi i suite w trzydziestodwupiętrowym budynku otwartym w 2009 roku i odnowionym w 2021 roku. W ofercie znajdują się pokoje typu Superior, Luxury, Club oraz suity Junior, Prestige i Opera. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon z widokiem na morze, łóżka w koncepcji MyBed, telewizor LED HD, system nagłośnienia Bose, zestaw do parzenia kawy i herbaty, minibar oraz sejf. W pokojach Club i suitach dostępny jest dodatkowo ekspres do kawy Nespresso."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka punktów gastronomicznych, w tym restauracja A.O.C. International Buffet serwująca kuchnię międzynarodową i francuską, Plantation Brasserie, Bar & Terrace, Café Concierge oraz Infini Pool Lounge. Goście mogą korzystać z opcji ze śniadaniami, połową wyżywienia lub pełnym wyżywieniem. Hotel nie posiada standardowej oferty All Inclusive w klasycznym formacie wakacyjnym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen zewnętrzny z widokiem na Zatokę, który jest podgrzewany w sezonie zimowym. Wokół basenu nie ma zjeżdżalni ani aquaparku. Dla gości dbających o kondycję przygotowano w pełni wyposażoną siłownię Sofitel Fitness, a na spragnionych relaksu czeka centrum Spa oferujące zabiegi pielęgnacyjne i masaże."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy promenadzie The Walk i blisko plaży",
+  "Wysoki standard obsługi i eleganckie wykończenie",
+  "Prywatne balkony z widokiem na morze w pokojach",
+  "Bogate zaplecze gastronomiczne z kilkoma restauracjami i barami"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do prywatnej plaży hotelowej",
+  "Ruchliwa okolica generująca hałas w niektórych pokojach",
+  "Brak klasycznej oferty All Inclusive",
+  "Brak zjeżdżalni, aquaparku oraz mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-300 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Międzynarodowe lotnisko w Dubaju oddalone jest od hotelu o około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu znajduje się jeden odkryty basen, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani zjeżdżalni, jednak dostępna jest płatna usługa opieki nad dzieckiem."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Amwaj, Jumeirah Beach Residence, Dubai Marina, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Siłownia",
+  "Restauracje",
+  "Bary",
+  "Obsługa basenowa"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Jumeirah Beach Residence (JBR)",
+ "bars": 3,
+ "beachDistanceM": 225,
+ "beachType": "piaszczysta",
+ "centerKm": 30,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zakupy",
+  "życie miejskie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2009,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2021,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior",
+  "Luxury",
+  "Club",
+  "Junior Suite",
+  "Prestige Suite",
+  "Opera Suite"
+ ],
+ "rooms": 444,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.0752952,
+  "lon": 55.1322303,
+  "src": "osm"
+ },
+ "sources": [
+  "yandex.com",
+  "cloudfront.net",
+  "geonames.org",
+  "h-rez.com",
+  "hrs.com",
+  "travelweekly.com",
+  "kompastour.com"
+ ],
+ "updated": "2026-12-16"
+}

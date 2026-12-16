@@ -1,0 +1,126 @@
+{
+ "id": 271669,
+ "slug": "aegean-sun",
+ "name": "Aegean Sun",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Thassos",
+  "Skala Rachoni"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/aegean-sun-basen-teren-hotelu-obiekt-1854610210-570-428.jpg",
+ "city": "Skala Rachoni",
+ "intro": [
+  "Aegean Sun to kameralny trzygwiadkowy hotel położony w miejscowości Skala Rachoniou na greckiej wyspie Thassos. Obiekt usytuowany jest bezpośrednio przy piaszczystej plaży i zaledwie kilkaset metrów od centrum miasteczka, co zapewnia dogodne warunki do wypoczynku w spokojnej okolicy.",
+  "Hotel oferuje kameralną atmosferę i jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają relaksu blisko morza. Goście mają do dyspozycji zadbane otoczenie, basen zewnętrzny oraz studia i apartamenty z balkonami lub tarasami."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy obiekcie, zaledwie kilka kroków lub około trzy minuty spacerem od piaszczystej plaży. Na miejscu dostępna jest wydzielona prywatna strefa plażowa dla gości hotelowych z leżakami. Odległość od centrum miejscowości Skala Rachoni wynosi około 300 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się studia, apartamenty typu maisonette oraz apartamenty na poziomie sutereny. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem lub wanną oraz suszarką do włosów, a także sejf. Pokoje posiadają balkon lub taras z widokiem na morze lub ogród, a część z nich dysponuje aneksem kuchennym z lodówką i kuchenką mikrofalową."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden sezonowy basen zewnętrzny z hydromasażem, przy którym znajduje się bar. Hotel nie posiada basenu krytego ani podgrzewanego. W pobliżu obiektu zlokalizowany jest kort tenisowy, a w okolicy można uprawiać nurkowanie lub jazdę konną."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano wydzielony brodzik dla dzieci oraz plac zabaw na świeżym powietrzu. W obiekcie nie ma aquaparku, zjeżdżalni, mini klubu ani zorganizowanych animacji dla dzieci i dorosłych."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja tuż przy piaszczystej plaży",
+  "Bliskość centrum miasteczka Skala Rachoni",
+  "Kameralna atmosfera i miła obsługa",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Brak animacji i zorganizowanej rozrywki",
+  "Skromniejsze zaplecze rekreacyjne bez aquaparku i dużej siłowni",
+  "Brak klasycznej formy all inclusive w standardowej opcji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży, zaledwie kilka kroków lub ok. 3 minut spacerem od piaszczystego brzegu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Kawala Megas Alexandros, oddalony o ok. 35 km (do pokonania m.in. z przeprawą promową)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich wydzielony brodzik oraz plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w ogólnodostępnych miejscach, jak i w pokojach."
+  }
+ ],
+ "address": "Skala Rachoniou, 640 10 Thassos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Port lotniczy Kawala Megas Alexandros",
+ "amenities": [
+  "basen zewnętrzny",
+  "bar przy basenie",
+  "plaża z leżakami",
+  "plac zabaw",
+  "Wi-Fi",
+  "klimatyzacja",
+  "sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Skala Rachoniou",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studia (studios) z klimatyzacją, telewizorem, łazienką i balkonem",
+  "apartamenty typu maisonette",
+  "apartamenty na poziomie sutereny (souterrain apartments)"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.9711609,
+  "lon": 26.386793,
+  "src": "osm"
+ },
+ "sources": [
+  "aegean-sun.gr",
+  "super.com",
+  "mapcarta.com",
+  "google.gr",
+  "planetofhotels.com",
+  "tennisbookingtour.com",
+  "admiral.travel",
+  "hotels-thassos.com"
+ ],
+ "updated": "2026-12-16"
+}

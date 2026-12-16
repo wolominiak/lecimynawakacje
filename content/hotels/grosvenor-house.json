@@ -1,0 +1,127 @@
+{
+ "id": 10904,
+ "slug": "grosvenor-house",
+ "name": "Grosvenor House",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/grosvenor-house-teren-hotelu-basen-998762028-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Grosvenor House znajduje się w Zjednoczonych Emiratach Arabskich, w Dubaju, w dzielnicy Dubai Marina, bezpośrednio przy promenadzie nad mariną. Obiekt mieści się w dwóch bliźniaczych, 48-piętrowych wieżowcach.",
+  "Ten luksusowy hotel ma charakter miejski i biznesowo-wypoczynkowy. Obiekt jest polecany przede wszystkim dla par, dorosłych oraz osób szukających wysokiego standardu i dostępu do licznych restauracji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy promenadzie w dzielnicy Dubai Marina. Dojazd lub dojście na piaszczystą plażę zajmuje około 10-15 minut, a hotel zapewnia bezpłatny transport busem. Plaża jest współdzielona z hotelem siostrzanym Le Royal Méridien Beach Resort & Spa, gdzie goście mają zapewnione darmowe leżaki i ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 750 pokoi i apartamentów rozlokowanych w dwóch wieżach. Do wyboru są pokoje typu Deluxe, Premier oraz luksusowe apartamenty z jedną, dwiema lub trzema sypialniami. Wyposażenie obejmuje klimatyzację, telewizor, zestaw do parzenia kawy i herbaty, ekspres do kawy, duże okna z widokiem na marinę lub morze oraz marmurowe łazienki z wanną i deszczownicą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilkanaście renomowanych restauracji i barów, takich jak Buddha-Bar, Rhodes W1, Toro Toro, Indego by Vineet oraz Bar 44. W ofercie rzadko występują pakiety All Inclusive, a standardem są posiłki w formule ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny, w tym baseny na dachu lub podeście z widokiem na marinę. W hotelu działają dwie strefy spa, w pełni wyposażone siłownie w obu wieżach oraz bezpłatne Wi-Fi. Obiekt nie posiada aquaparku ani zjeżdżalni."
+  }
+ ],
+ "pros": [
+  "Wybitna obsługa z usługą konsjerża lub butlera",
+  "Znakomity wybór renomowanych restauracji",
+  "Świetna lokalizacja blisko promenady Marina Walk",
+  "Przestronne pokoje z pięknym widokiem"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do własnej plaży na miejscu",
+  "Konieczność dojazdu busem do plaży partnerskiej",
+  "Wysokie ceny usług dodatkowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 10-15 minut jazdy lub spaceru, a hotel zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Port lotniczy Dubaj (DXB) oddalony jest o około 20-30 minut jazdy samochodem lub taksówką."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie hotelu nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter głównie biznesowo-wypoczynkowy dla dorosłych i par. Udogodnienia dla dzieci i animacje są ograniczone, a na terenie głównym brak dedykowanego mini klubu."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Al Emreef St, Dubai Marina, Dubaj, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Dubaj (DXB)",
+ "amenities": [
+  "basen odkryty",
+  "basen na dachu",
+  "spa",
+  "siłownia",
+  "restauracje",
+  "bary",
+  "Wi-Fi",
+  "bus na plażę",
+  "obsługa konsjerża"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Dubai Marina",
+ "bars": null,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pory",
+  "osoby szukające luksusu",
+  "miłośnicy wykwintnej kuchni"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2005,
+ "pools": null,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 12,
+ "roomTypes": [
+  "pokoje typu Deluxe",
+  "pokoje typu Premier",
+  "apartamenty z 1, 2 lub 3 sypialniami"
+ ],
+ "rooms": 750,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.0859575,
+  "lon": 55.1431872,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "wikipedia.org",
+  "skyscanner.net",
+  "theluxtraveller.com",
+  "upgradedpoints.com",
+  "forbestravelguide.com",
+  "expedia.com",
+  "marriott.com"
+ ],
+ "updated": "2026-12-16"
+}
