@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:andreolas beach",
+ "slug": "andreolas-beach",
+ "name": "Andreolas Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Laganas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/laganas/andreolas-beach/e52_amtsgr1clw_776914.jpg",
+ "city": "Laganas",
+ "intro": [
+  "Hotel Andreolas Beach znajduje się w miejscowości Laganas na wyspie Zakintos, w Grecji. Obiekt usytuowany jest w spokojniejszej dzielnicy Bouka, bezpośrednio przy zatoce Laganas, z widokiem na morze i wyspę Marathonisi.",
+  "Kameralny obiekt liczy 40 pokoi i jest polecany głównie dla par oraz osób szukających spokojniejszego wypoczynku blisko morza, a zarazem blisko rozrywek kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej, piaszczystej plaży z łagodnym wejściem do wody. Plaża jest publiczna, a leżaki i parasole są na niej płatne. Odległość od portu lotniczego w Zakintos wynosi około 7 km, natomiast do centrum miejscowości Laganas jest od 300 do 800 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 40 pokoi w budynkach głównych obsługiwanych przez windę. W ofercie znajdują się pokoje dwuosobowe oraz trzyosobowe. Standardowe wyposażenie obejmuje łazienkę z prysznicem lub wanną oraz suszarką, lodówkę, telewizor, telefon, radio, balkon oraz klimatyzację, która w niektórych ofertach może być płatna na miejscu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna zlokalizowana przy basenie oraz bar przy basenie pełniący funkcję snack-baru. Biura podróży oferują pobyty z wyżywieniem typu śniadania lub śniadania i obiadokolacje. Hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen sezonowy. Hotel nie posiada basenów podgrzewanych, krytych, zjeżdżalni, aquaparku, profesjonalnego SPA ani siłowni. Na terenie obiektu nie prowadzi się animacji, nie ma też mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość piaszczystej plaży",
+  "Piękne widoki na zatokę i wyspę Marathonisi",
+  "Spokojniejsza część kurortu w pobliżu centrum",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Skromne wyposażenie i standard pamiętający dawne lata",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Klimatyzacja w pokojach może być dodatkowo płatna",
+  "Brak formuły All Inclusive oraz urozmaiconej infrastruktury sportowej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od portu lotniczego im. Dionizjosa Solomosa w Zakintos wynosi około 7 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada specjalnej strefy dla dzieci, mini klubu ani animacji, ale ma łagodne wejście do wody na plaży."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Bouka 1187, Laganas 290 95",
+ "adultsOnly": false,
+ "airportKm": 7,
+ "airportName": "Port lotniczy Zakintos",
+ "amenities": [
+  "Wi-Fi",
+  "Winda",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bouka",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Twin/Double)",
+  "pokoje trzyosobowe (Triple)"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7245,
+  "lon": 20.8795,
+  "src": "web"
+ },
+ "sources": [
+  "google.com.jm",
+  "andreolashotel.gr",
+  "greekonza.com",
+  "booking.com",
+  "onthebeach.co.uk",
+  "expedia.com",
+  "google.com.ng"
+ ],
+ "updated": "2026-12-16"
+}

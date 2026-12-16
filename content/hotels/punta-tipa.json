@@ -1,0 +1,129 @@
+{
+ "id": 42040,
+ "slug": "punta-tipa",
+ "name": "Punta Tipa",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Sycylia",
+  "Trapani"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/punta-tipa-pokoj-1235970123-570-428.jpg",
+ "city": "Trapani",
+ "intro": [
+  "Hotel Punta Tipa położony jest we Włoszech na Sycylii, w miejscowości Trapani, bezpośrednio przy nadmorskiej promenadzie Lungomare Dante Alighieri. Obiekt znajduje się w sąsiedztwie zatoki Punta Tipa i oferuje kameralną atmosferę typową dla miejskiego hotelu z ogrodem i tarasem.",
+  "Obiekt dysponuje 59 pokojami mieszczącymi się w jednym pięciopiętrowym budynku. Hotel jest polecany dla par oraz turystów szukających wygodnej bazy wypadowej do zwiedzania starego miasta i okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy nadmorskiej promenadzie Lungomare Dante Alighieri i zaledwie ok. 800 metrów od historycznego centrum Trapani. Do popularnej, publicznej i piaszczystej plaży San Giuliano można dojść w około 10-15 minut spacerem, co daje dystans około 900-1100 metrów. Najbliższe lotnisko Trapani-Birgi oddalone jest o około 15 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W 5 piętrowym budynku znajduje się 59 dźwiękoszczelnych pokoi z podłogami wyłożonymi parkietem. W każdym pokoju znajduje się klimatyzacja, łazienka z prysznicem i bidetem, Smart TV, sejf, minibar, czajnik elektryczny oraz zestaw do parzenia kawy i herbaty. W ofercie dostępne są również pokoje rodzinne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania, obiady i kolacje oraz bar lub lounge. Hotel nie posiada tradycyjnej formuły all inclusive, a wyżywienie opiera się głównie na śniadaniach lub częściowym wyżywieniu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 odkryty basen sezonowy, z którego można korzystać na terenie kameralnego obiektu. Hotel nie dysponuje basenami krytymi, podgrzewanymi ani parkiem wodnym ze zjeżdżalniami. W obiekcie brak jest również pełnego centrum spa, profesjonalnej siłowni, mini klubu czy animacji."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel akceptuje rodziny z dziećmi, choć nie posiada dedykowanej strefy dla najmłodszych ani animacji. Jest to obiekt chętnie wybierany przez pary oraz turystów nastawionych na zwiedzanie Sycylii, którzy cenią bliskość historycznego centrum miasta."
+  }
+ ],
+ "pros": [
+  "nowoczesny design i czystość w całym obiekcie",
+  "miła obsługa i smaczne śniadania",
+  "ładny widok na morze",
+  "bliskość historycznego centrum Trapani"
+ ],
+ "cons": [
+  "odległość od właściwej plaży San Giuliano",
+  "brak typowego zaplecza resortowego w postaci all inclusive",
+  "brak animacji oraz rozbudowanego spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do piaszczystej plaży San Giuliano jest około 900-1100 metrów, co zajmuje około 10-15 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Trapani-Birgi wynosi około 15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi i oferuje pokoje rodzinne, jednak nie posiada mini klubu, animacji ani dedykowanej strefy dziecięcej."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Lungomare Dante Alighieri, 70, 91100 Trapani",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Trapani-Birgi",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "restauracja",
+  "bar",
+  "klimatyzacja",
+  "ogród",
+  "taras"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Punta Tipa Bay",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, łazienką z bidetem i prysznicem, Smart TV, sejfem, minibarem, czajnikiem i zestawem do kawy/herbaty",
+  "pokoje rodzinne"
+ ],
+ "rooms": 59,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.0293816,
+  "lon": 12.5279839,
+  "src": "osm"
+ },
+ "sources": [
+  "puntatipa.it",
+  "booking.com",
+  "trip.com",
+  "touristlocations.it",
+  "guestreservations.com",
+  "reserving.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-16"
+}

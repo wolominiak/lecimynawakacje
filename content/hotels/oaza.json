@@ -1,0 +1,120 @@
+{
+ "id": 40911,
+ "slug": "oaza",
+ "name": "Oaza",
+ "country": "czarnogora",
+ "place": [
+  "Czarnogóra",
+  "Riwiera Czarnogórska",
+  "Budva"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/oaza-teren-hotelu-1626203321-570-428.jpg",
+ "city": "Budva",
+ "intro": [
+  "Hotel Oaza leży w Budvie przy ulicy Slovenska Obala 27, w dzielnicy przypromenadowej i w pobliżu mariny. Ten kameralny, miejski obiekt z ponad trzydziestoletnią tradycją oferuje zakwaterowanie w kilkudziesięciu pokojach.",
+  "Obiekt jest polecany przede wszystkim parom oraz turystom, którzy nastawiają się na zwiedzanie miasta i korzystanie z lokalnych atrakcji. Hotel nie posiada basenów ani udogodnień typowo kurortowych, będąc dobrą bazą wypadową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 50 metrów od publicznej, piaszczysto-żwirowej plaży oraz mariny jachtowej. Plaża jest miejska i nie posiada prywatnej strefy hotelowej, a leżaki i parasole są płatne dodatkowo. Do Starego Miasta w Budvie można dojść w około 10 minut spacerem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu Double lub Twin z widokiem na miasto, góry lub częściowym widokiem na morze, a także pokoje trzyosobowe. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem lub wanną, telewizor satelitarny, minibar oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja oferująca dania kuchni śródziemnomorskiej i włoskiej, w tym pizzę i pastę, a także kawiarnia lub bar. W standardowych ofertach dostępne są najczęściej śniadania, a hotel nie zapewnia klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt nie posiada basenów na swoim terenie ani aquaparku. Na miejscu nie ma także strefy SPA, siłowni, animacji dla gości czy strefy dla dzieci. Goście mogą bezpłatnie korzystać z sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "świetna, centralna lokalizacja tuż przy plaży",
+  "bliskość Starego Miasta w Budvie",
+  "miła obsługa"
+ ],
+ "cons": [
+  "starszy standard",
+  "widoczne ślady zużycia wyposażenia",
+  "hałas z pobliskich barów i okolicy w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel oddalony jest o około 50 metrów od publicznej, piaszczysto-żwirowej plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Tivat znajduje się w odległości około 17-22 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub baseny?",
+   "a": "Nie, na terenie hotelu nie ma basenów ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje dzieci i zwierzęta domowe, jednak nie posiada specjalnych stref dla dzieci, animacji ani klubów dziecięcych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Slovenska Obala 27, 85310 Budva",
+ "adultsOnly": false,
+ "airportKm": 19.5,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "klimatyzacja",
+  "minibar",
+  "balkon"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica przypromenadowa/marina",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "turyści nastawieni na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "dwuosobowe (Double/Twin) z widokiem na miasto, górę lub częściowym na morze",
+  "trzyosobowe (Triple)"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 52.3660712,
+  "lon": 14.5673827,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "google.com",
+  "trivago.com",
+  "trip.com",
+  "oaza.co.me",
+  "lastminute.com",
+  "hoteles.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-16"
+}

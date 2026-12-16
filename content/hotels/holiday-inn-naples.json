@@ -1,0 +1,124 @@
+{
+ "id": 78368,
+ "slug": "holiday-inn-naples",
+ "name": "Holiday Inn Naples",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Kampania",
+  "Neapol"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001748132-570-428.jpg",
+ "city": "Neapol",
+ "intro": [
+  "Holiday Inn Naples to czterogwiazdkowy obiekt zlokalizowany we włoskiej Kampanii, w Neapolu. Hotel mieści się w nowoczesnym wieżowcu z betonu i szkła w dzielnicy biznesowej Centro Direzionale, stanowiąc charakterystyczny punkt w tej części miasta.",
+  "Obiektywnie jest to miejsce polecane głównie klientom biznesowym oraz osobom traktującym hotel jako bazę wypadową do zwiedzania miasta i całego regionu. Z powodzeniem skorzystają z niego turyści planujący intensywne odkrywanie uroków Neapolu i okolicznych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w dzielnicy biznesowej Centro Direzionale (Poggioreale), pod adresem Centro Direzionale - Isola E6, Via Domenico Aulisio. Obiekt oddalony jest o około 4 km od historycznego centrum miasta oraz od międzynarodowego lotniska Capodichino. Okolica ma charakter nowoczesnego kompleksu biurowego o industrialnym otoczeniu, z dala od tradycyjnych plaż."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Wysoki budynek hotelowy mieści łącznie 295 pokoi na 23-24 kondygnacjach. Goście mają do dyspozycji pokoje standardowe oraz suity, które otwarte zostały w 1994 roku. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, zestaw do parzenia kawy i herbaty, minibar, sejf, biurko oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie obiektu działa restauracja Bistrot Napoli serwująca dania kuchni włoskiej oraz bar Open Lobby Bar z tarasem. Hotel nie oferuje klasycznej formuły all inclusive, a w ofercie dostępne są zazwyczaj śniadania lub wyżywienie we własnym zakresie. Goście mogą bezpłatnie korzystać z sieci WiFi na terenie całego obiektu."
+  },
+  {
+   "title": "Rekreacja i sport",
+   "text": "W obiekcie znajduje się całodobowe centrum fitness, czyli siłownia. Hotel nie posiada tradycyjnego spa, basenów, zjeżdżalni, aquaparku, strefy dla dzieci, mini klubu ani żadnych animacji."
+  }
+ ],
+ "pros": [
+  "Wysoki poziom czystości w całym obiekcie",
+  "Bardzo miła i pomocna obsługa",
+  "Urozmaicone śniadania",
+  "Darmowe WiFi dla gości",
+  "Całodobowa siłownia"
+ ],
+ "cons": [
+  "Położenie w nowoczesnej dzielnicy biurowej z dala od zabytkowego centrum",
+  "Duża odległość od plaż",
+  "Industrialne otoczenie wokół budynku",
+  "Brak basenów i strefy rekreacyjnej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel położony jest w dzielnicy biurowej, z dala od plaż. W opisie faktów nie wskazano dokładnej odległości nad morze."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel znajduje się około 3-4 km od międzynarodowego lotniska w Neapolu (Capodichino)."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub baseny?",
+   "a": "Nie, hotel nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji, dlatego nie jest typowym obiektem familijnym."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe WiFi?",
+   "a": "Tak, darmowe WiFi jest dostępne dla gości."
+  }
+ ],
+ "address": "Centro Direzionale - Isola E6, Via Domenico Aulisio, 80143 Neapol, Włochy",
+ "adultsOnly": false,
+ "airportKm": 3.5,
+ "airportName": "Port lotniczy Neapol",
+ "amenities": [
+  "Darmowe WiFi",
+  "Siłownia",
+  "Restauracja",
+  "Bar z tarasem",
+  "Całodobowa recepcja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro Direzionale",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 4,
+ "goodFor": [
+  "klienci biznesowi",
+  "baza wypadowa do zwiedzania"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1994,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Suity"
+ ],
+ "rooms": 295,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.8579501,
+  "lon": 14.284707,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "kayak.com",
+  "travelweekly.com",
+  "hotel-rez.com",
+  "booking.com",
+  "google.com",
+  "ihg.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-16"
+}

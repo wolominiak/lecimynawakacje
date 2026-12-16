@@ -1,0 +1,126 @@
+{
+ "id": 24800,
+ "slug": "aqua-bay-suites",
+ "name": "Aqua Bay Suites",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Zakynthos",
+  "Tsilivi"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/aqua-bay-suites-obiekt-teren-hotelu-1018113392-570-428.jpg",
+ "city": "Tsilivi",
+ "intro": [
+  "Aqua Bay Suites to pięciogwiazdkowy hotel położony w miejscowości Planos obok Tsilivi na wyspie Zakynthos w Grecji. Obiekt usytuowany jest w spokojnym otoczeniu terenów zielonych oraz drzew oliwnych, zaledwie kilkaset metrów od centrum kurortu.",
+  "Kompleks został otwarty w 2018 roku i składa się z kilku niskich budynków mieszczących łącznie 76 pokoi. Ze względu na bogatą ofertę rekreacyjną oraz dostęp do aquaparku, obiekt jest skierowany przede wszystkim do rodzin z dziećmi oraz par."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 10 do 12 kilometrów od międzynarodowego lotniska na Zakintosie oraz zaledwie 200 do 250 metrów od centrum Tsilivi. Publiczna, piaszczysta plaża Tsilivi oraz pobliże plaży Bouka oddalone są o około 200 do 300 metrów od obiektu. Plaża nie jest prywatna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Baseny i aquapark",
+   "text": "Goście mają do dyspozycji liczne baseny zewnętrzne oraz park wodny Tsilivi Waterpark na terenie kompleksu. Aquapark oferuje zjeżdżalnie, leniwą rzekę, basen ze sztuczną falą oraz specjalną strefę przeznaczoną dla najmłodszych dzieci."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa główna restauracja bufetowa oraz restauracje a la carte serwujące dania kuchni włoskiej i śródziemnomorskiej. Do dyspozycji gości są również bary przy basenie oraz bar w strefie aquaparku. Formuła All Inclusive obejmuje posiłki w formie bufetu, lokalne napoje oraz przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Hotel oferuje pokoje typu Family Room oraz Family Room Swim-Up, które posiadają bezpośredni dostęp do wspólnego basenu. W każdym pokoju znajduje się klimatyzacja, telewizor, łazienka z prysznicem, zestaw do parzenia kawy i herbaty, sejf, minilodówka oraz balkon lub taras."
+  },
+  {
+   "title": "Sport, rekreacja i usługi",
+   "text": "Na terenie kompleksu można korzystać z bezpłatnego Wi-Fi w miejscach ogólnodostępnych oraz z siłowni i centrum fitness. Dostępne są także zabiegi w spa, które realizowane są na terenie kompleksu lub w sąsiednich obiektach sieciowych."
+  }
+ ],
+ "pros": [
+  "Bezpieczny i nieograniczony dostęp do parku wodnego",
+  "Bliskość centrum miejscowości Tsilivi",
+  "Nowoczesne pokoje typu Family Room i Swim-Up",
+  "Zadbane otoczenie wśród terenów zielonych"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca spaceru",
+  "Płatne leżaki i parasole na publicznej plaży",
+  "Możliwy hałas z animacji i pobliskich barów",
+  "Brak basenów krytych lub podgrzewanych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200 do 300 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Zakintosie wynosi około 10 do 12 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie kompleksu zlokalizowany jest Tsilivi Waterpark ze zjeżdżalniami, leniwą rzeką i basenem ze sztuczną falą."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest mocno profilowany rodzinnie i oferuje udogodnienia dla najmłodszych, w tym strefę w aquaparku oraz pokoje rodzinne."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Planos, 291 00 Tsilivi, Zakynthos, Greece",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port lotniczy Zakintos",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Parking",
+  "Winda"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Planos / Tsilivi",
+ "bars": 3,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.2,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2018,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Family Room z klimatyzacją, TV, łazienką i balkonem",
+  "Family Room Swim-Up z bezpośrednim dostępem do wspólnego basenu"
+ ],
+ "rooms": 76,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8200322,
+  "lon": 20.8607873,
+  "src": "osm"
+ },
+ "sources": [
+  "aquabaysuites.gr",
+  "google.com",
+  "booking.com",
+  "aquabayhotel.gr",
+  "tui.co.uk",
+  "youtube.com"
+ ],
+ "updated": "2026-12-16"
+}

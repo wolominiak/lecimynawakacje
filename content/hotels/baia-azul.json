@@ -1,0 +1,133 @@
+{
+ "id": 14802,
+ "slug": "baia-azul",
+ "name": "Baia Azul",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/baia-azul-obiekt-budynek-glowny-845597981-570-428.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Hotel Baia Azul to obiekt o standardzie 4 gwiazdek, położony w portugalskim Funchal na Maderze, w dzielnicy São Martinho. Obiekt usytuowany jest w pobliżu nadmorskiej promenady Lido oraz ogrodu panoramicznego.",
+  "Hotel charakteryzuje się spokojną atmosferą i jest skierowany głównie do par oraz dorosłych podróżnych szukających wypoczynku i bazy wypadowej do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 2,5 do 3 km od centrum Funchal, do którego dojeżdża bezpłatny autobus dla gości. Najbliższa kamienisto-żwirowa plaża oddalona jest o około 350 metrów i można do niej dojść w kilka minut. Plaża nie jest własnością hotelu, a leżaki oraz ręczniki plażowe mogą być objęte dodatkowymi opłatami."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W 2016 roku obiekt przeszedł gruntowną renowację i dysponuje 215 pokojami w jednym wielokondygnacyjnym budynku. W ofercie znajdują się pokoje standardowe typu double lub twin, a także opcje z widokiem na góry lub ocean. Na wyposażenie składają się klimatyzacja, telewizor, minibar, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości są 3 restauracje, w tym restauracja główna Atlantic z bufetami tematycznymi, Ocean z menu à la carte oraz włoska restauracja Sal. Na terenie obiektu działa również bar Blue Bar przy basenie. Najpopularniejszymi wariantami wyżywienia są śniadania oraz śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się 3 baseny, w tym dwa odkryte i jeden kryty zlokalizowany w strefie SPA, wszystkie podgrzewane. Obiekt nie posiada zjeżdżalni ani aquaparku. Goście mogą korzystać z siłowni, centrum SPA z sauną i łaźnią parową oraz bezpłatnego Wi-Fi na terenie całego obiektu."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt nie jest hotelem typu tylko dla dorosłych, jednak ze względu na swój profil i brak rozbudowanej strefy dziecięcej czy miniklubu, rzadko bywa wybierany na rodzinne wakacje. Hotel polecany jest parom oraz osobom dorosłym ceniącym spokojny wypoczynek i dobrą lokalizację blisko sklepów i promenady."
+  }
+ ],
+ "pros": [
+  "Wysoki standard po gruntownej renowacji",
+  "Piękne widoki na ocean z wyższych pięter",
+  "Bliskość nadmorskiej promenady i sklepów",
+  "Smaczne posiłki i urozmaicone restauracje",
+  "Bezpłatny autobus do centrum Funchal"
+ ],
+ "cons": [
+  "Brak bezpośredniego piaszczystego zejścia do morza",
+  "Dodatkowe opłaty za niektóre usługi, np. sejf",
+  "Brak dedykowanego mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższa kamienisto-żwirowa plaża oddalona jest o około 350 metrów, co stanowi kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Madera FNC znajduje się w odległości około 20 do 25 km, a podróż trwa około 20 do 25 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny, ale nie ma rozbudowanej strefy dla dzieci ani mini klubu i ma charakter spokojny, nastawiony głównie na dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua da Quinta Calaça 1, 9004-530 Funchal, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Madera (FNC)",
+ "amenities": [
+  "basen kryty",
+  "baseny odkryte",
+  "SPA",
+  "siłownia",
+  "Wi-Fi",
+  "restauracje",
+  "bary",
+  "bus do centrum"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "São Martinho",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "kamienisto-żwirowa",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pory",
+  "dorosłych",
+  "zwiedzanie wyspy"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje typu double lub twin",
+  "pokoje z widokiem na góry (Mountain View)",
+  "pokoje z widokiem na morze (Sea View)"
+ ],
+ "rooms": 215,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.636363,
+  "lon": -16.9397552,
+  "src": "osm"
+ },
+ "sources": [
+  "baiaazul.pt",
+  "hotels-funchal.com",
+  "google.com",
+  "visitmadeira.com",
+  "easemytrip.ae",
+  "kayak.com",
+  "oyster.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-16"
+}

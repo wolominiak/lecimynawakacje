@@ -1,0 +1,130 @@
+{
+ "id": 12472,
+ "slug": "sheraton-jumeirah-beach-resort",
+ "name": "Sheraton Jumeirah Beach Resort",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/sheraton-jumeirah-beach-resort-teren-hotelu-1461035947-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Sheraton Jumeirah Beach Resort to 5-gwiazdkowy hotel położony w Dubaju, w dzielnicy Jumeirah Beach Residence (JBR), bezpośrednio przy nadmorskiej promenadzie The Walk. Obiekt usytuowany jest na terenie zadrzewionych ogrodów o powierzchni około 10 000 m2.",
+  "Hotel oferuje bezpośredni dostęp do piaszczystej plaży oraz bliskość miejskich atrakcji. Jest polecany zarówno dla par szukających wypoczynku, jak i dla rodzin z dziećmi ceniących aktywny wypoczynek."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w pierwszej linii brzegowej, bezpośrednio przy prywatnej, piaszczystej plaży Jumeirah Beach. Goście mogą bezpłatnie korzystać z leżaków oraz ręczników plażowych. W pobliżu przebiega tętniąca życiem promenada The Walk, a w zasięgu krótkiego spaceru dostępna jest dzielnica Dubai Marina."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 256 pokoi i apartamentów rozlokowanych w 9-kondygnacyjnym budynku głównym. Obiekt oferuje m.in. pokoje Deluxe, Club z widokiem na miasto lub morze oraz apartamenty Junior Suite i Garden Suite. Standardowe wyposażenie obejmuje klimatyzację, Wi-Fi, telewizor, sejf, zestaw do parzenia kawy i herbaty, minibar, żelazko oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Kompleks dysponuje licznymi restauracjami serwującymi dania kuchni międzynarodowej, włoskiej, chińskiej i libańskiej oraz barami, w tym Bliss Lounge przy plaży. Dostępne pakiety wyżywienia obejmują śniadania, HB, FB oraz All Inclusive w wariantach Silver i Gold."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie resortu znajduje się odkryty basen dla dorosłych i dzieci, podgrzewany w sezonie zimowym. Goście mogą korzystać z całodobowej siłowni Sheraton Fitness, centrum spa z sauną i hammamem oraz zaplecza do sportów wodnych na plaży."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano klub dla dzieci kids club oraz zewnętrzny plac zabaw. Basen hotelowy posiada również część dedykowaną dzieciom."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja tuż przy plaży i promenadzie The Walk",
+  "Bezpośredni dostęp do licznych restauracji i sklepów poza hotelem",
+  "Urokliwy, zielony ogród na terenie resortu",
+  "Wysoka jakość obsługi"
+ ],
+ "cons": [
+  "Hałas dochodzący z okolicy ze względu na rozrywkowe położenie",
+  "Wyższe ceny usług dodatkowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży Jumeirah Beach (pierwsza linia brzegowa)."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Międzynarodowe lotnisko w Dubaju (DXB) oddalone jest o około 25-29 minut jazdy samochodem, czyli około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada dużego aquaparku ani zjeżdżalni wodnych, do dyspozycji gości jest basen odkryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje m.in. klub dla dzieci, plac zabaw oraz brodzik."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Al Mamsha Road, P.O. Box 53567, Dubaj, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Lotnisko międzynarodowe w Dubaju (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen",
+  "Plaża",
+  "Klub dla dzieci",
+  "Restauracje",
+  "Bary"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Jumeirah Beach Residence (JBR)",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1999,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Pokoje Deluxe z widokiem na miasto/The Walk lub morze",
+  "Pokoje Club z widokiem na miasto/The Walk lub morze",
+  "Junior Suite",
+  "Garden Suite"
+ ],
+ "rooms": 256,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.0732325,
+  "lon": 55.1289094,
+  "src": "osm"
+ },
+ "sources": [
+  "propsearch.ae",
+  "emirates.com",
+  "flightgpt.in",
+  "geonames.org",
+  "marriott.com",
+  "kompastour.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-16"
+}

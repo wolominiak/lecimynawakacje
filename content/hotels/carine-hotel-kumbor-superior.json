@@ -1,0 +1,124 @@
+{
+ "id": "x:czarnogora:carine hotel kumbor superior",
+ "slug": "carine-hotel-kumbor-superior",
+ "name": "Carine Hotel Kumbor Superior",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Herceg Novi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/herceg-novi/carine-hotel-kumbor-superior-pl/7403/ee8f9fa3af24aebba592a-244.jpg",
+ "city": "Herceg Novi",
+ "intro": [
+  "Carine Hotel Kumbor Superior to nowoczesny obiekt zlokalizowany w Czarnogórze, w miejscowości Herceg Novi, dokładnie w dzielnicy Kumbor nad malowniczą Zatoką Kotorską. Hotel znajduje się bezpośrednio przy prywatnej plaży, co czyni go doskonałym miejscem na wypoczynek nad wodą.",
+  "Obiekt oferuje około 230 pokoi w głównym budynku i jest rekomendowany głównie dla par oraz rodzin z dziećmi, które poszukują spokojnego urlopu w komfortowych warunkach. Dogodna lokalizacja blisko plaży oraz nowoczesny charakter obiektu sprzyjają relaksowi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej, piaszczysto-żwirowej plaży prywatnej, oddalonej od budynków o zaledwie 20 do 50 metrów. Goście mogą korzystać z bezpłatnych leżaków i parasoli. Obiekt znajduje się około 5-6 km od centrum Herceg Novi oraz około 17-18 km od najbliższego lotniska w Tivat."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 230 jednostek mieszkalnych w nowoczesnym budynku głównym, w tym pokoje typu Deluxe (Double/Twin) oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką, telewizor, sejf, czajnik elektryczny, balkon oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna oraz bar, oferujące opcję All Inclusive. Formuła ta obejmuje posiłki w formie bufetu oraz szeroki wybór lokalnych napojów i przekąsek. Goście chwalą smaczne i urozmaicone jedzenie serwowane w ramach all inclusive."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Obiekt dysponuje basenem zewnętrznym oraz basenem krytym. Dla miłośników relaksu i aktywnego wypoczynku przygotowano strefę spa i wellness z sauną oraz siłownię. Hotel zapewnia bezpłatne połączenie Wi-Fi na terenie całego obiektu."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy prywatnej plaży",
+  "Nowoczesny wygląd i wysoki poziom czystości",
+  "Smaczne i urozmaicone posiłki w opcji All Inclusive",
+  "Dostęp do basenu zewnętrznego, krytego oraz strefy spa"
+ ],
+ "cons": [
+  "Hotel bywa zatłoczony w sezonie turystycznym",
+  "Odległość od ścisłego centrum Herceg Novi wymaga dojazdu",
+  "Brak rozbudowanych animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się bezpośrednio przy hotelu, w odległości zaledwie 20-50 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższym portem lotniczym jest lotnisko w Tivat, oddalone o około 17-18 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin, oferuje m.in. pokoje rodzinne i menu dziecięce, choć nie posiada rozbudowanego mini klubu."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  }
+ ],
+ "address": "Kumbor bb, 85340 Kumbor / Herceg Novi",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Tivat",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "plaża prywatna",
+  "klimatyzacja",
+  "sejfy w pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kumbor",
+ "bars": 1,
+ "beachDistanceM": 35,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Deluxe (Double/Twin) z klimatyzacją, łazienką, telewizorem i balkonem",
+  "Pokoje rodzinne z klimatyzacją, łazienką, telewizorem i balkonem"
+ ],
+ "rooms": 230,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4371089,
+  "lon": 18.5895539,
+  "src": "web"
+ },
+ "sources": [
+  "agoda.com",
+  "mapy.com",
+  "booking.com",
+  "thomascook.com",
+  "guestreservations.com",
+  "holiwise.com"
+ ],
+ "updated": "2026-12-16"
+}

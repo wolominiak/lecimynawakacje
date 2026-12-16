@@ -1,0 +1,125 @@
+{
+ "id": "x:wlochy:club due torri hotel",
+ "slug": "club-due-torri-hotel",
+ "name": "Club Due Torri Hotel",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania",
+  "Maiori"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/maiori/club-due-torri-hotel/68ee0f9081777ea164468.jpg",
+ "city": "Maiori",
+ "intro": [
+  "Club Due Torri Hotel to czterogwiazdkowy obiekt położony w malowniczej miejscowości Maiori w regionie Kampania, bezpośrednio na słynnym Wybrzeżu Amalfijskim. Hotel jest dosłownie wykuty w skalnym klifie nad Morzem Śródziemnym, dzięki czemu oferuje unikalną architekturę tarasową oraz spektakularne widoki na zatokę.",
+  "Obiekt nie jest typowym kurortem masowym i ze względu na swój spokojny charakter oraz romantyczną scenerię jest chętnie wybierany przede wszystkim przez pary oraz dorosłych podróżnych. Bliskość centrum Maiori oraz dobra baza wypadowa sprzyjają zwiedzaniu okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się we Włoszech, w miejscowości Maiori, przy drodze Strada Statale Amalfitana. Obiekt jest wbudowany w nadmorski klif, co zapewnia niesamowite widoki, ale zejście do publicznych lub prywatnych piaszczystych plaż w miasteczku wymaga przejścia kilkuset metrów. Najbliższe lotnisko w Neapolu oddalone jest o około 60-70 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 60 pokoi wyposażonych w klimatyzację, prywatną łazienkę, telewizję satelitarną, sejf oraz balkon lub taras z pełnym widokiem na morze. W ofercie znajdują się pokoje dwuosobowe z widokiem panoramicznym, warianty trzy- i czteroosobowe, a także przestronniejsze apartamenty typu Junior Suite."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na najwyższym, ósmym piętrze budynku zlokalizowany jest basen zewnętrzny z panoramą na Zatokę. Hotel dysponuje również tarasem słonecznym. Na terenie obiektu nie ma aquaparku, zjeżdżalni, klasycznych animacji masowych ani dedykowanego mini klubu dla dzieci."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na miejscu działa restauracja główna oraz bar na dachu budynku, które serwują dania kuchni śródziemnomorskiej i regionalnej. W ofertach noclegowych dominują opcje ze śniadaniami lub śniadaniami i obiadokolacjami. Hotel nie oferuje klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Spektakularne widoki na morze i klify z tarasów",
+  "Basen na najwyższym piętrze z widokiem panoramicznym",
+  "Dobra baza wypadowa do zwiedzania Wybrzeża Amalfijskiego",
+  "Wysoka kultura obsługi i czystość w obiekcie"
+ ],
+ "cons": [
+  "Usytuowanie na klifie i liczne schody mogą być trudne dla osób o ograniczonej mobilności",
+  "Kiepski wybór dla rodzin z dziećmi szukających animacji i aquaparków",
+  "Sporadyczny hałas z imprez okolicznościowych na tarasie dachowym"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio nad morzem wzdłuż klifu, ale dojście do piaszczystych plaż w Maiori wymaga pokonania odległości kilkuset metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe duże lotnisko to port lotniczy Neapol Capodichino, oddalony o około 60-70 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, znajduje się tu jeden basen zewnętrzny na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla małych dzieci?",
+   "a": "Hotel nie jest nastawiony na rodziny z dziećmi - brak tu mini klubu, animacji czy udogodnień dla najmłodszych, a klifowa architektura bywa uciążliwa."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Strada Statale Amalfitana, 3, 84010 Maiori SA",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Neapol (Capodichino)",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Basen zewnętrzny",
+  "Taras słoneczny",
+  "Parking (valet)",
+  "Bar na dachu",
+  "Windy w klifie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Wybrzeże Amalfijskie",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "zwiedzanie"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe Panoramic Sea View",
+  "Pokoje trzyosobowe",
+  "Pokoje czteroosobowe",
+  "Junior Suite"
+ ],
+ "rooms": 60,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6475,
+  "lon": 14.6433,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "guestreservations.com",
+  "hotel2torri.com",
+  "hotels.com",
+  "travelocity.com",
+  "agoda.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-16"
+}

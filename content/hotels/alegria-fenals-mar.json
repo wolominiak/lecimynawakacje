@@ -1,0 +1,114 @@
+{
+ "id": "x:hiszpania:alegria fenals mar",
+ "slug": "alegria-fenals-mar",
+ "name": "Alegría Fenals Mar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/alegria-fenals-mar-pl/6316/8156e6aec0fbc741fdc9d-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel Alegría Fenals Mar to obiekt o standardzie 3 gwiazdek, usytuowany w Hiszpanii w regionie Costa Brava. Znajduje się on w malowniczej miejscowości Lloret de Mar, dokładnie w spokojniejszej dzielnicy Fenals, zaledwie kilkaset metrów od piaszczystego wybrzeża.",
+  "Obiekt oferuje kameralną atmosferę i jest polecany głównie parom oraz osobom poszukującym budżetowego wypoczynku blisko plaży. Stanowi dobrą bazę wypadową do zwiedzania okolicy oraz korzystania z uroków nadmorskiego kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest zlokalizowany w dzielnicy Fenals w Lloret de Mar, w odległości około 150 metrów od publicznej, piaszczystej plaży Platja de Fenals. Dojście na plażę zajmuje pieszo mniej więcej 5 minut. Na plaży leżaki oraz parasole są płatne dodatkowo, a hotel nie dysponuje prywatną strefą plażową."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen zewnętrzny oraz wydzieloną sekcję lub mały basen przeznaczony dla dzieci. W obiekcie nie ma basenu krytego, basenu podgrzewanego, zjeżdzalni ani parku wodnego. Hotel nie posiada również profesjonalnego centrum spa oraz pełnowymiarowej siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Główna restauracja hotelowa serwuje posiłki w formie bufetu. Na terenie obiektu funkcjonuje również bar wewnątrz budynku oraz bar przy basenie pełniący funkcą snack baru. Dostępna opcja All Inclusive obejmuje posiłki bufetowe oraz wybrane napoje, przy czym wymagany jest zwrotny depozyt za opaskę All Inclusive."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Zabudowa hotelu składa się z jednego głównego budynku wyposażonego w windy. W ofercie znajdują się między innymi pokoje dwuosobowe (twin) oraz trzyosobowe (triple). Standardowe wyposażenie pokoi obejmuje klimatyzację, łazienkę z wanną lub prysznicem, suszarkę do włosów, bezpłatne kosmetyki, telewizor z kanałami satelitarnymi, sejf, telefon oraz balkon."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko piaszczystej plaży Fenals",
+  "Miła i pomocna obsługa",
+  "Dobra czystość w obiekcie",
+  "Atrakcyjna opcja budżetowa dla par"
+ ],
+ "cons": [
+  "Mniejszy rozmiar pokoi",
+  "Słabsza izolacja akustyczna w pokojach",
+  "Skromniejsza infrastruktura rekreacyjna bez spa i siłowni",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 150 metrów od publicznej, piaszczystej plaży Platja de Fenals, co daje około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to Girona-Costa Brava, które oddalone jest od hotelu o około 23-24 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych przestrzeniach hotelu."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only i mogą w nim przebywać rodziny z dziećmi."
+  }
+ ],
+ "address": "Carrer Domènech Carles 8, 17310 Lloret de Mar, Girona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Lotnisko Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi w miejscach publicznych",
+  "Basen odkryty",
+  "Restauracja bufetowa",
+  "Bar przy basenie",
+  "Windy"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Fenals",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające budżetowego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (twin)",
+  "pokoje trzyosobowe (triple)"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6968,
+  "lon": 2.8367,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-16"
+}

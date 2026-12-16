@@ -1,0 +1,130 @@
+{
+ "id": 17034,
+ "slug": "hilton-dubai-jumeirah",
+ "name": "Hilton Dubai Jumeirah",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hilton-dubai-jumeirah-teren-hotelu-obiekt-basen-1617598344-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hilton Dubai Jumeirah to pięciogwiazdkowy hotel położony w Zjednoczonych Emiratach Arabskich, w dynamicznej dzielnicy Jumeirah Beach Residence bezpośrednio przy słynnej promenadzie The Walk.",
+  "Obiekt o charakterze wypoczynkowo-miejskim oferuje bezpośredni dostęp do prywatnej plaży i jest polecany zarówno dla par, jak i rodzin z dziećmi szukających relaksu nad Zatoką Perską."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Dubaju przy promenadzie The Walk w dzielnicy JBR, bezpośrednio nad Zatoką Perską. Goście mają do dyspozycji prywatną, piaszczystą plażę z bezpłatnymi leżakami, parasolami i ręcznikami. Odległość od międzynarodowego lotniska w Dubaju wynosi około 35 km, natomiast do ścisłego centrum miasta jest około 25 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje 390 pokoi w jednym głównym budynku liczącym 9 pięter. Wśród dostępnych opcji są pokoje standardowe, takie jak Guest Room o powierzchni około 40 m2, oraz apartamenty. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor LED, zestaw do parzenia kawy i herbaty, minibar, sejf, bezpłatne Wi-Fi oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka punktów gastronomicznych i barów, w tym restauracja główna Oceana Kitchen oraz restauracja plażowa Wavebreaker Beach and Grill. Do dyspozycji gości są także lokale serwujące dania kuchni włoskiej, tapas bary oraz kawiarnie. W zależności od oferty dostępne jest wyżywienie w formule ze śniadaniami, HB obejmujące śniadania i obiadokolacje lub All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są baseny zewnętrzne, w tym osobny basen przeznaczony wyłącznie dla dorosłych oraz basen dedykowany dzieciom. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Dla aktywnych przygotowano w pełni wyposażoną siłownię oraz szeroki wybór sportów wodnych na plaży, a centrum spa oferuje bogatą ofertę zabiegów relaksacyjnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i akceptuje najmłodszych gości na swoim terenie. Dla dzieci przygotowano dedykowany basen, mini klub oraz salę gier. Na terenie hotelu organizowane są również lekkie animacje o charakterze rekreacyjnym."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja bezpośrednio przy prywatnej plaży",
+  "Bliskość popularnej promenady The Walk z licznymi atrakcjami",
+  "Urozmaicone posiłki i wysoka jakość obsługi",
+  "Basen przeznaczony wyłącznie dla dorosłych"
+ ],
+ "cons": [
+  "Wyższe ceny usług na miejscu w hotelu",
+  "Możliwość odczuwania miejskiego zgiełku w okolicy",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży, do której można dojść krótkim spacerem lub bezpośrednio z terenu ogrodu."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 35 km, a transfer trwa zazwyczaj około 45 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, jednak goście mają do dyspozycji baseny zewnętrzne oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich basen, mini klub, salę gier oraz lekkie animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu, w tym w pokojach."
+  }
+ ],
+ "address": "Tower A, The Walk Jumeirah Beach Residence, Dubaj",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny zewnętrzne",
+  "Basen dla dorosłych",
+  "Spa",
+  "Siłownia",
+  "Mini klub",
+  "Sala gier",
+  "Restauracje i bary",
+  "Bezpłatne Wi-Fi",
+  "Sporty wodne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Jumeirah Beach Residence",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 25,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "wypoczynek nad morzem",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2000,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": 2025,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe typu Guest Room (ok. 40 m2)",
+  "Apartamenty"
+ ],
+ "rooms": 390,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.0725043,
+  "lon": 55.1279647,
+  "src": "osm"
+ },
+ "sources": [
+  "hilton.com",
+  "northstarmeetingsgroup.com",
+  "youtube.com",
+  "intourist.ru",
+  "tradearabia.com",
+  "beachcombertours.uk"
+ ],
+ "updated": "2026-12-16"
+}

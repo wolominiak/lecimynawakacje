@@ -1,0 +1,129 @@
+{
+ "id": 1989,
+ "slug": "sharm-reef",
+ "name": "Sharm Reef",
+ "country": "egipt",
+ "place": [
+  "Egipt",
+  "Sharm el Sheikh",
+  "Ras Um El Sid"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001714177-570-428.jpg",
+ "city": "Szarm el-Szejk",
+ "intro": [
+  "Hotel Sharm Reef to kameralny obiekt o czterogwiazdkowym standardzie, zlokalizowany w egipskim kurorcie Szarm el-Szejk, w malowniczej dzielnicy Ras Um El Sid na płaskowyżu Om El Seid. Obiekt oferuje tradycyjną niską zabudowę otoczoną zielonym ogrodem, co sprzyja spokojnemu wypoczynkowi.",
+  "Obiekt jest polecany dla par, osób szukających niedrogiego wypoczynku oraz pasjonatów nurkowania i snorkellingu ze względu na bliskość rafy koralowej. Hotel nie jest obiektem tylko dla dorosłych i chętnie przyjmuje rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy El Hadaba, w odległości około 2 do 2,4 kilometra od centrum handlowego Old Market. Międzynarodowe lotnisko w Szarm el-Szejk oddalone jest o około 21 kilometrów. Wydzielona plaża z rafą koralową znajduje się około 5-10 minut spacerem od hotelu lub jest dostępna za pomocą bezpłatnego busa hotelowego, a wejście do wody prowadzi zazwyczaj z pomostu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 128-132 pokoi w budynkach resortowych. W ofercie znajdują się pokoje standardowe oraz studia i pokoje rodzinne, z których część posiada aneks kuchenny oraz jadalnię. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor satelitarny, sejf, minibar oraz balkon lub taras z widokiem na ogród lub basen."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni lokalnej i międzynarodowej w formie bufetu. Goście mogą korzystać z kilku barów, w tym baru przy basenie oraz baru na plaży. Dostępna formuła All Inclusive obejmuje posiłki główne, lokalne napoje oraz przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 2-3 odkryte baseny, w tym basen ze zjeżdżalnią lub brodzikiem dla najmłodszych. Hotel organizuje animacje dla dorosłych i dzieci, a w wolnym czasie można grać w tenisa stołowego lub siatkówkę plażową. Dodatkowo dostępne jest zaplecze do nurkowania i snorkellingu oraz podstawowa oferta masaży."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i miła obsługa",
+  "Dogodna lokalizacja blisko sklepów w dzielnicy Hadaba",
+  "Bliskość rafy koralowej i bezpłatny bus na plażę",
+  "Przystępna cena wypoczynku"
+ ],
+ "cons": [
+  "Starsze wyposażenie pokoi",
+  "Odległość od plaży wymagająca spaceru lub transferu",
+  "Wi-Fi płatne i dostępne głównie w miejscach ogólnodostępnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 5-10 minut spacerem lub dojeżdża się do niej bezpłatnym busem hotelowym."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko w Szarm el-Szejk oddalone jest o około 21 kilometrów, a transfer zajmuje 20-25 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Hotel nie posiada dużego aquaparku, ale na terenie basenów znajduje się zjeżdżalnia."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje m.in. brodzik oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Wi-Fi jest dostępne w miejscach ogólnodostępnych, często za dodatkową opłatą."
+  }
+ ],
+ "address": "El Fanar, Ras Um El Sid (El Hadaba), Szarm el-Szejk, Egipt",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Międzynarodowe lotnisko w Szarm el-Szejk",
+ "amenities": [
+  "Basen odkryty",
+  "Zjeżdżalnia wodna",
+  "Restauracja",
+  "Bary",
+  "Basen plażowy",
+  "Bezpłatny bus na plażę",
+  "Animacje",
+  "Masaże",
+  "Centrum nurkowe",
+  "Wi-Fi w miejscach publicznych"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Ras Um El Sid (El Hadaba)",
+ "bars": 2,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta z rafą koralową",
+ "centerKm": 2.2,
+ "goodFor": [
+  "pary",
+  "osoby szukające niedrogiego wypoczynku",
+  "fani nurkowania",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Studia i pokoje rodzinne z aneksem kuchennym i jadalnią"
+ ],
+ "rooms": 130,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.8630261,
+  "lon": 34.3145599,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapy.com",
+  "easemytrip.com",
+  "evcresorts.com",
+  "trip.com",
+  "sharm-el-sheikh-hotels-eg.com",
+  "hotels.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-16"
+}

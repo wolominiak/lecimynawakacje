@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:paradiso garden",
+ "slug": "paradiso-garden",
+ "name": "Paradiso Garden",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Playa de Palma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/playa-de-palma/paradiso-garden/0-a-exterior_90879265.jpg",
+ "city": "Playa de Palma",
+ "intro": [
+  "Paradiso Garden to czterogwiazdkowy hotel położony w miejscowości Playa de Palma na Majorce. Obiekt znajduje się w spokojnej okolicy niedaleko głównego deptaka oraz około 150-200 metrów od publicznej, piaszczystej plaży.",
+  "Po gruntownym remoncie hotel zyskał nowoczesny, butikowy design. Obiekt chętnie wybierany jest przez pary oraz osoby dorosłe szukające spokojnego wypoczynku w pobliżu morza i atrakcji kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Playa de Palma, około 150-200 metrów od szerokiej, piaszczystej i publicznej plaży. Odległość od lotniska w Palma de Mallorca to około 5-6 km, do centrum El Arenal jest około 1 km, a do historycznego centrum Palmy około 10-15 km. W okolicy znajduje się główny deptak, a sam obiekt usytuowany jest w spokojnej okolicy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu Double/Twin oraz pokoje o podwyższonym standardzie Superior. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, sejf, minibar, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, która serwuje m.in. śniadania i brunche z pokazami gotowania na żywo (live cooking). Do dyspozycji gości jest również bar przy basenie. Posiłki charakteryzują się wysoką jakością i urozmaiceniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt oferuje basen zewnętrzny z tarasem słonecznym oraz kryty basen mieszczący się w strefie spa. Goście mogą bezpłatnie korzystać z siłowni oraz strefy spa, w której znajduje się sauna i łaźnia turecka. Zabiegi masażu są dodatkowo płatne."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel nie jest obiektem typu adults only, jednak ze względu na swój charakter i spokojną atmosferę jest polecany przede wszystkim dla par oraz osób dorosłych. W obiekcie nie ma aquaparku ani dedykowanego mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Bardzo wysoka czystość w całym obiekcie",
+  "Smaczne i urozmaicone posiłki z opcją live cooking",
+  "Bliskie położenie plaży oraz spokojna okolica",
+  "Nowoczesny, butikowy design po gruntownym remoncie",
+  "Bezpłatny wstęp do strefy spa i na siłownię"
+ ],
+ "cons": [
+  "Ograniczona przestrzeń wokół basenu zewnętrznego",
+  "Wyższe ceny pobytu",
+  "Leżaki i parasole na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z lotniska w Palma de Mallorca do hotelu wynosi około 5-6 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest typowo rodzinny, brak tu dedykowanego mini klubu dla dzieci, przez co częściej wybierany jest przez pary."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer de la Perla 28, 07600 Playa de Palma",
+ "adultsOnly": false,
+ "airportKm": 5.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de Palma",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin) z klimatyzacją, łazienką i balkonem",
+  "Pokoje o podwyższonym standardzie (Superior) z bogatszym wyposażeniem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5121511,
+  "lon": 2.751121,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-16"
+}

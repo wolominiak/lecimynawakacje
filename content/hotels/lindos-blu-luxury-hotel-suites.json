@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:lindos blu luxury hotel and suites",
+ "slug": "lindos-blu-luxury-hotel-suites",
+ "name": "Lindos Blu Luxury Hotel & Suites",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/kalathos/lindos-blu-luxury-hotel-a-suites/8df863b71495c35af1cbff896bd713e7_location01.jpg",
+ "city": "Lindos",
+ "intro": [
+  "Lindos Blu Luxury Hotel & Suites to obiekt o charakterze luksusowym i kameralnym, położony na greckiej wyspie Rodos w miejscowości Lindos, bezpośrednio w malowniczej zatoce Vlicha. Hotel usytuowany jest na stromej, tarasowej skale, z której roztaczają się rozległe widoki na morze i okolicę.",
+  "Obiekt jest przeznaczony wyłącznie dla dorosłych, co zapewnia spokojną i kameralną atmosferę. Stanowi idealny wybór dla par szukających romantycznego wyjazdu oraz osób ceniących sobie wysoki standard, ciszę i elegancki wypoczynek."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 50 metrów od piaszczystej plaży Vlicha, która została wyróżniona błękitną flagą. Na plażę można dojść ścieżką, zjechać windą lub zejść tarasami. Jest to plaża publiczna z wydzieloną strefą dla gości hotelowych, gdzie leżaki, parasole oraz ręczniki plażowe są dostępne bezpłatnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe z widokiem na morze, przestronne suity, dwupoziomowe maisonette oraz luksusowe wille. Każdy pokój wyposażony jest w łóżko typu king-size, klimatyzację, telewizor Smart TV, ekspres Nespresso, zestaw do kawy i herbaty, sejf oraz balkon lub taras. Wybrane opcje posiadają dodatkowo dostęp do dzielonego basenu lub prywatny basen i jacuzzi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje główne i à la carte, w tym Smeraldo oraz Five Senses Fine Dining, a także bary takie jak Luna Rossa Lounge Bar i Allegro Pool Bar. Hotel nie oferuje standardowej formuły All Inclusive, a dostępna oferta opiera się głównie na śniadaniach, połowie wyżywienia lub posiłkach zamawianych à la carte."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 lub 3 odkryte baseny ze słodką wodą, w tym baseny typu infinity, oraz 1 kryty basen podgrzewany znajdujący się w strefie spa. Hotel nie posiada zjeżdżalni ani aquaparku. Na terenie obiektu można korzystać z siłowni, kortu tenisowego oraz ekskluzywnego spa oferującego m.in. saunę, łaźnię parową i turecką."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na Zatokę Vlicha",
+  "Eleganckie i świetnie wyposażone pokoje",
+  "Spokojna atmosfera tylko dla dorosłych",
+  "Wysoki standard obsługi i czystości",
+  "Bezpłatny serwis plażowy"
+ ],
+ "cons": [
+  "Stromy teren i spore przewyższenia wymagające pokonywania schodów",
+  "Brak tradycyjnej oferty All Inclusive",
+  "Konieczność spaceru i pokonania drogi lub wind na plażę"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 50 metrów od hotelu i prowadzi do niej zejście tarasami, windami lub ścieżką."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko im. Diagorasa w Rhodes (RHO) jest oddalone od hotelu o około 50 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, oferuje natomiast baseny odkryte ze słodką wodą oraz basen kryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla dorosłych, a minimalny wiek gości wynosi zazwyczaj 17 lat."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Rhodes-Lindos Avenue, Vlicha, Lindos, 85107",
+ "adultsOnly": true,
+ "airportKm": 50,
+ "airportName": "Lotnisko im. Diagorasa w Rhodes",
+ "amenities": [
+  "baseny odkryte",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "kort tenisowy",
+  "restauracje",
+  "bary",
+  "winda na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Vlicha Bay",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "osoby szukające spokoju i luksusu"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje dwuosobowe z widokiem na morze",
+  "Suity",
+  "Maisonette",
+  "Wille z prywatnym basenem lub jacuzzi"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "hilton.com",
+  "blucollection.gr",
+  "booking.com",
+  "slh.com",
+  "britishairways.com",
+  "hotels.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-16"
+}
