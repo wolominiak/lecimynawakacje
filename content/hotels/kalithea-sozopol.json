@@ -1,0 +1,129 @@
+{
+ "id": "x:bulgaria:kalithea sozopol",
+ "slug": "kalithea-sozopol",
+ "name": "Kalithea Sozopol",
+ "country": "bulgaria",
+ "place": [
+  "bulgaria",
+  "Słoneczny Brzeg"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/bulharsko/oblast-burgas/sozopol/kalithea-sozopol/65ea6efa571f6feec6e6f2e4377266cc_1.jpg",
+ "city": "Sozopol",
+ "intro": [
+  "Hotel Kalithea Sozopol położony jest w Bułgarii, w malowniczej dzielnicy na wzgórzu w Sozopolu, niedaleko Starego Miasta. Obiekt oferuje przepiękne panoramiczne widoki na zatokę, port oraz wyspę św. Iwana.",
+  "Jest to kameralny i rodzinny hotel składający się z jednego budynku głównego. Obiekt polecany jest głównie dla par oraz rodzin szukających spokojnego wypoczynku w cichej atmosferze."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 300 metrów od ścisłego centrum Sozopola oraz Starego Miasta. Do najbliższej, publicznej i piaszczystej plaży centralnej jest około 300 metrów, a dojście do niej prowadzi przez wzgórze. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje 2-osobowe typu Double lub Twin oraz studia i apartamenty. Standardowe wyposażenie obejmuje klimatyzację, telewizję kablową lub satelitarną, łazienkę z prysznicem i suszarką do włosów, minilodówkę, czajnik elektryczny, sejf oraz balkon, często z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt dysponuje restauracją z tarasem widokowym, w której serwowane są śniadania oraz dania kuchni europejskiej i śródziemnomorskiej. W ofertach biur podróży dostępne jest wyżywienie typu śniadania, a hotel nie posiada formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu nie ma basenów, zjeżdżalni ani aquaparku. Goście mogą skorzystać z płatnych masaży, natomiast w okolicy popularne jest nurkowanie, turystyka piesza, rowerowa oraz wędkarstwo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano zewnętrzny plac zabaw. Istnieje również możliwość wstawienia łóżeczka niemowlęcego do pokoju, natomiast hotel nie oferuje mini klubu ani zorganizowanych animacji."
+  }
+ ],
+ "pros": [
+  "przepiękne panoramiczne widoki na morze i starówkę",
+  "bardzo czyste i zadbane wnętrza",
+  "miła i pomocna obsługa",
+  "dogodna bliskość centrum oraz plaży"
+ ],
+ "cons": [
+  "usytuowanie na wzniesieniu wymagające pokonywania podejść pod górę",
+  "brak własnego basenu na terenie obiektu",
+  "ograniczone udogodnienia typowo kurortowe",
+  "płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 300 metrów od publicznej, piaszczystej plaży centralnej, do której dochodzi się pieszo przez wzgórze."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do najbliższego lotniska w Burgas wynosi około 43-44 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, na terenie obiektu nie ma basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, dla dzieci przygotowano zewnętrzny plac zabaw oraz możliwość wstawienia łóżeczka do pokoju, jednak hotel nie prowadzi animacji ani mini klubu."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "ul. Lulin 24, 8130 Sozopol",
+ "adultsOnly": false,
+ "airportKm": 43.5,
+ "airportName": "Burgas",
+ "amenities": [
+  "restauracja",
+  "taras widokowy",
+  "plac zabaw",
+  "masaże",
+  "sejf w pokoju",
+  "balkon",
+  "czajnik w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "wzgórze w pobliżu Starego Miasta",
+ "bars": null,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje 2-osobowe (Double/Twin) z klimatyzacją, telewizją, łazienką, minilodówką, czajnikiem, sejfem i balkonem",
+  "studia i apartamenty z wyposażeniem"
+ ],
+ "rooms": 31,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.4182281,
+  "lon": 27.6928787,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelkalithea.com",
+  "wakacje.pl",
+  "travelplanet.pl",
+  "trip.com",
+  "allsozopolhotels.com",
+  "shsbooking.com",
+  "planetofhotels.com",
+  "onholidays.pl"
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:rocamar",
+ "slug": "rocamar",
+ "name": "Rocamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/rocamar/1012/otel-benidorm-photo-1-263.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Rocamar to kameralny obiekt położony w historycznym centrum Benidormu, w hiszpańskim regionie Costa Blanca. Znajduje się w pobliżu malowniczej zatoki oraz piaszczystej plaży Mal Pas, co zapewnia dogodny dostęp do nadmorskich atrakcji.",
+  "Obiekt jest nastawiony głównie na turystykę miejską i zwiedzanie. Ze względu na swoją lokalizację w ścisłym centrum oraz brak basenu czy udogodnień dla najmłodszych, jest to miejsce chętnie wybierane przede wszystkim przez pary i osoby szukające wypoczynku blisko życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w historycznym centrum Benidormu przy ulicy Calle Quatre Cantons, w odległości zaledwie 50-100 metrów od publicznej, piaszczystej plaży Mal Pas. W bliskiej odległości znajdują się również popularne plaże Levante oraz Poniente. Leżaki i parasole na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje jedno-, dwuosobowe oraz trzyosobowe. Standardowe wyposażenie obejmuje klimatyzację, prywatną łazienkę z prysznicem i suszarką do włosów, telewizor z płaskim ekranem oraz bezpłatne Wi-Fi. Większość pokoi posiada także balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W hotelu znajduje się sala śniadaniowa oraz bar. Oferta zazwyczaj ogranicza się do śniadań lub pobytu bez wyżywienia, bez dostępnej formuły All Inclusive."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Obiekt nie posiada basenu, zjeżdżalni, aquaparku, strefy spa ani siłowni. Na terenie całego hotelu można korzystać z darmowego dostępu do sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja blisko plaży Mal Pas i starówki",
+  "Czystość i uprzejma obsługa",
+  "Dobry stosunek jakości do ceny",
+  "Bezpłatne Wi-Fi w pokojach i przestrzeniach ogólnych"
+ ],
+ "cons": [
+  "Brak basenu oraz strefy rekreacyjnej",
+  "Ograniczona dostępność miejsc parkingowych w strefie pieszej",
+  "Brak formuły All Inclusive i ograniczenia gastronomiczne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel dzieli zaledwie około 50-100 metrów od piaszczystej plaży Mal Pas."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Najbliższe lotnisko to port lotniczy w Alicante, oddalony o około 55-60 km (około 40-45 minut jazdy samochodem)."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie posiada basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla dzieci, takich jak mini klub czy plac zabaw, i jest nastawiony głównie na dorosłych gości i pary."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych przestrzeniach hotelu."
+  }
+ ],
+ "address": "Calle Quatre Cantons 18, 03501 Benidorm, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 57.5,
+ "airportName": "Port lotniczy Alicante (ALC)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Klimatyzacja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Casco Antiguo",
+ "bars": 1,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "bliskość plaży"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (Twin/Double)",
+  "Pokoje trzyosobowe (Triple)"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5351854,
+  "lon": -0.1317603,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "wego.com",
+  "amimir.com",
+  "agoda.com",
+  "mapcarta.com",
+  "hotels.com",
+  "comunitatvalenciana.com",
+  "hotels-costa-blanca.com"
+ ],
+ "updated": "2026-12-16"
+}

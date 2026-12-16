@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:hipotels mediterraneo club",
+ "slug": "hipotels-mediterraneo-club",
+ "name": "Hipotels Mediterraneo Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Sa Coma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/sa-coma/hipotels-mediterraneo-club-pl/9302/lub-swimmingpool24165-228.jpg",
+ "city": "Sa Coma",
+ "intro": [
+  "Hipotels Mediterraneo Club to czterogwiazdkowy kompleks położony w miejscowości Sa Coma na Majorce w Hiszpanii. Obiekt zajmuje teren o powierzchni około 1,5 hektara i znajduje się bezpośrednio przy szerokiej, piaszczystej plaży.",
+  "Ten niskorysowy kompleks o charakterze klubowym składa się z budynków typu apartamentowego i bungalowów. Obiekt jest nastawiony przede wszystkim na rodziny z dziećmi, oferując bogate zaplecze rekreacyjne i animacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel położony jest bezpośrednio przy publicznej, piaszczystej plaży w Sa Coma, do której można dojść w około 2 minuty piechotą. Plaża oferuje szeroki teren oraz łagodne wejście do wody. Leżaki i parasole na plaży są dodatkowo płatne i zarządzane przez zewnętrznego operatora. Odległość od lotniska w Palma de Mallorca wynosi około 75 km, a czas dojazdu przekracza godzinę."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Kompleks oferuje ponad 300 pokoi w postaci studiów oraz apartamentów z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z suszarką, balkon lub taras oraz aneks kuchenny zawierający lodówkę, kuchenkę mikrofalową i płytę grzewczą. Korzystanie z sejfu w pokoju wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym kompleks basenowy oraz basen typu splash z atrakcjami wodnymi i zjeżdżalniami dla najmłodszych. Na terenie obiektu znajduje się także basen kryty. Goście mogą korzystać z centrum fitness, kortów tenisowych, wypożyczalni rowerów oraz stacji SPA z sauną i gabinetami zabiegowymi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt dysponuje restauracjami bufetowymi serwującymi dania kuchni lokalnej i międzynarodowej, restauracjami tematycznymi a la carte, barami przy basenie oraz kawiarnią z tarasem. Opcja All Inclusive obejmuje główne posiłki w formie bufetu, przekąski oraz wybrane lokalne napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Dla dzieci i animacje",
+   "text": "Hipotels Mediterraneo Club mocno stawia na najmłodszych gości, oferując dla nich bogaty program animacyjny oraz minikluby podzielone na grupy wiekowe. Dużą atrakcją dla dzieci są baseny ze zjeżdżalniami i wodnymi atrakcjami."
+  }
+ ],
+ "pros": [
+  "Świetne zaplecze i atrakcje dla dzieci w tym baseny ze zjeżdżalniami",
+  "Bliskość szerokiej, piaszczystej plaży",
+  "Smaczne i zróżnicowane posiłki",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Duży hałas ze względu na dużą liczbę dzieci i animacje",
+  "Tłok w restauracjach głównych w godzinach szczytu",
+  "Parcelacja terenu przez drogę w niektórych miejscach kompleksu",
+  "Płatne leżaki i parasole na plaży oraz płatny sejf w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, a dojście do niej zajmuje około 2 minut piechotą."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość from lotniska w Palma de Mallorca wynosi około 75 km, a transfer trwa ponad godzinę."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Tak, na terenie obiektu znajduje się basen typu splash z atrakcjami wodnymi i zjeżdżalniami dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany przede wszystkim dla rodzin z dziećmi i oferuje minikluby oraz animacje."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Avenida Ses Savines, S/N, 07560 Sa Coma",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "baseny zewnętrzne",
+  "basen kryty",
+  "zjeżdżalnie",
+  "siłownia",
+  "SPA",
+  "korty tenisowe",
+  "wypożyczalnia rowerów",
+  "minikluby",
+  "animacje",
+  "restauracje a la carte"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Sa Coma",
+ "bars": 3,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pari"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Studio z klimatyzacją, aneksem kuchennym i balkonem lub tarasem",
+  "Apartament z jedną sypialnią, klimatyzacją, aneksem kuchennym i balkonem lub tarasem"
+ ],
+ "rooms": 300,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.573458,
+  "lon": 3.3747199,
+  "src": "osm"
+ },
+ "sources": [
+  "giatadrive.com",
+  "hipotels.com",
+  "oyster.com",
+  "mapy.com",
+  "trivago.com",
+  "google.com"
+ ],
+ "updated": "2026-12-16"
+}

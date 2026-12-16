@@ -1,0 +1,124 @@
+{
+ "id": 13392,
+ "slug": "letsos",
+ "name": "Letsos",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Zakynthos",
+  "Alikanas"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/letsos-obiekt-1746414073-570-428.jpg",
+ "city": "Alikanas",
+ "intro": [
+  "Hotel Letsos znajduje się w miejscowości Alikanas na greckiej wyspie Zakynthos, w odległości około 16 km od lotniska. Obiekt usytuowany jest w centralnej dzielnicy, zaledwie 100 metrów od centrum miasteczka pełnego sklepów, restauracji i lokalnych barów.",
+  "Obiekt oferuje budżetowy wypoczynek w pobliżu piaszczystej plaży. Kompleks składa się z budynku głównego oraz dodatkowych budynków z pokojami i apartamentami, co czyni go odpowiednim wyborem dla par oraz rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 150-200 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do wody. Leżaki i parasole na plaży są płatne. W najbliższej okolicy, około 100 metrów od obiektu, znajduje się centrum miejscowości z licznymi sklepami i restauracjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest duży basen odkryty o powierzchni około 2000 m2 z wyspą pośrodku oraz wydzieloną częścią dla dzieci. W obiekcie znajduje się małe centrum fitness i siłownia oraz gabinet masażu. Hotel nie posiada zjeżdżalni, aquaparku ani basenu krytego."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca śniadania i obiadokolacje w formie bufetu oraz bar przy basenie i snack bar. Dostępna jest formuła all inclusive obejmująca podstawowe posiłki i wybrane napoje, a także opcje ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje od 133 do 196 jednostek mieszkalnych, w tym pokoje dwuosobowe, studia, apartamenty, maisonettes oraz pokoje deluxe z dostępem do prywatnego basenu. Standardowe wyposażenie obejmuje łazienkę z suszarką, TV, balkon lub taras, lodówkę lub aneks kuchenny, czajnik oraz klimatyzację."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzieloną część w dużym basenie odkrytym oraz plac zabaw. W obiekcie brak jest dedykowanego mini klubu, a animacje są bardzo skromne lub nie występują."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży",
+  "Bliskość centrum miasteczka",
+  "Duży basen odkryty",
+  "Pomocna obsługa"
+ ],
+ "cons": [
+  "Starszy standard niektórych pokoi",
+  "Dodatkowe opłaty za klimatyzację lub sejf",
+  "Płatne leżaki i parasole na plaży",
+  "Brak dedykowanego mini klubu i skromne animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Międzynarodowe Lotnisko na Zakynthos oddalone jest o około 16 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, dostępny jest natomiast duży basen odkryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich wydzieloną część w basenie oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Alikanas 290 90, Grecja",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Międzynarodowe Lotnisko na Zakynthos",
+ "amenities": [
+  "basen odkryty",
+  "siłownia",
+  "gabinet masażu",
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "plac zabaw",
+  "restauracja główna",
+  "bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Alikanas",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Twin/Double)",
+  "studia z aneksem kuchennym",
+  "apartamenty",
+  "maisonettes",
+  "pokoje typu deluxe/swim-up z dostępem do prywatnego basenu"
+ ],
+ "rooms": 164,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8373302,
+  "lon": 20.7777601,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-16"
+}

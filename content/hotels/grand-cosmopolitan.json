@@ -1,0 +1,129 @@
+{
+ "id": 28592,
+ "slug": "grand-cosmopolitan",
+ "name": "Grand Cosmopolitan",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/grand-cosmopolitan-basen-1475607157-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Grand Cosmopolitan to pięciogwiazdkowy hotel zlokalizowany w Dubaju, w dynamicznej dzielnicy Al Barsha 1. Obiekt usytuowany jest w pobliżu głównej arterii Sheikh Zayed Road oraz znanego centrum handlowego Mall of the Emirates.",
+  "Ten nowoczesny wielopiętrowy budynek hotelowy oferuje wysoki standard i jest chętnie wybierany zarówno przez rodziny z dziećmi, jak i przez podróżnych biznesowych szukających komfortu w centralnej części miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Al Barsha 1, w bliskim sąsiedztwie stacji metra i centrum handlowego Mall of the Emirates. Do publicznej, piaszczystej plaży Jumeirah Beach jest około 5-7 km, co zajmuje około 10-15 minut jazdy samochodem. Dla gości organizowany jest bezpłatny transport na plażę w formie hotelowego busa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 228 pokoi i apartamentów, w tym 45 suit, rozmieszczonych w jednym nowoczesnym budynku. W ofercie dostępne są pokoje typu Superior, Premium, opcje rodzinne oraz suity. Każdy pokój wyposażony jest w klimatyzację, Smart TV z funkcją Chromecast, zestaw do parzenia kawy i herbaty, żelazko, bezprzewodową ładowarkę, sejf oraz łazienkę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na gości czeka odkryty basen usytuowany na dachu budynku wraz z tarasem słonecznym. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Do dyspozycji jest także całodobowa siłownia oraz centrum spa oferujące saunę, łaźnię parową i masaże."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Zaplecze gastronomiczne obejmuje restaurację główną serwującą dania w formie bufetu oraz à la carte, a także dodatkowe punkty gastronomiczne. Na dachu obiektu działa również taras, na którym można zamówić sziszę."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest odpowiedni dla rodzin podróżujących z dziećmi. Na terenie hotelu najmłodsi mogą korzystać z przygotowanego placu zabaw."
+  }
+ ],
+ "pros": [
+  "Bardzo pomocny personel",
+  "Bliskość stacji metra i centrum handlowego Mall of the Emirates",
+  "Nowoczesny wystrój i wysoka czystość",
+  "Bezpłatny transport na plażę"
+ ],
+ "cons": [
+  "Brak własnej, bezpośrednio przy udogodnieniach położonej plaży",
+  "Konieczność dojeżdżania na publiczną plażę",
+  "Brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do publicznej plaży Jumeirah Beach jest około 5-7 km, a hotel zapewnia bezpłatny transport."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Międzynarodowe lotnisko w Dubaju (DXB) oddalone jest o około 25-26 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, ma natomiast basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel polecany jest rodzinom z dziećmi i oferuje dla nich plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Al Barsha 1, P.O. Box 38250, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 25.5,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "basen na dachu",
+  "spa",
+  "sauna",
+  "łaźnia parowa",
+  "siłownia",
+  "plac zabaw",
+  "bezpłatny transport na plażę",
+  "taras z sziszą"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Al Barsha 1",
+ "bars": null,
+ "beachDistanceM": 6000,
+ "beachType": "piaszczysta",
+ "centerKm": 13.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "podróżni biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior",
+  "Premium",
+  "Family Rooms",
+  "Suity"
+ ],
+ "rooms": 228,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.1132504,
+  "lon": 55.1927709,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "grandcosmopolitandubai.com",
+  "booking.com",
+  "expedia.com",
+  "travelocity.com",
+  "hotels.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-16"
+}

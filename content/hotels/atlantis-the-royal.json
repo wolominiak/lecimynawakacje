@@ -1,0 +1,128 @@
+{
+ "id": 43360,
+ "slug": "atlantis-the-royal",
+ "name": "Atlantis The Royal",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/atlantis-the-royal-obiekt-basen-1623617827-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Atlantis The Royal położony jest w Zjednoczonych Emiratach Arabskich, na słynnej sztucznej wyspie Palm Jumeirah. Ten luksusowy kompleks o nowoczesnej kaskadowej architekturze oferuje gościom wypoczynek o najwyższym standardzie bezpośrednio nad Zatoką Perską.",
+  "Obiekt jest dedykowany zarówno dla par szukających ekskluzywnego wypoczynku i doznań kulinarnych, jak i dla rodzin z dziećmi ceniących bogate zaplecze rozrywkowe, w tym bliskość parku wodnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na zewnętrznym półksiężycu wyspy Palm Jumeirah przy Crescent Road. Obiekt leży bezpośrednio przy prywatnej, piaszczystej plaży nad Zatoką Perską. Do dyspozycji gości są bezpłatne leżaki, parasole oraz ręczniki plażowe."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie resortu działa około 17 restauracji i barów, w tym lokale prowadzone przez szefów kuchni o światowej sławie. Standardowe oferty nie opierają się na masowym All Inclusive, a pakiety najczęściej obejmują śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest ponad 90 basenów, w tym basen infinity na dachu Cloud 22 oraz baseny Royal Pool i Nobu by the Beach. Dodatkowo goście mają zapewniony dostęp do pobliskiego parku wodnego Aquaventure. Na terenie obiektu działa także luksusowa strefa AWAKEN Spa oraz nowoczesna siłownia."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 795 pokoi, apartamentów oraz rezydencji, w tym warianty Seascape, Palmscape, Royal Club oraz Sky Pool Villas z prywatnymi basenami. Każdy pokój wyposażony jest w klimatyzację, telewizor smart TV, minibar, sejf, zestaw do parzenia kawy i herbaty, marmurową łazienkę oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Unikalna i nowoczesna architektura",
+  "Szeroka oferta kulinarna z restauracjami mistrzów kuchni",
+  "Spektakularne baseny infinity, w tym Cloud 22",
+  "Bezpośredni dostęp do prywatnej plaży",
+  "Dostęp do parku wodnego Aquaventure"
+ ],
+ "cons": [
+  "Bardzo wysokie ceny pobytu i usług",
+  "Duże obłożenie obiektu w szczycie sezonu",
+  "Skomplikowany układ gigantycznego resortu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 35-40 km, a od lotniska Al Maktoum około 45-50 km."
+  },
+  {
+   "q": "Czy na terenie hotelu jest aquapark?",
+   "a": "Goście mają zapewniony dostęp do pobliskiego gigantycznego parku wodnego Aquaventure."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel posiada zaplecze dla rodzin, klub dla dzieci oraz oferuje dostęp do licznych atrakcji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Crescent Road, The Palm, Dubai, 211222",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny infinity",
+  "Park wodny Aquaventure",
+  "SPA",
+  "Siłownia",
+  "Restauracje gourmet",
+  "Klub dla dzieci",
+  "WiFi"
+ ],
+ "animations": null,
+ "aquapark": true,
+ "area": "Palm Jumeirah",
+ "bars": 17,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 27.5,
+ "goodFor": [
+  "pary",
+  "miłośnicy luksusu",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2023,
+ "pools": 90,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 17,
+ "roomTypes": [
+  "Seascape",
+  "Palmscape",
+  "Royal Club",
+  "Sky Pool Villas"
+ ],
+ "rooms": 795,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.137842,
+  "lon": 55.1273367,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "architizer.com",
+  "amimagazine.global",
+  "geoview.info",
+  "atlantis.com",
+  "google.ae",
+  "wikipedia.org",
+  "hospitalitydesign.com"
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,131 @@
+{
+ "id": 42260,
+ "slug": "movenpick-resort-al-marjan-island",
+ "name": "Movenpick Resort Al Marjan Island",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Ras al-Khaimah",
+  "Marjan Island"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/movenpick-resort-al-marjan-island-plaza-1470527711-570-428.jpg",
+ "city": "Ras al-Chajma",
+ "intro": [
+  "Movenpick Resort Al Marjan Island to nowoczesny, pięciogwiazdkowy hotel położony na sztucznej wyspie Al Marjan Island w emiracie Ras al-Chajma. Obiekt oferuje bezpośredni dostęp do prywatnej plaży oraz rozbudowane zaplecze rekreacyjne z licznymi basenami i restauracjami.",
+  "Hotel ma charakter silnie rodzinny i doskonale sprawdza się na wakacje z dziećmi, ale jest również chętnie wybierany przez pary. Dzięki szerokiej gamie udogodnień oraz atrakcjom dla najmłodszych zapewnia komfortowy i aktywny wypoczynek nad Zatoką Perską."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na sztucznej wyspie Al Marjan Island, w dzielnicy Bab Al Bahr. Obiekt usytuowany jest bezpośrednio przy prywatnej, piaszczystej plaży o długości około 300 metrów, z której roztacza się widok na Zatokę Perską. Goście mogą bezpłatnie korzystać z leżaków i ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 418 pokoi, w tym jednostki typu Deluxe z widokiem na morze lub basen, pokoje rodzinne oraz parterowe domki plażowe z prywatnymi basenami. Każdy pokój wyposażony jest w klimatyzację, balkon, łazienkę z prysznicem deszczowym, telewizor LED, minibar oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa 6 restauracji i barów, takich jak restauracja główna The Market, restauracja plażowa Ula czy bar na dachu Neo Sky Bar. Oferta All Inclusive obejmuje posiłki w formie bufetu w restauracji głównej oraz wybrane napoje i przekąski w wyznaczonych punktach gastronomicznych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznych basenów ogólnych oraz typu infinity. Na morzu przy plaży ulokowany jest duży, pływający park wodny Wibit ze zjeżdżalniami i przeszkodami. Do dyspozycji jest także w pełni wyposażona siłownia, centrum spa oraz oferta sportów wodnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest doskonale przygotowany na pobyt z najmłodszymi, oferując klub dla dzieci Starfish Adventure Kids Club, krytą strefę zabaw o powierzchni około 200 metrów kwadratowych oraz brodzik. Hotel zapewnia również animacje dla dzieci i dorosłych oraz minigolf."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoki standard",
+  "Bezpośredni dostęp do prywatnej plaży",
+  "Bogate zaplecze dla dzieci i pływający park wodny",
+  "Urozmaicone opcje gastronomiczne w 6 restauracjach i barach"
+ ],
+ "cons": [
+  "Wysokie ceny dodatkowych usług na miejscu",
+  "Możliwe zatłoczenie w restauracjach w sezonie szczytowym",
+  "Zatłoczenie w strefie basenowej w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży o długości około 300 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe międzynarodowe lotnisko w Ras al-Chajma (RKT) jest oddalone o około 21-30 km, co stanowi czas dojazdu wynoszący 15-25 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Na morzu przy plaży znajduje się duży, pływający park wodny Wibit ze zjeżdżalniami i przeszkodami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest silnie profilowany rodzinnie i oferuje miniklub, wewnętrzną strefę zabaw, brodzik oraz animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "1 Al Marjan Is Blvd, Jazeerat Al Marjan",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Ras al-Chajma (RKT)",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny zewnętrzne",
+  "Park wodny Wibit",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Mini klub",
+  "Pet-friendly"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Al Marjan Island",
+ "bars": 4,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 27.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2022,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Deluxe Island Sea View",
+  "Deluxe Beach and Pool",
+  "Family Rooms",
+  "Beach Chalets z prywatnymi basenami"
+ ],
+ "rooms": 418,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.671896,
+  "lon": 55.7433786,
+  "src": "osm"
+ },
+ "sources": [
+  "geoview.info",
+  "yandex.com",
+  "hoteldesigns.net",
+  "google.com",
+  "whatson.ae",
+  "mapy.com",
+  "h-rez.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-16"
+}

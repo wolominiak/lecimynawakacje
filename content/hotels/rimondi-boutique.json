@@ -1,0 +1,130 @@
+{
+ "id": 34339,
+ "slug": "rimondi-boutique",
+ "name": "Rimondi Boutique",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Rethymnon"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/rimondi-boutique-basen-teren-hotelu-796736737-570-428.jpg",
+ "city": "Rethymno",
+ "intro": [
+  "Rimondi Boutique to urokliwy hotel usytuowany w samym sercu historycznego Starego Miasta w Rethymnie na Krecie. Obiekt mieści się w dwóch połączonych, zabytkowych budynkach o architekturze wenecko-tureckiej, oferując kameralną i butikową atmosferę z wewnętrznymi dziedzińcami.",
+  "Hotel jest skierowany przede wszystkim do par, osób dorosłych oraz miłośników historii, którzy szukają spokojnego i romantycznego wypoczynku w pobliżu miejskich atrakcji, a także greckiej kultury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Rethymna, blisko słynnej Fontanny Rimondi. Odległość do publicznej, piaszczystej plaży wynosi około 800 do 1000 metrów, co zajmuje około 10 do 15 minut spacerem. Plaża nie jest własnością hotelu, a leżaki i parasole są tam dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje łącznie 33 pokojami i apartamentami, w tym wersjami typu Double, Superior, Executive, Maisonettes oraz różnymi rodzajami sufitów, takimi jak Spa Suites z prywatnym jacuzzi ogrodowym. Wszystkie pokoje wyposażone są w klimatyzację, telewizor LCD, minibar, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Do dyspozycji gości są dwa odkryte baseny sezonowe, z których jeden znajduje się na brukowanym dziedzińcu, a drugi w tropikalnym ogrodzie. Na terenie obiektu działa centrum wellness i spa, które oferuje masaże, zabiegi kosmetyczne oraz tradycyjną łaźnię parową."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W ofercie hotelu znajdują się śniadania, które podawane są w formie bogatego bufetu lub à la carte na dziedzińcu. Obiekt nie posiada formuły All Inclusive. Na terenie kompleksu funkcjonują bar przy basenie oraz bar w salonie."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja w samym sercu Starego Miasta",
+  "Wyjątkowy, historyczny i butikowy urok obiektu",
+  "Bardzo pomocny i miły personel",
+  "Smaczne śniadania podawane na dziedzińcu"
+ ],
+ "cons": [
+  "Dość duża odległość od plaży",
+  "Brak własnego parkingu na terenie hotelu",
+  "Brak udogodnień dla małych dzieci",
+  "Wysokie ceny w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 800 do 1000 metrów od hotelu, co oznacza spacer trwający około 10 do 15 minut."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe porty lotnicze to lotnisko w Chanii oddalone o około 70 km oraz lotnisko w Heraklionie oddalone o około 75 do 80 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla małych dzieci, takich jak mini klub czy animacje, i jest nastawiony głównie na wypoczynek dorosłych oraz par."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatny dostęp do sieci Wi-Fi jest zapewniony na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Xanthoudidou 21, Rethymno 74100",
+ "adultsOnly": false,
+ "airportKm": 70,
+ "airportName": "Port lotniczy Chania (CHQ)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa i hammam",
+  "Bar przy basenie",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto",
+ "bars": 2,
+ "beachDistanceM": 900,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Double Rooms",
+  "Superior Rooms",
+  "Executive Rooms",
+  "Maisonettes",
+  "Superior Suites",
+  "Pool View Suites",
+  "Spa Suites",
+  "Master Suite"
+ ],
+ "rooms": 33,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3654,
+  "lon": 24.4754,
+  "src": "web"
+ },
+ "sources": [
+  "hilton.com",
+  "hotelsrimondi.com",
+  "google.com",
+  "booking.com",
+  "travelweekly.com",
+  "reserve-online.net",
+  "easemytrip.com",
+  "google.gr"
+ ],
+ "updated": "2026-12-16"
+}

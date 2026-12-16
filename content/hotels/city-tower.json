@@ -1,0 +1,126 @@
+{
+ "id": 267760,
+ "slug": "city-tower",
+ "name": "City Tower",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Fujairah",
+  "Fudżajra"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001523597-570-428.jpg",
+ "city": "Fujairah",
+ "intro": [
+  "Hotel City Tower to czterogwiazdkowy obiekt o charakterze miejskim, zlokalizowany w ścisłym centrum handlowo-biznesowym w miejscowości Fujairah w Zjednoczonych Emiratach Arabskich. Znajduje się przy głównej ulicy Hamad Bin Abdulla Road, naprzeciwko marketu Lulu.",
+  "Obiekt jest polecany głównie klientom nastawionym na zwiedzanie, podróż służbową oraz osobom szukającym budżetowego pobytu w mieście blisko miejskiej infrastruktury. Hotel oferuje ponad 200 pokoi oraz zaplecze rekreacyjne i gastronomiczne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum miasta Fujairah, około 2-3 km od międzynarodowego lotniska. Obiekt oddalony jest od wybrzeża o około 3-5 km, a dojazd do publicznej plaży zajmuje chwilę samochodem. Plaża nie jest prywatna ani zarządzana przez hotel."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Wysoki budynek wieżowy mieści około 220 pokoi, w tym pokoje standardowe typu King, Twin i Triple oraz studia i apartamenty z aneksami kuchennymi wyposażonymi w lodówkę i kuchenkę. Każdy pokój posiada klimatyzację, telewizor, zestaw do parzenia kawy i herbaty, żelazko oraz łazienkę z wanną lub prysznicem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 baseny zewnętrzne oraz basen kryty, a także strefa wellness obejmująca saunę, łaźnię parową i jacuzzi. Na terenie obiektu nie ma aquaparku ani zjeżdżalni wodnych. Goście mogą korzystać także z siłowni i klubów zdrowia oddzielnych dla kobiet i mężczyzn."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie hotelu działa kilka restauracji, kawiarnie, bary, lounges oraz klub nocny. W zależności od oferty biura podróży dostępne są pakiety ze śniadaniami lub innymi opcjami posiłków. Obiekt zapewnia również bezpłatne Wi-Fi na swoim terenie."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena pobytu",
+  "Dogodna lokalizacja w ścisłym centrum",
+  "Przestrzenne pokoje i apartamenty",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Starsze, miejscami przestarzałe wyposażenie pokoi",
+  "Brak bezpośredniego dostępu do plaży",
+  "Dojazd do plaży zajmuje kilka minut samochodem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża publiczna znajduje się w odległości około 3-5 km od hotelu, a dojazd do niej zajmuje chwilę samochodem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel oddalony jest o około 2-3 km od międzynarodowego lotniska w Fujairah."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, oferuje natomiast baseny zewnętrzne oraz basen kryty."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel ma charakter miejski i jest polecany głównie osobom nastawionym na zwiedzanie lub podróż służbową, choć przestronne pokoje i studia z aneksem kuchennym mogą ułatwić pobyt."
+  }
+ ],
+ "address": "Hamad Bin Abdulla Road, Fujairah, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 2.5,
+ "airportName": "Fujairah International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Sauna",
+  "Łaźnia parowa",
+  "Jacuzzi",
+  "Siłownia",
+  "Strefa spa"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Fujairah City Center",
+ "bars": 3,
+ "beachDistanceM": 4000,
+ "beachType": "publiczna",
+ "centerKm": 0,
+ "goodFor": [
+  "zwiedzanie",
+  "podróż służbowa",
+  "pobyt budżetowy"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokój standardowy King",
+  "Pokój standardowy Twin",
+  "Pokój standardowy Triple",
+  "Studia i apartamenty z aneksem kuchennym"
+ ],
+ "rooms": 220,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.122671,
+  "lon": 56.3247855,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "maptons.com",
+  "google.ie",
+  "expedia.com",
+  "google.com.ng",
+  "almosafer.com",
+  "allhotelsfujairah.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-16"
+}

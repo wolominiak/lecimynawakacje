@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:ohtels villa romana",
+ "slug": "ohtels-villa-romana",
+ "name": "Ohtels Villa Romana",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Dorada",
+  "Salou"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-dorada/salou/ohtels-villa-romana-pl/6520/5d168f486301a25f41036-244.jpg",
+ "city": "Salou",
+ "intro": [
+  "Ohtels Villa Romana to czterogwiazdkowy hotel położony w miejscowości Salou na Costa Dorada w Hiszpanii. Obiekt oferuje około 430 pokoi usytuowanych w głównym budynku hotelowym, które przeszły duży remont przed sezonem 2025 r.",
+  "Hotel ma charakter przyjazny rodzinom z dziećmi oraz parami szukającymi wypoczynku blisko lokalnych atrakcji, w tym parku rozrywki PortAventura World. Obiekt znajduje się około 1 km od centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony od publicznej, piaszczystej plaży Platja de Llevant o około 800-1000 metrów, co zajmuje pieszo około 10-15 minut. Najbliższe lotnisko w Reus leży w odległości 10-12 km, a dojazd samochodem zajmuje około 20 minut. Odległość od centrum Salou wynosi około 1 km, a w pobliżu znajduje się także park rozrywki PortAventura World."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje pokojami standardowymi i rodzinnymi w głównym budynku. Każdy pokój wyposażony jest w klimatyzację, łazienkę, telewizor z kanałami satelitarnymi, minibar, sejf oraz prywatny balkon. Pokoje przeszły duży remont przed sezonem 2025 r."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest główna restauracja bufetowa serwująca dania kuchni śródziemnomorskiej z pokazami gotowania na żywo (show cooking). Na terenie obiektu działają również bar wewnętrzny oraz bar przy basenie i kawiarnia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się basen odkryty oraz basen kryty, który jest podgrzewany sezonowo. Goście mogą korzystać ze strefy spa z sauną, jacuzzi i łaźnią turecką, a także z siłowni, bilarda i tenisa stołowego. W miejscach ogólnodostępnych oraz w pokojach dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano zjeżdżalnie wodne i mini aquapark, dedykowaną strefę oraz mini klub. W ofercie hotelu znajdują się również dzienne i wieczorne animacje przeznaczone zarówno dla dzieci, jak i dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Smaczne i urozmaicone posiłki w formie bufetu",
+  "Wysoki standard czystości",
+  "Świetne zaplecze basenowe i atrakcje dla dzieci",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Spora odległość od plaży",
+  "Tłok i walka o leżaki przy basenie w sezonie letnim",
+  "Słaba dźwiękoszczelność pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 800-1000 metrów, co zajmuje pieszo około 10-15 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Reus (REU), oddalony o około 10-12 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Tak, na terenie hotelu znajdują się zjeżdżalnie wodne i mini aquapark dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje mini klub, strefę dla dzieci, zjeżdżalnie oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Avinguda dels Països Catalans, 9, 43840 Salou, Tarragona",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Port lotniczy Reus",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "Mini aquapark",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Mini klub",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Costa Dorada",
+ "bars": 2,
+ "beachDistanceM": 900,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2025,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne"
+ ],
+ "rooms": 430,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "travelrepublic.co.uk",
+  "trivago.ie",
+  "easemytrip.com",
+  "booking.com",
+  "ohtels.es",
+  "hotel-ds.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-16"
+}

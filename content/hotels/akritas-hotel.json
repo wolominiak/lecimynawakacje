@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:akritas hotel",
+ "slug": "akritas-hotel",
+ "name": "Akritas Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Pefkochori"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/pefkochori/akritas-hotel-pl/9183/206340001490e1744a50f-244.jpg",
+ "city": "Pefkochori",
+ "intro": [
+  "Akritas Hotel to kameralny, trzygwiazdkowy obiekt położony w miejscowości Pefkochori na półwyspie Kassandra w regionie Chalkidiki. Hotel otoczony jest ogrodem z trawnikiem i oferuje około 44 jednostki mieszkalne, co zapewnia spokojną atmosferę podczas wypoczynku.",
+  "Obiekt znajduje się w dogodnej lokalizacji blisko centrum rozrywkowego i zatoki. Jest to propozycja polecana dla par oraz rodzin z dziećmi, które szukają wypoczynku w pobliżu miejskiej infrastruktury, ale cenią sobie kameralny charakter miejsca."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 250-300 metrów od ścisłego centrum miejscowości Pefkochori. Do publicznej, piaszczystej plaży można dojść w około 5-7 minut spacerem. Leżaki i parasole przy plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, trzosobowe oraz apartamenty rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z prysznicem lub wanną oraz suszarką do włosów, a także lodówkę, czajnik elektryczny i balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen ze słodką wodą oraz wydzielona sekcja dla dzieci. Hotel nie posiada basenów krytych, podgrzewanych ani aquaparku. Na terenie obiektu nie ma także profesjonalnego spa, siłowni, mini klubu ani animacji."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W ofercie obiektu dostępne jest wyżywienie w opcji ze śniadaniami w formie bufetu. Do dyspozycji gości jest również bar przy basenie, w którym można zamówić napoje, koktajle oraz przekąski."
+  }
+ ],
+ "pros": [
+  "Czystość i zadbany teren zielony",
+  "Bardzo miła obsługa",
+  "Bliskość centrum i plaży przy zachowaniu ciszy",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Brak wyżywienia All Inclusive",
+  "Skromniejsze zaplecze rekreacyjne bez siłowni i spa",
+  "Brak animacji oraz mini klubu dla dzieci",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na piaszczystą plażę zajmuje około 5-7 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy Saloniki oddalony jest o około 95-100 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i posiada brodzik, jednak nie oferuje animacji ani mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa internet Wi-Fi?",
+   "a": "Tak, bezpłatny internet Wi-Fi jest dostępny dla gości."
+  }
+ ],
+ "address": "Pefkochori 1, Kassandra, 63085 Chalkidiki",
+ "adultsOnly": false,
+ "airportKm": 97.5,
+ "airportName": "Port lotniczy Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "bar przy basenie",
+  "ogród",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra",
+ "bars": 1,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Double Room",
+  "Triple Room",
+  "Family Apartment"
+ ],
+ "rooms": 44,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9862369,
+  "lon": 23.6171461,
+  "src": "osm"
+ },
+ "sources": [
+  "akritashotel.eu",
+  "expedia.com",
+  "planetofhotels.com",
+  "lastminute.com",
+  "booking.com",
+  "reserve-online.net",
+  "thomascook.com",
+  "discovergreece.com"
+ ],
+ "updated": "2026-12-16"
+}

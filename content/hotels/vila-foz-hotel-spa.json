@@ -1,0 +1,126 @@
+{
+ "id": "x:portugalia:vila foz hotel and spa",
+ "slug": "vila-foz-hotel-spa",
+ "name": "Vila Foz Hotel & Spa",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Porto i okolice",
+  "Porto"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/porto-a-okoli/porto/vila-foz-hotel-a-spa/9fc94f0042627d0072b5c.jpg",
+ "city": "Porto",
+ "intro": [
+  "Vila Foz Hotel & Spa to elegancki, pięciogwiazdkowy obiekt położony w Portugalii, w Porto, tuż przy malowniczej nadmorskiej promenadzie w dzielnicy Foz do Douro. Hotel znajduje się naprzeciwko Oceanu Atlantyckiego i publicznej plaży Homem do Leme, oferując gościom unikalne połączenie XIX-wiecznej architektury pałacowej z nowoczesnym designem.",
+  "Obiekt jest dedykowany przede wszystkim dla par oraz osób poszukujących luksusu, spokoju i wysokiej jakości doznań kulinarnych z dala od zgiełku ścisłego centrum miasta. To doskonałe miejsce na relaks w otoczeniu nadmorskiej przyrody i wyrafinowanego komfortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Foz do Douro, naprzeciwko Oceanu Atlantyckiego. Do publicznej, piaszczystej plaży Homem do Leme można dojść w kilka minut, przechodząc przez nadmorską aleję. Plaża nie jest własnością hotelu i brak jest informacji o dedykowanych leżakach bezpośrednio na piasku."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 62 do 68 pokoi oraz apartamentów zlokalizowanych w historycznym budynku pałacowym oraz nowoczesnym skrzydle. Do dyspozycji gości są pokoje typów Onice, Manor House czy Vila Foz Suite. W każdym pokoju znajduje się klimatyzacja, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty, szlafroki oraz kabina prysznicowa typu walk-in."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają dwie restauracje, w tym restauracja fine dining wyróżniona gwiazdką Michelin oraz restauracja Flor de Lis, a także bary. W ofercie nie ma formuły All Inclusive, a standardowo w cenę wliczone są śniadania serwowane w formie bufetu i a la carte."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z krytego, podgrzewanego basenu znajdującego się w strefie spa oraz z siłowni i klubu fitness. W obiekcie nie ma aquaparku, zjeżdżalni, animacji ani mini klubu dla dzieci. Strefa wellness oferuje również saunę, łaźnię parową, kąpiel lodową oraz zabiegi."
+  }
+ ],
+ "pros": [
+  "Unikalne połączenie historycznej architektury z nowoczesnym designem",
+  "Wyśmienita kuchnia, w tym restauracja z gwiazdką Michelin",
+  "Spokojna nadmorska lokalizacja naprzeciwko oceanu",
+  "Wysoka jakość obsługi i bogata strefa spa"
+ ],
+ "cons": [
+  "Oddalenie od ścisłego historycznego centrum Porto",
+  "Plaża jest publiczna i brak hotelowych leżaków na piasku",
+  "Wyższa półka cenowa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Homem do Leme znajduje się zaledwie kilka minut spacerem od hotelu, po przejściu przez nadmorską aleję."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Porto?",
+   "a": "Odległość od portu lotniczego Porto-Francisco Sa Carneiro wynosi około 11 do 12,2 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla najmłodszych, takich jak mini klub czy animacje, i jest polecany przede wszystkim dla par oraz dorosłych gości."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenida de Montevideu 236, 4150-516 Porto",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Porto-Francisco Sa Carneiro",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Basen kryty",
+  "Siłownia",
+  "Restauracje",
+  "Bary",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Foz do Douro",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "ludzie szukający luksusu",
+  "miłośnicy dobrej kuchni"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 2,
+ "roomTypes": [
+  "Onice",
+  "Manor House",
+  "Vila Foz Suite"
+ ],
+ "rooms": 65,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.159,
+  "lon": -8.6812,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "vilafozhotel.pt",
+  "mrandmrssmith.com",
+  "trip.com",
+  "travelweekly.com",
+  "travellermade.com",
+  "hotelplanner.com",
+  "ccircle.cc"
+ ],
+ "updated": "2026-12-16"
+}

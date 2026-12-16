@@ -1,0 +1,124 @@
+{
+ "id": 79031,
+ "slug": "mandarin-oriental-jumeira",
+ "name": "Mandarin Oriental Jumeira",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/mandarin-oriental-jumeira-teren-hotelu-plaza-basen-1684741150-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Mandarin Oriental Jumeira w Dubaju to luksusowy pięciogwiazdkowy hotel położony bezpośrednio przy prywatnej piaszczystej plaży w prestiżowej dzielnicy Jumeirah 1. Obiekt charakteryzuje się nowoczesną niską zabudową oraz elegancką architekturą miejską.",
+  "Hotel oferuje spokojną i kameralną atmosferę nastawioną na relaks. Jest polecany szczególnie dla par szukających romantycznego wypoczynku oraz zamożniejszych rodzin z dziećmi, które cenią wysoką jakość obsługi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Dubaju w dzielnicy Jumeirah 1, bezpośrednio przy prywatnej plaży piaszczystej nad Zatoką Perską. Dojazd z międzynarodowego lotniska w Dubaju zajmuje około 20 minut samochodem, a do ścisłego centrum jest około 10-15 minut jazdy. Goście mają do dyspozycji bezpłatne leżaki, parasole, ręczniki oraz prywatne kabiny plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje ponad 250 pokojami i apartamentami w nowoczesnych wnętrzach. W ofercie znajdują się między innymi pokoje typu Deluxe, Premier Seaview, różnorodne suity oraz ekskluzywne wille. Każdy pokój wyposażony jest w klimatyzację, telewizor, ekspres do kawy, minibar, sejf, marmurową łazienkę oraz prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka cenionych restauracji i barów, w tym nagrodzona gwiazdką Michelin restauracja portugalska Tasca, japoński steakhouse Netsu, restauracja śródziemnomorska The Bay, lounge oraz cukiernia. Obiekt nie posiada standardowej oferty all inclusive, a rezerwacje opierają się zazwyczaj na śniadaniach lub częściowym wyżywieniu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Kompleks basenowy obejmuje baseny zewnętrzne, w tym basen typu infinity oraz baseny z widokiem na Zatokę, które są podgrzewane w sezonie zimowym. W hotelu nie ma zjeżdżalni ani aquaparku. Do dyspozycji gości jest luksusowe spa o powierzchni ok. 2000 m2 z hammamem i strefami wodnymi oraz nowoczesne centrum fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano klub dla dzieci pod nazwą Little Nomads. Hotel nie prowadzi masowych animacji, stawiając na kameralny i spokojny charakter wypoczynku dla rodzin."
+  }
+ ],
+ "pros": [
+  "Doskonała, bezpośrednia lokalizacja przy prywatnej plaży",
+  "Wybitna kuchnia w cenionych restauracjach, w tym nagrodzonych gwiazdką Michelin",
+  "Luksusowe spa o powierzchni 2000 m2 z bogatą ofertą zabiegową",
+  "Nowoczesny design i wysoki standard obsługi"
+ ],
+ "cons": [
+  "Bardzo wysokie ceny usług dodatkowych i noclegów",
+  "Brak standardowej oferty all inclusive",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy prywatnej plaży piaszczystej."
+  },
+  {
+   "q": "Jak dojechać z najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich klub Little Nomads, zachowując jednocześnie spokojny charakter."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Jumeirah Beach Road, Jumeirah 1, PO Box 62092, Dubaj, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny zewnętrzne",
+  "Basen infinity",
+  "Spa",
+  "Centrum fitness",
+  "Restauracje",
+  "Bary",
+  "Klub dla dzieci",
+  "Bezpłatne Wi-Fi",
+  "Hammam"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Jumeirah 1",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 12.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "ludzie szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2019,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Deluxe",
+  "Premier Seaview",
+  "Suity",
+  "Wille"
+ ],
+ "rooms": 253,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.216972,
+  "lon": 55.2506577,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-16"
+}

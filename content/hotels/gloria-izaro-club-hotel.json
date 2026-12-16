@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:gloria izaro club hotel",
+ "slug": "gloria-izaro-club-hotel",
+ "name": "Gloria Izaro Club Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Puerto del Carmen"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/puerto-del-carmen/gloria-izaro-club-hotel/5342/3106fffe5844b478437d4-244.jpg",
+ "city": "Puerto del Carmen",
+ "intro": [
+  "Gloria Izaro Club Hotel to czterogwiazdkowy aparthotel położony w miejscowości Puerto del Carmen na Lanzarote w Hiszpanii. Obiekt usytuowany jest w dzielnicy Stare Miasto, niedaleko centrum oraz centrum handlowego Biosfera Plaza. Cały kompleks wyróżnia się białą architekturą przypominającą tradycyjną wioskę turystyczną.",
+  "Hotel jest polecany głównie dla par oraz rodzin z dziećmi, które szukają spokojniejszego wypoczynku. Oferuje on komfortowe apartamenty z aneksami kuchennymi, baseny oraz zaplecze rekreacyjne dostosowane do potrzeb zarówno dorosłych, jak i najmłodszych gości."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 800 metrów od publicznej, piaszczystej plaży Playa Chica, która jest położona w urokliwej zatoce. Droga na plażę oraz powrót wymagają dłuższego spaceru w dół i pod górę ze względu na lokalne ukształtowanie terenu. Najbliższe lotnisko na Lanzarote oddalone jest o około 10 do 12 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje apartamenty z jedną lub dwiema sypialniami oraz oddzielnym salonem. W każdym pokoju znajduje się klimatyzacja, telewizor z płaskim ekranem, sejf, łazienka z prysznicem i suszarką do włosów oraz balkon lub taras. Goście mają do dyspozycji także aneks kuchenny wyposażony w lodówkę, kuchenkę mikrofalową, płytę grzewczą oraz naczynia."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, która serwuje posiłki w formie bufetu, organizuje gotowanie na żywo oraz tematyczne kolacje. Do dyspozycji gości są również bar przy basenie oraz bar typu chill-out. Dostępne opcje wyżywienia to all inclusive lub wyżywienie częściowe obejmujące śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny z wydzieloną częścią dla dzieci, przy czym część basenów bywa podgrzewana w sezonie zimowym. Hotel nie posiada zjeżdżalni ani aquaparku. Na terenie obiektu można korzystać z kącika fitness, siłowni, kortu wielofunkcyjnego oraz tenisa stołowego, a także z dzienne i wieczorne animacje, w tym muzyki na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych gościach przygotowano wydzieloną część w basenie zewnętrznym, mini klub oraz plac zabaw. W ramach programu rozrywkowego organizowane są również animacje oraz minidisco. Dzięki temu rodziny z dziećmi znajdą tu odpowiednie warunki do spędzania czasu."
+  }
+ ],
+ "pros": [
+  "Czystość na terenie całego obiektu",
+  "Smaczne i urozmaicone posiłki",
+  "Miła i pomocna obsługa",
+  "Dobre wyposażenie apartamentów z aneksami kuchennymi",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Odległość od plaży wynosząca około 800 metrów",
+  "Spacer na plażę wymaga pokonania drogi w dół i pod górę",
+  "Płatne leżaki i ręczniki na publicznej plaży",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży Playa Chica wynosi około 800 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Lanzarote wynosi około 10-12 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, ale oferuje basen zewnętrzny z częścią dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje dla nich plac zabaw, mini klub, brodzik oraz animacje i minidisco."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Las Salinas 9, 35508 Tías, Lanzarote, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port lotniczy Lanzarote",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "siłownia",
+  "restauracja",
+  "bary",
+  "mini klub",
+  "plac zabaw",
+  "kort wielofunkcyjny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Stare Miasto (Old Town)",
+ "bars": 2,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2013,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament z 1 sypialnią i salonem",
+  "Apartament z 2 sypialniami i salonem"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.9251326,
+  "lon": -13.6704604,
+  "src": "osm"
+ },
+ "sources": [
+  "onthebeach.ie",
+  "gloriapalaceth.com",
+  "hrs.com",
+  "mapcarta.com",
+  "thomascook.com",
+  "google.com",
+  "wanderlog.com",
+  "budgettravel.ie"
+ ],
+ "updated": "2026-12-16"
+}
