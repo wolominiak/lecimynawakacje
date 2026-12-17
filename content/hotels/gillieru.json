@@ -1,0 +1,128 @@
+{
+ "id": "x:malta:gillieru",
+ "slug": "gillieru",
+ "name": "Gillieru",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Malta",
+  "Bugibba"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-malta/bugibba/gillieru/l-july-2023-53-scaled.jpg",
+ "city": "St. Paul's Bay",
+ "intro": [
+  "Hotel Gillieru położony jest w miejscowości St. Paul's Bay, w malowniczej dzielnicy Buġibba bezpośrednio nad zatoką St. Paul's Bay na Malcie. Obiekt mieści się w jednym budynku hotelowym i oferuje około 50 pokoi, co nadaje mu kameralny charakter.",
+  "Obiektywnie rzecz biorąc, hotel stanowi dobrą bazę wypadową dla par, dorosłych podróżnych oraz osób szukających spokojniejszego wypoczynku blisko lokalnych restauracji i przystanków autobusowych. Jest to również miejsce akceptujące rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy wodzie i porcie, zaledwie kilka minut spacerem od centrum turystycznego Buġibba oraz miejskich, kamienistych i betonowych platform kąpielowych. Dojazd z międzynarodowego lotniska na Malcie zajmuje niewielką odległość, ponieważ port lotniczny oddalony jest o około 20 km. W pobliżu obiektu znajduje się również komunikacja autobusowa."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden sezonowy basen zewnętrzny ze słoną wodą, który usytuowany jest na dachu lub tarasie z widokiem na zatokę. Hotel nie posiada basenu krytego, zjeżdżalni ani aquaparku. Na terenie obiektu działa strefa spa i wellness oferująca masaże, zabiegi na ciało oraz jacuzzi, a także dostępna jest siłownia."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu funkcjonuje restauracja znana między innymi z dań rybnych i kuchni lokalnej, a także bar, bar przy basenie oraz bar przekąskowy. Goście mogą korzystać zazwyczaj z wyżywienia w formule ze śniadaniami lub śniadaniami i obiadokolacjami. Hotel nie posiada w swojej ofercie klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje jednoosobowe, dwuosobowe typu Double/Twin, a także pokoje standardowe oraz z widokiem na morze. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem lub wanną, suszarką i bezpłatnym zestawem kosmetyków. Do dyspozycji gości jest także telewizor z płaskim ekranem, minibar, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Piękny widok na zatokę i port",
+  "Bliskość przystanków autobusowych i centrum Buġibba",
+  "Dostęp do strefy spa, jacuzzi i siłowni",
+  "Basen na dachu z widokiem"
+ ],
+ "cons": [
+  "Brak piaszczystej plaży bezpośrednio przy hotelu",
+  "Starszy standard niektórych elementów i umeblowania",
+  "Brak klasycznej oferty All Inclusive",
+  "Brak animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży bezpośrednio przy wodzie, a do miejskich, kamienistych i betonowych platform kąpielowych w Buġibba można dojść w kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Międzynarodowe lotnisko na Malcie w Luqa oddalone jest od hotelu o około 20 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, dostępny jest natomiast jeden sezonowy basen zewnętrzny ze słoną wodą na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada dedykowanego mini klubu ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe WiFi?",
+   "a": "Tak, darmowe WiFi jest dostępne w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "66 Church St, St Paul's Bay SPB 3256, Malta",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Międzynarodowe lotnisko na Malcie (Luqa)",
+ "amenities": [
+  "basen zewnętrzny",
+  "spa i wellness",
+  "jacuzzi",
+  "siłownia",
+  "restauracja",
+  "bary",
+  "WiFi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Buġibba",
+ "bars": 3,
+ "beachDistanceM": 300,
+ "beachType": "kamienisto-betonowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "dorosli podróżni",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe (Double/Twin)",
+  "pokoje Standard",
+  "pokoje z widokiem na morze (Sea View)"
+ ],
+ "rooms": 50,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9494586,
+  "lon": 14.4066451,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "trivago.com",
+  "hotels.com",
+  "hotelscombined.com",
+  "travelweekly.com",
+  "onthebeach.co.uk",
+  "meetings-conventions.com"
+ ],
+ "updated": "2026-12-17"
+}

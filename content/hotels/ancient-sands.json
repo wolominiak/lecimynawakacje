@@ -1,0 +1,132 @@
+{
+ "id": "x:egipt:ancient sands",
+ "slug": "ancient-sands",
+ "name": "Ancient Sands",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Hurghada",
+  "El Gouna"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-hurghada/el-gouna/ancient-sands-pl/4344/a_028-p-pool_87892457-251.jpg",
+ "city": "El Gouna",
+ "intro": [
+  "Hotel Ancient Sands położony jest w Egipcie, w malowniczym kurorcie El Gouna niedaleko Hurghady, na wzniesieniu Hilltop Village z widokiem na laguny i pole golfowe. Obiekt charakteryzuje się architekturą łączącą motywy nubijskie z modernizmem śródziemnomorskim.",
+  "Jest to spokojny obiekt polecany dla par, miłośników golfa oraz rodzin ceniących przestronne apartamenty. Oferuje on komfortowy wypoczynek z dala od miejskiego zgiełku, z łatwym dostępem do licznych udogodnień."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 35-40 km od międzynarodowego lotniska w Hurghadzie. Obiekt jest oddalony o około 3 km od piaszczystej plaży Marina Beach, na którą goście mogą dojechać bezpłatnym, cyklicznym busem w około 5 minut. Na plaży zapewniono leżaki i ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 133-140 pokoi, apartamentów i rezydencji w budynkach o charakterze tarasowym. Pokoje wyposażone są w klimatyzację, łazienkę z prysznicem lub wanną, telewizor, sejf, balkon lub taras oraz zestaw do parzenia kawy i herbaty. Wyższe kategorie posiadają także aneks kuchenny lub kuchnię."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 5 odkrytych basenów, w tym baseny typu infinity oraz 3 podgrzewane w sezonie zimowym, a także zewnętrzne jacuzzi. Goście mogą korzystać z bezpłatnej siłwni, pola golfowego tuż przy hotelu oraz zaplecza do sportów wodnych. W ofercie jest również płatne centrum spa i wellness."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu działa główna restauracja Dunes serwująca śniadania i posiłki oraz wieczorny Mint Bar i restauracja przy plaży. Dostępność formuły wyżywienia, takiej jak HB czy All Inclusive, zależy od wybranej oferty organizatora."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano plac zabaw na wolnym powietrzu. Przestronne apartamenty z kuchniami dobrze sprawdzają się podczas rodzinnych wyjazdów z dziećmi."
+  }
+ ],
+ "pros": [
+  "Piękne widoki ze wzgórza na morze i laguny",
+  "Spokojna i kameralna atmosfera",
+  "Przestronne pokoje i apartamenty z kuchniami",
+  "Bezpłatny transport busem na plażę"
+ ],
+ "cons": [
+  "Położenie z dala od plaży i konieczność dojazdu busem",
+  "Brak bezpośredniego dostępu do morza na miejscu",
+  "Brak dużego aquaparku ze zjeżdżalniami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża Marina Beach znajduje się około 3 km od hotelu, a dojazd bezpłatnym busem zajmuje około 5 minut."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Hurghadzie wynosi około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie dysponuje dużym aquaparkiem ze zjeżdżalniami, ale oferuje 5 basenów odkrytych."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz ogólnodostępnych strefach hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom, oferuje plac zabaw oraz duże apartamenty z aneksami kuchennymi."
+  }
+ ],
+ "address": "Kite Centre Road, El Gouna 84513",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Międzynarodowe lotnisko w Hurghadzie",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny odkryte",
+  "Baseny podgrzewane",
+  "Jacuzzi",
+  "Siłownia",
+  "Spa i wellness",
+  "Pole golfowe",
+  "Plac zabaw",
+  "Transport na plażę"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Hilltop Village",
+ "bars": 1,
+ "beachDistanceM": 3000,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy golfa",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 5,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje Deluxe",
+  "Apartamenty",
+  "Willowe rezydencje (1-4 sypialnie)"
+ ],
+ "rooms": 136,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.413389,
+  "lon": 33.662667,
+  "src": "web"
+ },
+ "sources": [
+  "travelweekly.com",
+  "expedia.com",
+  "elgouna.com",
+  "google.com",
+  "trip.com",
+  "booking.com",
+  "travelocity.com"
+ ],
+ "updated": "2026-12-17"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "x:malta:lure hotel and spa",
+ "slug": "lure-hotel-spa",
+ "name": "Lure Hotel & Spa",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Malta",
+  "Mellieha"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-malta/mellieha/lure-hotel-a-spa-pl/4684/5a1764558f936affd051e587c92ea6ea_terrace-244.jpg",
+ "city": "Mellieha",
+ "intro": [
+  "Lure Hotel & Spa to kameralny obiekt o charakterze butikowym, położony w północnej części Malty w miejscowości Mellieha. Hotel usytuowany jest przy głównym placu miasteczka Parish Square, stanowiąc doskonałą bazę wypadową do zwiedzania okolicy.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych i polecany przede wszystkim dla par oraz klientów poszukujących spokojnego wypoczynku w eleganckim, nowoczesnym otoczeniu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się w ścisłym centrum miejscowości Mellieha przy placu parafialnym, pod adresem 9 Misraħ il-Parroċċa. Odległość do najbliższej piaszczystej plaży w zatoce Mellieha Bay wynosi około 1,5 km, co oznacza około 4 minuty jazdy lub dłuższy spacer. Plaża w tym miejscu jest ogólnodostępna, a nie prywatna hotelowa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się zaledwie kilkanaście pokoi rozlokowanych w jednym głównym budynku. Do dyspozycji gości są pokoje typu Economy, Classic, Superior oraz luksusowe apartamenty Master Suite i Grand Suite. Standardowe wyposażenie obejmuje klimatyzację, łóżka typu king-size, telewizor, zestaw do parzenia kawy i herbaty, minibarek, sejf oraz łazienkę z prysznicem typu spa."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna The Core, która serwuje dania kuchni śródziemnomorskiej i europejskiej. Goście mogą również korzystać z baru oraz baru przy basenie zlokalizowanego na dachu. Dostępne są opcje ze śniadaniami lub bez wyżywienia, bez typowej oferty all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano dwa baseny: odkryty basen typu infinity na dachu oraz kryty basen w strefie spa. Hotelowa strefa wellness obejmuje gabinety zabiegowe, łaźnię parową oraz hammam. Obiekt nie posiada zjeżdżalni, aquaparku ani oferty animacyjnej."
+  }
+ ],
+ "pros": [
+  "Wysoki poziom czystości",
+  "Bardzo miła i pomocna obsługa",
+  "Nowoczesny design i luksusowe wyposażenie",
+  "Znakomite śniadania i basen infinity na dachu"
+ ],
+ "cons": [
+  "Ograniczenia przestrzenne i małe przestrzenie ogólnodostępne",
+  "Konieczność pokonania schodów przy wejściu do budynku",
+  "Odległość od plaży wynosi około 1,5 km"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży Mellieha Bay wynosi około 1,5 km."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczny Malta w miejscowości Luqa oddalony jest o około 22-23 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub udogodnienia dla dzieci?",
+   "a": "Nie, obiekt jest przeznaczony wyłącznie dla dorosłych i nie posiada aquaparku, zjeżdżalni ani mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "9 Misraħ il-Parroċċa, Il-Mellieħa, MLH 1072",
+ "adultsOnly": true,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Malta",
+ "amenities": [
+  "Wi-Fi",
+  "basen infinity",
+  "basen kryty",
+  "spa",
+  "hammam",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Parish Square",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Economy",
+  "Classic",
+  "Superior",
+  "Master Suite",
+  "Grand Suite"
+ ],
+ "rooms": 14,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9598386,
+  "lon": 14.3609756,
+  "src": "osm"
+ },
+ "sources": [
+  "lurehotelmalta.com",
+  "mapcarta.com",
+  "booking.com",
+  "routeyou.com",
+  "hotels.com",
+  "trip.com",
+  "kayak.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-17"
+}

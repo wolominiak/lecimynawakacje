@@ -1,0 +1,131 @@
+{
+ "id": "x:malta:grand hotel gozo",
+ "slug": "grand-hotel-gozo-gozo",
+ "name": "Grand Hotel Gozo",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Gozo",
+  "Gozo"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-gozo/gozo/grand-hotel-gozo-pl/hotel-_outdoor-pool-4.jpg",
+ "city": "Għajnsielem",
+ "intro": [
+  "Grand Hotel Gozo to tradycyjny obiekt czterogwiazdkowy położony na malowniczej wyspie Gozo na Malcie, w miejscowości Għajnsielem. Hotel usytuowany jest bezpośrednio nad zatoką i portem Mgarr Harbour, oferując gościom piękne widoki na morze oraz okolicę.",
+  "Obiekt jest dedykowany przede wszystkim dla par, osób szukających spokoju, turystów nastawionych na zwiedzanie wyspy oraz miłośników nurkowania. Dzięki swojemu kameralnemu charakterowi stanowi dobrą bazę wypadową do poznawania uroków regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Għajnsielem nad portem Mgarr Harbour, około 4-5 km od centrum stolicy wyspy, Victorias. Najbliższa mała plaża Ramla taz-Zewwieqa oddalona jest o około 400 metrów i ma charakter kamienisty oraz klifowy z betonowymi platformami do kąpieli. Obiekt nie posiada własnej plaży ani bezpłatnego serwisu plażowego."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Inland/Country View, Standard Seaview oraz Superior Seaview z balkonem lub tarasem, a także suity w wersjach Junior, Family, Grand i Presidential. Każdy pokój wyposażony jest w klimatyzację, bezpłatne Wi-Fi, telewizję satelitarną, sejf, zestaw do parzenia kawy i herbaty, minibar lub lodówkę oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działają trzy lokale gastronomiczne: główna restauracja Il-Migiarro, restauracja a la carte Level Nine oraz sezonowa restauracja grillowa na dachu Mediterranean Breeze / The Lounge Bar. Hotel nie oferuje klasycznego programu All Inclusive, a dostępne opcje wyżywienia obejmują śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen typu infinity, który jest sezonowy i czynny od kwietnia do października, oraz jeden basen kryty podgrzewany w chłodniejszych miesiącach. W obiekcie znajduje się również Elemis Spa z ograniczeniem wiekowym dla osób powyżej 18. roku życia oraz mała sala fitness. Hotel nie oferuje zjeżdżalni, aquaparku, miniklubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na port Mgarr i kanał morski",
+  "Urokliwy i spokojny klimat",
+  "Bardzo dobre śniadania",
+  "Pomocna obsługa"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do piaszczystej plaży",
+  "Brak klasycznej formy wyżywienia All Inclusive",
+  "Konieczność korzystania z transportu lub samochodu do zwiedzania wyspy",
+  "Ograniczony wybór dań ciepłych poza bufetem śniadaniowym"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od najbliższej plaży?",
+   "a": "Najbliższa mała plaża Ramla taz-Zewwieqa znajduje się około 400 metrów od hotelu i jest to wybrzeże kamieniste oraz klifowe."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko to Luqa na Malcie, oddalone o około 25-35 km, wliczając w to około 25-minutową przeprawę promową."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada miniklubu, animacji ani udogodnień typowych dla dzieci, jest skierowany głównie do par i osób dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "58 Triq Sant Antnin, Mgarr, GSM 9026, Gozo, Malta",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Luqa (MLA)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Restauracje"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mgarr",
+ "bars": null,
+ "beachDistanceM": 400,
+ "beachType": "kamienisto-klifowa",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "zwiedzanie",
+  "nurkowie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Inland/Country View",
+  "Standard Seaview",
+  "Superior Seaview",
+  "Junior Suite",
+  "Family Suite",
+  "Grand Suite",
+  "Presidential Suite"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0266081,
+  "lon": 14.2953908,
+  "src": "osm"
+ },
+ "sources": [
+  "grandhotelmalta.com",
+  "trivago.com",
+  "hotelprio.com",
+  "h-rez.com",
+  "geoview.info",
+  "travelistica.ae",
+  "travelweekly.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-17"
+}

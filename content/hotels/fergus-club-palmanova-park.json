@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:fergus club palmanova park",
+ "slug": "fergus-club-palmanova-park",
+ "name": "Fergus Club Palmanova Park",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Palma Nova"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/palma-nova/fergus-club-palmanova-park/d75623cb7c9717d47aa51c3fe7f8aa88_476324573.jpg",
+ "city": "Palmanova",
+ "intro": [
+  "Fergus Club Palmanova Park to obiekt położony w miejscowości Palmanova na Majorce, w dzielnicy Son Caliu. Hotel wyróżnia się nowoczesnym designem i jasną stylistyką po przeprowadzonych modernizacjach.",
+  "Miejscem tym interesują się głównie rodziny z dziećmi oraz pary, które szukają aktywnego wypoczynku blisko morza. Położenie w spokojniejszej okolicy ułatwia korzystanie z lokalnych atrakcji, a jednocześnie zapewnia bliskość plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości 300 do 500 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do morza. W pobliżu, około 700 metrów od obiektu, zlokalizowani są lokalne centrum oraz strefa handlowo-rozrywkowa. Dojazd na lotnisko w Palmie de Mallorca zajmuje około 25 do 30 minut, a odległość ta wynosi w przybliżeniu 25 kilometrów."
+  },
+  {
+   "title": "Baseny i rozrywka dla dzieci",
+   "text": "Do dyspozycji gości są dwa odkryte baseny ze strefą do opalania, w tym basen ze zjeżdżalniami wodnymi dla najmłodszych. Na terenie obiektu funkcjonuje miniklub Pongus Miniclub, plac zabaw oraz sala gier wideo. Całość uzupełniają regularne animacje, pokazy oraz muzyka na żywo organizowane dla całej rodziny."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu z pokazami kulinarnymi oraz z barów, w tym baru sportowego i baru przy basenie. Formuła All Inclusive zawiera główne posiłki bufetowe oraz wybrane napoje i przekąski podawane w wyznaczonych godzinach. Kuchnia opiera się na daniach międzynarodowych i śródziemnomorskich."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Oferta noclegowa obejmuje pokoje dwuosobowe oraz wyższy standard Magnus, który może posiadać prywatne jacuzzi na tarasie lub balkonie. Standardowe wyposażenie pokoi zawiera klimatyzację, łazienkę z wanną lub prysznicem, telewizor, sejf, minibar oraz balkon lub taras. W całym obiekcie zapewniono bezpłatne połączenie Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Smaczne i urozmaicone posiłki",
+  "Atrakcje dla dzieci w postaci zjeżdżalni i miniklubu",
+  "Pomocna obsługa i dbałość o czystość",
+  "Dobra lokalizacja blisko plaży i sklepów"
+ ],
+ "cons": [
+  "Kolejki w barach i restauracji w godzinach szczytu",
+  "Hałas w szczycie sezonu wynikający z rodzinnego charakteru",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 300 do 500 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od lotniska w Palmie de Mallorca wynosi około 25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Na terenie hotelu znajdują się baseny odkryte, w tym jeden ze zjeżdżalniami wodnymi i elementami wodnymi dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest silnie profilowany rodzinnie i oferuje miniklub, plac zabaw, salę gier oraz animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Carrer de Voranova 6, 07181 Palmanova, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Miniklub",
+  "Plac zabaw",
+  "Sala gier"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Son Caliu",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0.7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe/twin z możliwością dostawek",
+  "Pokoje o wyższym standardzie Magnus z prywatnym jacuzzi"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5271095,
+  "lon": 2.5423167,
+  "src": "osm"
+ },
+ "sources": [
+  "fergushotels.com",
+  "geoview.info",
+  "guestreservations.com",
+  "trip.com",
+  "expedia.com",
+  "booking.com",
+  "priceline.com"
+ ],
+ "updated": "2026-12-17"
+}

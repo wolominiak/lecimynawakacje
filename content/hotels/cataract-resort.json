@@ -1,0 +1,123 @@
+{
+ "id": 35121,
+ "slug": "cataract-resort",
+ "name": "Cataract Resort",
+ "country": "egipt",
+ "place": [
+  "Egipt",
+  "Sharm el Sheikh",
+  "Sharm El Sheikh"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/cataract-resort-basen-1511396155-570-428.jpg",
+ "city": "Szarm el-Szejk",
+ "intro": [
+  "Cataract Resort to czterogwiazdkowy hotel położony w Egipcie, w ścisłym centrum rozrywkowej dzielnicy Naama Bay w Szarm el-Szejk. Obiekt znajduje się około 300 metrów od piaszczystej plaży i zaledwie 10 kilometrów od międzynarodowego lotniska.",
+  "Kameralny hotel o niskiej, dwupiętrowej zabudowie oferuje ponad 100 pokoi otaczających strefę basenową. To propozycja budżetowa, polecana szczególnie dla par oraz osób szukających wypoczynku blisko nocnego życia i licznych sklepów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio w tętniącym życiem centrum Naama Bay, co zapewnia łatwy dostęp do sklepów i lokali rozrywkowych. Piaszczysta plaża oddalona jest o około 300 metrów i można do niej dojść spacerem. Goście mogą korzystać z łagodnego, piaszczystego wejścia do wody oraz dostępnych na miejscu leżaków i ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje ponad 100 pokojami standardowymi przeznaczonymi dla dwóch osób z możliwością dostawki. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, minibar oraz sejf. Do dyspozycji gości jest także balkon lub taras z widokiem na basen bądź hotelowy ogród."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz kilka barów, w tym bar przy basenie. Oferta wyżywienia opiera się na formule All Inclusive, która obejmuje lokalne posiłki i napoje. Wybór dań odpowiada budżetowemu charakterowi obiektu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen ze słodką wodą, który jest częściowo podgrzewany w sezonie zimowym. Na terenie obiektu znajduje się mały park wodny z trzema zjeżdżalniami oraz zaplecze sportowe obejmujące siłownię, saunę i siatkówkę plażową. Hotel zapewnia również dzienne i wieczorne animacje."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum Naama Bay blisko sklepów",
+  "Bliskość piaszczystej plaży z łagodnym wejściem do morza",
+  "Kameralna atmosfera i miła obsługa",
+  "Mały park wodny ze zjeżdżalniami na terenie"
+ ],
+ "cons": [
+  "Starsze wyposażenie i przestarzały wystrój pokoi",
+  "Skromniejszy wybór dań w restauracji",
+  "Możliwy hałas z pobliskich klubów i ulicy w nocy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300 metrów od obiektu, a dojście do niej zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel oddalony jest o około 10 kilometrów od międzynarodowego lotniska w Szarm el-Szejk."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Na terenie obiektu znajduje się mały park wodny z trzema zjeżdżalniami oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik, mini klub oraz zjeżdżelnie, choć ze względu na lokalizację w centrum imprezowym jest skierowany głównie do dorosłych i par szukających rozrywki."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, dostęp do internetu Wi-Fi jest możliwy, najczęściej w wyznaczonych miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Naama Bay, South Sinai Governorate, Egipt",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Międzynarodowy port lotniczy Szarm el-Szejk",
+ "amenities": [
+  "Basen odkryty",
+  "Zjeżdżalnie wodne",
+  "Siłownia",
+  "Sauna",
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Naama Bay",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek",
+  "fani życia nocnego"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1995,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój standardowy dwuosobowy z możliwością dostawki, klimatyzacją, łazienką i balkonem lub tarasem"
+ ],
+ "rooms": 118,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.9101546,
+  "lon": 34.324014,
+  "src": "osm"
+ },
+ "sources": [
+  "dnatatravel.com",
+  "sharm-el-sheikh.com",
+  "yandex.com",
+  "google.com",
+  "goegipt.pl",
+  "youtube.com",
+  "booking.com",
+  "wakacje.pl"
+ ],
+ "updated": "2026-12-17"
+}

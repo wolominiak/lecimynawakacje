@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:laguna park 1",
+ "slug": "laguna-park-1",
+ "name": "Laguna Park 1",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/laguna-park-1-spanelsko/e35a6_pool-v10032547.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hotel Laguna Park 1 położony jest w miejscowości Costa Adeje na Teneryfie, w dzielnicy San Eugenio. Ten skromny kompleks aparthotelowy oferuje budżetowy wypoczynek w dobrej lokalizacji blisko lokalnych atrakcji.",
+  "Obiekt jest chętnie wybierany przez rodziny z dziećmi oraz mniej wymagające pary. Dzięki dobrze wyposażonym aneksom kuchennym w pokojach sprawdzi się również u osób preferujących elastyczną formę wyżywienia."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy Avenida de los Pueblos w dzielnicy San Eugenio, około 17-19 km od lotniska Tenerife Sur. Do publicznej, piaszczystej plaży Playa de Torviscas lub Playa de Fañabé jest około 500-700 metrów, co zajmuje około 10 minut spacerem. Leżaki i parasole na plaży są płatne, a ręczniki plażowe należy zapewnić we własnym zakresie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się od 149 do 182 pokoi typu apartament, głównie z jedną sypialnią oraz salonem z rozkładaną sofą. Standardowe wyposażenie obejmuje aneks kuchenny z lodówką, kuchenką i mikrofalówką, łazienkę z prysznicem lub wanną oraz balkon lub taras. W pokojach dostępne jest także wyposażenie takie jak sejf."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny zewnętrzne, w tym basen główny oraz brodzik dla dzieci. Obiekt nie posiada basenów krytych, podgrzewanych ani zjeżdżalni, jednak w pobliżu znajdują się parki wodne Aqualand Costa Adeje oraz Siam Park. Na terenie hotelu można zagrać w bilard, tenisa stołowego oraz skorzystać z pokoju gier."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik, mini klub oraz dzienne animacje organizowane przez zespół rozrywkowy. Hotel oferuje przyjazną atmosferę dla rodzin z dziećmi, które szukają atrakcyjnej cenowo oferty w dobrej lokalizacji."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena pobytu",
+  "Dogodna lokalizacja blisko plaży i sklepów",
+  "Aneks kuchenny w każdym apartamencie",
+  "Bliskość parków wodnych"
+ ],
+ "cons": [
+  "Przestarzałe wyposażenie pokoi",
+  "Hałas z otoczenia i pobliskiej autostrady",
+  "Słaba jakość posiłków w opcji All Inclusive",
+  "Brak basenów podgrzewanych i profesjonalnej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 500-700 metrów od hotelu, a dojście na pieszo zajmuje około 10 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Port lotniczy Tenerife Sur (TFS) oddalony jest o około 17-19 km, a transfer trwa około 15-20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, ale w pobliżu znajdują się Aqualand Costa Adeje oraz Siam Park."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, mini klub oraz dzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest WiFi?",
+   "a": "Bezpłatne WiFi jest dostępne w wyznaczonych strefach ogólnodostępnych hotelu."
+  }
+ ],
+ "address": "Avenida de los Pueblos, Urb. San Eugenio 26, 38660 Adeje",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Port lotniczy Tenerife Sur (TFS)",
+ "amenities": [
+  "Baseny odkryte",
+  "Restauracja",
+  "Bar przy basenie",
+  "Mini klub",
+  "Animacje",
+  "Bilard",
+  "Tenis stołowy",
+  "Pokój gier",
+  "WiFi w ogólnodostępnych strefach"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "San Eugenio",
+ "bars": 1,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "mniej wymagające pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1986,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty z 1 sypialnią i salonem (aneks kuchenny, łazienka, balkon lub taras)"
+ ],
+ "rooms": 165,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0796872,
+  "lon": -16.7304079,
+  "src": "osm"
+ },
+ "sources": [
+  "geonames.org",
+  "lagunaparkresort.com",
+  "mapcarta.com",
+  "hrs.com",
+  "travelyalla.com",
+  "oyster.com",
+  "travelweekly.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-17"
+}

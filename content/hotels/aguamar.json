@@ -1,0 +1,133 @@
+{
+ "id": "x:hiszpania:aguamar",
+ "slug": "aguamar",
+ "name": "Aguamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Los Cristianos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/los-cristianos/aguamar-pl/7870/7acc9d021ca22657f67f8377d528d87a_1-244.jpg",
+ "city": "Los Cristianos",
+ "intro": [
+  "Hotel Aguamar mieści się w centralnej, mieszkalnej części miejscowości Los Cristianos na Teneryfie. Ten trzygwiazdkowy obiekt apartamentowy otoczony jest ogrodem i oferuje zakwaterowanie w 140 apartamentach rozmieszczonych na pięciu lub sześciu kondygnacjach.",
+  "Obiekt polecany jest przede wszystkim parom oraz rodzinom poszukującym ekonomicznego wypoczynku. Położenie blisko sklepów i rozrywek oraz możliwość samodzielnego przygotowywania posiłków sprawiają, że hotel sprawdza się podczas niezależnych wakacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 500 metrów od strefy handlowej i rozrywkowej w centrum Los Cristianos. Odległość do publicznej, piaszczystej plaży Los Cristianos wynosi około 800 do 1000 metrów, co zajmuje pieszo około 10 do 12 minut. Plaża nie jest prywatna, a leżaki, parasole oraz ręczniki plażowe są dostępne za dodatkową opłatą. Najbliższe lotnisko oddalone jest o około 17 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe oraz apartamenty z jedną lub dwiema sypialniami. Każdy apartament dysponuje salonem, balkonem lub tarasem, łazienką z wanną lub prysznicem oraz aneksem kuchennym z lodówką, kuchenką mikrofalową, tosterem i podstawowymi przyborami. Korzystanie z telewizora oraz sejfu wiąże się z dodatkową opłatą. Pokoje nie posiadają klimatyzacji."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania i kolacje oraz bar przy basenie. W ofercie dominuje formuła z własnym wyżywieniem, a także opcje ze śniadaniami lub dwoma posiłkami dziennie. Standardowa oferta nie obejmuje pakietu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze słodką wodą o nieregularnych kształtach. Obiekt nie posiada zjeżdżalni ani aquaparku. Na terenie hotelu można korzystać z minigolfa, tenisa stołowego oraz bilarda, natomiast zaplecze sportowe i wellness nie obejmuje pełnowymiarowego SPA ani siłowni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano plac zabaw. Hotel nie posiada rozbudowanego programu animacyjnego ani profesjonalnego mini klubu."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko centrum i przystani",
+  "Czystość i miła obsługa",
+  "Dostęp do aneksu kuchennego w apartamentach",
+  "Spokojna atmosfera wokół basenu"
+ ],
+ "cons": [
+  "Brak klimatyzacji w pokojach",
+  "Płatne Wi-Fi na terenie obiektu",
+  "Skromne i przestarzałe wyposażenie łazienek",
+  "Około 10-12 minut spacerem do plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na publiczną, piaszczystą plażę Los Cristianos zajmuje około 10-12 minut spacerem, co daje dystans około 800-1000 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port Los Rodeos / Reina Sofia (TFS), oddalony o około 17 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu znajduje się jeden odkryty basen ze słodką wodą, ale nie ma tam aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany dla rodzin szukających ekonomicznego wypoczynku, a dla dzieci przygotowano plac zabaw. Nie ma tu jednak profesjonalnego mini klubu ani rozbudowanych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne w pokojach oraz częściach wspólnych, jednak korzystanie z niego wiąże się często z dodatkową opłatą tygodniową."
+  }
+ ],
+ "address": "Calle Albani 2, 38650 Los Cristianos",
+ "adultsOnly": false,
+ "airportKm": 17,
+ "airportName": "Los Rodeos / Reina Sofia (TFS)",
+ "amenities": [
+  "Basen odkryty",
+  "Restauracja",
+  "Bar przy basenie",
+  "Plac zabaw",
+  "Minigolf",
+  "Tenis stołowy",
+  "Bilard",
+  "Wi-Fi",
+  "Strefa tylko dla dorosłych na dachu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica centralna/mieszkalna",
+ "bars": 1,
+ "beachDistanceM": 900,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "ekonomiczny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1988,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Apartamenty z 1 sypialnią z salonem, aneksem kuchennym i łazienką",
+  "Apartamenty z 2 sypialniami z salonem, aneksem kuchennym i łazienką"
+ ],
+ "rooms": 140,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.053654,
+  "lon": -16.709585,
+  "src": "web"
+ },
+ "sources": [
+  "islas.co.uk",
+  "apartamentosaguamar.com",
+  "mapy.com",
+  "google.com",
+  "expedia.co.in",
+  "hotels.com",
+  "loscristianoshotels.net",
+  "canary-islands-hotels.com"
+ ],
+ "updated": "2026-12-17"
+}

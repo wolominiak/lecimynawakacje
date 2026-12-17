@@ -1,0 +1,127 @@
+{
+ "id": "x:zjednoczone-emiraty-arabskie:hilton garden inn dubai deira",
+ "slug": "hilton-garden-inn-dubai-deira",
+ "name": "Hilton Garden Inn Dubai Deira",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "zjednoczone-emiraty-arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spojene-arabske-emiraty/oblast-dubaj/dubaj/hilton-garden-inn-dubai-deira/df5b2ac2d4393225b244.jpeg",
+ "city": "Dubaj",
+ "intro": [
+  "Hilton Garden Inn Dubai Deira to nowoczesny, czterogwiazdkowy hotel położony w historycznej dzielnicy Deira w Dubaju, przy Abu Baker Al Siddique Road. Obiekt o współczesnej zabudowie miejskiej znajduje się w centralnej części tej okolicy, zaledwie 4 km od międzynarodowego lotniska.",
+  "Hotel jest polecany głównie parom, osobom podróżującym służbowo oraz turystom nastawionym na zwiedzanie miasta. Oferuje dogodną bliskość stacji metra oraz bezpłatny transport na plażę i do wybranych centrów handlowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel nie leży bezpośrednio przy plaży. Do piaszczystej, miejskiej plaży Al Mamzar lub La Mer można dojechać w około 15 minut samochodem, a hotel zapewnia dla gości bezpłatny shuttle bus. Obiekt dzieli około 4 km od międzynarodowego lotniska w Dubaju."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są nowocześnie urządzone pokoje typu Standard (King lub Twin), a także pokoje rodzinne i przystosowane dla osób z niepełnosprawnościami. W każdym z nich znajduje się klimatyzacja, telewizor, zestaw do parzenia kawy i herbaty, biurko z ergonomicznym krzesłem, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna The Garden Grille, która serwuje dania kuchni międzynarodowej oraz lokalnej. Dostępne są opcje wyżywienia obejmujące między innymi śniadania lub posiłki serwowane w formie bufetu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu usytuowanego na dachu, który posiada regulowaną temperaturę wody oraz widok na miasto. Hotel oferuje również całodobową siłownię. Obiekt nie dysponuje aquaparkiem, zjeżdżalniami ani strefą animacji."
+  },
+  {
+   "title": "Dla kogo",
+   "text": "Hotel dobrze sprawdza się w przypadku par, osób podróżujących w celach biznesowych oraz turystów szukających bazy wypadowej do zwiedzania Dubaju. Obiekt nie jest skierowany wyłącznie do dorosłych, jednak nie posiada specjalnych udogodnień ani mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Bliskość stacji metra Al Rigga",
+  "Bezpłatne transfery na plażę i do centrów handlowych",
+  "Basen na dachu z widokiem na miasto"
+ ],
+ "cons": [
+  "Ruchliwa okolica z dużym natężeniem ruchu drogowego",
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak zjeżdżalni, aquaparku i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do publicznej plaży Al Mamzar lub La Mer jest około 15 minut jazdy samochodem. Hotel zapewnia dla gości bezpłatny transport typu shuttle bus."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 4 km, a dojazd zajmuje około 10 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych. Na dachu znajduje się jeden basen zewnętrzny z regulowaną temperaturą wody."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnej strefy dla dzieci, dlatego nie jest typowym obiektem nastawionym na najmłodszych, choć dostępne są pokoje rodzinne."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Abu Baker Al Siddique Road, Deira, Dubaj, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 4,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen na dachu",
+  "Transfer na plażę",
+  "Zaplecze biznesowe"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Deira",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje typu Standard (King/Twin)",
+  "Pokoje rodzinne",
+  "Pokoje przystosowane dla osób z niepełnosprawnościami"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2651178,
+  "lon": 55.3297723,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelsone.com",
+  "emirates.com",
+  "agoda.com",
+  "booking.com",
+  "hilton.com",
+  "kayak.com",
+  "trivago.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-17"
+}

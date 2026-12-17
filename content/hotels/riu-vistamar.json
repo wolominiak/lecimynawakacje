@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:riu vistamar",
+ "slug": "riu-vistamar",
+ "name": "Riu Vistamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Portoryko"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/puerto-rico/riu-vistamar-pl/4059/ba930f_hotel_exterior-263.JPG",
+ "city": "Puerto Rico",
+ "intro": [
+  "Hotel Riu Vistamar położony jest w miejscowości Puerto Rico na Gran Canarii. Obiekt usytuowany jest na zboczu klifu, z którego roztacza się widok na zatokę oraz oddaloną o nieco ponad kilometr plażę Playa de Amadores. Hotel oferuje bogatą formułę all inclusive dostępną przez całą dobę.",
+  "Obiekt jest chętnie wybierany przez rodziny z dziećmi oraz pary szukające wypoczynku. Dzięki licznym udogodnieniom dla najmłodszych, basenom oraz bogatemu programowi rozrywkowemu, hotel zapewnia komfortowe warunki do spędzenia urlopu na Wyspach Kanaryjskich."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na klifie w dzielnicy Puerto Rico, około 50-51 km od lotniska na Gran Canarii. Odległość do najbliższej piaszczystej plaży Playa de Amadores wynosi około 1-1,5 km. Dla gości kursuje bezpłatny autobus hotelowy, a na plaży leżaki i parasole są płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła All Inclusive obowiązuje całą dobę i obejmuje posiłki w restauracji głównej oraz tematycznych. Do dyspozycji gości są restauracje bufetowe i à la carte, w tym restauracja azjatycka i grillowa. Na terenie obiektu działa również kilka barów, w tym bar przy basenie oraz Sports Bar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa główne baseny odkryte dla dorosłych, które są podgrzewane w sezonie zimowym. Miłośnicy aktywnego wypoczynku mogą korzystać z siłowni, zajęć fitness, boiska wielofunkcyjnego oraz programu animacyjnego. W ofercie znajdują się także codzienne i wieczorne występy, muzyka na żywo oraz imprezy tematyczne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik z mini zjeżdżalniami, plac zabaw oraz klub dla dzieci RiuLand. Program animacyjny i zajęcia organizowane przez cały dzień zapewniają dzieciom rozrywkę dostosowaną do ich wieku."
+  }
+ ],
+ "pros": [
+  "Przepiękne panoramiczne widoki na ocean z terenu całego hotelu i pokoi",
+  "Smaczne i urozmaicone wyżywienie w formule all inclusive 24h",
+  "Bezpłatny autobus hotelowy kursujący na plażę",
+  "Bogaty program animacyjny dla dorosłych i dzieci",
+  "Bezpłatne WiFi w całym obiekcie"
+ ],
+ "cons": [
+  "Położenie na klifie wymagające pokonywania licznych schodów i wind",
+  "Konieczność korzystania z transportu lub spaceru, aby dotrzeć do plaży",
+  "Leżaki i parasole na publicznej plaży są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Plaża Playa de Amadores oddalona jest o około 1-1,5 km. Hotel zapewnia dla gości bezpłatny autobus kursujący na plażę."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 50-51 km."
+  },
+  {
+   "q": "Czy hotel ma aquapark lub zjeżdżalnie?",
+   "a": "Hotel dysponuje basenami dla dzieci, w tym brodzikiem z mini zjeżdżalniami."
+  },
+  {
+   "q": "Czy w hotelu jest bezpłatne WiFi?",
+   "a": "Tak, dostęp do WiFi jest bezpłatny na terenie całego hotelu i w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i oferuje miniklub, plac zabaw, brodzik ze zjeżdżalniami oraz animacje."
+  }
+ ],
+ "address": "Urbanización Puerto Rico, Av. de la Cornisa 23, 35130 Puerto Rico de Gran Canaria, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 51,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny",
+  "Zjeżdżalnie dla dzieci",
+  "Siłownia",
+  "Restauracje",
+  "Bary",
+  "Bezpłatny autobus na plażę",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Puerto Rico",
+ "bars": 4,
+ "beachDistanceM": 1250,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2003,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe z widokiem na morze",
+  "pokoje dwuosobowe z sofą i częścią dzienną",
+  "suity junior"
+ ],
+ "rooms": 475,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7883992,
+  "lon": -15.7213855,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "booking.com",
+  "riu.com",
+  "trip.com",
+  "paxnews.com",
+  "youtube.com",
+  "hotelnewsresource.com"
+ ],
+ "updated": "2026-12-17"
+}

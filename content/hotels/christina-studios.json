@@ -1,0 +1,121 @@
+{
+ "id": "x:grecja:christina studios",
+ "slug": "christina-studios",
+ "name": "Christina Studios",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Lefkada"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/lefkada/ligia/christina-studios/272_christina_studios.jpg",
+ "city": "Lygia",
+ "intro": [
+  "Christina Studios to kameralny obiekt o charakterze aparthotelu, położony w malowniczej miejscowości Lygia na greckiej wyspie Lefkada. Obiekt składa się z trzech niedużych budynków usytuowanych na zadbanym terenie, co zapewnia spokojną i domową atmosferę podczas urlopu.",
+  "Hotel jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku z dala od dużych kurortów. Bliskość lokalnych sklepów i tawern oraz kameralny charakter miejsca sprzyjają niezależnemu spędzaniu czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt jest oddalony o około 600 metrów od publicznej plaży w Lygia oraz około 600 metrów od centrum miejscowości, natomiast od miasta Lefkada dzieli go dystans 3,5 km. Plaża w okolicy ma charakter piaszczysto-żwirowy lub żwirowy, a leżaki i ręczniki plażowe dostępne są zazwyczaj we własnym zakresie i za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu studio oraz apartamenty, w tym pokoje dwuosobowe, trzyosobowe oraz z jedną sypialnią. Wszystkie pomieszczenia wyposażono w aneks kuchenny z lodówką, płytą grzewczą, czajnikiem i naczyniami, łazienkę z prysznicem, telewizor oraz balkon lub taras. Klimatyzacja oraz sejf mogą wiązać się z dodatkowymi opłatami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się bar przy basenie, w którym można zamówić napoje, przekąski oraz śniadania. Hotel nie oferuje formuły All Inclusive, a dostępna oferta wyżywienia obejmuje zazwyczaj opcję bez wyżywienia, ze śniadaniami lub możliwość samodzielnego przygotowywania posiłków w aneksie kuchennym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu ze słodką wodą, przy którym wydzielono osobną część dla dzieci. Obiekt nie posiada zjeżdżalni, aquaparku, siłowni, spa ani dedykowanych animacji, skupiając się na zapewnieniu warunków do spokojnego wypoczynku."
+  }
+ ],
+ "pros": [
+  "czystość i kameralna atmosfera",
+  "życzliwość i gościnność gospodarzy",
+  "spokojna okolica blisko tawern i sklepów",
+  "bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "konieczność dojścia do plaży na piechotę",
+  "dodatkowe opłaty za klimatyzację i sejf",
+  "brak bogatego zaplecza gastronomicznego na miejscu"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża w Lygia znajduje się około 600 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska Aktion w Prewezie wynosi około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany rodzinom z dziećmi, przy czym nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Lygia, Lefkada, 31100, Grecja",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Aktion w Prewezie",
+ "amenities": [
+  "basen odkryty",
+  "bar przy basenie",
+  "aneks kuchenny w pokojach",
+  "bezpłatne Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Lygia",
+ "bars": 1,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Double Room",
+  "Triple Room",
+  "One-Bedroom Apartment"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7269275,
+  "lon": 20.8616865,
+  "src": "osm"
+ },
+ "sources": [
+  "kayak.co.uk",
+  "lefkadamap.com",
+  "expedia.com",
+  "jet2holidays.com",
+  "travel-to-lefkada.com",
+  "studioschristina.gr",
+  "booking.com",
+  "lastminute.com"
+ ],
+ "updated": "2026-12-17"
+}

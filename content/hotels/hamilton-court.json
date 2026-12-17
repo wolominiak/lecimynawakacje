@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:hamilton court",
+ "slug": "hamilton-court",
+ "name": "Hamilton Court",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Minorka"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/menorca/santo-tomas/hamilton-court/imageconverter-php-8.jpeg",
+ "city": "Santo Tomás",
+ "intro": [
+  "Hamilton Court to kameralny kompleks apartamentowy o standardzie 2 gwiazdek, położony w miejscowości Santo Tomás na południowym wybrzeżu Minorki. Obiekt leży bezpośrednio przy pięknej, piaszczystej plaży i oferuje spokojną atmosferę sprzyjającą niezależnemu wypoczynkowi.",
+  "Hotel jest polecany rodzinom z dziećmi oraz parom, które szukają zakwaterowania z aneksem kuchennym w pobliżu morza. Niewielka odległość od centrum i dobrze zagospodarowany teren z ogrodami zapewniają wygodną bazę wypadową do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy szerokiej, piaszczystej plaży Santo Tomás z jasnym piaskiem. Dojście do morza zajmuje zaledwie kilka kroków. Plaża jest ogólnodostępna, a leżaki i parasole są tam płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 85 apartamentami z 1, 2 lub 3 sypialniami oraz penthouse'ami. Każdy pokój wyposażony jest w aneks kuchenny z lodówką, płytą grzewczą i naczeniami, salon z częścią jadalną oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen dla dorosłych oraz wydzielona część dla dzieci. Na terenie obiektu znajduje się również mała sala fitness oraz ogród o powierzchni 6000 metrów kwadratowych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzielony basen oraz plac zabaw. Dzięki apartamentom z aneksami kuchennymi rodzinny pobyt jest wygodny i elastyczny pod względem przygotowywania posiłków."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia lokalizacja przy pięknej plaży",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Spokojna atmosfera i zadbane ogrody",
+  "Bliskość centrum miejscowości Santo Tomás"
+ ],
+ "cons": [
+  "Przestarzałe wyposażenie w niektórych apartamentach",
+  "Płatne leżaki i parasole na plaży",
+  "Brak rozbudowanego zaplecza sportowego",
+  "Ograniczony zakres animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się tuż przy plaży Santo Tomás, w pierwszej linii brzegowej."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska Minorka w Mahón wynosi około 28-29 km, co daje około 30 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi i oferuje dla nich brodzik oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Playa De Santo Tomás, Ferrerias, 07749, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 29,
+ "airportName": "Port lotniczy Minorka - Mahón",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "plac zabaw",
+  "siłownia",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Santo Tomás",
+ "bars": 1,
+ "beachDistanceM": 10,
+ "beachType": "piaszczysta",
+ "centerKm": 0.25,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1988,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2004,
+ "restaurants": 1,
+ "roomTypes": [
+  "apartament z 1 sypialnią i aneksem kuchennym",
+  "apartament z 2 sypialniami i aneksem kuchennym",
+  "apartament z 3 sypialniami i aneksem kuchennym",
+  "penthouse"
+ ],
+ "rooms": 85,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9146896,
+  "lon": 4.0426279,
+  "src": "osm"
+ },
+ "sources": [
+  "hamiltoncourt.com",
+  "onthebeach.co.uk",
+  "trip.com",
+  "reserving.com",
+  "hotels.com",
+  "hotels-menorca.com",
+  "expedia.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-17"
+}

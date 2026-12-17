@@ -1,0 +1,129 @@
+{
+ "id": 757,
+ "slug": "canifor",
+ "name": "Canifor",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Paul's Bay"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/canifor-basen-obiekt-1642934013-570-428.jpg",
+ "city": "St. Paul's Bay",
+ "intro": [
+  "Hotel Canifor położony jest w miejscowości St. Paul's Bay, a dokładniej w jej turystycznej dzielnicy Qawra na Malcie. Obiekt znajduje się w samym centrum okolicy bogatej w sklepy i przystanki autobusowe, co czyni go doskonałą bazą wypadową.",
+  "Ten czterogwiazdkowy hotel oferuje zwarty budynek z około 170 pokojami. Obiekt jest polecany przede wszystkim dla par oraz osób poszukujących budżetowego wypoczynku, które planują zwiedzanie wyspy i cenią dogodną lokalizację."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum dzielnicy turystycznej Qawra i Bugibba. Odległość do najbliższej ogólnodostępnej plaży wynosi około 150 metrów, co pozwala na kilkuminutowy spacer w stronę nadmorskiej promenady. Plaża w okolicy jest głównie kamienista i skalista, a leżaki oraz parasole są tam płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się około 170-172 pokoi jedno-, dwu-, trzy- oraz czteroosobowych z balkonami. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, telewizor oraz telefon. Korzystanie z sejfu oraz małej lodówki czy minibaru wiąże się zazwyczaj z dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu lub wybranych dań, kawiarnia Café Au Lait oraz bar The Oak Tree Lounge Bar. Dostępna formuła All Inclusive obejmuje podstawowe posiłki oraz wybrane lokalne napoje i przekąski serwowane w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się odkryte baseny z sekcjami dla dzieci oraz basen kryty, który jest podgrzewany w chłodniejszych miesiącach. Goście mogą korzystać także z sauny, jacuzzi, wanny z hydromasażem, tarasu na dachu oraz małej sali fitness. W ofercie hotelu pojawiają się okazjonalne animacje, pokazy filmowe lub muzyka na żywo."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena i budżetowy charakter",
+  "Dobra lokalizacja blisko promenady i sklepów",
+  "Bliskość przystanków autobusowych",
+  "Basen kryty podgrzewany zimą"
+ ],
+ "cons": [
+  "Starsze wyposażenie pokoi wymagające odświeżenia",
+  "Słaba izolacja akustyczna",
+  "Dodatkowe opłaty za sejf czy pilot do TV",
+  "Plaża skalista/kamienista z płatnymi leżakami"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel dzieli około 150 metrów (kilkuminutowy spacer) od nadmorskiej promenady i lokalnych plaż."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Malta (MLA) w Luqa wynosi około 12-20 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, oferuje natomiast baseny odkryte i kryte."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada brodziki dla dzieci, jednak brak tu dedykowanego mini klubu, a sam obiekt jest polecany głównie parom i turystom nastawionym na zwiedzanie."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w wyznaczonych obszarach lub pokojach."
+  }
+ ],
+ "address": "Triq In-Nakkri (Nakkri St), St. Paul's Bay / Qawra, SPB 05, Malta",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "Sauna",
+  "Jacuzzi",
+  "Siłownia",
+  "WiFi",
+  "Taras na dachu",
+  "Pokój gier"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Qawra",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek",
+  "baza wypadowa"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe",
+  "pokoje trzyosobowe",
+  "pokoje czteroosobowe"
+ ],
+ "rooms": 171,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9550254,
+  "lon": 14.4213381,
+  "src": "osm"
+ },
+ "sources": [
+  "europe-places.com",
+  "mapcarta.com",
+  "expedia.co.uk",
+  "guestreservations.com",
+  "trivago.com",
+  "travelistica.ae",
+  "217.71.178",
+  "onthebeach.ie"
+ ],
+ "updated": "2026-12-17"
+}

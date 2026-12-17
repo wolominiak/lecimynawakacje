@@ -1,0 +1,132 @@
+{
+ "id": "x:malta:intercontinental",
+ "slug": "intercontinental",
+ "name": "Intercontinental",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Malta",
+  "St. Julianie"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-malta/st-julians/intercontinental-pl/5491/-malta-outdoor-pool-244.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Intercontinental mieści się w miejscowości St. Julian's na Malcie, bezpośrednio w rozrywkowej dzielnicy Paceville przy zatoce St. George's Bay. Obiekt otoczony jest zadrzewionymi ogrodami i oferuje wysoki standard luksusowego wypoczynku miejskiego.",
+  "Obiekt jest odpowiedni dla par, osób szukających rozrywki oraz klientów biznesowych. Hotel przyjmuje również rodziny z dziećmi, choć posiada także strefy dedykowane wyłącznie dorosłym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum rozrywkowym St. Julian's, około 7 km od stolicy kraju, Valletty. Publiczna, piaszczysta plaża St. George's Bay położona jest około 200 metrów od obiektu i posiada wydzieloną prywatną część klubową. Na plaży dostępne są leżaki oraz ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Wysoki, 15-piętrowy budynek główny mieści około 481 pokoi. Do dyspozycji gości są pokoje klasyczne, Deluxe, Club oraz ekskluzywne suity Highline. Każdy pokój wyposażony jest w balkon lub taras, klimatyzację, telewizor, minibar, zestaw do parzenia kawy i herbaty, sejf, żelazko oraz łazienkę z wanną i prysznicem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się zewnętrzny basen w stylu laguny o długości około 47 metrów oraz kryty basen w strefie wellness. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Do dyspozycji gości jest także luksusowe spa, w pełni wyposażona siłownia oraz kort do squasha."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa kilka restauracji, w tym restauracje sezonowe oraz rooftop SkyBeach, a także bary. Formuła All Inclusive nie jest standardową opcją w ofercie obiektu, a najczęściej wybierane są pakiety ze śniadaniami lub śniadaniami z obiadokolacją."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano dedykowaną strefę oraz miniklub Planet Trekkers, przeznaczony dla dzieci w wieku od 4 do 12 lat. W hotelu organizowane są również okazjonalne animacje dzienne i wieczorne."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum rozrywkowym",
+  "Wysoki standard obsługi",
+  "Basen zewnętrzny w stylu laguny",
+  "Bogate zaplecze sportowe i rekreacyjne"
+ ],
+ "cons": [
+  "Hałas z otaczających klubów nocnych",
+  "Widok na okoliczne place budowy",
+  "Brak standardowej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 200 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi około 10-11 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich miniklub oraz strefę dziecięcą."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Triq San Ġorġ, St. Julian's STJ 3310",
+ "adultsOnly": false,
+ "airportKm": 10.5,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Centrum spa",
+  "Siłownia",
+  "Kort do squasha",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Miniklub",
+  "Klub plażowy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Paceville, St. George's Bay",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "klienci biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2003,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje klasyczne (Classic)",
+  "pokoje Deluxe",
+  "pokoje Club",
+  "suity Highline"
+ ],
+ "rooms": 481,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9235418,
+  "lon": 14.488087,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "geoview.info",
+  "expedia.com",
+  "geonames.org",
+  "travelweekly.com",
+  "com-malta.com",
+  "onthebeach.co.uk",
+  "hotelplanner.com"
+ ],
+ "updated": "2026-12-17"
+}

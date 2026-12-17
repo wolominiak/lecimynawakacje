@@ -1,0 +1,125 @@
+{
+ "id": "x:malta:66 saint paul s",
+ "slug": "66-saint-paul-s",
+ "name": "66 Saint Paul's",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Malta",
+  "Valletta"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-malta/valleta/66-saint-pauls/7860/d7a71c586b94144d4aaa8-244.jpg",
+ "city": "Valletta",
+ "intro": [
+  "66 Saint Paul's to kameralny, czterogwiazdkowy hotel zlokalizowany w historycznym starym mieście Valletty na Malcie. Obiekt mieści się w odrestaurowanym XVII-wiecznym pałacu, łącząc zabytkową architekturę z nowoczesnym komfortem.",
+  "Hotel jest polecany dla par oraz osób, które szukają bazy wypadowej do zwiedzania wyspy i cenią sobie wypoczynek o wysokim standardzie. Dzięki swojej lokalizacji w ścisłym centrum stanowi doskonały wybór dla miłośników historii."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się pod adresem 66 St. Paul's Street w Valletcie, w pobliżu Wielkiego Portu (Grand Harbour). Port lotniczy Malta w Luqa oddalony jest o około 8 do 10 kilometrów. Obiekt nie posiada bezpośredniego dostępu do typowej plaży nadmorskiej."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 18 indywidualnie zaprojektowanych pokoi i apartamentów, w tym penthouse, utrzymanych w stylu klasyczno-nowoczesnym. Każdy pokój wyposażony jest w klimatyzację, minibarek, sejf, biurko oraz telewizor. Nowoczesne łazienki posiadają prysznic lub wannę oraz markowe kosmetyki."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Na dachu budynku znajduje się zewnętrzny, sezonowy basen z widokiem na okolice, przy którym przygotowano leżaki i ręczniki. W hotelu funkcjonuje również strefa spa oferująca gabinet masażu oraz zabiegi na twarz i ciało."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W ofercie gastronomicznej znajduje się kawiarnia hotelowa, bar przy basenie oraz bary typu lounge. W ofertach biur podróży wyżywienie dostępne jest najczęściej w formule ze śniadaniami."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w ścisłym centrum historycznym",
+  "Piękny design w odrestaurowanym XVII-wiecznym pałacu",
+  "Basen na dachu z leżakami",
+  "Kameralna atmosfera i miła obsługa"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Ograniczenia przestrzenne wynikające z zabytkowej struktury budynku",
+  "Brak dużego terenu rekreacyjnego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel nie ma bezpośredniego dostępu do typowej plaży nadmorskiej, ponieważ znajduje się w centrum historycznym nad Wielkim Portem."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Port lotniczy Malta w Luqa jest oddalony o około 8-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu ani animacji i jest kierowany przede wszystkim do par oraz osób szukających zwiedzania."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "66 St. Paul's Street, Valletta VLT1212",
+ "adultsOnly": null,
+ "airportKm": 9,
+ "airportName": "Port lotniczy Malta (Luqa)",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "spa",
+  "kawiarnia",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Grand Harbour",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pory",
+  "zwiedzanie",
+  "wypoczynek o wysokim standardzie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje klasyczno-nowoczesne z klimatyzacją, minibarkiem, sejfem, biurkiem i telewizorem",
+  "apartamenty",
+  "penthouse"
+ ],
+ "rooms": 18,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.8969979,
+  "lon": 14.5134684,
+  "src": "osm"
+ },
+ "sources": [
+  "michelin.com",
+  "66saintpaulsmalta.com",
+  "staytick.com",
+  "thomascook.com",
+  "booking.com",
+  "kayak.com",
+  "hotels.com",
+  "exploreo.com"
+ ],
+ "updated": "2026-12-17"
+}

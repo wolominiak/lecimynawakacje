@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:anna s house apts",
+ "slug": "anna-s-house-apts",
+ "name": "Anna's House Apts",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Georgiupolis"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/georgioupolis/annas-house-apts-pl/5995/5f08c43ee6451db75bf8b536f438e0a0_hotel-244.jpg",
+ "city": "Georgioupolis",
+ "intro": [
+  "Anna's House Apts to kameralny kompleks apartamentów, pokoi i willek otoczony zielonymi ogrodami, położony w greckiej miejscowości Georgioupolis na Krecie. Obiekt znajduje się w spokojnej, malowniczej okolicy bezpośrednio przy rzece, blisko lokalnego miasteczka. To propozycja dla osób szukających wypoczynku z dala od zgiełku.",
+  "Hotel oferuje warunki odpowiednie zarówno dla par, jak i dla rodzin z dziećmi. Goście mają do dyspozycji zadbane baseny, zaplecze rekreacyjne oraz dobrze wyposażone apartamenty z aneksami kuchennymi, co pozwala na elastyczne planowanie posiłków podczas urlopu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w spokojnej okolicy regionu Apokoronas w Chanii, około 600-700 metrów od centrum miejscowości Georgioupolis. Odległość do publicznej, piaszczystej plaży Kalyvaki wynosi około 600-800 metrów, co wymaga spaceru trwającego 9-15 minut. W obiekcie można skorzystać z dostępnych leżaków i ręczników."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajdują się pokoje superior, apartamenty z jedną lub dwiema sypialniami, w tym typu maisonette oraz wille. Każdy pokój posiada klimatyzację, telewizor satelitarny, sejf, łazienkę z prysznicem lub wanną i suszarką, a także balkon lub taras. Dodatkowo aneks kuchenny wyposażony jest w lodówkę, płytę grzewczą, przybory kuchenne, czajnik lub ekspres do kawy oraz część jadalną."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się odkryte baseny oraz wydzielona strefa wodna dla dzieci. Do dyspozycji gości oddano również siłownię, kryty basen w strefie wellness oraz kort tenisowy. Hotel nie prowadzi zorganizowanych animacji dla gości, stawiając na spokojny wypoczynek."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na miejscu działa restauracja, bar główny oraz bar przekąskowy przy basenie. Oferta gastronomiczna obejmuje między innymi śniadania, a obiekt funkcjonuje głównie w formule z wyżywieniem własnym lub częściowym. Brak tu tradycyjnego, szerokiego pakietu All Inclusive."
+  }
+ ],
+ "pros": [
+  "Spokojna i malownicza okolica blisko rzeki",
+  "Zadbany basen oraz czysta, dobrze wyposażona siłownia",
+  "Pokoje z aneksami kuchennymi i balkonami",
+  "Bliskość centrum Georgioupolis"
+ ],
+ "cons": [
+  "Dłuższy spacer na plażę (około 600-800 m)",
+  "Plaża jest ogólnodostępna, a nie hotelowa",
+  "Brak zorganizowanych animacji",
+  "Brak pełnego pakietu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży Kalyvaki wynosi około 600-800 metrów, co zajmuje około 9-15 minut spacerem."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe lotnisko znajduje się w Chanii (CHQ) w odległości około 47 km, a lotnisko w Heraklionie (HER) jest oddalone o około 106 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, dostępne są jedynie odkryte baseny oraz strefa dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje plac zabaw oraz wydzieloną strefę basenową."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Georgioupoli, 73007 Chania, Grecja",
+ "adultsOnly": false,
+ "airportKm": 47,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Siłownia",
+  "Kort tenisowy",
+  "Plac zabaw",
+  "Restauracja",
+  "Bar przekąskowy",
+  "Kryty basen"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Apokoronas",
+ "bars": 2,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje superior",
+  "apartamenty z 1 lub 2 sypialniami",
+  "wille"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "booking.com",
+  "thomascook.com",
+  "reserve-online.net",
+  "expedia.com",
+  "wego.com",
+  "annashouse.gr",
+  "guestreservations.com",
+  "tui.co.uk"
+ ],
+ "updated": "2026-12-17"
+}

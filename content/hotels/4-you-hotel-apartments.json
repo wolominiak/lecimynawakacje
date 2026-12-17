@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:4 you hotel apartments",
+ "slug": "4-you-hotel-apartments",
+ "name": "4 You Hotel Apartments",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Metamorphosi"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/metamorfosi/4-you-hotel-apartments-pl/14f1f26ef2bd6c0ec635f.jpg",
+ "city": "Metamorfosi",
+ "intro": [
+  "4 You Hotel Apartments to kameralny obiekt położony w miejscowości Metamorfosi na półwyspie Sithonia w regionie Chalkidiki w Grecji. Kompleks składa się z mniejszych budynków oferujących łącznie około 40 jednostek mieszkalnych.",
+  "Miejsce to ma spokojny charakter i jest polecane dla par oraz rodzin z dziećmi, które szukają wypoczynku w zielonej okolicy z łatwym dostępem do lokalnej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bardzo blisko centrum miejscowości Metamorfosi, zaledwie około 100 metrów od punktów usługowych. Odległość do publicznej, piaszczysto-żwirowej plaży wynosi około 150 metrów. Plaża nie jest prywatna, a na miejscu można korzystać z ręczników basenowych udostępnianych przez obiekt."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Studio o powierzchni 20-22 m2 dla maksymalnie 3 osób oraz większe Apartamenty z sypialnią i salonem o powierzchni około 34 m2 dla maksymalnie 5 osób. Każda jednostka posiada klimatyzację, telewizor LCD, łazienkę z prysznicem i suszarką, balkon lub patio oraz aneks kuchenny z lodówką i płytą grzewczą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty basen ze słodką wodą oraz otaczający go taras słoneczny. Przy basenie działa bar przekąskowy. Hotel nie dysponuje krytymi basenami, aquaparkiem, zjeżdżalniami, zapleczem SPA ani profesjonalną siłownią."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Obiekt oferuje wybrane opcje wyżywienia, takie jak śniadania, lub formułę samodzielnego przygotowywania posiłków w aneksach kuchennych. Na terenie całego kompleksu, w tym w pokojach, dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bliskość centrum miejscowości",
+  "Przestronne i zadbane pokoje z aneksami kuchennymi",
+  "Miła i pomocna obsługa",
+  "Darmowe Wi-Fi w pokojach i na terenie obiektu"
+ ],
+ "cons": [
+  "Skromniejsza plaża w samej miejscowości",
+  "Ograniczona liczba leżaków przy basenie w sezonie",
+  "Brak formuły All Inclusive w standardzie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży wynosi około 150 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższym lotniskiem jest port lotniczy w Salonikach, oddalony o około 63-81 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest chętnie odwiedzany przez rodziny z dziećmi, choć nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Metamorfosi, 63088, Grecja",
+ "adultsOnly": false,
+ "airportKm": 72,
+ "airportName": "Thessaloniki Airport",
+ "amenities": [
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Darmowe Wi-Fi",
+  "Aneks kuchenny w pokojach",
+  "Ręczniki basenowe",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sithonia, Chalkidiki",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Studio (ok. 20-22 m2, dla maks. 3 osób, aneks kuchenny)",
+  "Apartament (ok. 34 m2, sypialnia i salon, dla maks. 5 osób, aneks kuchenny)"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.229314,
+  "lon": 23.604979,
+  "src": "web"
+ },
+ "sources": [
+  "4-you.gr",
+  "e-travel.com.gr",
+  "thomascook.com",
+  "kayak.com",
+  "skyscanner.co.il",
+  "skyscanner.gg",
+  "nikana.gr",
+  "booking.com"
+ ],
+ "updated": "2026-12-17"
+}

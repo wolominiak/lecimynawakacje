@@ -1,0 +1,133 @@
+{
+ "id": 20251,
+ "slug": "solana-mellieha",
+ "name": "Solana (Mellieha)",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Mellieha"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/solana-mellieha-basen-1606898300-570-428.jpg",
+ "city": "Mellieha",
+ "intro": [
+  "Hotel Solana to czterogwiazdkowy obiekt położony w miejscowości Mellieha na Malcie, w odległości około 22 do 25 kilometrów od międzynarodowego lotniska. Znajduje się w ścisłym centrum miasteczka, w pobliżu zatoki Mellieha Bay i lokalnych przystanków autobusowych.",
+  "Obiekt oferuje zwartą zabudowę miejską na 10 kondygnacjach i dysponuje 241 pokoi. Jest to propozycja przeznaczona dla par oraz osób szukających bazy wypadowej do zwiedzania wyspy, oferująca zarówno udogodnienia rodzinne, jak i strefy tylko dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum miasteczka Mellieha, co ułatwia korzystanie z lokalnych sklepów i restauracji. Do publicznej, piaszczystej plaży Mellieha Bay jest około 1 do 2 kilometrów, co zajmuje pieszo 10 do 15 minut. Serwis plażowy oraz ręczniki są płatne i dostępne we własnym zakresie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 241 pokoi rozmieszczonych w głównym kompleksie budynków. Dostępne typy to pokoje ekonomiczne, standardowe, superior, studia z aneksami kuchennymi oraz suity. Standardowe wyposażenie obejmuje klimatyzację, łazienkę, telewizor, zestaw do kawy i herbaty, minibar, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają 3 restauracje, w tym bufetowa Bellini oraz włoska Tosca, a także bary takie jak The Prickly Pear i bar przy basenie. W ofercie zazwyczaj nie występuje formuła All Inclusive, a najpopularniejszymi opcjami są śniadania oraz połwyżywienie Half Board lub Half Board Plus z napojami do kolacji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenów krytych oraz zewnętrznych, w tym basenu dachowego typu rooftop z wydzieloną strefą tylko dla dorosłych. Hotel oferuje również centrum spa z sauną i wanną z hydromasażem oraz salę fitness. Na terenie całego obiektu działa bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci i rodziny",
+   "text": "Obiekt akceptuje rodziny z dziećmi, jednak udogodnienia dla najmłodszych są ograniczone. W hotelu nie ma dedykowanego mini klubu ani dużego aquaparku ze zjeżdżalniami, a animacje są rzadkie lub minimalistyczne."
+  }
+ ],
+ "pros": [
+  "Mila obsluga i wysoki poziom czystosci",
+  "Piekny widok z basenu dachowego na zatoke",
+  "Dobra lokalizacja w centrum miasteczka blisko przystankow",
+  "Rozbudowane zaplecze rekreacyjne ze spa i basenem dachowym"
+ ],
+ "cons": [
+  "Koniecznosc dojscia na plaze pod gore w drodze powrotnej",
+  "Mniejsze pokoje ekonomiczne moga nie miec naturalnego swiatla",
+  "Czasem slyszalny halas uliczny lub z korytarzy"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odleglosc hotelu od plazy?",
+   "a": "Plaza Mellieha Bay znajduje sie w odleglosci ok. 1-2 km od hotelu, co stanowi okolo 10-15 minut spaceru."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Miedzynarodowe lotnisko na Malcie jest oddalone o ok. 22-25 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje sie aquapark?",
+   "a": "Nie, hotel nie posiada duzego aquaparku ze zjezdzalniami."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziecmi, ale udogodnienia dla nich sa ograniczone. Brak dedykowanego mini klubu i rozbudowanych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, bezplatne Wi-Fi jest dostepne na terenie calego hotelu."
+  }
+ ],
+ "address": "Triq Gorg Borg Olivier, Mellieha, Malta",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Basen kryty",
+  "Basen zewnetrzny",
+  "Basen dachowy",
+  "Spa",
+  "Sauna",
+  "Wanna z hydromasazem",
+  "Silownia",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "centrum miasteczka",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "wypoczynek w spokojniejszej okolicy",
+  "baza wypadowa"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2002,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje ekonomiczne",
+  "pokoje standardowe",
+  "pokoje superior",
+  "studia z aneksami kuchennymi",
+  "luksusowe suity"
+ ],
+ "rooms": 241,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9572503,
+  "lon": 14.3627811,
+  "src": "osm"
+ },
+ "sources": [
+  "solanahotel.com.mt",
+  "trivago.com",
+  "com-malta.com",
+  "onthebeach.ie",
+  "booking.com",
+  "hotels.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-17"
+}

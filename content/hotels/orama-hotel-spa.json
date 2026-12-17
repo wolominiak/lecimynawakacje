@@ -1,0 +1,115 @@
+{
+ "id": "x:grecja:orama hotel and spa",
+ "slug": "orama-hotel-spa",
+ "name": "Orama Hotel & Spa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Thira"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/thira/orama-hotel-a-spa/5121/b6ad2b97932aee2edcd1b-244.jpg",
+ "city": "Fira",
+ "intro": [
+  "Orama Hotel & Spa to pięciogwiazdkowy obiekt położony w miejscowości Fira na Santorini, niedaleko malowniczych klifów kaldery. Hotel składa się z dwupiętrowych budynków w tradycyjnym stylu cykladzkim i oferuje kameralną, elegancką atmosferę sprzyjającą wypoczynkowi.",
+  "Obiekt jest odpowiedni dla par szukających relaksu, osób ceniących bliskość stolicy wyspy oraz rodzin z dziećmi. Dzięki swojemu położeniu stanowi dobrą bazę wypadową do zwiedzania okolicy i korzystania z lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w miejscowości Fira, około 300-500 metrów od ścisłego centrum, do którego można dojść w ciągu 5-10 minut spacerem. Odległość od międzynarodowego portu lotniczego Santorini wynosi około 5 km, a czas dojazdu to mniej więcej 20 minut. Obiekt nie leży bezpośrednio przy plaży ze względu na wulkaniczny charakter i klifowe wybrzeże wyspy w tym rejonie."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości oddano 100 pokoi i suitów, w tym warianty Standard Double, Superior Double, Junior Suite, Suite, Deluxe Sea View oraz Family Suite. Wszystkie pomieszczenia są wyposażone w klimatyzację, łazienkę z prysznicem, telewizor satelitarny, lodówkę, sejf, bezpłatne Wi-Fi oraz balkon lub taras z widokiem na basen, ogród lub morze."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 3 odkryte baseny ze słodką wodą oraz wydzielona część dla najmłodszych. Goście mogą bezpłatnie korzystać z siłowni oraz centrum spa, które oferuje szeroką gamę zabiegów i masaży, przy czym strefa spa dostępna jest dla osób powyżej 16. roku życia. W hotelu nie ma animacji ani zjeżdżalni wodnych."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje restaurację główną serwującą posiłki w formie bufetu, w której podawane są śniadania i kolacje, oraz bar przy basenie oferujący przekąski i napoje. Dostępne pakiety obejmują opcje ze śniadaniami lub śniadaniami i obiadokolacjami. Ze względu na profil obiektu w standardowej ofercie nie ma klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko centrum Fira",
+  "Bardzo dobre śniadania w formie bufetu",
+  "Trzy odkryte baseny ze słodką wodą",
+  "Dostęp do centrum spa i siłowni"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak formuły All Inclusive",
+  "Wyższe ceny w sezonie turystycznym"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel nie leży bezpośrednio przy plaży ze względu na klifowy i wulkaniczny charakter tej części wyspy w rejonie Fira."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego portu lotniczego Santorini wynosi około 5 km, a transfer zajmuje w przybliżeniu 20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni wodnych ani aquaparku. Do dyspozycji gości są 3 odkryte baseny ze słodką wodą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i posiada dla nich wydzieloną część basenową, choć nie ma tam mini klubu ani animacji, a strefa spa ma ograniczenia wiekowe."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Fira 847 00, Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Międzynarodowy Port Lotniczy Santorini",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Fira",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "relaks"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double",
+  "Superior Double",
+  "Junior Suite",
+  "Suite",
+  "Deluxe Sea View",
+  "Family Suite"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [],
+ "updated": "2026-12-17"
+}

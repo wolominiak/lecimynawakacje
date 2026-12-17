@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:riviera vista",
+ "slug": "riviera-vista",
+ "name": "Riviera Vista",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Cura"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-cura/riviera-vista/4829/18005d78adac2f9ec11b5-244.jpg",
+ "city": "Playa del Cura",
+ "intro": [
+  "Riviera Vista to trzygwiazdkowy hotel położony na malowniczym klifie w miejscowości Playa del Cura na południowo-zachodnim wybrzeżu Gran Canarii. Obiekt oferuje wspaniałe widoki na ocean z każdego pokoju oraz bezpośredni dostęp do wybrzeża dzięki dedykowanej windzie.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku z dala od zgiełku dużych kurortów. Obiekt akceptuje rodziny z dziećmi, choć dysponuje bardziej kameralną i skromniejszą infrastrukturą."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Playa del Cura, zaledwie kilkadziesiąt metrów od ścisłego centrum kurortu. Do publicznej, piaszczystej plaży z ciemniejszym, wulkanicznym piaskiem jest około 130-150 metrów. Goście mogą skorzystać z prywatnego dojścia na plażę za pomocą dedykowanej windy zjeżdżającej z poziomu recepcji. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 104 pokoje typu Double Standard oraz Junior Suite z osobną sypialnią. Każdy pokój usytuowany jest w głównym budynku na skalistym zboczu i posiada prywatny balkon lub taras z widokiem na ocean. Wnętrza wyposażone są w klimatyzację, telewizor, lodówkę, czajnik, aneks kuchenny oraz łazienkę z prysznicem i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Moringa, w której serwowane są śniadania i kolacje w formie bufetu lub posiłki serwowane. Do dyspozycji gości jest również bar przy basenie. Oferta pobytowa opiera się zazwyczaj na śniadaniach, śniadaniach z obiadokolacją lub opcji bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu zlokalizowanego na trzecim piętrze, który jest podgrzewany przez cały rok. Przy basenie znajduje się taras słoneczny z leżakami, parasolami oraz bar. Na terenie obiektu dostępna jest również podstawowa siłwnia oraz płatna sauna i gabinet masażu."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na ocean z każdego pokoju",
+  "Winda zjeżdżająca bezpośrednio w stronę plaży",
+  "Przestronne pokoje z aneksami kuchennymi",
+  "Podgrzewany przez cały rok basen"
+ ],
+ "cons": [
+  "Skromniejsze i mniej nowoczesne wyposażenie niektórych wnętrz",
+  "Płatne leżaki i parasole na plaży",
+  "Ograniczona infrastruktura rekreacyjna dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się około 130-150 metrów od hotelu. Na wybrzeże można zjechać bezpośrednio z poziomu recepcji za pomocą dedykowanej hotelowej windy."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 48 km, a dojazd samochodem zajmuje około 35 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada dedykowanego mini klubu ani rozbudowanej infrastruktury dziecięcej."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Paiño 5, 35138 Playa del Cura, Las Palmas, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 48,
+ "airportName": "Port lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "siłwnia",
+  "restauracja",
+  "bar",
+  "winda na plażę",
+  "spa"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Cura",
+ "bars": 1,
+ "beachDistanceM": 140,
+ "beachType": "piaszczysta",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double/Standard - pokój z klimatyzacją, balkonem lub tarasem, łazienką i aneksem kuchennym",
+  "Junior Suite - apartament z osobną sypialnią, salonikiem oraz aneksem kuchennym"
+ ],
+ "rooms": 104,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7992135,
+  "lon": -15.7297953,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "rivieravista.net",
+  "agoda.com",
+  "mapy.com",
+  "kayak.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-17"
+}

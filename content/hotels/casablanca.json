@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:casablanca",
+ "slug": "casablanca",
+ "name": "Casablanca",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/casablanca-pl/8979/nas_adultos_accesible-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Casablanca to 3-gwiazdkowy aparthotel położony w malowniczej miejscowości Puerto de la Cruz na Teneryfie. Obiekt znajduje się w dzielnicy La Paz, w pobliżu centrum miasta, co czyni go dobrą bazą wypadową do zwiedzania wyspy.",
+  "Hotel oferuje spokojną atmosferę i 287 pokoi w formie studiów oraz apartamentów z aneksami kuchennymi. Jest to propozycja dla par oraz rodzin z dziećmi, które szukają budżetowego zakwaterowania z możliwością samodzielnego przygotowywania posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Puerto de la Cruz, w odległości około 1 km od ścisłego centrum i placu Plaza del Charco. Do publicznej, piaszczysto-żwirowej plaży Playa Martiánez jest około 600-700 metrów. Plaża nie jest własnością hotelu, a leżaki i ręczniki są dostępne za dodatkową opłatą. Najbliższe lotnisko Tenerife Norte oddalone jest o około 26 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt dysponuje 287 pokojami typu studio oraz apartamentami z jedną lub dwiema sypialniami, które rozmieszczone są w 7-piętrowym budynku. Wszystkie pokoje posiadają aneks kuchenny wyposażony w lodówkę, kuchenkę mikrofalową oraz zestaw do parzenia kawy i herbaty. Do dyspozycji gości jest także łazienka, telewizja satelitarna, telefon oraz umeblowany balkon lub taras. Korzystanie z sejfu w pokoju jest dodatkowo płatne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen, który jest podgrzewany. Dla najmłodszych przygotowano wydzieloną sekcję lub brodzik. Hotel nie posiada zjeżdżalni, aquaparku ani animacji, co wpisuje się w jego spokojny charakter. Miłośnicy aktywnego wypoczynku mogą skorzystać z sali fitness."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje opcje wyżywienia obejmujące między innymi śniadania kontynentalne serwowane w tutejszej restauracji lub barze. Obiekt nie dysponuje rozbudowaną formułą All Inclusive. Formuła pobytu opiera się głównie na samodzielnym przygotowywaniu posiłków w aneksach kuchennych lub na wykupionych śniadaniach."
+  },
+  {
+   "title": "Spa i udogodnienia",
+   "text": "Goście mogą korzystać ze strefy spa, w której oferowane są masaže, oraz z sauny. Na terenie całego obiektu, w tym w pokojach, dostępne jest bezpłatne Wi-Fi. Hotel nie jest przeznaczony wyłącznie dla dorosłych i chętnie przyjmuje rodziny z dziećmi."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko centrum Puerto de la Cruz",
+  "Aneks kuchenny w każdym pokoju",
+  "Bezpłatne Wi-Fi w pokojach",
+  "Basen z podgrzewaną wodą"
+ ],
+ "cons": [
+  "Miejscami widoczny upływ czasu i starsze budownictwo",
+  "Plaża oddalona o 600-700 metrów, bez prywatnej strefy hotelowej",
+  "Brak animacji, aquaparku i mini klubu",
+  "Dodatkowa opłata za korzystanie z sejfu w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży Playa Martiánez wynosi około 600-700 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko Tenerife Norte oddalone jest o około 26 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i posiada dla nich brodzik, choć nie ma tu animacji ani mini klubu."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, w pokojach można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Calzada de Martiánez 4, 38400 Puerto de la Cruz, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Lotnisko Tenerife Norte (TFN)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen podgrzewany",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Aneks kuchenny w pokoju",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "La Paz",
+ "bars": 1,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1985,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2002,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneks kuchenny",
+  "Apartament z 1 sypialnią i aneks kuchenny",
+  "Apartament z 2 sypialniami i aneks kuchenny"
+ ],
+ "rooms": 287,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.756498,
+  "lon": -73.985397,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "apartamentosclubcasablanca.com",
+  "hrs.com",
+  "loveholidays.com",
+  "trip.com",
+  "expedia.co.uk",
+  "booking.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-17"
+}

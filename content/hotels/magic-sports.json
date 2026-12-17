@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:magic sports",
+ "slug": "magic-sports",
+ "name": "Magic Sports",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Azahar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-del-azahar/oropesa-del-mar/magic-sports/53119f1a8256e96bd3c5823c31d137f2_181.jpg",
+ "city": "Oropesa del Mar",
+ "intro": [
+  "Hotel Magic Sports położony jest w miejscowości Oropesa del Mar na wybrzeżu Costa del Azahar w Hiszpanii. Obiekt funkcjonuje w ramach kompleksu Marina d'Or i oferuje nowoczesny, sportowy charakter po gruntownym odnowieniu na sezon 2026.",
+  "Obiekt jest przeznaczony głównie dla rodzin z dziećmi oraz fanów sportu. Duży kompleks zapewnia bogate zaplecze rekreacyjne i rozrywkowe, łącząc wypoczynek nad morzem z motywami znanych dyscyplin sportowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 250 metrów od szerokiej, piaszczystej i publicznej plaży. Goście mogą korzystać z możliwości wypożyczenia leżaków i parasoli. Odległość do centrum Oropesa del Mar wynosi około 1,5 do 2 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje prawie 600 pokojami w wielopiętrowym budynku. Wnętrza są tematycznie związane z dyscyplinami sportowymi, takimi jak piłka nożna czy koszykówka. W standardowym wyposażeniu znajduje się klimatyzacja, telewizor, łazienka z prysznicem oraz płatny sejf."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się baseny zewnętrzne z tarasem słonecznym oraz basen kryty. Do głównych atrakcji należy park wodny ze zjeżdżalniami inspirowany sportami motorowymi oraz symulator surfingu. Goście mogą również korzystać ze strefy wellness i siłowni."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotel oferuje główną restaurację bufetową, bar przy basenie oraz bar sportowy. Dostępna jest formuła Ultra All Inclusive, która obejmuje posiłki, napoje oraz możliwość rezerwacji kolacji w restauracjach tematycznych na terenie całego kompleksu."
+  }
+ ],
+ "pros": [
+  "Bogaty program animacyjny i liczne atrakcje wodne",
+  "Oryginalny wystrój pokoi o tematyce sportowej",
+  "Formuła Ultra All Inclusive z dostępem do restauracji tematycznych",
+  "Rozbudowane zaplecze dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Plaża jest publiczna i oddalona o 250 metrów",
+  "Miejscami zauważalne ślady zużycia infrastruktury",
+  "Okresowo wolniej działające Wi-Fi w częściach wspólnych"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 250 metrów od publicznej, piaszczystej plaży."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Castellón-Costa Azahar, oddalone o około 25-30 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny ze zjeżdżalniami inspirowany sportami motorowymi oraz symulator surfingu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje mini klub, strefę dziecięcą oraz codzienne animacje."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle l'Antina, 3, 12594 Oropesa del Mar, Castellón, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Castellón-Costa Azahar (CDT)",
+ "amenities": [
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Park wodny",
+  "Symulator surfingu",
+  "Strefa wellness",
+  "Siłownia",
+  "Wi-Fi",
+  "Mini klub",
+  "Pokój gier wideo"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Marina d'Or / Magic World Resort",
+ "bars": 2,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "fani sportu"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2007,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2026,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe o tematyce sportowej",
+  "Pokoje superior z widokiem na basen",
+  "Pokoje dostosowane dla osób z niepełnosprawnościami"
+ ],
+ "rooms": 600,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.1099094,
+  "lon": 0.1489805,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "magicworldresort.com",
+  "lastminute.com",
+  "thomascook.com",
+  "centraldereservas.com",
+  "hoteles.com",
+  "easyjet.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-17"
+}

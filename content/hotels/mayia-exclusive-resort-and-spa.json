@@ -1,0 +1,129 @@
+{
+ "id": "x:grecja:mayia exclusive resort and spa",
+ "slug": "mayia-exclusive-resort-and-spa",
+ "name": "Mayia Exclusive Resort And Spa",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Kiotari"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/kiotari/mayia-exclusive-resort-and-spa-pl/5808/561269adb2ada4dce5cf3-244.jpg",
+ "city": "Kiotari",
+ "intro": [
+  "Mayia Exclusive Resort And Spa to pięciogwiazdkowy hotel położony w miejscowości Kiotari na południowo-wschodnim wybrzeżu Rodos. Obiekt znajduje się bezpośrednio przy plaży i oferuje nowoczesny, elegancki kompleks budynków przystosowany do wypoczynku w spokojnej okolicy.",
+  "Hotel jest przeznaczony wyłącznie dla dorosłych gości od 16. roku życia i dedykowany przede wszystkim dla par oraz osób szukających relaksu. Obiekt działa w formule Premium All Inclusive i zapewnia bogatą ofertę gastronomiczną oraz liczne udogodnienia relaksacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczysto-żwirowej plaży w Kiotari, gdzie dla gości dostępne są bezpłatne leżaki, parasole oraz ręczniki plażowe. Odległość od międzynarodowego lotniska na Rodos wynosi około 58 km, natomiast do centrum miejscowości Kiotari jest około 4 do 5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 250 nowoczesnych pokoi w różnych wariantach, takich jak pokoje dwuosobowe Deluxe, Junior Suite, Premier Suite oraz ekskluzywne Mayia Suites z prywatnym basenem. Każdy pokój wyposażony jest w klimatyzację, Smart TV, minibar uzupełniany codziennie, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Pakiet Premium All Inclusive obejmuje posiłki w restauracjach głównych oraz tematycznych serwujących kuchnię grecką, włoską, śródziemnomorską i azjatycką. Na terenie obiektu działa kilka barów, w tym bar przy basenie oraz bar na plaży, oferujących nielimitowane napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ośrodka znajdują się baseny odkryte, w tym baseny główne oraz baseny typu swim-up, a także kryty basen w strefie spa. Hotel nie posiada zjeżdżalni, aquaparku ani udogodnień dla dzieci, oferując w zamian animacje dzienne, muzykę na żywo, jogę oraz bogato wyposażoną strefę fitness."
+  }
+ ],
+ "pros": [
+  "Wysoka jakość i duży wybór jedzenia",
+  "Hotel wyłącznie dla dorosłych zapewniający spokój",
+  "Bezpośredni dostęp do prywatnej plaży",
+  "Nowoczesny design i czystość"
+ ],
+ "cons": [
+  "Spokojna okolica wymagająca dojazdu poza teren hotelu",
+  "Brak aquaparku i zjeżdżalni",
+  "Brak udogodnień i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy prywatnej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 58 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, ponieważ jest obiektem typu Adults Only."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla dorosłych od 16. roku życia i nie posiada infrastruktury dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Kiotari 851 09, Grecja",
+ "adultsOnly": true,
+ "airportKm": 58,
+ "airportName": "Lotnisko Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Kort tenisowy",
+  "Basen kryty",
+  "Baseny odkryte",
+  "Restauracje à la carte",
+  "Bary",
+  "Minibar w pokoju"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kiotari",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "nowożeńcy",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2018,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "pokoje dwuosobowe Deluxe",
+  "Junior Suite",
+  "Premier Suite",
+  "Mayia Suites z prywatnym basenem"
+ ],
+ "rooms": 250,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.06177,
+  "lon": 27.9868,
+  "src": "web"
+ },
+ "sources": [
+  "google.gr",
+  "mapcarta.com",
+  "thedestinationtraveller.com",
+  "britishairways.com",
+  "louiseloveslondon.com",
+  "google.com",
+  "gtp.gr",
+  "expedia.com"
+ ],
+ "updated": "2026-12-17"
+}
