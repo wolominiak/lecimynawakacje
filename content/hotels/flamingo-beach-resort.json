@@ -1,0 +1,130 @@
+{
+ "id": 14156,
+ "slug": "flamingo-beach-resort",
+ "name": "Flamingo Beach Resort",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Umm Al Quwain"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/flamingo-beach-resort-teren-hotelu-basen-138315-570-428.jpg",
+ "city": "Umm Al Quwain",
+ "intro": [
+  "Flamingo Beach Resort to kameralny, czterogwiazdkowy hotel położony w Emiratach Arabskich, w malowniczej miejscowości Umm Al Quwain, bezpośrednio nad Zatoką Perską. Obiekt usytuowany jest w otoczeniu tropikalnego ogrodu, oferując widoki na lagunę oraz lasy mangrowe.",
+  "Hotel dysponuje 55 pokojami o niskiej zabudowie. Dzięki spokojnej atmosferze i bliskości natury, miejsce to jest szczególnie polecane dla par szukających wyciszenia, rodzin z dziećmi oraz miłośników sportów wodnych i przyrody."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Old Umm Al Quwain, przy ulicy Corniche Street. Obiekt znajduje się bezpośrednio przy prywatnej, piaszczystej plaży z widokiem na lagunę i wyspy z mangrowcami. Goście mogą bezpłatnie korzystać z dostępnych na plaży leżaków oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 55 jednostek mieszkalnych o zróżnicowanym typie, w tym pokoje standardowe, studia, suity oraz willę nad wodą. Każdy pokój wyposażony jest w centralnie sterowaną klimatyzację, telewizję satelitarną, małą lodówkę, sejf oraz zestaw do parzenia kawy i herbaty. W łazienkach znajduje się prysznic i suszarka do włosów, a wybrane pokoje posiadają także umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonują dwie restauracje, w tym restauracja główna Waves serwująca dania kuchni międzynarodowej oraz bar na plaży i kawiarnia przy basenie. Oferta wyżywienia obejmuje opcje ze śniadaniami, śniadaniami i obiadokolacjami oraz formułę All Inclusive. All Inclusive zawiera posiłki w formie bufetu oraz wybrane napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zewnętrzny otoczony ogrodem. W ofercie rekreacyjnej znajdują się sporty wodne, w tym snurkowanie, wyprawy na łodziach oraz unikalne nocne polowania na kraby w rejonie mangrowców. Hotel nie posiada klasycznego, luksusowego Spa ani profesjonalnej siłowni, oferuje jednak wybrane zabiegi i masaże."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi. Na terenie ośrodka przygotowano dla najmłodszych plac zabaw na świeżym powietrzu. Hotel nie prowadzi jednak zorganizowanego mini klubu ani animacji dla dzieci, nie ma tu także zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i niska zabudowa",
+  "Bezpośredni dostęp do prywatnej plaży z widokiem na mangrowce",
+  "Ciekawe lokalne atrakcje, takie jak nocne polowania na kraby",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Starszy standard wymagający miejscami odnowienia",
+  "Skromniejszy wybór dań w porównaniu do wielkich kurortów",
+  "Brak profesjonalnej siłowni i pełnego zaplecza Spa",
+  "Brak animacji oraz mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Dubaju wynosi około 60 km, a podróż samochodem trwa mniej więcej 60 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje plac zabaw, jednak nie posiada animacji ani mini klubu."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Corniche Street (Ghoub Street), P.O. Box 1129, Umm Al Quwain, ZEA",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Międzynarodowe lotnisko w Dubaju",
+ "amenities": [
+  "Prywatna plaża",
+  "Basen odkryty",
+  "Wi-Fi",
+  "Plac zabaw",
+  "Sporty wodne"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Old Umm Al Quwain / Old Arab Town",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy przyrody",
+  "sportowcy wodni"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2015,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe (Garden/Pool side)",
+  "Pokoje Premium (Seaside/Studio z balkonem)",
+  "Suita",
+  "Willa Waterfront"
+ ],
+ "rooms": 55,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 25.5837193,
+  "lon": 55.5789781,
+  "src": "osm"
+ },
+ "sources": [
+  "flamingoresortuae.com",
+  "rco.bio",
+  "makemytrip.com",
+  "booking.com",
+  "agoda.com",
+  "easemytrip.com",
+  "expedia.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-17"
+}

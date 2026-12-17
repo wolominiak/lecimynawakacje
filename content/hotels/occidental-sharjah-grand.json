@@ -1,0 +1,130 @@
+{
+ "id": 16279,
+ "slug": "occidental-sharjah-grand",
+ "name": "Occidental Sharjah Grand",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Sharjah"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/occidental-sharjah-grand-budynek-glowny-teren-hotelu-basen-1244458679-570-428.jpg",
+ "city": "Sharjah",
+ "intro": [
+  "Hotel Occidental Sharjah Grand to obiekt o standardzie 4 gwiazdek, zlokalizowany w emiracie Szardża w Zjednoczonych Emiratach Arabskich, w dzielnicy Al Khan. Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży nad Zatoką Perską.",
+  "Hotel oferuje wypoczynek zarówno dla par, jak i rodzin z dziećmi. Bliskość Dubaju oraz lokalnych atrakcji sprawia, że jest dobrym wyborem na urlop łączący relaks nad morzem ze zwiedzaniem okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży Al Khan w Szardży. Goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych. Odległość od lotniska w Dubaju wynosi około 15 km, a od portu lotniczego w Szardży około 20 km. Do centrum Szardży jest zaledwie 3-5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 220 pokoi zlokalizowanych w jednym siedmiopiętrowym budynku, który przeszedł kompleksowy remont w 2024 roku. W ofercie znajdują się pokoje Deluxe z widokiem na miasto lub morze, pokoje rodzinne oraz kabiny typu Deluxe Cabana z bezpośrednim dostępem do basenu. Każdy pokój wyposażony jest w klimatyzację, balkon lub taras, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen, który jest podgrzewany lub chłodzony w zależności od sezonu. Dla miłośników aktywnego wypoczynku przygotowano siłownię, centrum fitness, kort tenisowy oraz centrum SPA z wanną z hydromasażem. W miejscach publicznych oraz pokojach dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Najmłodsi goście mają do dyspozycji wydzielony basen ze zjeżdżalnią wodną, zewnętrzny plac zabaw oraz wewnętrzny kącik zabaw i klub dla dzieci. W hotelu organizowane są również animacje umilające pobyt rodzinom z dziećmi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne obejmuje restauracje główne oraz restauracje à la carte, takie jak Meena, a także bary, w tym bar przy basenie i snack bar. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane napoje i przekąski serwowane w wyznaczonych godzinach."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej piaszczystej plaży",
+  "Kompleksowy remont budynku ukończony w 2024 roku",
+  "Bliskość lotniska w Dubaju i atrakcji Szardży",
+  "Udogodnienia dla rodzin z dziećmi, w tym zjeżdżalnia i klub"
+ ],
+ "cons": [
+  "Starsza struktura budynku mimo przeprowadzonej renowacji",
+  "W szczycie sezonu bywa tłoczno przy basenie",
+  "Restrykcje dotyczące alkoholu wynikające z prawa emiratu Szardża"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży Al Khan."
+  },
+  {
+   "q": "Jakie są odległości do najbliższych lotnisk?",
+   "a": "Lotnisko w Dubaju (DXB) oddalone jest o około 15 km, a lotnisko w Szardży (SHJ) o około 20 km."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Tak, na terenie obiektu znajduje się basen ze zjeżdżalnią wodną, plac zabaw, klub dla dzieci oraz animacje."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach publicznych."
+  },
+  {
+   "q": "Czy w hotelu jest basen?",
+   "a": "Tak, do dyspozycji gości jest odkryty basen, który w sezonie jest dostosowywany temperaturowo, oraz osobny basen dla dzieci ze zjeżdżalnią."
+  }
+ ],
+ "address": "Al Meena Street, Al Khan Beach, Sharjah",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Dubai International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Jacuzzi",
+  "Siłownia",
+  "Kort tenisowy",
+  "Basen dla dzieci ze zjeżdżalnią",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Al Khan / Al Khalidiah",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "szukający relaksu nad morzem"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1977,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": 2024,
+ "restaurants": 2,
+ "roomTypes": [
+  "Deluxe City View",
+  "Deluxe Sea View",
+  "Pokoje rodzinne",
+  "Deluxe Cabana z dostępem do basenu"
+ ],
+ "rooms": 221,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.3385563,
+  "lon": 55.3621601,
+  "src": "osm"
+ },
+ "sources": [
+  "hrs.com",
+  "yandex.com",
+  "reserving.com",
+  "barcelo.com",
+  "travelocity.com",
+  "expedia.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-17"
+}

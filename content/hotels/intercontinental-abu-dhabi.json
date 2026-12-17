@@ -1,0 +1,130 @@
+{
+ "id": 18019,
+ "slug": "intercontinental-abu-dhabi",
+ "name": "InterContinental (Abu Dhabi)",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Abu Dhabi"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/intercontinental-abu-dhabi-basen-1465454281-570-428.jpg",
+ "city": "Abu Dhabi",
+ "intro": [
+  "InterContinental (Abu Dhabi) to pięciogwiazdkowy hotel położony w Zjednoczonych Emiratach Arabskich, w dzielnicy Al Bateen w Abu Zabi, tuż przy zatoce, prywatnej marinie oraz w pobliżu słynnej alei Corniche. Obiekt charakteryzuje się tradycyjną architekturą i od lat trzydziestu oferuje gościom wysoki standard wypoczynku w prestiżowej lokalizacji.",
+  "Hotel jest polecany zarówno dla par szukających relaksu, jak i dla rodzin z dziećmi oraz miłośników sportów wodnych. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i zapewnia udogodnienia dla najmłodszych, łącząc bliskość plaży i centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży o długości około 300 metrów, która wchodzi w skład klubu plażowego Bayshore Beach Club. Na miejscu goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych. Odległość od międzynarodowego lotniska w Abu Dhabi wynosi około 35-40 km, a obiekt leży blisko centralnej części miasta."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 390 pokoi rozmieszczonych w głównym budynku. W ofercie znajdują się pokoje typu Classic, Deluxe oraz przestronne apartamenty Suites z widokiem na ogród, miasto lub Zatokę Perską. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, zestaw do parzenia kawy i herbaty, telewizor, sejf oraz żelazko."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt dysponuje bogatą ofertą gastronomiczną obejmującą kilkanaście restauracji serwujących m.in. kuchnię libańską, brazylijską churrascaria, owoce morza, dania azjatyckie i włoskie, a także licznymi barami. W ofertach biur podróży dostępne są różne warianty wyżywienia, takie jak śniadania, HB, pełne wyżywienie lub All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się 2 lub 3 baseny zewnętrzne, w tym basen typu infinity oraz basen dla dzieci ze zjeżdżalniami. Goście mogą korzystać z luksusowego spa, nowoczesnej i świetnie wyposażonej siłowni z widokiem na morze oraz centrum sportów wodnych i bazy nurkowej PADI."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych specjalny basen ze zjeżdżalniami, brodzik oraz plac zabaw."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja przy plaży i w pobliżu alei Corniche",
+  "Prywatny klub plażowy Bayshore Beach Club z bezpłatnym serwisem",
+  "Rozbudowana oferta kulinarna z kilkunastoma restauracjami",
+  "Nowoczesna siłownia z widokiem na morze oraz bogatezaplecze sportów wodnych"
+ ],
+ "cons": [
+  "Nieco starszy styl i tradycyjny design niektórych wnętrz",
+  "Obiekt działa od 1980 roku, mimo wielokrotnych renowacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży o długości ok. 300 metrów należącej do Bayshore Beach Club."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Abu Dhabi (AUH) wynosi około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Hotel posiada basen dla dzieci ze zjeżdżalniami, ale nie jest to pełny aquapark."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje dla nich basen ze zjeżdżalniami, brodzik oraz plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "King Abdullah Bin Abdulaziz Al Saud St, Al Bateen, Abu Dhabi",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Międzynarodowe lotnisko w Abu Dhabi",
+ "amenities": [
+  "Prywatna plaża",
+  "Basen infinity",
+  "Basen ze zjeżdżalniami",
+  "Spa",
+  "Siłownia",
+  "Centrum sportów wodnych",
+  "Baza nurkowa PADI",
+  "Wi-Fi",
+  "Plac zabaw"
+ ],
+ "animations": null,
+ "aquapark": true,
+ "area": "Al Bateen / Corniche",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy sportów wodnych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1980,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 12,
+ "roomTypes": [
+  "Classic",
+  "Deluxe",
+  "Suites"
+ ],
+ "rooms": 390,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 24.4569864,
+  "lon": 54.3276389,
+  "src": "osm"
+ },
+ "sources": [
+  "visitabudhabi.ae",
+  "expedia.com",
+  "h-rez.com",
+  "google.com",
+  "youtube.com",
+  "2gis.ae",
+  "trip.com",
+  "privilee.ae"
+ ],
+ "updated": "2026-12-17"
+}

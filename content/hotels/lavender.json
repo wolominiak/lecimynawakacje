@@ -1,0 +1,123 @@
+{
+ "id": 28892,
+ "slug": "lavender",
+ "name": "Lavender",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/lavender-recepcja-lobby-240269817-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Lavender to trzygwiazdkowy obiekt miejski położony w Dubaju, w historycznej dzielnicy Deira przy Al Jazeera Street. Znajduje się około 4 km od międzynarodowego lotniska w Dubaju i w bliskiej odległości od Dubai Creek, co czyni go dobrą bazą wypadową dla turystów nastawionych na zwiedzanie miasta.",
+  "Obiekt oferuje 110 pokoi w jednym głównym budynku oraz podstawowe zaplecze rekreacyjne. Jest polecany głównie dla par, osób szukających budżetowego noclegu oraz podróżnych preferujących odkrywanie uroków okolicy zamiast spędzania czasu w kurorcie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w centrum dzielnicy Deira, przy ulicy Al Jazeera Street w okolicy Al Muraqqabat. Goście mają blisko do stacji metra Union oraz Al Rigga, a także do tradycyjnych targów Gold and Spice Souk. Odległość od międzynarodowego lotniska w Dubaju wynosi około 4 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie obiektu znajduje się 110 pokoi typu Standard, w wariantach King, Twin oraz Triple. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z suszarką do włosów i zestawem kosmetyków, sejf oraz w wybranym typie pokoju minibar lub lodówkę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano basen odkryty oraz basen kryty. W obiekcie działa także centrum SPA oferujące zabiegi oraz saunę. Hotel nie posiada rozbudowanego zaplecza sportowego, zjeżdżalni, aquaparku, animacji ani mini klubu dla dzieci."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu funkcjonują restauracje oraz kilka barów. W ofercie zazwyczaj dostępne są pakiety ze śniadaniami lub śniadaniami i obiadokolacjami, podczas gdy formuła All Inclusive jest w tym obiekcie niedostępna."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko stacji metra i targów",
+  "Korzystny stosunek ceny do jakości",
+  "Miła obsługa",
+  "Dostępny basen kryty i odkryty oraz SPA"
+ ],
+ "cons": [
+  "Hotel położony w głębi lądu, daleko od plaży",
+  "Starszy standard i skromniejsze wyposażenie pokoi",
+  "Uwagi dotyczące czystości i pojedynczych usterek w niektórych opiniach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się w głębi lądu, kilka kilometrów od plaży. W standardowej ofercie brak dedykowanej plaży hotelowej, leżaków czy ręczników plażowych."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do międzynarodowego lotniska w Dubaju (DXB) wynosi około 4 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani animacji, ale mogą w nim zatrzymywać się rodziny szukające budżetowego noclegu."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "40b St, Al Jazira St, Al Muraqqabat, Deira, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 4,
+ "airportName": "Międzynarodowy port lotniczy Dubaj (DXB)",
+ "amenities": [
+  "basen odkryty",
+  "basen kryty",
+  "SPA",
+  "sauna",
+  "Wi-Fi",
+  "restauracje",
+  "bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Deira",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "osoby szukające budżetowego noclegu",
+  "pary",
+  "podróżni nastawieni na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Standard King",
+  "Standard Twin",
+  "Standard Triple"
+ ],
+ "rooms": 110,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2633528,
+  "lon": 55.3182604,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "expedia.com",
+  "agoda.com",
+  "yandex.com",
+  "makemytrip.com",
+  "skyscanner.ae"
+ ],
+ "updated": "2026-12-17"
+}

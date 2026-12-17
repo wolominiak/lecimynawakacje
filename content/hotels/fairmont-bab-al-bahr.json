@@ -1,0 +1,126 @@
+{
+ "id": 27425,
+ "slug": "fairmont-bab-al-bahr",
+ "name": "Fairmont Bab Al Bahr",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Abu Dhabi"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/fairmont-bab-al-bahr-basen-1472470256-570-428.jpg",
+ "city": "Abu Dhabi",
+ "intro": [
+  "Fairmont Bab Al Bahr to elegancki, pięciogwiazdkowy hotel usytuowany nad malowniczym kanałem Abu Dhabi Creek, tuż naprzeciwko słynnego Wielkiego Meczetu Szejka Zayeda. Obiekt mieści się w nowoczesnym, dziewięciopiętrowym budynku łączącym elementy architektury arabskiej z przeszkleniami.",
+  "Hotel oferuje wysoki standard usług, prywatną plażę oraz rozbudowane zaplecze gastronomiczne i rekreacyjne. Jest polecany zarówno dla par i klientów biznesowych, jak i rodzin z dziećmi poszukujących spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Khor Al Maqta w Abu Zabi, około 25 km od międzynarodowego lotniska Zayed International Airport, co zapewnia dojazd w kwadrans. Obiekt usytuowany jest bezpośrednio przy prywatnej, piaszczystej plaży nad zatoką, z której roztacza się widok na wielki meczet. Goście mogą bezpłatnie korzystać z leżaków, parasoli oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 366 pokoi i suit w nowoczesnym budynku, w tym pokoje standardowe z widokiem na kanał oraz ekskluzywne pokoje typu Fairmont Gold z dostępem do prywatnego salonu Executive Lounge. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, sejf, zestaw do parzenia kawy i herbaty oraz łazienkę z bezpłatnymi przyborami toaletowymi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Kompleks dysponuje około 8 restauracjami i barami, które serwują dania kuchni międzynarodowej, włoskiej, libańskiej oraz specjały z amerykańskiego steakhouse'u. Dostępne opcje wyżywienia obejmują śniadania, połowę wyżywienia w formule Half Board oraz pełne wyżywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny, w tym basen olimpijski do pływania oraz wydzielona strefa dla dzieci. Hotel nie posiada aquaparku ze zjeżdżalniami. Dla aktywnych przygotowano nowoczesną siłownię z opcją oddzielnych sal dla kobiet, korty do siatkówki plażowej, sporty wodne oraz luksusowe centrum SPA Willow Stream Spa."
+  }
+ ],
+ "pros": [
+  "Spektakularne widoki na Wielki Meczet Szejka Zayeda",
+  "Bezpośredni dostęp do prywatnej piaszczystej plaży",
+  "Urozmaicona oferta gastronomiczna w około 8 restauracjach i barach",
+  "Wysoka jakość obsługi oraz nowoczesne zaplecze rekreacyjne"
+ ],
+ "cons": [
+  "Odległość od ścisłego centrum turystycznego miasta",
+  "Lokalizacja przy drodze wjazdowej generująca ruch samochodowy",
+  "Brak aquaparku ze zjeżdżalniami na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższego lotniska?",
+   "a": "Hotel jest oddalony o około 25 km od międzynarodowego lotniska w Abu Zabi (Zayed International Airport), a dojazd samochodem zajmuje około 15 minut."
+  },
+  {
+   "q": "Czy hotel posiada prywatną plażę?",
+   "a": "Tak, obiekt leży bezpośrednio przy prywatnej, piaszczystej plaży nad kanałem, z której goście mogą korzystać bezpłatnie wraz z leżakami i parasolami."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Nie, na terenie hotelu nie ma aquaparku ani zjeżdżalni wodnych, ale do dyspozycji jest basen zewnętrzny i basen olimpijski."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt przyjmuje rodziny z dziećmi, oferując dla najmłodszych wydzieloną strefę w basenie oraz programy rekreacyjne i animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, goście mają zapewniony bezpłatny dostęp do sieci Wi-Fi."
+  }
+ ],
+ "address": "Khor Al Maqta, Rabdan, Abu Zabi, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Zayed International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Prywatna plaża",
+  "SPA",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Restauracje",
+  "Bary",
+  "Executive Lounge"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Khor Al Maqta / Rabdan",
+ "bars": 8,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "klienci biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 2009,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2023,
+ "restaurants": 8,
+ "roomTypes": [
+  "Pokoje standardowe (np. Creek View)",
+  "Suity",
+  "Pokoje typu Fairmont Gold z dostępem do Executive Lounge"
+ ],
+ "rooms": 366,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 24.4148752,
+  "lon": 54.4906516,
+  "src": "osm"
+ },
+ "sources": [
+  "fairmont.com",
+  "google.ae",
+  "classictravel.com",
+  "expedia.com",
+  "beachclubs.ae",
+  "ttnworldwide.com",
+  "travelweekly.com",
+  "hoteliermiddleeast.com"
+ ],
+ "updated": "2026-12-17"
+}

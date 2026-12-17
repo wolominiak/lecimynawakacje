@@ -1,0 +1,126 @@
+{
+ "id": 44009,
+ "slug": "queen-elizabeth-2",
+ "name": "Queen Elizabeth 2",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/queen-elizabeth-2-teren-hotelu-obiekt-1433043670-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Queen Elizabeth 2 w Dubaju to unikalny obiekt o charakterze historycznym, zlokalizowany w dzielnicy Mina Rashid nad Zatoką Perską. Ten niezwykły hotel powstał w wyniku adaptacji legendarnego transatlantyku wybudowanego w 1969 roku, który obecnie na stałe zacumowany jest w porcie.",
+  "Obiekt oferuje niepowtarzalną atmosferę i jest przeznaczony przede wszystkim dla miłośników historii, unikalnych miejsc noclegowych oraz par poszukujących nietypowego klimatu i oryginalnych wnętrz z dala od typowych kurortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Mina Rashid, około 12 km od międzynarodowego lotniska w Dubaju. Obiekt nie posiada bezpośredniego dostępu do własnej plaży, a najbliższe publiczne plaże położone są w odległości kilku lub kilkunastu kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 447 pokoi i apartamentów w różnych wariantach, takich jak Classic, Standard, Legacy, Superior, Deluxe oraz Suites. Pokoje mogą posiadać oryginalne okrągłe okna typu porthole lub balkony, a ich standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na pokładzie statku działają restauracje, takie jak Lido czy Pavilion, oraz klimatyczne bary i puby, w tym The Golden Lion. Oferta gastronomiczna opiera się głównie na śniadaniach lub wyżywieniu częściowym, a hotel nie oferuje klasycznej formuły all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z krytego basenu, dobrze wyposażonej siłowni oraz strefy spa oferującej różnorodne zabiegi na twarz i ciało. Na terenie obiektu nie ma jednak aquaparku, zjeżdżalni ani klasycznych atrakcji typowych dla nadmorskich kurortów."
+  }
+ ],
+ "pros": [
+  "Niepowtarzalny historyczny charakter dawnego transatlantyku",
+  "Ciekawe wnętrza z zachowanymi elementami z epoki",
+  "Dobra czystość i miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak plaży bezpośrednio przy hotelu",
+  "Specyficzna lokalizacja utrudniająca zwiedzanie pieszo",
+  "Brak klasycznej oferty All Inclusive oraz aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel nie ma własnej plaży, a najbliższe publiczne plaże znajdują się w odległości kilku-kilkunastu kilometrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Dubaju (DXB) wynosi około 12 km, co zajmuje około 20 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Dzieci mogą przebywać w hotelu pod opieką dorosłych, jednak obiekt nie posiada dedykowanego mini klubu ani animacji."
+  }
+ ],
+ "address": "Port Rashid, P.O. Box 6769, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Międzynarodowy Port Lotniczy w Dubaju",
+ "amenities": [
+  "Kryty basen",
+  "Spa",
+  "Siłownia",
+  "Restauracje i bary",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mina Rashid",
+ "bars": 2,
+ "beachDistanceM": 5000,
+ "beachType": "publiczna",
+ "centerKm": 12,
+ "goodFor": [
+  "miłośnicy historii",
+  "pary",
+  "osoby szukające nietypowych miejsc noclegowych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2018,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2021,
+ "restaurants": 2,
+ "roomTypes": [
+  "Classic",
+  "Standard",
+  "Legacy",
+  "Superior",
+  "Deluxe",
+  "Apartamenty"
+ ],
+ "rooms": 447,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2622857,
+  "lon": 55.280976,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "hotels.com",
+  "yandex.com",
+  "amimagazine.global",
+  "trip.com",
+  "travelweekly.com",
+  "makemytrip.com",
+  "qe2.com"
+ ],
+ "updated": "2026-12-17"
+}

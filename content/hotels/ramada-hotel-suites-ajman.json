@@ -1,0 +1,123 @@
+{
+ "id": 29185,
+ "slug": "ramada-hotel-suites-ajman",
+ "name": "Ramada Hotel & Suites Ajman",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Ajman"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ramada-hotel-suites-ajman-budynek-glowny-1102408758-570-428.jpg",
+ "city": "Ajman",
+ "intro": [
+  "Ramada Hotel & Suites Ajman to czterogwiazdkowy obiekt miejski położony w Zjednoczonych Emiratach Arabskich, w mieście Ajman, przy ulicy Sheikh Khalifa Bin Zayed. Hotel znajduje się w dzielnicy Al Rashidiya, zaledwie około 2 km od centrum miasta, oferując dogodny dostęp do miejskiej infrastruktury.",
+  "Kompleks składa się z wieżowców i dysponuje ponad 360 przestronnymi pokojami. Obiekty tego typu są polecane dla par oraz rodzin z dziećmi, które szukają spokojniejszego wypoczynku w korzystnej cenie i nie wymagają bezpośredniej lokalizacji nad samym morzem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się w mieście i nie leży bezpośrednio przy wybrzeżu. Goście mogą korzystać z bezpłatnego, całodziennego transportu busem na prywatną, piaszczystą plażę partnerowaną, do której dojazd zajmuje około 8 minut. Na miejscu zapewniono bezpłatne leżaki, parasole, ręczniki plażowe, natryski oraz plac zabaw dla dzieci."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Studio oraz apartamenty One Bedroom Suite. Wyposażenie obejmuje klimatyzację, telewizor, łazienkę z suszarką do włosów, sejf oraz balkon. Wybrane typy pokoi posiadają również aneks kuchenny wyposażony w mikrofalówkę i lodówkę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa główna restauracja Orchid Restaurant, która serwuje dania kuchni międzynarodowej w formie bufetu oraz w formule a la carte. Do dyspozycji gości jest także kawiarnia Ajman Perk Cafe oraz całodobowa obsługa pokoju, czyli room service."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano kryty, kontrolowany termicznie basen z wydzieloną częścią dla dzieci, w którym odbywają się zajęcia z pływania. Hotel nie posiada dużego aquaparku. Na terenie obiektu funkcjonuje pełnozakresowe spa Nayana Spa ze strefą saun, łaźnią parową i gabinetami masażu oraz klub fitness i siłownia."
+  }
+ ],
+ "pros": [
+  "Przestronne pokoje z aneksem kuchennym",
+  "Bezpłatny transport busem na prywatną plażę",
+  "Pomocna obsługa",
+  "Dostęp do spa i siłowni"
+ ],
+ "cons": [
+  "Konieczność dojeżdżania autobusem na plażę",
+  "Brak bezpośredniego zejścia nad morze przy budynku",
+  "Miejskie otoczenie zamiast nadmorskiego kurortu",
+  "Brak dużego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel nie leży przy plaży, ale zapewnia bezpłatny transport busem na prywatną plażę oddaloną o około 8 minut jazdy."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Międzynarodowe lotnisko w Szardży oddalone jest o około 20 km, natomiast lotnisko w Dubaju znajduje się w odległości około 25 do 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada dużego aquaparku, ale oferuje kryty basen z częścią dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci i rodzin?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi, oferując m.in. basen ze strefą dla najmłodszych, plac zabaw na plaży oraz przestronne apartamenty."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu goście mogą korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Sheikh Khalifa Bin Zayed Street, Al Rashidiya / City Center Sector, Ajman, Zjednoczone Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Międzynarodowe lotnisko w Szardży",
+ "amenities": [
+  "Wi-Fi",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Transport na plażę",
+  "Room service",
+  "Aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Al Rashidiya / City Center Sector",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "One Bedroom Suite"
+ ],
+ "rooms": 360,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.3890573,
+  "lon": 55.4631948,
+  "src": "osm"
+ },
+ "sources": [
+  "yandex.com",
+  "ramadaajman.com",
+  "makemytrip.com",
+  "kj-tours.ee",
+  "booking.com",
+  "ticati.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-17"
+}
