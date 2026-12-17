@@ -1,0 +1,133 @@
+{
+ "id": 18697,
+ "slug": "gaia-village",
+ "name": "Gaia Village",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kos",
+  "Tigaki"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/gaia-village-basen-1584616945-570-428.jpg",
+ "city": "Tigaki",
+ "intro": [
+  "Hotel Gaia Village położony jest w miejscowości Tigaki na greckiej wyspie Kos, w północnej części wybrzeża. Obiekt znajduje się około 150 metrów od centrum miasteczka oraz około 300 metrów od szerokiej, piaszczystej plaży.",
+  "Kompleks charakteryzuje się rozległym terenem ogrodowym z niskimi, dwupiętrowymi budynkami i bungalowami. Hotel o profilu rodzinnym jest polecany zarówno dla rodzin z dziećmi, jak i dla par szukających spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 300 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do wody. Leżaki i parasole na plaży są płatne dodatkowo, a ręczniki plażowe można odebrać w hotelu za kaucją lub opłatą. Odległość do centrum miejscowości Tigaki wynosi zaledwie 150 metrów, co zapewnia łatwy dostęp do lokalnych sklepów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, pokoje rodzinne z dwiema sypialniami, suity oraz maisonette. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem i suszarką do włosów, telewizję satelitarną, telefon, lodówkę oraz balkon lub taras. Sejf w pokoju jest dostępny za dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu oraz z barów, w tym baru głównego i barów przy basenie. Formuła All Inclusive obejmuje śniadania, obiady, kolacje w formie bufetu, lokalne napoje oraz wyznaczone przekąski w ciągu dnia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa lub trzy baseny zewnętrzne ze słodką wodą oraz mniejszymi sekcjami. Hotel nie posiada krytego basenu ani zjeżdżalni wodnych. Do dyspozycji gości jest siłownia, boisko wielofunkcyjne, tenisa stołowy oraz płatne masaże i strefa spa."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do przyjmowania rodzin z dziećmi. Na najmłodszych czekają brodziki, plac zabaw oraz mini klub przeznaczony dla dzieci w wieku od 4 do 12 lat. W hotelu organizowane są również dzienne i wieczorne animacje."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży i centrum miasteczka",
+  "Zadbany, rozległy teren ogrodowy",
+  "Smaczne posiłki w formie bufetu",
+  "Udogodnienia i mini klub dla dzieci"
+ ],
+ "cons": [
+  "Płatne leżaki i parasole na plaży",
+  "Starsze elementy wyposażenia w niektórych pokojach",
+  "Dodatkowe opłaty za sejf i niektóre usługi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 300 metrów od obiektu."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Kos wynosi około 15 do 16 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni wodnych ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil rodzinny i oferuje brodziki, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Wi-Fi jest dostępne na terenie hotelu, w wybranych strefach bezpłatnie lub za opłatą."
+  }
+ ],
+ "address": "Tigaki, 853 00 Kos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 15.5,
+ "airportName": "Międzynarodowy port lotniczy Kos",
+ "amenities": [
+  "Baseny zewnętrzne",
+  "Restauracja bufetowa",
+  "Bary",
+  "Mini klub",
+  "Plac zabaw",
+  "Siłownia",
+  "Spa",
+  "Wi-Fi",
+  "Boisko wielofunkcyjne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Tigaki",
+ "bars": 3,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.15,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2000,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (Standard Double)",
+  "Pokoje rodzinne (Family Rooms z dwiema sypialniami)",
+  "Suity",
+  "Maisonette"
+ ],
+ "rooms": 214,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.8875641,
+  "lon": 27.1825264,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "jovitur.com",
+  "kayak.com",
+  "gaia-hotels.com",
+  "firstchoice.co.uk",
+  "thomascook.com",
+  "onthebeach.co.uk",
+  "agoda.com"
+ ],
+ "updated": "2026-12-17"
+}

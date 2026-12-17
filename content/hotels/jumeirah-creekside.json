@@ -1,0 +1,117 @@
+{
+ "id": 25322,
+ "slug": "jumeirah-creekside",
+ "name": "Jumeirah Creekside",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001804599-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Jumeirah Creekside to nowoczesny hotel położony w Dubaju, w dzielnicy Al Garhoud, bezpośrednio nad zatoką Dubai Creek. Obiekt oferuje eleganckie wnętrza z elementami sztuki oraz dogodną lokalizację blisko międzynarodowego lotniska.",
+  "Hotel dysponuje 292 pokojami i jest nastawiony głównie na pary, osoby podróżujące służbowo oraz turystów szukających spokojnego wypoczynku w pobliżu historycznej części miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 3 km od międzynarodowego lotniska w Dubaju oraz 5 km od ścisłego centrum miasta. Plaża oddalona jest o około 13 km i nie ma bezpośredniego dostępu przy obiekcie. Goście mogą korzystać z bezpłatnego transferu oraz jednorazowego darmowego wstępu na plażę partnerską podczas pobytu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 292 pokoje w nowoczesnym budynku głównym. W ofercie znajdują się pokoje typu Deluxe, Premier, a także suity i penthouse'y z dostępem do salonu biznesowego. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, ekspres do kawy, minibarek oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny, w tym basen na dachu z przeszkloną krawędzią i widokiem na miasto, które są podgrzewane w chłodniejszym sezonie. Hotel nie posiada własnego aquaparku ani zjeżdżalni, jednak w wybranych ofertach zapewniany jest bezpłatny wstęp do Wild Wadi Waterpark. Do dyspozycji gości jest również ekskluzywne spa, korty tenisowe oraz nowoczesna siłownia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa kilka restauracji i barów, takich jak Nomad serwujący dania kuchni międzynarodowej oraz Cu-ba na dachu. Wyżywienie dostępne jest w wariantach ze śniadaniami lub połową wyżywienia. Formuła All Inclusive występuje w ograniczonej formie."
+  }
+ ],
+ "pros": [
+  "Bliskość międzynarodowego lotniska w Dubaju",
+  "Basen na dachu z pięknym widokiem na miasto",
+  "Nowoczesny design i wysoki standard obsługi",
+  "Dostęp do kortów tenisowych i nowoczesnego klubu fitness"
+ ],
+ "cons": [
+  "Duża odległość od plaży (ok. 13 km)",
+  "Brak typowo resortowego klimatu plażowego",
+  "Ograniczenia w ofercie All Inclusive",
+  "Słabiej rozwinięta infrastruktura dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 13 kilometrów od hotelu. Obiekt zapewnia bezpłatny transfer oraz bezpłatny wstęp raz na pobyt."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko w Dubaju (DXB) oddalone jest o około 2,4 do 3 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Na terenie samego hotelu nie ma aquaparku ani zjeżdżalni, jednak niektóre oferty biur podróży uwzględniają darmowy wstęp do Wild Wadi Waterpark wraz z transferem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny z dziećmi, pod warunkiem obecności osoby pełnoletniej w pokoju, jednak jest on nastawiony głównie na gości biznesowych i pary, a oferta animacyjna i dla dzieci jest ograniczona."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Casablanca Street, Al Garhoud, Dubaj, Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 2.7,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Korty tenisowe",
+  "Basen na dachu",
+  "Transfer na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Al Garhoud",
+ "bars": 3,
+ "beachDistanceM": 13000,
+ "beachType": "piaszczysta",
+ "centerKm": 4.8,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2012,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2026,
+ "restaurants": 3,
+ "roomTypes": [
+  "Deluxe",
+  "Premier",
+  "Suity",
+  "Penthouse'y"
+ ],
+ "rooms": 292,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2475,
+  "lon": 55.337,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-17"
+}

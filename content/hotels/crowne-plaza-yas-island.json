@@ -1,0 +1,131 @@
+{
+ "id": 29542,
+ "slug": "crowne-plaza-yas-island",
+ "name": "Crowne Plaza Yas Island",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Abu Dhabi"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/crowne-plaza-yas-island-obiekt-1483762451-570-428.jpg",
+ "city": "Abu Zabi",
+ "intro": [
+  "Crowne Plaza Yas Island to 5-gwiazdkowy hotel położony na malowniczej wyspie Yas Island w Zjednoczonych Emiratach Arabskich. Obiekt znajduje się w bezpośrednim sąsiedztwie pola golfowego Yas Links oraz toru Formuły 1 Yas Marina Circuit.",
+  "Hotel oferuje nowoczesne warunki pobytu dla rodzin z dziećmi, par oraz fanów sportu. Dzięki dogodnej lokalizacji i bogatej infrastruktury stanowi doskonałą bazę wypadową do zwiedzania lokalnych atrakcji i parków rozrywki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel oddalony jest od piaszczystej plaży Yas Beach o około 500-800 metrów. Dla gości organizowany jest bezpłatny transport w postaci busika. Odległość od międzynarodowego lotniska w Abu Zabi wynosi około 8,5-10 km, natomiast do centrum miasta jest około 20-30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 428 pokoi w 8-piętrowym budynku głównym. Dostępne są typy Standard, Deluxe oraz Suite z widokiem na zatokę, pole golfowe lub tor wyścigowy. Każdy pokój wyposażony jest w klimatyzację, telewizor, zestaw do parzenia kawy i herbaty, minibar, sejf oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilka restauracji i barów, w tym restauracja azjatycka Jing Asia, libańska Barouk, pub Stills oraz bar przy basenie Sundowner. Oferowane wyżywienie obejmuje śniadania, połowę wyżywienia lub pełne wyżywienie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na gości czeka jeden główny odkryty basen o długości 25 metrów z barem swim-up oraz zaplecze rekreacyjne. W skład oferty wellness wchodzi spa z masażami, sauna, łaźnia parowa, salon piękności oraz w pełni wyposażona siłownia i kort do squasha."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzielony brodzik oraz miniklub. Dodatkowym atutem dla rodzin z dziećmi jest bliskość parków tematycznych na wyspie Yas, takich jak Yas Waterworld czy Ferrari World, do których wstęp bywa uwzględniony w cenie pobytu."
+  }
+ ],
+ "pros": [
+  "świetna lokalizacja blisko pola golfowego i toru F1",
+  "bezpłatny transport na plażę",
+  "bogata oferta restauracji i barów",
+  "bliskość parków rozrywki na wyspie Yas",
+  "darmowe Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "odległość od plaży wymagająca dojazdu",
+  "brak własnego aquaparku na terenie hotelu",
+  "wystrój niektórych pomieszczeń i łazienek nosi ślady upływu czasu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 500-800 metrów, a hotel zapewnia bezpłatny transport busikiem."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko w Abu Zabi oddalone jest o około 8,5-10 km, a dojazd zajmuje 10-15 minut."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark?",
+   "a": "Na terenie samego hotelu nie ma aquaparku, ale w cenie pobytu często uwzględniany jest wstęp do parków tematycznych na wyspie Yas, takich jak Yas Waterworld."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, oferuje brodzik, miniklub oraz bliskość parków rozrywki."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Yas Island Golf Plaza, P.O. Box 41880, Abu Dhabi",
+ "adultsOnly": false,
+ "airportKm": 9.25,
+ "airportName": "Abu Dhabi International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "spa",
+  "siłownia",
+  "sauna",
+  "kort do squasha",
+  "transfer na plażę",
+  "salon piękności"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Yas Island",
+ "bars": 2,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysta",
+ "centerKm": 25,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "miłośnicy golfa"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2009,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Standard",
+  "Deluxe",
+  "Suite"
+ ],
+ "rooms": 428,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 24.4656877,
+  "lon": 54.5975228,
+  "src": "osm"
+ },
+ "sources": [
+  "rdmhltd.com",
+  "britishairways.com",
+  "abudhabitophotels.com",
+  "oyster.com",
+  "agoda.com",
+  "etihad.com",
+  "amimagazine.global",
+  "2gis.ae"
+ ],
+ "updated": "2026-12-17"
+}

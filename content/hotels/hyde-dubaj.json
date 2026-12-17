@@ -1,0 +1,117 @@
+{
+ "id": 43603,
+ "slug": "hyde-dubaj",
+ "name": "Hyde Dubaj",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hyde-dubaj-basen-1412144256-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hyde Dubaj to nowoczesny hotel miejski o charakterze lifestyle'owym, położony w dzielnicy Business Bay, bezpośrednio przy malowniczym Kanale Dubajskim. Obiekt rozpoczął działalność w 2021 roku i mieści się w jednym wysokim budynku oferującym 275 stylowych pokoi i suit z widokiem na panoramę.",
+  "Hotel jest usytuowany około 4 do 5 kilometrów od ścisłego centrum Downtown Dubai oraz Burj Khalifa. Ze względu na swój miejski profil oraz doskonałą ofertę gastronomiczną i rekreacyjną, miejsce to jest szczególnie polecane dla par, miłośników życia nocnego i zwiedzania."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w śródmiejskiej dzielnicy biznesowej Business Bay, bezpośrednio przy Kanale Dubajskim. Obiekt nie posiada własnej plaży, a do najbliższych publicznych miejsc kąpielowych, takich jak Jumeirah Beach, jest około 6 do 8 kilometrów. Odległość od międzynarodowego lotniska w Dubaju wynosi około 18 do 20 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 275 pokojach i suitach o wysokim standardzie, takich jak pokoje Deluxe czy ekskluzywne suity tematyczne, na gości czeka nowoczesne wyposażenie. Każdy pokój dysponuje klimatyzacją, prywatnym balkonem lub tarasem z widokiem na miasto bądź kanał. Do dyspozycji jest także łazienka z wanną lub prysznicem, zestaw do parzenia kawy i herbaty, czajnik, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilka restauracji i barów serwujących dania kuchni śródziemnomorskiej, bliskowschodniej, międzynarodowej oraz japońsko-azjatyckiej. Dostępny jest również bar zlokalizowany przy basenie na dachu. W zależności od oferty można wykupić pobyt ze śniadaniami lub innymi wybranymi opcjami posiłków, przy czym hotel nie oferuje klasycznego resortowego systemu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Główną atrakcją rekreacyjną jest basen typu infinity na dachu budynku, z którego roztacza się widok na panoramę miasta i Burj Khalifa. Woda w basenie jest podgrzewana lub chłodzona w zależności od panującego sezonu. Dla miłośników aktywnego wypoczynku przygotowano w pełni wyposażoną siłownię marki Technogym oraz płatne centrum spa z sauną i łaźnią parową."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i stylowy wystrój całego obiektu",
+  "Wspaniałe widoki na miasto i Burj Khalifa z basenu na dachu",
+  "Wysoka jakość obsługi oraz różnorodna oferta restauracyjna",
+  "Dogodna lokalizacja blisko ścisłego centrum Downtown Dubai"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Położenie w strefie zurbanizowanej z otoczeniem dróg i placów budowy",
+  "Brak zjeżdżalni oraz klasycznego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do najbliższych publicznych plaż, takich jak Jumeirah Beach, jest około 6 do 8 kilometrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Międzynarodowe lotnisko w Dubaju oddalone jest o około 18 do 20 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, a na terenie znajduje się jeden główny basen infinity na dachu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i nie jest przeznaczony wyłącznie dla dorosłych, jednak jego głównym profilem jest styl miejski i lifestyle, a nie typowa infrastruktura dziecięca."
+  }
+ ],
+ "address": "Boulevard 47, Business Bay, 213208 Dubaj, Emiraty Arabskie",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Międzynarodowe lotnisko w Dubaju",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Siłownia",
+  "Spa",
+  "Sauna",
+  "Łaźnia parowa",
+  "Restauracje",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Business Bay",
+ "bars": 2,
+ "beachDistanceM": 7000,
+ "beachType": "piaszczysta",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające miejskiego stylu",
+  "miłośnicy dobrej kuchni",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje Deluxe z klimatyzacją, balkonem, łazienką i Wi-Fi",
+  "Ekskluzywne suity tematyczne z widokiem na miasto lub kanał"
+ ],
+ "rooms": 275,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.2199971,
+  "lon": 55.2760382,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-17"
+}

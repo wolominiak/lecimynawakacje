@@ -1,0 +1,129 @@
+{
+ "id": 9009,
+ "slug": "jumeirah-beach",
+ "name": "Jumeirah Beach",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/jumeirah-beach-teren-hotelu-plaza-obiekt-1620180103-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Jumeirah Beach znajduje się w Dubaju, w dzielnicy Umm Suqeim 3, bezpośrednio nad Zatoką Perską na wybrzeżu Jumeirah. Ten pięciogwiazdkowy obiekt o charakterystycznym kształcie fali i wysokości 26 pięter działa od grudnia 1997 roku, a jego ostatni większy remont przeprowadzono w 2018 roku.",
+  "Kompleks oferuje luksusowe warunki wypoczynku i jest kierowany przede wszystkim do rodzin z dziećmi oraz par szukających wysokiego standardu. Hotel zapewnia bezpośredni dostęp do prywatnej plaży oraz bogate zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt położony jest w Dubaju przy Zatoce Perskiej, w odległości około 25 minut jazdy samochodem od międzynarodowego lotniska DXB. Do centrum miasta można dojechać w 15-20 minut. Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży oferującej widok na Burj Al Arab, na której goście mogą korzystać z bezpłatnych leżaków, ręczników i parasoli."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 598-618 pokojami i apartamentami oraz kilkunastoma willami plażowymi. Pokoje wyposażone są w klimatyzację, telewizor, minibar, sejf, zestaw do parzenia kawy i herbaty oraz marmurowe łazienki. Okna sięgające od podłogi do sufitu zapewniają widok na morze oraz Burj Al Arab."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa ponad 10-20 restauracji i barów serwujących dania kuchni międzynarodowej. Dostępne są formy wyżywienia obejmujące śniadania lub opcje półpansjonu, w tym często możliwość korzystania z oferty dine-around w wybranych obiektach sieci Jumeirah."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym z kontrolowaną temperaturą wody. Ponadto goście mają zapewniony bezpłatny i nielimitowany wstęp do sąsiadującego parku wodnego Wild Wadi Waterpark. W obiekcie znajduje się także luksusowe centrum SPA, siłownia, korty tenisowe oraz oferta sportów wodnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel posiada bogato wyposażony, nadzorowany klub dla dzieci o nazwie Kids Club. Dla najmłodszych przygotowano również brodziki oraz plac zabaw na świeżym powietrzu."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na Burj Al Arab",
+  "Bezpośredni dostęp do prywatnej plaży",
+  "Bezpłatny wstęp do parku wodnego Wild Wadi",
+  "Bogata oferta gastronomiczna",
+  "Rozbudowane zaplecze dla dzieci"
+ ],
+ "cons": [
+  "Wysokie ceny",
+  "W niektórych miejscach widoczne ślady zużycia infrastruktury"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Dojazd samochodem z międzynarodowego lotniska w Dubaju (DXB) zajmuje około 25 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Goście mają zapewniony bezpłatny i nielimitowany wstęp do sąsiadującego parku wodnego Wild Wadi Waterpark."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma silny profil rodzinny i oferuje nadzorowany klub dla dzieci, brodziki oraz plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "4 2C St - Umm Suqeim 3 - Dubai - United Arab Emirates",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Międzynarodowy port lotniczy w Dubaju (DXB)",
+ "amenities": [
+  "Plaża prywatna",
+  "Baseny zewnętrzne",
+  "Park wodny Wild Wadi",
+  "SPA",
+  "Siłownia",
+  "Korty tenisowe",
+  "Sporty wodne",
+  "Klub dla dzieci",
+  "Wi-Fi"
+ ],
+ "animations": null,
+ "aquapark": true,
+ "area": "Umm Suqeim 3",
+ "bars": 10,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1997,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2018,
+ "restaurants": 10,
+ "roomTypes": [
+  "Pokoje i suite o wysokim standardzie",
+  "Wille plażowe"
+ ],
+ "rooms": 600,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.1415879,
+  "lon": 55.1908446,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "wikipedia.org",
+  "travelweekly.com",
+  "trivago.com",
+  "travelocity.com",
+  "expedia.com",
+  "hotelplanner.com",
+  "jumeirah.com"
+ ],
+ "updated": "2026-12-17"
+}

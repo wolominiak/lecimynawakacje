@@ -1,0 +1,127 @@
+{
+ "id": 38156,
+ "slug": "rove-marina",
+ "name": "Rove Marina",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/rove-marina-basen-849230794-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Rove Marina to nowoczesny hotel położony w Dubaju, w dynamicznej dzielnicy Dubai Marina, niedaleko malowniczej zatoki oraz stacji metra. Obiekt mieści się w 16-piętrowym budynku i oferuje 384 pokoje.",
+  "Hotel ma charakter miejski i jest polecany dla par, osób podróżujących służbowo oraz aktywnych turystów, którzy chcą zwiedzać miasto i jednocześnie mieć łatwy dostęp do plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Dubai Marina przy Al Seba Street. Do publicznej, piaszczystej plaży JBR Beach można dojść w około 10-15 minut spacerem (odległość wynosi około 1-1,2 km). Plaża jest ogólnodostępna, a leżaki na niej są płatne, jednak hotel zapewnia swoim gościom bezpłatne ręczniki plażowe. Odległość od międzynarodowego lotniska Al Maktoum wynosi około 21-33 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 384 pokoi typu Rove Room umieszczonych w 16-piętrowym wieżowcu. W każdym pokoju znajduje się łóżko typu queen-size lub dwa pojedyncze, rozkładana sofa odpowiednia dla dziecka, klimatyzacja oraz łazienka z prysznicem i deszczownicą. Wyposażenie obejmuje także telewizor, zestaw do kawy i herbaty, mini-lodówkę, sejf oraz biurko."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa jedna restauracja o nazwie \"The Daily\", która serwuje dania kuchni międzynarodowej, oraz jeden bar. W ofertach biur podróży najczęściej dostępne są pakiety ze śniadaniami lub z dwoma posiłkami (HB). Obiekt nie oferuje klasycznego programu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu ze strefą słoneczną, który jest niepodgrzewany. Hotel nie posiada zjeżdżalni, aquaparku ani typowego mini klubu dla dzieci. Do dyspozycji jest natomiast sala gier oraz całodobowa siłownia czynna 24/7."
+  }
+ ],
+ "pros": [
+  "świetna lokalizacja blisko metra, promenady i plaży",
+  "czystość w całym obiekcie",
+  "bardzo dobre śniadania",
+  "pomocna obsługa"
+ ],
+ "cons": [
+  "brak własnego terenu zielonego i ogrodu",
+  "niewielki basen",
+  "brak własnej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży JBR Beach jest około 10-15 minut spacerem, co daje dystans około 1-1,2 km."
+  },
+  {
+   "q": "Czy hotel posiada własną plażę?",
+   "a": "Nie, plaża jest publiczna i ogólnodostępna, a leżaki na niej są płatne."
+  },
+  {
+   "q": "Jakie są opcje wyżywienia w hotelu?",
+   "a": "W ofercie najczęściej dostępne są śniadania lub dwa posiłki (HB). Hotel nie posiada klasycznej formy All Inclusive."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu znajduje się jeden odkryty basen, ale brak tu zjeżdżalni czy aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi i oferuje pokoje z rozkładaną sofą dla dziecka, jednak nie posiada dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Al Seba Street, Dubai Marina, Dubaj, ZEA",
+ "adultsOnly": false,
+ "airportKm": 21,
+ "airportName": "Al Maktoum (DWC)",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "basen odkryty",
+  "sala gier",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Dubai Marina",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 20,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "aktywni turyści",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Rove Room z łóżkiem queen-size lub dwoma pojedynczymi, sofą i łazienką z prysznicem"
+ ],
+ "rooms": 384,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 25.069348,
+  "lon": 55.1280144,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "britishairways.com",
+  "expedia.com",
+  "hotels.com",
+  "booking.com",
+  "businesstravelnews.com",
+  "travelweekly.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-17"
+}

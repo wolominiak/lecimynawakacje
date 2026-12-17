@@ -1,0 +1,122 @@
+{
+ "id": 262619,
+ "slug": "avalon",
+ "name": "Avalon",
+ "country": "zjednoczone-emiraty-arabskie",
+ "place": [
+  "Emiraty Arabskie",
+  "Dubaj"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/avalon-obiekt-teren-hotelu-basen-1773252018-570-428.jpg",
+ "city": "Dubaj",
+ "intro": [
+  "Hotel Avalon zlokalizowany jest w Zjednoczonych Emiratach Arabskich, w Dubaju, w dzielnicy Jumeirah Village Circle. Obiekt ma charakter miejski i funkcjonuje w nowoczesnym, siedemnastokondygnacyjnym budynku z 2020 roku, oferując 349 pokoi dla gości.",
+  "Obiekt jest przeznaczony zarówno dla par, jak i dla osób podróżujących służbowo lub turystycznie, które szukają spokojniejszej bazy wypadowej do zwiedzania miasta. Hotel nie jest obiektem tylko dla dorosłych i akceptuje rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i dojazd",
+   "text": "Hotel znajduje się w głębi lądu w dzielnicy Jumeirah Village Circle. Odległość do międzynarodowego lotniska w Dubaju wynosi około 34-35 km, a do portu lotniczego Al Maktoum około 29 km. Do ścisłego centrum z wieżowcem Burj Khalifa i centrum handlowym Dubai Mall jest około 37 km. Obiekt leży około 25-30 km od wybrzeża."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje standardowe oraz rodzinne. W każdym z nich znajduje się klimatyzacja, telewizor z płaskim ekranem, sejf, zestaw do parzenia kawy i herbaty, minibar, biurko oraz prywatna łazienka."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni międzynarodowej oraz kawiarnia i piekarnia. Oferty dla gości obejmują najczęściej pakiety ze śniadaniami lub śniadaniami i obiadokolacjami, bez klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu czynnego przez cały rok. Na terenie obiektu dostępna jest także siłownia oraz strefa spa i wellness. W hotelu nie ma zjeżdżalni, aquaparku, miniklubu dla dzieci ani dużych animacji."
+  }
+ ],
+ "pros": [
+  "Nowoczesny wygląd i wysoka czystość",
+  "Wysoka jakość obsługi przewyższająca standard 3 gwiazdek",
+  "Pomocny i życzliwy personel",
+  "Dostęp do siłowni, spa i zewnętrznego basenu"
+ ],
+ "cons": [
+  "Duża odległość od plaży i ścisłego centrum miasta",
+  "Lokalizacja w okolicy w trakcie rozbudowy z ryzykiem hałasu budowlanego",
+  "Wyższe ceny w restauracjach na miejscu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel położony jest w głębi lądu, około 25-30 km od wybrzeża. Brak bezpośredniego dostępu do plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska w Dubaju (DXB) wynosi ok. 34-35 km, a z lotniska Al Maktoum (DWC) ok. 29 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, na terenie jest jeden zewnętrzny basen."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi, choć nie posiada dedykowanego miniklubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Kahraba South East, Jumeirah Village Circle, P.O. Box 215373, Dubai",
+ "adultsOnly": false,
+ "airportKm": 34.5,
+ "airportName": "Międzynarodowe lotnisko w Dubaju (DXB)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "Spa",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Jumeirah Village Circle (JVC)",
+ "bars": null,
+ "beachDistanceM": 27500,
+ "beachType": "brak bezpośredniej plaży",
+ "centerKm": 37,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2020,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 349,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 25.0538378,
+  "lon": 55.2107537,
+  "src": "osm"
+ },
+ "sources": [
+  "propsearch.ae",
+  "traveloka.com",
+  "agoda.com",
+  "dayuse.ae",
+  "hotelavalondubai.com",
+  "maxtravel.ro",
+  "easemytrip.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-17"
+}
