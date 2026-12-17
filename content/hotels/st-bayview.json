@@ -1,0 +1,129 @@
+{
+ "id": 11508,
+ "slug": "st-bayview",
+ "name": "ST Bayview",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/st-bayview-basen-obiekt-1606886921-570-428.jpg",
+ "city": "Sliema",
+ "intro": [
+  "ST Bayview to miejski hotel położony w miejscowości Il-Gzira na granicy ze Sliemą, bezpośrednio przy nadmorskiej promenadzie The Strand. Obiekt oferuje widoki na zatokę Marsamxetto oraz fortyfikacje Valletty, stanowiąc dogodną bazę wypadową do zwiedzania Malty.",
+  "Hotel dysponuje około 137 pokojami i apartamentami w siedmiokondygnacyjnym budynku. Obiekt jest dedykowany przede wszystkim parom, osobom podróżującym solo oraz turystom nastawionym na aktywne zwiedzanie i korzystanie z miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy nadmorskiej promenadzie The Strand, naprzeciwko zatoki Marsamxetto. Obiekt nie posiada własnej plaży, a od morza dzieli go ruchliwa ulica. Najbliższe skaliste i betonowe miejsca do kąpieli znajdują się w odległości kilkuset metrów. W pobliżu zlokalizowane są przystanki autobusowe oraz przystań promowa ułatwiające podróżowanie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe dwuosobowe z możliwością dostawki, pokoje z widokiem na morze oraz apartamenty z aneksami kuchennymi. Wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem lub wanną, lodówkę, zestaw do parzenia kawy i herbaty oraz balkon w wybranej części pokoi."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Do dyspozycji gości jest restauracja główna, restauracja azjatycka serwująca dania kuchni chińskiej i indyjskiej, kawiarnia oraz bar na dachedo. Dostępne są śniadania, pakiety z obiadokolacjami oraz opcja bez wyżywienia. W okolicy działa również wiele innych lokali gastronomicznych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa baseny, w tym całoroczny basen kryty oraz basen zewnętrzny z brodzikiem na dachu, któremu towarzyszy taras słoneczny z widokiem na zatokę. Goście mogą korzystać ze strefy spa oferującej saunę, jacuzzi i masaże oraz z siłowni. Hotel nie prowadzi animacji ani nie posiada zjeżdżalni."
+  }
+ ],
+ "pros": [
+  "Swietna baza komunikacyjna blisko przystanków i promów",
+  "Piękne widoki z tarasu na dachu",
+  "Bliskość promenady i lokali gastronomicznych",
+  "Dostęp do basenu krytego i zewnętrznego",
+  "Darmowe Wi-Fi w pokojach"
+ ],
+ "cons": [
+  "Ruchliwa i głośna ulica przed budynkiem",
+  "Brak plaży bezpośrednio przy hotelu",
+  "Skromniejszy standard niektórych wnętrz",
+  "Zatłoczony taras basenowy w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel nie ma plaży bezpośrednio przy budynku. Najbliższe skaliste i betonowe miejsca do kąpieli znajdują się w odległości kilkuset metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego Malta International Airport wynosi około 8-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego miniklubu ani animacji, dlatego jest polecany głównie osobom dorosłym i parom nastawionym na zwiedzanie."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w wyznaczonych przestrzeniach hotelowych."
+  }
+ ],
+ "address": "143 The Strand, Gżira GZR 1026, Malta",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "basen kryty",
+  "basen zewnętrzny",
+  "spa",
+  "sauna",
+  "jacuzzi",
+  "siłownia",
+  "Wi-Fi",
+  "restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "The Strand / Gzira",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "skalista",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące solo",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe dwuosobowe/twin z możliwością dostawki",
+  "Pokoje z widokiem na morze lub częściowym widokiem",
+  "Apartamenty z aneksami kuchennymi"
+ ],
+ "rooms": 137,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9063508,
+  "lon": 14.497409,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "mercuryholidays.co.uk",
+  "google.com",
+  "oyster.com",
+  "hotelplanner.com",
+  "sthotelsmalta.com",
+  "trivago.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-17"
+}

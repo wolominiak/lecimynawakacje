@@ -1,0 +1,123 @@
+{
+ "id": "x:malta:vita",
+ "slug": "vita",
+ "name": "Vita",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Malta",
+  "St. Julianie"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-malta/st-julians/vita/e29447dcdbf9dd49cbb1b.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Vita to nowoczesny obiekt miejski położony w ścisłym centrum miejscowości St. Julian's na Malcie, w dzielnicy Paceville. Znajduje się w pobliżu zatoki St. George's Bay i tuż obok licznych lokalnych atrakcji, restauracji oraz miejsc życia nocnego.",
+  "Obiekt oferuje 88 pokoi i ma charakter kameralnego hotelu miejskiego z tarasem oraz basenem na dachu. Ze względu na swoją lokalizację w rozrywkowej dzielnicy oraz brak specjalnych udogodnień dla najmłodszych, jest on polecany głównie dla par, osób szukających rozrywki oraz podróżnych nastawionych na zwiedzanie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum St. Julian's, około 8-9 km od międzynarodowego lotniska na Malcie. Publiczna, piaszczysta plaża St. George's Bay Beach oddalona jest o 300-500 metrów, co stanowi około 4-5 minut spacerem. Plaża nie jest prywatna, a kwestie związane z leżakami oraz ręcznikami plażowymi organizuje się we własnym zakresie lub przez zewnętrzne wypożyczalnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 88 pokoi w typach Standard, Basic oraz Superior, jedno- i dwuosobowych. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem, telewizor z płaskim ekranem, biurko, darmowe Wi-Fi oraz suszarkę do włosów. Część pokoi oferuje widok na miasto lub dziedziniec, podczas gdy niektóre okna wychodzą do wnętrza budynku."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na dachu budynku znajduje się restauracja serwująca kuchnię śródziemnomorską z opcjami m.in. wegetariańskimi, wegańskimi i bezglutenowymi, a także bar przy basenie. W ofertach dostępne są opcje wyżywienia obejmujące m.in. śniadania lub częściowe wyżywienie. Obiekt nie oferuje klasycznego, szerokiego pakietu All Inclusive w swojej standardowej formule."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu (rooftop) ulokowany jest jeden zewnętrzny basen, który jest sezonowo podgrzewany. W budynku znajduje się również siłownia i centrum fitness. Hotel nie posiada aquaparku, zjeżdżalni, dedykowanej strefy SPA, mini klubu ani animacji dla dzieci."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko atrakcji i restauracji",
+  "Nowoczesny wystrój i kameralny charakter",
+  "Atrakcyjny basen na dachu z widokiem",
+  "Darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Możliwość występowania hałasów z uwagi na bliskość rozrywkowego centrum Paceville",
+  "Część pokoi posiada okna wewnętrzne z ograniczonym dostępem światła dziennego",
+  "Brak czajników w pokojach w standardzie",
+  "Brak tradycyjnego pakietu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-500 metrów od obiektu, co zajmuje około 4-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi około 8-9 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji gości jest jeden basen zewnętrzny na dachu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani udogodnień dla najmłodszych, dlatego jest polecany głównie dla dorosłych i par."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie całego hotelu można korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "address": "146 St George's Road, St. Julian's, Malta",
+ "adultsOnly": false,
+ "airportKm": 8.5,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Basen na dachu",
+  "Restauracja na dachu",
+  "Bar przy basenie",
+  "Siłownia",
+  "Wi-Fi",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające rozrywki",
+  "podróżni nastawieni na zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "pools": 1,
+ "privateBeach": false,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój Standard (jedno- i dwuosobowy)",
+  "Pokój Basic (jedno- i dwuosobowy)",
+  "Pokój Superior (jedno- i dwuosobowy)"
+ ],
+ "rooms": 88,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9676803,
+  "lon": 14.3705874,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "lastminute.com",
+  "hoteles.com",
+  "trivago.com",
+  "vitahotel.com.mt",
+  "planetofhotels.com",
+  "g3.com.mt"
+ ],
+ "updated": "2026-12-17"
+}

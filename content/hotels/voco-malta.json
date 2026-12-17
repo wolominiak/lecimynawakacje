@@ -1,0 +1,131 @@
+{
+ "id": 267297,
+ "slug": "voco-malta",
+ "name": "Voco Malta",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/voco-malta-basen-obiekt-1807204988-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Voco Malta to nowoczesny hotel położony w ścisłym centrum rozrywkowej dzielnicy Paceville w St. Julian's na Malcie, w bezpośrednim sąsiedztwie zatoki St. George's Bay. Obiekt mieści się w nowoczesnym, kilkunastopiętrowym budynku otwartym w 2025 roku.",
+  "Hotel o silnym profilu miejskim i biznesowym dysponuje 168 pokojami. Jest chętnie wybierany przez pary, osoby szukające rozrywki oraz gości podróżujących w celach służbowych, oferując jednocześnie udogodnienia dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w sercu miejscowości St. Julian's, ok. 8 do 10 km od międzynarodowego lotniska na Malcie. Od publicznej, piaszczystej plaży St. George's Bay dzieli go odległość ok. 130 metrów. Plaża nie jest własnością hotelu, a leżaki i ręczniki są na niej płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 168 nowoczesnych pokoi w typach King Rooms, Twin Rooms oraz King Suites. Każdy pokój został wyposażony w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, bezprzewodowy internet oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracja główna Lumi serwująca kuchnię kalifornijsko-śródziemnomorską, restauracja z barem Volare na dachu z daniami kuchni sycylijsko-śródziemnomorskiej oraz bar w lobby. Oferty biur podróży nie zawierają formuły All Inclusive i obejmują najczęściej śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu typu infinity zlokalizowanego na dachu budynku, który jest podgrzewany i sezonowy. W połączonym budynku obok znajduje się zaplecze wellness obejmujące spa, tradycyjny hammam oraz siłownię."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel zapewnia wyznaczone strefy z udogodnieniami rodzinnymi, takimi jak menu dziecięce czy kącik zabaw. Obiekt nie posiada jednak klasycznego mini klubu dla dzieci, rozbudowanych animacji ani zjeżdżalni czy aquaparku."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w ścisłym centrum rozrywki i obok kasyna",
+  "Nowoczesny design i wysoka jakość obsługi",
+  "Basen infinity na dachu z widokiem na zatokę",
+  "Darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do własnej, hotelowej plaży",
+  "Miejski charakter bez rozległego terenu zielonego",
+  "Hałas związany z położeniem w rozrywkowej dzielnicy Paceville"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się ok. 130 metrów od publicznej, piaszczystej plaży St. George's Bay."
+  },
+  {
+   "q": "Jak daleko jest z hotelu na lotnisko?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi ok. 8-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, do dyspozycji jest tylko jeden basen infinity na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje wyznaczone udogodnienia dla rodzin, takie jak menu dziecięce czy kącik zabaw, ale nie ma rozbudowanych animacji ani mini klubu."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezprzewodowy internet jest darmowy i dostępny na terenie całego hotelu."
+  }
+ ],
+ "address": "St. Augustine Street, St. Julian's STJ 3311, Malta",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Międzynarodowe lotnisko na Malcie (MLA)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Spa",
+  "Hammam",
+  "Siłownia",
+  "Restauracje",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville / centrum",
+ "bars": 2,
+ "beachDistanceM": 130,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające rozrywki",
+  "podróżni biznesowi",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2025,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "King Rooms",
+  "Twin Rooms",
+  "King Suites"
+ ],
+ "rooms": 168,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9239595,
+  "lon": 14.4874647,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "onthebeach.co.uk",
+  "mapcarta.com",
+  "travelweekly.com",
+  "timesofmalta.com",
+  "independent.com.mt",
+  "gayguidemalta.com",
+  "easyjet.com"
+ ],
+ "updated": "2026-12-17"
+}

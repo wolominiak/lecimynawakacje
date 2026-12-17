@@ -1,0 +1,126 @@
+{
+ "id": 35531,
+ "slug": "st-azur",
+ "name": "ST Azur",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/st-azur-basen-teren-hotelu-1345819663-570-428.jpg",
+ "city": "Sliema",
+ "intro": [
+  "Hotel ST Azur znajduje się w miejscowości Gżira przy granicy ze Sliemą na Malcie, pod adresem 50 Belvedere Street. Obiekt usytuowany jest w miejskim budynku o charakterze industrialnym i oferuje 177 pokoi.",
+  "Obiekt jest polecany głównie dla par, osób szukających dogodnej bazy wypadowej do zwiedzania wyspy oraz turystów nastawionych na aktywny wypoczynek. Hotel nie jest przeznaczony wyłącznie dla dorosłych, ale ze względu na brak animacji i strefy dla dzieci nie jest typowym hotelem rodzinnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży blisko centrum Gżiry i zaledwie kilka minut spacerem od nadmorskiej promenady. Odległość do najbliższej publicznej, piaszczysto-kamienistej plaży Balluta Bay Beach wynosi około 1,3-1,4 km, co oznacza spacer trwający 15-16 minut. Plaża nie jest własnością hotelu, a leżaki i ręczniki są na niej dodatkowo płatne, jednak goście mają zapewniony dostęp do partnerskiego obiektu basenowego Aqualuna."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 177 pokojach typu Twin, Double oraz rodzinnych na gości czeka klimatyzacja, telewizor z płaskim ekranem oraz bezpłatne Wi-Fi. Wyposażenie obejmuje również zestaw do parzenia kawy i herbaty, czajnik, sejf, biurko oraz prywatną łazienkę. Pokoje urządzone są w miejskim stylu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa restauracja Sapphire oraz bar przy basenie, a dodatkowa restauracja Tria znajduje się w hotelu siostrzanym. Wyżywienie serwowane jest najczęściej w formacie ze śniadaniami lub w wariantach bazowych. W obiekcie nie stosuje się powszechnie standardowej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen oraz całodobowe centrum fitness, czyli siłownia. Hotel nie posiada zjeżdżalni, aquaparku ani strefy spa. Na terenie obiektu nie ma również animacji ani mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Dogodna miejska baza wypadowa do zwiedzania wyspy",
+  "Bezpłatne Wi-Fi na terenie hotelu",
+  "Całodobowe centrum fitness",
+  "Dostęp do partnerskiego obiektu basenowego Aqualuna",
+  "Czystość i pomocny personel"
+ ],
+ "cons": [
+  "Odległość od najbliższej plaży wynosi ponad 1 km",
+  "Brak standardowej formuły All Inclusive",
+  "Tłoczno podczas śniadań",
+  "Brak animacji oraz udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Najbliższa publiczna plaża Balluta Bay Beach oddalona jest o około 1,3-1,4 km, co wymaga około 15-16 minut spaceru."
+  },
+  {
+   "q": "Jak daleko jest z hotelu na lotnisko?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi około 8-9 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani animacji, dlatego nie jest typowym obiektem familijnym."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "50 Belvedere Street, Gżira (Sliema), GZR 1117",
+ "adultsOnly": false,
+ "airportKm": 8.5,
+ "airportName": "Międzynarodowy port lotniczy Malta",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen",
+  "Siłwnia",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Gżira/Sliema",
+ "bars": 1,
+ "beachDistanceM": 1350,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje dwuosobowe Twin/Double",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 177,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9069445,
+  "lon": 14.4974836,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "google.com.gh",
+  "mapy.com",
+  "hotelprio.com",
+  "trivago.com",
+  "google.com",
+  "thomascook.com",
+  "sthotelsmalta.com"
+ ],
+ "updated": "2026-12-17"
+}

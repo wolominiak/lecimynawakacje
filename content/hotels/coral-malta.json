@@ -1,0 +1,123 @@
+{
+ "id": 17010,
+ "slug": "coral-malta",
+ "name": "Coral (Malta)",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Paul's Bay"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/coral-malta-basen-1031795942-570-428.jpg",
+ "city": "St. Paul's Bay",
+ "intro": [
+  "Hotel Coral znajduje się w miejscowości St. Paul's Bay, a dokładniej w tętniącej życiem dzielnicy Bugibba na Malcie. Obiekt mieści się w jednym zwartym budynku i oferuje kameralną atmosferę z około 40 pokojami do dyspozycji gości.",
+  "Obiekt jest przeznaczony głównie dla oszczędnych par, turystów nastawionych na intensywne zwiedzanie wyspy oraz miłośników nurkowania. Dzięki bliskości przystanków autobusowych stanowi dobrą bazę wypadową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest położony w centralnej części kurortu Bugibba, w pobliżu lokalnych placów, barów i przystanków autobusowych. Odległość od międzynarodowego lotniska na Malcie wynosi około 15-16 km. Do publicznej plaży Bugibba Perched Beach jest około 800-900 metrów, co zajmuje niecałe 10-15 minut spacerem. Jest to plaża kamienisto-betonowa i nienależąca bezpośrednio do hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajdują się pokoje typu Double oraz Triple o powierzchni około 18-19 m². Standardowe wyposażenie obejmuje klimatyzację, telewizję satelitarną, łazienkę z prysznicem lub wanną, biurko, sejf oraz balkon. Część pokoi posiada również lodówkę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania i dania lokalne oraz bar. W ofercie standardowej dostępne są śniadania lub opcje ze śniadaniami i obiadokolacjami. Hotel nie posiada rozbudowanej formuły typowego All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny usytuowany na dachu budynku, z którego roztacza się panoramiczny widok na okolicę i morze. W obiekcie można skorzystać z usługi masażu oraz pokoju gier z biliardem."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest polecany dla oszczędnych par oraz turystów szukających bazy wypadowej do zwiedzania Malty. Obiekt przyjmuje rodziny z dziećmi i oferuje między innymi opcję opieki nad dziećmi, choć nie posiada mini klubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Dogodna, centralna lokalizacja blisko komunikacji i morza",
+  "Basen na dachu z ładnym widokiem",
+  "Pomocny personel i czyste pokoje",
+  "Bliskość przystanków autobusowych ułatwiająca zwiedzanie"
+ ],
+ "cons": [
+  "Bardzo podstawowy standard i przestarzały wystrój",
+  "Odległość od plaży wynosząca prawie kilometr",
+  "Słabsze ciśnienie wody na wyższych piętrach",
+  "Ograniczone udogodnienia rekreacyjne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży Bugibba Perched Beach wynosi około 800-900 metrów, czyli niecałe 10-15 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z hotelu do Międzynarodowego Lotniska na Malcie wynosi około 15-16 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w obiekcie nie ma krytego basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i oferuje opcję opieki nad dziećmi, jednak nie posiada mini klubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Wi-Fi jest dostępne, jednak w niektórych strefach może być płatne dodatkowo lub bezpłatne tylko w wyznaczonych miejscach."
+  }
+ ],
+ "address": "Triq il-Bardnell (lub Triq il-Korp Tal-Pijunieri), Bugibba, San Pawl il-Baħar, Malta",
+ "adultsOnly": false,
+ "airportKm": 15.5,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Basen na dachu",
+  "Restauracja",
+  "Bar",
+  "Masaż",
+  "Pokój gier",
+  "Wi-Fi",
+  "Sejf w pokoju",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bugibba",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "kamienisto-betonowa",
+ "centerKm": 0,
+ "goodFor": [
+  "oszczędne pary",
+  "turyści nastawieni na zwiedzanie",
+  "nurkowie",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2010,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój typu Double - klimatyzacja, telewizja satelitarna, łazienka, biurko, sejf, balkon",
+  "Pokój typu Triple - klimatyzacja, telewizja satelitarna, łazienka, biurko, sejf, balkon"
+ ],
+ "rooms": 40,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.947411,
+  "lon": 14.4135814,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-17"
+}

@@ -1,0 +1,130 @@
+{
+ "id": 45164,
+ "slug": "barcelo-fortina-malta",
+ "name": "Barcelo Fortina Malta",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/barcelo-fortina-malta-basen-obiekt-1775528342-570-428.jpg",
+ "city": "Sliema",
+ "intro": [
+  "Barcelo Fortina Malta to pięciogwiazdkowy, nowoczesny hotel położony w miejscowości Sliema na Malcie, tuż przy nadmorskiej promonadzie Tigné Seafront. Obiekt wyróżnia się charakterystyczną architekturą i oferuje spektakularne widoki na zatokę oraz historyczną Vallettę.",
+  "Hotel o eleganckim, miejskim charakterze dysponuje 183 pokojami i suitami. Jest to obiekt dedykowany głównie dla par oraz osób poszukujących komfortowego wypoczynku w pobliżu miejskiej infrastruktury i głównych atrakcji wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w Sliemie przy ulicy Triq Tigné, bezpośrednio naprzeciwko Valletty. Obiekt jest oddalony o około 1 km od centrum miejscowości. W pobliżu znajduje się przystań promowa ułatwiająca dotarcie do stolicy kraju."
+  },
+  {
+   "title": "Plaża",
+   "text": "W bezpośrednim sąsiedztwie hotelu dominuje kamieniste wybrzeże. Naprzeciwko obiektu zlokalizowany jest klub plażowy Manta Lido z basenem, który jest zarządzany zewnętrznie. Hotel nie posiada własnej, prywatnej plaży piaszczystej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 183 pokoje i suity, w tym warianty Superior, Superior Side Sea View oraz Superior Sea Front z widokiem na morze i Vallettę. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, balkon lub taras oraz marmurową łazienkę z wanną lub prysznicem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się sezonowy basen zewnętrzny oraz basen kryty. Goście mogą korzystać ze strefy spa Ina Spa przeznaczonej wyłącznie dla dorosłych, w której dostępna jest sauna, łaźnia turecka oraz siłownia."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje zaplecze gastronomiczne, na które składa się restauracja główna Stella's serwująca dania kuchni śródziemnomorskiej i międzynarodowej. Do dyspozycji gości są także bary, w tym Bridge Bar."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja nad zatoką z widokiem na Vallettę",
+  "Bliskość przystani promowej do stolicy",
+  "Nowoczesny standard i wysoka jakość obsługi",
+  "Kryty basen i strefa spa tylko dla dorosłych"
+ ],
+ "cons": [
+  "Brak tradycyjnej, piaszczystej plaży tuż przy hotelu",
+  "Kamieniste wybrzeże w sąsiedztwie",
+  "Miejski zgiełk w okolicy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "W bezpośrednim sąsiedztwie znajduje się kamieniste wybrzeże, a naprzeciwko hotelu działa klub plażowy Manta Lido. Obiekt nie posiada prywatnej piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Międzynarodowe lotnisko na Malcie (Luqa) jest oddalone o około 11-12 km (7-15 mil)."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje basen zewnętrzny oraz kryty basen."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, w pokojach można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Dla kogo przeznaczony jest ten hotel?",
+   "a": "Hotel jest polecany głównie dla par oraz osób poszukujących eleganckiego wypoczynku miejskiego."
+  }
+ ],
+ "address": "Triq Tigné, Sliema SLM3012, Malta",
+ "adultsOnly": false,
+ "airportKm": 11.5,
+ "airportName": "Międzynarodowe lotnisko na Malcie (Luqa)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa",
+  "Sauna",
+  "Łaźnia turecka",
+  "Siłownia",
+  "Room service"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tigné Seafront",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "kamienista",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "elegancki wypoczynek miejski"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior - pokój z klimatyzacją, telewizorem, minibarem, łazienką i balkonem lub tarasem",
+  "Superior Side Sea View - pokój z bocznym widokiem na morze",
+  "Superior Sea Front - pokój z widokiem na morze i Vallettę"
+ ],
+ "rooms": 183,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9071149,
+  "lon": 14.5096321,
+  "src": "osm"
+ },
+ "sources": [
+  "barcelo.com",
+  "mapy.com",
+  "yandex.com",
+  "britishairways.com",
+  "travelweekly.com",
+  "forbestravelguide.com",
+  "hotels.com",
+  "almosafer.com"
+ ],
+ "updated": "2026-12-17"
+}

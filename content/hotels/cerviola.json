@@ -1,0 +1,123 @@
+{
+ "id": 35089,
+ "slug": "cerviola",
+ "name": "Cerviola",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Marsaskala"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/cerviola-basen-823763695-570-428.jpg",
+ "city": "Marsaskala",
+ "intro": [
+  "Hotel Cerviola to trzygwiazdkowy obiekt położony w miejscowości Marsaskala na Malcie, w spokojniejszej części centrum, blisko lokalnych sklepów i restauracji oraz nadmorskiej promenady. Obiekt oferuje 50 pokoi i znajduje się w odległości krótkiego spaceru od malowniczego wybrzeża wokół zatoki St. Thomas.",
+  "Hotel jest polecany głównie parom oraz turystom, którzy szukają spokojnej bazy wypadowej do zwiedzania wyspy. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i nie posiada rozbudowanego zaplecza rekreacyjnego dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Marsaskali przy ulicy Triq Il-Qaliet, w sąsiedztwie zatoki St. Thomas i nadmorskiej promenady. Obiekt nie dysponuje własną, prywatną plażą, a w okolicy dominuje skaliste wybrzeże. Do znanej atrakcji St. Peter's Pool jest około 4,7 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 50 pokoi w budynkach o zwartej zabudowie. W ofercie znajdują się pokoje standardowe dwuosobowe, w tym opcje z balkonem, oraz wyższe kategorie typu Deluxe. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, zestaw do parzenia kawy i herbaty, czajnik, małą lodówkę oraz biurko."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz bar, w tym bar na dachu, bar przy recepcji oraz Harry's Arms Pub. W standardowych ofertach dostępne są śniadania serwowane w formie bufetu. Hotel nie funkcjonuje w formule All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen sezonowy umieszczony na dachu budynku, któremu towarzyszy taras słoneczny. W obiekcie nie ma basenu krytego, basenu podgrzewanego, aquaparku, strefy spa ani siłowni. Na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Basen na dachu z tarasem słonecznym i widokiem",
+  "Czystość i miła obsługa",
+  "Dobra baza wypadowa do zwiedzania wyspy",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak prywatnej plaży hotelowej w pobliżu",
+  "Skromne zaplecze rekreacyjne bez spa i siłowni",
+  "Brak programu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży w odległości krótkiego spaceru od nadmorskiego wybrzeża i promenady. W okolicy dominuje skaliste wybrzeże, a najbliższe znane St. Peter's Pool znajduje się około 4,7 km od obiektu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi około 10 do 13 km, co stanowi około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych. Do dyspozycji gości jest jeden zewnętrzny basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada miniklubu ani animacji dla dzieci i jest ukierunkowany głównie na pary oraz turystów nastawionych na zwiedzanie."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Triq Il-Qaliet, Marsaskala MSK 3312, Malta",
+ "adultsOnly": false,
+ "airportKm": 11.5,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "zatoka St. Thomas / Qaliet",
+ "bars": 3,
+ "beachDistanceM": 300,
+ "beachType": "skalista",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe",
+  "pokoje z balkonem",
+  "pokoje Deluxe"
+ ],
+ "rooms": 50,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.8632278,
+  "lon": 14.5693093,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "viamichelin.com",
+  "mapcarta.com",
+  "thomascook.com",
+  "hrs.com",
+  "google.com.gh",
+  "hoteles.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-17"
+}

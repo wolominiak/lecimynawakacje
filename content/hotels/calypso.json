@@ -1,0 +1,130 @@
+{
+ "id": 20247,
+ "slug": "calypso",
+ "name": "Calypso",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Gozo",
+  "Marsalforn"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/calypso-basen-1462742418-570-428.jpg",
+ "city": "Marsalforn",
+ "intro": [
+  "Hotel Calypso leży nad samą Zatoką Marsalforn na wyspie Gozo na Malcie. Obiekt usytuowany jest przy nadmorskiej promenadzie w samym centrum tętniącego życiem kurortu, oferując bliskość lokalnych atrakcji.",
+  "Miejsce ma charakter miejski i jest polecane parom, osobom szukającym wypoczynku nad wodą oraz miłośnikom nurkowania. Hotel przyjmuje również rodziny z dziećmi, choć nie posiada dedykowanej infrastruktury najmłodszym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum kurortu Marsalforn, bezpośrednio przy nadmorskiej promenadzie. Odległość od publicznej plaży w zatoce wynosi poniżej stu metrów. Plaża jest piaszczysto-kamienista i ma charakter miejski. W okolicy znajduje się także znana plaża Ramla Bay oddalona o około trzy kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje stu pokojami zlokalizowanymi w zwartej, miejskiej strukturze budynku. Do dyspozycji gości są pokoje standardowe oraz o podwyższonym standardzie z widokiem na zatokę lub na wzgórze Xaghra. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon, łazienkę, telewizor z kanałami satelitarnymi, sejf oraz minibar."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu działają dwie restauracje serwujące dania kuchni śródziemnomorskiej, włoskiej i lokalnej. Goście mogą korzystać także z baru na dachu o nazwie Sunset Bar. W ofercie nie ma typowego pakietu all inclusive, a standardowe opcje obejmują śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden odkryty basen bez podgrzewania. Hotel nie posiada basenów krytych, zjeżdżalni, aquaparku ani pełnowymiarowej strefy spa i siłowni. W najbliższej okolicy dużą popularnością cieszy się nurkowanie."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest rekomendowany dla par oraz osób szukających wypoczynku nad morzem. Ze względu na lokalizację w centrum i bazę w okolicy, chętnie wybierają go fani nurkowania. Hotel nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje rodziny z dziećmi."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum i nad samym brzegiem morza",
+  "Wspaniałe widoki z tarasu na dachu",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Starsze i proste wyposażenie pokoi",
+  "Brak ogrodu, siłowni i rozbudowanej infrastruktury rekreacyjnej",
+  "Hałas z tętniącej życiem promenady i okolicznych barów"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się poniżej stu metrów od hotelu, kilka kroków od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy na Malcie oddalony jest o kilkadziesiąt kilometrów i wymaga dojazdu lądowego oraz przeprawy promowej."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada mini klubu, animacji ani dedykowanej strefy dziecięcej."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Marsalforn Bay, Marsalforn, MFN 1104, Malta",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Malta",
+ "amenities": [
+  "Klimatyzacja",
+  "Wi-Fi",
+  "Basen na dachu",
+  "Restauracje",
+  "Bar na dachu",
+  "Minibar",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Marsalforn Bay",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku nad wodą",
+  "miłośnicy nurkowania",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2000,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, balkonem, łazienką, telewizorem, sejfem i minibarem",
+  "Pokoje o podwyższonym standardzie z widokiem na zatokę lub wzgórze Xaghra"
+ ],
+ "rooms": 100,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0720096,
+  "lon": 14.2610341,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "travelweekly.com",
+  "viamichelin.com",
+  "worldplaces.me",
+  "trip.com",
+  "travelistica.ae",
+  "agoda.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-17"
+}

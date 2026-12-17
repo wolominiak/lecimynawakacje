@@ -1,0 +1,123 @@
+{
+ "id": 45168,
+ "slug": "levante-by-melia",
+ "name": "Levante by Melia",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/levante-by-melia-basen-1626650939-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Levante by Melia to kameralny, nowoczesny obiekt zlokalizowany w ścisłym centrum St. Julian's na Malcie. Hotel oferuje około 19 pokoi i wyróżnia się minimalistycznym designem.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających rozrywki i aktywnego zwiedzania wyspy. Ze względu na swoją lokalizację w tętniącej życiem okolicy, cieszy się popularnością wśród dorosłych podróżnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum St. Julian's, blisko dzielnicy Paceville i Spinola Bay oraz około 9 km od lotniska na Malcie. Do publicznej, piaszczystej plaży St. George's Bay jest około 500 metrów. Plaża nie jest własnością hotelu, a serwis plażowy jest dodatkowo płatny."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Standard oraz Superior, wyposażone w klimatyzację, Smart TV, sejf, minilodówkę oraz bezpłatne Wi-Fi. Pokoje posiadają łazienki z prysznicem typu walk-in, a większość z nich oferuje także balkon. Obiekt otwarty został w 2023 roku i charakteryzuje się wysokim standardem czystości."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu znajduje się restauracja oraz bar. Goście mogą korzystać ze śniadań w formie bufetu, które w zależności od organizacji bywają serwowane w pobliskim budynku partnerskim. W ofercie brakuje formuły All Inclusive, a dostępne pakiety obejmują zazwyczaj śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu na dachu, który zlokalizowany jest w sąsiednim, powiązanym budynku należącym do Hotelu Mistral. Hotel nie dysponuje własnym SPA ani siłownią, jednak umożliwia korzystanie z obiektów partnerskich, takich jak fitness w pobliskim Hotelu Scirocco."
+  }
+ ],
+ "pros": [
+  "Świetna baza wypadowa w ścisłym centrum",
+  "Nowoczesny design i wysoki standard czystości",
+  "Basen na dachu zlokalizowany w budynku partnerskim",
+  "Bardzo miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Hałas z okolicy intensywnego życia nocnego",
+  "Śniadania serwowane w budynku obok mogą być powtarzalne",
+  "Niewielki rozmiar basenu zewnętrznego",
+  "Brak prywatnej plaży oraz dodatkowo płatny serwis plażowy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej, piaszczystej plaży St. George's Bay jest około 500 metrów."
+  },
+  {
+   "q": "Jak daleko znajduje się najbliższe lotnisko?",
+   "a": "Port Lotniczny Malta oddalony jest od hotelu o około 9 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada udogodnień dla najmłodszych, takich jak mini klub czy animacje, i ze względu na lokalizację w strefie rozrywkowej polecany jest głównie dorosłym."
+  }
+ ],
+ "address": "St. Julian's, Malta",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Port Lotniczy Malta",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen na dachu",
+  "Bar",
+  "Restauracja",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "St. Julian's / Paceville",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające rozrywki",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2023,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard (King lub Twin)",
+  "Superior (King)"
+ ],
+ "rooms": 19,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5364078,
+  "lon": -0.1225108,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.com",
+  "hrs.com",
+  "planetofhotels.com",
+  "expedia.com",
+  "booking.com",
+  "agoda.com",
+  "melia.com"
+ ],
+ "updated": "2026-12-17"
+}

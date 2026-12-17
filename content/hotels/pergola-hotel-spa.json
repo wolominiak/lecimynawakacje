@@ -1,0 +1,133 @@
+{
+ "id": 20252,
+ "slug": "pergola-hotel-spa",
+ "name": "Pergola Hotel & SPA",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Mellieha"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/pergola-hotel-spa-basen-budynek-glowny-1345779760-570-428.jpg",
+ "city": "Mellieha",
+ "intro": [
+  "Pergola Hotel & SPA znajduje się w miejscowości Mellieha na Malcie, usytuowany na malowniczym wzgórzu z widokiem na zatokę Mellieha Bay. Obiekt oferuje zakwaterowanie w pokojach, studiach i apartamentach z aneksem kuchennym, stanowiąc dogodną bazę wypadową do zwiedzania wyspy.",
+  "Hotel jest polecany dla par oraz rodzin z dziećmi, które szukają spokojniejszego wypoczynku. Dzięki swojej lokalizacji oraz infrastrukturze ze spa, basenami i siłownią, zapewnia komfortowe warunki pobytu w otoczeniu lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży kilkaset metrów od centrum miejscowości Mellieha, w zasięgu krótkiego spaceru do sklepów, barów i restauracji. Najbliższa piaszczysta plaża, Ghadira Bay, oddalona jest o około 1 do 2 km. Jest to plaża publiczna, na której leżaki i ręczniki są dostępne za dodatkową opłatą. Odległość od międzynarodowego portu lotniczego Malta wynosi około 24 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje ekonomiczne, standardowe, studia oraz apartamenty z jedną lub dwiema sypialniami i aneksem kuchennym. Pokoje wyposażone są w klimatyzację, łazienkę z suszarką do włosów, telewizor z płaskim ekranem, telefon, zestaw do parzenia kawy i herbaty oraz sejf. Większość pokoi posiada także własny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Bonaventura serwująca dania w formie bufetu oraz restauracje a la carte i bistro. Goście mogą korzystać z barów, w tym z unikalnego Cave Baru wykutego w skale oraz baru na dachu z widokiem. Hotel oferuje głównie wyżywienie typu BB, HB lub opcje z aneksem kuchennym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są łącznie trzy baseny, w tym dwa odkryte z basenem typu infinity i brodzikiem dla dzieci oraz jeden kryty, podgrzewany w sezonie zimowym. W obiekcie znajduje się centrum odnowy biologicznej Nataraya Day Spa & Wellness z sauną i jacuzzi, a także siłwnia. W sezonie organizowane są okazjonalne wieczory z muzyką na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik przy basenie oraz pokój zabaw. Hotel nie posiada rozbudowanego miniklubu, jednak oferuje udogodnienia odpowiednie dla rodzin podróżujących z dziećmi."
+  }
+ ],
+ "pros": [
+  "Piękne panoramiczne widoki na zatokę",
+  "Urokliwy Cave Bar wykuty w skale",
+  "Bogate zaplecze SPA i kryty basen",
+  "Miła i pomocna obsługa",
+  "Bliskość centrum miejscowości Mellieha"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu z dużą ilością schodów",
+  "Konieczność dojazdu na publiczną plażę",
+  "Starszy wystrój niektórych wnętrz aneksów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Największa piaszczysta plaża w Mellieha (Ghadira Bay) znajduje się w odległości około 1-2 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z Międzynarodowego Portu Lotniczego Malta (MLA) do hotelu wynosi około 24 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje 3 baseny, w tym infinity i kryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik oraz pokój zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Adenau Street (Triq Snajjin / Adenau Street), MLH 2014 Mellieha, Malta",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Międzynarodowy Port Lotniczy Malta",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "SPA",
+  "Siłwnia",
+  "Wi-Fi",
+  "Bar na dachu",
+  "Cave Bar"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Mellieha Bay / Ghadira Bay",
+ "bars": 2,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "zwiedzanie",
+  "nurkowanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1984,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje ekonomiczne",
+  "pokoje standardowe Twin/Double",
+  "studia",
+  "apartamenty z 1 lub 2 sypialniami i aneksem kuchennym"
+ ],
+ "rooms": 98,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9594817,
+  "lon": 14.3634708,
+  "src": "osm"
+ },
+ "sources": [
+  "findlatitudeandlongitude.com",
+  "google.com",
+  "maltaparadise.com",
+  "oyster.com",
+  "onthebeach.ie",
+  "dyme.earth",
+  "travelweekly.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-17"
+}

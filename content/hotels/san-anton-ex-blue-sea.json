@@ -1,0 +1,128 @@
+{
+ "id": 11027,
+ "slug": "san-anton-ex-blue-sea",
+ "name": "San Anton (Ex. Blue Sea)",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Bugibba"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/san-anton-ex-blue-sea-obiekt-1460288658-570-428.jpg",
+ "city": "Bugibba",
+ "intro": [
+  "Hotel San Anton, znany również jako Blue Sea, położony jest w malowniczej miejscowości St. Paul's Bay w dzielnicy Bugibba na Malcie. Obiekt składa się z kompleksu budynków otaczających centralnie położony basen oraz ogród i oferuje około 262 pokoje oraz apartamenty.",
+  "Obiektywnie jest to budżetowy hotel przeznaczony dla mniej wymagających par, podróżujących z ograniczonym budżetem oraz turystów traktujących miejsce jako wygodną bazę wypadową do codziennego zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Bugibba, zaledwie 500 do 750 metrów od centralnego placu Bugibba Square. Najbliższa ogólnodostępna plaża oddalona jest o około 800-900 metrów, co wymaga 10-15 minut spacerem. Jest to plaża głównie kamienista i skalista z niewielkimi fragmentami piaszczystymi, a leżaki i ręczniki są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Goście mają do dyspozycji około 262 pokoje standardowe, rodzinne oraz apartamenty z aneksami kuchennymi. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z prysznicem lub wanną oraz balkon lub taras ze stolikiem i krzesłami. W pokojach oraz w wyznaczonych strefach ogólnodostępnych można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden główny basen zewnętrzny oraz wydzielony brodzik dla dzieci. Obok basenu ulokowany jest taras słoneczny z jacuzzi. Hotel nie posiada krytego basenu, podgrzewanej wody, zjeżdżalni ani zaawansowanego zaplecza sportowego czy spa."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel oferuje restaurację główną serwującą posiłki w formie bufetu oraz bar przy basenie i snack bar. Dostępne są różnorodne formy wyżywienia, od śniadań po pakiet All Inclusive obejmujący lokalne napoje oraz przekąski serwowane w wyznaczonych godzinach."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna i niska cena pobytu",
+  "Dobra lokalizacja blisko promenady i sklepów",
+  "Bliskość przystanków autobusowych ułatwiających zwiedzanie",
+  "Miła i pomocna obsługa hotelowa"
+ ],
+ "cons": [
+  "Widoczne ślady zużycia i przestarzałe wyposażenie",
+  "Słaba izolacja akustyczna między pokojami",
+  "Dłuższy spacer do najbliższej plaży",
+  "Dodatkowe opłaty za sejf i klimatyzację"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Odległość wynosi około 800-900 metrów, a dojście na pieszo zajmuje około 10-15 minut."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy Malta oddalony jest o około 18-20 km, a transfer samochodem trwa około 30-35 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest tylko główny basen zewnętrzny i brodzik."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi, choć nie posiada profesjonalnego miniklubu ani specjalnych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatny internet bezprzewodowy jest dostępny w wyznaczonych obszarach ogólnodostępnych oraz w pokojach."
+  }
+ ],
+ "address": "Triq Ir-Ramel (Ramel Street), SPB 3033 Bugibba",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Port lotniczy Malta (MLA)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Brodzik dla dzieci",
+  "Jacuzzi",
+  "Restauracja główna",
+  "Bar przy basenie",
+  "Wi-Fi",
+  "Aneks kuchenny w apartamentach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bugibba",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "kamienisto-skalista",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "budżetowi podróżnicy",
+  "rodziny z dziećmi",
+  "baza wypadowa"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe (dwuosobowe/twin)",
+  "pokoje rodzinne",
+  "apartamenty z aneksami kuchennymi"
+ ],
+ "rooms": 262,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9473433,
+  "lon": 14.4111101,
+  "src": "osm"
+ },
+ "sources": [
+  "goaway.pt",
+  "kayak.com",
+  "traveloka.com",
+  "hotels.com",
+  "booking.com",
+  "onthebeach.co.uk",
+  "kayak.co.uk",
+  "travelyalla.com"
+ ],
+ "updated": "2026-12-17"
+}

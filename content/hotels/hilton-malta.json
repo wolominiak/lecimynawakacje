@@ -1,0 +1,127 @@
+{
+ "id": 9024,
+ "slug": "hilton-malta",
+ "name": "Hilton Malta",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hilton-malta-teren-hotelu-1460019656-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Hilton Malta leży w miejscowości St. Julian's w dzielnicy Portomaso, bezpośrednio nad brzegiem morza przy porcie jachtowym Portomaso Marina. Obiekt znajduje się w centrum miasta, w pobliżu zatoki Spinola oraz dzielnicy Paceville, około 12 km od międzynarodowego lotniska.",
+  "Ten duży i nowoczesny ośrodek w zabudowie miejsko-kurortowej ma 5 gwiazdek i oferuje ponad 400 pokoi. Hotel przyjmuje zarówno pary, osoby podróżujące służbowo, jak i rodziny z dziećmi, zapewniając zaplecze rekreacyjne oraz miejski wypoczynek o wyższym standardzie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest w centrum St. Julian's przy porcie jachtowym. Obiekt nie posiada własnej, szerokiej plaży piaszczystej. W bezpośrednim sąsiedztwie dominuje wybrzeże kamieniste i klifowe z klubem plażowym Merkanti Beach Club, a najbliższe plaże publiczne znajdują się w okolicy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje ponad 400 pokoi i suites, w tym pokoje standardowe z widokiem na ogród, marinę lub morze, pokoje rodzinne oraz kategorie Executive z dostępem do saloniku na 9. piętrze. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa kilka restauracji, w tym główna Oceana, tajska Blue Elephant oraz sezonowa The Gazebo. Do dyspozycji gości są także bary, takie jak Quarterdeck Bar czy Vista Lobby Lounge. Hotel nie funkcjonuje w typowej formule All Inclusive i najczęściej oferuje śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych oraz kryty basen w strefie spa. Hotel oferuje luksusowe spa Myoka 5 Senses Spa oraz klub fitness LivingWell Health Club z siłownią, sauną, kortami do squasha i kortami tenisowymi. Na terenie obiektu nie ma typowego aquaparku ze zjeżdżalniami."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko mariny i atrakcji",
+  "Bogate zaplecze rekreacyjne i basenowe",
+  "Wysoka jakość obsługi",
+  "Urozmaicone śniadania i dobre restauracje"
+ ],
+ "cons": [
+  "Duży i tłoczny charakter obiektu w sezonie",
+  "Brak bezpośredniego dostępu do piaszczystej plaży",
+  "Wysokie ceny dodatkowych usług i gastronomii"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel nie ma własnej piaszczystej plaży, a w sąsiedztwie dominuje wybrzeże kamieniste i klifowe z klubem plażowym Merkanti Beach Club. Najbliższe piaszczyste plaże publiczne znajdują się w pobliżu, na przykład w Saint Julian's Bay."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od najbliższego międzynarodowego lotniska na Malcie wynosi około 12 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada typowego aquaparku ze zjeżdżalniami, ale oferuje kilka basenów zewnętrznych oraz kryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich udogodnienia, menu, sezonowe programy powitalne oraz możliwość opieki za dopłatą."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  }
+ ],
+ "address": "Vjal Portomaso, San Ġiljan STJ 4012, Malta",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "baseny zewnętrzne",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "restauracje",
+  "bary",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Portomaso",
+ "bars": 4,
+ "beachDistanceM": null,
+ "beachType": "kamienista i klifowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "podróże służbowe"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje standardowe z widokiem na ogród, marinę lub morze",
+  "Pokoje rodzinne",
+  "Pokoje Executive z dostępem do saloniku",
+  "Apartamenty Suites"
+ ],
+ "rooms": 400,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9222764,
+  "lon": 14.4936112,
+  "src": "osm"
+ },
+ "sources": [
+  "hilton.com",
+  "youtube.com",
+  "google.com",
+  "geonames.org",
+  "hellograciemo.com",
+  "hiltonmaltaexperience.com",
+  "liveandletsfly.com"
+ ],
+ "updated": "2026-12-17"
+}

@@ -1,0 +1,129 @@
+{
+ "id": 28556,
+ "slug": "be-hotel",
+ "name": "be.Hotel",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/be-hotel-basen-balkon-taras-1465749557-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "be.Hotel to czterogwiazdkowy obiekt położony w miejscowości St. Julian's na Malcie, w tętniącej życiem dzielnicy Paceville przy zatoce St. George's Bay. Hotel mieści się w dziesięciopiętrowym budynku stanowiącym część nowoczesnego kompleksu handlowo-rozrywkowego Bay Street Tourist Complex. Odległość od międzynarodowego lotniska na Malcie wynosi około 8-10 km.",
+  "Hotel jest rekomendowany przede wszystkim parom, młodzieży oraz osobom poszukującym rozrywki i aktywnego życia nocnego. Obiekt oferuje szerokie zaplecze rekreacyjne, w tym basen na dachu z panoramą, strefę spa oraz siłownię. Nie jest to obiekt wyłącznie dla dorosłych, dlatego chętnie odwiedzają go również rodziny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum St. Julian's, bezpośrednio przy zatoce St. George's Bay. Publiczna, piaszczysta plaża wyróżniona Błękitną Flagą oddalona jest o zaledwie 100-200 metrów, co pozwala na dotarcie do niej w około 2 minuty spacerem. Plaża nie jest własnością hotelu, a leżaki i ręczniki plażowe są płatne we własnym zakresie lub niedostępne w standardzie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano zewnętrzny, panoramiczny basen na dachu oraz basen kryty. Na terenie obiektu funkcjonuje również strefa spa i wellness oraz siłownia. Hotel nie posiada zjeżdżalni, aquaparku, animacji ani dedykowanej strefy dla dzieci."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na miejscu działa restauracja główna oraz bar przy basenie na dachu. Obiekt nie oferuje klasycznej formuły All Inclusive. Dostępne opcje wyżywienia to pobyt bez wyżywienia, same śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje pokoje typu Standard, Superior oraz Superior z widokiem na morze, a wybrane opcje posiadają aneks kuchenny. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, telewizor, sejf, minilodówkę, zestaw do parzenia kawy i herbaty oraz balkon w większości pokoi."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum życia nocnego i handlowego",
+  "Bliskosć publicznej piaszczystej plaży",
+  "Ładny basen na dachu z widokiem",
+  "Pomocny personel i czystość"
+ ],
+ "cons": [
+  "Hałas dochodzący z pobliskich klubów i pubów w dzielnicy Paceville",
+  "Mniejszy wybór dań lub powtarzalność posiłków",
+  "Brak prywatnej plaży i płatne leżaki"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 100-200 metrów, co zajmuje około 2 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska na Malcie wynosi około 8-10 km, a transfer trwa około 15 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada mini klubu, animacji ani dedykowanej strefy dziecięcej."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "Bay Street Tourist Complex, St. George's Bay, San Ġiljan STJ 3311, Malta",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "basen dachowy",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "Wi-Fi",
+  "klimatyzacja",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "młodzież",
+  "osoby szukające rozrywki",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Superior z widokiem na morze",
+  "Pokoje z aneksem kuchennym"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9247668,
+  "lon": 14.4875549,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.ng",
+  "google.com.gh",
+  "hrs.com",
+  "maltaparadise.com",
+  "momondo.com",
+  "booking.com",
+  "behotelmalta.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-17"
+}

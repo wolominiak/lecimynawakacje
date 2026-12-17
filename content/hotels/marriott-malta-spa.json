@@ -1,0 +1,129 @@
+{
+ "id": 9054,
+ "slug": "marriott-malta-spa",
+ "name": "Marriott Malta & Spa",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/marriott-malta-spa-budynek-glowny-1476581856-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Marriott Malta & Spa położony jest w miejscowości St. Julian's, bezpośrednio nad Zatoką Balluta, przy spokojnej nadmorskiej promenadzie łączącej to miasto ze Sliemą. Obiekt oferuje wysoki standard i stanowi połączenie nowoczesnej architektury z zabytkowymi fundamentami XIX-wiecznej willi.",
+  "Jest to obiekt o charakterze miejsko-wypoczynkowym, który sprawdzi się zarówno dla par szukających relaksu, jak i dla rodzin z dziećmi oraz osób podróżujących w celach biznesowych. Hotel zapewnia eleganckie wnętrza, zaplecze spa oraz dogodną bazę wypadową do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum miasteczka St. Julian's, w pobliżu zatoki Spinola Bay oraz licznych sklepów i restauracji. W odległości krótkiego spaceru leży publiczna plaża Balluta Beach o charakterze piaszczysto-kamienistym i betonowym. Obiekt nie posiada własnej, prywatnej strefy plażowej, dlatego goście korzystają głównie z basenów hotelowych oraz strefy lido."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 301 pokoi w budynkach odnowionych podczas gruntownej renowacji. W ofercie znajdują się pokoje typu Superior, Deluxe oraz ekskluzywne suity z widokiem na morze i dostępem do salonu M Club. Standardowe wyposażenie obejmuje klimatyzację, łazienkę, telewizor, sejf, zestaw do parzenia kawy i herbaty oraz balkon w większości pokoi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonują 4 restauracje oraz 2 bary serwujące m.in. dania á la carte i przekąski przy basenie. Oferty pobytowe opierają się najczęściej na śniadaniach lub śniadaniach połączonych z obiadokolacją. Hotel nie posiada w swojej ofercie klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 baseny, w tym główny basen zewnętrzny z ogrodem i brodzikiem, basen na dachu z widokiem na zatokę oraz kryty basen w strefie spa. Hotel oferuje luksusowe centrum spa, saunę, łaźnię parową oraz dużą siłownię i kort do squasha. W obiekcie nie ma aquaparku ani zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Świetna i prestiżowa lokalizacja blisko morza i restauracji",
+  "Bardzo wysoka czystość i eleganckie wnętrza",
+  "Smaczne i obfite śniadania",
+  "Piękne widoki z tarasów na dachu",
+  "Miła i profesjonalna obsługa"
+ ],
+ "cons": [
+  "Wysokie ceny usług dodatkowych",
+  "Brak typowo hotelowej plaży na wyłączność",
+  "Zatłoczenie w sezonie wokół miejskiej zatoki"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "W odległości krótkiego spaceru (kilkadziesiąt do kilkuset metrów) znajduje się publiczna plaża Balluta Beach."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Hotel znajduje się około 8-11 km od międzynarodowego lotniska na Malcie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje 3 baseny."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, posiada m.in. brodzik dla dzieci oraz udogodnienia dla gości podróżujących z rodziną."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "39 Main Street, San Ġiljan, STJ 1017, Malta",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Luqa Malta International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Basen na dachu",
+  "Kort do squasha",
+  "Executive Lounge"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Balluta, St. Julian's",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-kamienisto-betonowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "klienci biznesowi",
+  "wypoczynek o wyższym standardzie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 4,
+ "roomTypes": [
+  "Pokoje typu Superior",
+  "Pokoje typu Deluxe",
+  "Ekskluzywne suity z widokiem na morze i dostępem do salonu M Club"
+ ],
+ "rooms": 301,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9140376,
+  "lon": 14.4929795,
+  "src": "osm"
+ },
+ "sources": [
+  "aroundus.com",
+  "kayak.com",
+  "mapcarta.com",
+  "hotel-rez.com",
+  "marriott.com",
+  "trip.com",
+  "forbestravelguide.com",
+  "google.com"
+ ],
+ "updated": "2026-12-17"
+}

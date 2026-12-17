@@ -1,0 +1,130 @@
+{
+ "id": 29387,
+ "slug": "cornucopia",
+ "name": "Cornucopia",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Gozo"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/cornucopia-basen-1610137115-570-428.jpg",
+ "city": "Xagħra",
+ "intro": [
+  "Hotel Cornucopia znajduje się na malowniczym wzgórzu w miejscowoci Xagħra na wyspie Gozo na Malcie, oferując piękne widoki na dolinę Imrik oraz zatokę Marsalforn. Obiekt powstał z adaptacji ponad 300-letniego, tradycyjnego wiejskiego domu, co nadaje mu unikalny, historyczny klimat i rustykalny charakter.",
+  "Obiekt jest polecany dla par, osób szukających spokoju oraz miłośników pieszych wędrówek i zwiedzania wyspy. Nie jest to typowy wielki kurort, lecz kameralne miejsce z 48 pokojami, zapewniające autentyczną atmosferę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 3 km od piaszczystej plaży Ramla Bay. Plaża jest ogólnodostępna, a leżaki i ręczniki plażowe są płatne we własnym zakresie. Dojazd do plaży oraz oddalenie od wybrzeża sprawiają, że warto wziąć pod uwagę transport."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 48 pokoi zlokalizowanych w budynku głównym z zachowanym historycznym dziedzińcem oraz w oddalonych o kilka metrów bungalowach. Goście mają do dyspozycji pokoje standardowe, trzyosobowe oraz apartamenty z aneksem kuchennym. Każdy pokój wyposażony jest w klimatyzację, łazienkę, telewizor, czajnik oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna, salonowy bar oraz bar przekąskowy przy basenie. Najczęściej wybierane opcje wyżywienia to śniadania lub wariant z obiadokolacjami. Hotel nie oferuje klasycznej formuły All Inclusive w standardowej ofercie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa odkryte baseny ze słodką wodą oraz jacuzzi w ogrodzie. Dla aktywnych przygotowano zewnętrzny kort tenisowy oraz wypożyczalnię rowerów. Hotel nie posiada pełnego centrum SPA, siłowni, zjeżdżalni ani animacji."
+  }
+ ],
+ "pros": [
+  "Autentyczny, malowniczy klimat z zachowanym historycznym dziedzińcem",
+  "Piękne widoki na dolinę Imrik",
+  "Spokojna atmosfera sprzyjająca wypoczynkowi",
+  "Smaczne posiłki i miła obsługa"
+ ],
+ "cons": [
+  "Oddalenie od plaży wymagające dojazdów",
+  "Brak klasycznej formuły All Inclusive",
+  "Skromniejsze zaplecze rekreacyjne bez SPA i siłowni",
+  "Brak animacji i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Do piaszczystej plaży Ramla Bay jest około 3 km."
+  },
+  {
+   "q": "Jak długa jest podróż z lotniska?",
+   "a": "Transfer z lotniska w Luqa na Malcie zajmuje łącznie około 1,5 do 2 godzin, wliczając przeprawę promową na Gozo."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji są dwa baseny odkryte i brodzik."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada wydzielony brodzik dla dzieci, ale brak tu animacji, mini klubu czy bogatego zaplecza dziecięcego."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach publicznych."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only."
+  }
+ ],
+ "address": "10 Gnien Imrik Street, Xagħra XRA1521, Gozo, Malta",
+ "adultsOnly": false,
+ "airportKm": 45,
+ "airportName": "Luqa - MLA",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Jacuzzi",
+  "Kort tenisowy",
+  "Wypożyczalnia rowerów",
+  "Restauracja",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Xagħra / dolina Imrik",
+ "bars": 2,
+ "beachDistanceM": 3000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "miłośnicy pieszych wędrówek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (dwuosobowe/twin)",
+  "Pokoje trzyosobowe",
+  "Apartamenty i bungalowy z kuchnią lub aneksem"
+ ],
+ "rooms": 48,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0550715,
+  "lon": 14.2607068,
+  "src": "osm"
+ },
+ "sources": [
+  "vjborg.com",
+  "travelistica.ae",
+  "islandofgozo.org",
+  "mapcarta.com",
+  "google.com.ng",
+  "easyjet.com",
+  "maltaparadise.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-17"
+}
