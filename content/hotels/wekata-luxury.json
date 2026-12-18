@@ -1,0 +1,124 @@
+{
+ "id": 62221,
+ "slug": "wekata-luxury",
+ "name": "Wekata Luxury",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket",
+  "Kata Noi Beach"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/wekata-luxury-teren-hotelu-1554107129-570-428.jpg",
+ "city": "Karon",
+ "intro": [
+  "Wekata Luxury to czterogwiazdkowy hotel położony w Tajlandii na wyspie Phuket, w rejonie plaży Kata. Obiekt mieści się w jednym ośmiokondygnacyjnym budynku i oferuje 95 pokoi zlokalizowanych blisko centrum życia turystycznego.",
+  "Hotel jest polecany dla par oraz rodzin z dziećmi szukających dobrego stosunku jakości do ceny w pobliżu plaży i lokalnych atrakcji. Na miejscu goście mogą korzystać z basenów oraz udogodnień rekreacyjnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w rejonie plaży Kata na Phuket, w odległości 32-45 km od międzynarodowego lotniska Phuket. Odległość od publicznej plaży Kata wynosi od 300 do 600 metrów, natomiast do plaży Kata Noi jest około 1,2 km. Plaża jest piaszczysta z łagodnym wejściem do wody i ma charakter ogólnodostępny, a hotel zapewnia na nią bezpłatny transport busem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ośmiokondygnacyjnym budynku znajduje się 95 pokoi. Do dyspozycji gości są pokoje typu Superior, w tym z bezpośrednim dostępem do basenu, a także One Bedroom Deluxe oraz Junior Triple Suite. Wszystkie pokoje wyposażone są w klimatyzację, telewizor, prywatną łazienkę, balkon, bezpłatne Wi-Fi oraz aneks kuchenny z lodówką, mikrofalówką i płytą grzewczą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje serwujące dania kuchni tajskiej, międzynarodowej oraz chińskiej. Do dyspozycji gości są także bary, w tym bar przy basenie. Hotel nie oferuje standardowej formuły All Inclusive, a pakiety zazwyczaj zawierają śniadania lub opcjonalne wyżywienie częściowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są baseny odkryte, w tym basen typu infinity na dachu z widokiem na morze oraz basen na parterze z barom. W obiekcie znajduje się strefa spa z masażami tajskimi oraz siłownia oferująca zajęcia jogi. Dla najmłodszych przygotowano plac zabaw."
+  }
+ ],
+ "pros": [
+  "Świetna i dogodna lokalizacja blisko plaży i atrakcji",
+  "Basen na dachu z widokiem na morze",
+  "Miła obsługa",
+  "Pokoje z aneksem kuchennym"
+ ],
+ "cons": [
+  "Uwagi dotyczące zapachu wilgoci w niektórych pokojach",
+  "Problemy z odprowadzaniem wody w łazienkach",
+  "Brak formuły All Inclusive w standardowej ofercie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do publicznej plaży Kata wynosi ok. 300-600 metrów, a do plaży Kata Noi ok. 1,2 km. Hotel zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Phuket wynosi ok. 32-45 km, a czas dojazdu to około 74 minuty."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku, dostępne są natomiast baseny odkryte."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i posiada dla nich plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "98/196 Kata Road, T. Karon, Phuket 83100",
+ "adultsOnly": false,
+ "airportKm": 38.5,
+ "airportName": "Międzynarodowy Port Lotniczy Phuket",
+ "amenities": [
+  "basen infinity na dachu",
+  "siłownia",
+  "spa",
+  "plac zabaw",
+  "transport na plażę",
+  "aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kata",
+ "bars": 1,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior (w tym Pool Access)",
+  "One Bedroom Deluxe",
+  "Junior Triple Suite"
+ ],
+ "rooms": 95,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8241046,
+  "lon": 98.2998208,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels.com",
+  "impt.io",
+  "expedia.com",
+  "trip.com",
+  "sno.com",
+  "dyme.earth",
+  "trivago.com",
+  "wekataluxury.com"
+ ],
+ "updated": "2026-12-18"
+}

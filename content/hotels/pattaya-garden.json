@@ -1,0 +1,125 @@
+{
+ "id": 25959,
+ "slug": "pattaya-garden",
+ "name": "Pattaya Garden",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Chon Buri",
+  "Pattaya"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/pattaya-garden-basen-1465653241-570-428.jpg",
+ "city": "Pattaya",
+ "intro": [
+  "Hotel Pattaya Garden znajduje się w Tajlandii, w północnej części Pattayi w regionie Naklua. Obiekt położony jest w zielonej i spokojnej okolicy, a jednocześnie blisko lokalnych atrakcji, sklepów i życia nocnego miasta.",
+  "Zabudowa hotelu obejmuje budynek główny oraz rozproszone na tropikalnym terenie bungalowy, co nadaje mu kameralny charakter. Hotel dedykowany jest przede wszystkim parom oraz osobom poszukującym budżetowego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Naklua w Pattayi, w pobliżu plaż Pattaya Beach oraz Wong Amat Beach. Droga na plażę zajmuje pieszo około 5-12 minut. Plaże są publiczne i piaszczyste, a serwowane tam leżaki oraz ręczniki są zazwyczaj płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 441 pokoi mieszczących się w budynku głównym oraz w parterowych bungalowach i willach. W pokojach znajduje się klimatyzacja, telewizor satelitarny, minilodówka, telefon oraz łazienka i prywatny balkon lub taras. Wyposażenie jest przestarzałe i wymaga remontu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny zewnętrzne bez podgrzewania wody oraz brodzik dla dzieci. Hotel nie posiada zjeżdżalni, aquaparku ani krytego basenu. Goście mogą skorzystać z tradycyjnych masaży tajskich, natomiast w obiekcie nie ma profesjonalnej siłowni, mini klubu ani animacji."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni tajskiej i międzynarodowej oraz bar przy basenie. Standardowe oferty obejmują śniadania w formie bufetu, a obiekt nie oferuje formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna i przystępna cena",
+  "Piękny, zielony i zaciszny teren ogrodowy",
+  "Dogodna lokalizacja blisko sklepów i plaży",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Przestarzałe wyposażenie pokoi wymagające remontu",
+  "Skromne śniadania",
+  "Słaby zasięg Wi-Fi poza obszarem lobby",
+  "Brak prywatnej plaży hotelowej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na publiczną plażę Pattaya Beach lub Wong Amat Beach zajmuje pieszo około 5-12 minut."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to U-Tapao oddalone o około 47-49 km, a główny port lotniczy Suvarnabhumi w Bangkoku znajduje się w odległości około 83-92 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu znajdują się tylko dwa odkryte baseny oraz brodzik dla dzieci, bez zjeżdżalni i aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada brodzik, ale nie oferuje mini klubu ani animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Bezpłatne Wi-Fi jest dostępne głównie w obszarze recepcji i lobby."
+  }
+ ],
+ "address": "157/77 Soi 18/1 Pattaya-Naklua Rd, Bang Lamung, Chon Buri 20150",
+ "adultsOnly": false,
+ "airportKm": 47,
+ "airportName": "U-Tapao",
+ "amenities": [
+  "Basen odkryty",
+  "Restauracja",
+  "Bar przy basenie",
+  "Masaże tajskie",
+  "Wi-Fi w lobby",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Naklua / Pattaya North",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe w budynku głównym",
+  "Pokoje superior z widokiem na miasto lub basen",
+  "Bungalowy i wille w ogrodzie"
+ ],
+ "rooms": 441,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.9555293,
+  "lon": 100.88887,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "hotels.com",
+  "onthebeach.co.uk",
+  "pattayagardenresort.com",
+  "trip.com",
+  "booking.com",
+  "easemytrip.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-18"
+}

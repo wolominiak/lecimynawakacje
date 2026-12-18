@@ -1,0 +1,128 @@
+{
+ "id": 66414,
+ "slug": "phoenix-grand-hotel",
+ "name": "Phoenix Grand Hotel",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket",
+  "Patong"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/phoenix-grand-hotel-basen-1585130523-570-428.jpg",
+ "city": "Patong",
+ "intro": [
+  "Phoenix Grand Hotel to czterogwiazdkowy obiekt położony w Tajlandii na wyspie Phuket, w miejscowości Patong, przy drodze Phangmuang Sai Kor Road. Hotel znajduje się w miejskim otoczeniu, w odległości kilkuset metrów od ścisłego centrum oraz rozrywkowej ulicy Bangla Road.",
+  "Obiekt oferuje 116 pokoi w budynku hotelowym i ma charakter kameralny. Jest polecany dla par oraz osób szukających niedrogiego zakwaterowania blisko nocnego życia, sklepów i atrakcji miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Kathu, około 300-500 metrów od ścisłego centrum Patong oraz ulicy Bangla Road. Od publicznej, piaszczystej plaży Patong dzieli go odległość około 800-900 metrów, co zajmuje pieszo około 10-15 minut. Serwis plażowy na miejscu jest płatny."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 116 pokoi, w tym m.in. warianty Superior oraz Deluxe. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, prywatny balkon, lodówkę, minibar, sejf oraz łazienkę z prysznicem, suszarką do włosów i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca dania kuchni lokalnej i międzynarodowej oraz bar. Standardowa oferta wyżywienia obejmuje zazwyczaj śniadania podawane w formie bufetu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji zewnętrzny basen odkryty. W hotelu dostępna jest również strefa spa oferująca masaże oraz bezpłatne Wi-Fi na terenie całego obiektu. Obiekt nie posiada zjeżdżalni, aquaparku ani dedykowanego mini klubu dla dzieci."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest rekomendowany dla par oraz osób, które chcą spędzić urlop blisko miejskich atrakcji i życia nocnego. Dzięki swojej lokalizacji sprawdzi się jako baza wypadowa do zwiedzania miasta i robienia zakupów w pobliżu centrum."
+  }
+ ],
+ "pros": [
+  "świetna, centralna lokalizacja blisko życia nocnego i sklepów",
+  "miła obsługa",
+  "czyste pokoje z balkonami",
+  "bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "odległość od plaży wymagająca spaceru",
+  "mniejszy teren wokół hotelu ze względu na miejski charakter",
+  "brak aquaparku i udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Patong znajduje się około 800-900 metrów od hotelu, co oznacza około 10-15 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe Lotnisko Phuket jest oddalone o około 22-42 km, a dojazd zajmuje w granicach 40-50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel dysponuje jedynie zewnętrznym basenem odkrytym i nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani specjalnych udogodnień dla najmłodszych, skupiając się głównie na klientach dorosłych i parach."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Phangmuang Sai Gor Road 184/35-39, Pa Tong, Kathu, Phuket 83150, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Międzynarodowe Lotnisko Phuket",
+ "amenities": [
+  "basen zewnętrzny",
+  "restauracja",
+  "bar",
+  "spa",
+  "Wi-Fi",
+  "parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kathu",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysta",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "osoby szukające nocnego życia",
+  "zwiedzający miasto"
+ ],
+ "gym": null,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior (King / Twin) z klimatyzacją, balkonem i łazienką",
+  "Deluxe z klimatyzacją, balkonem i wyposażeniem"
+ ],
+ "rooms": 116,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8918461,
+  "lon": 98.3023292,
+  "src": "osm"
+ },
+ "sources": [
+  "easemytrip.com",
+  "youtube.com",
+  "booking.com",
+  "kayak.com",
+  "phoenixpatong.com",
+  "travelyalla.com",
+  "trip.com",
+  "makemytrip.com"
+ ],
+ "updated": "2026-12-18"
+}

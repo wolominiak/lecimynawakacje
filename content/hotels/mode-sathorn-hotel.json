@@ -1,0 +1,129 @@
+{
+ "id": "x:tajlandia:mode sathorn hotel",
+ "slug": "mode-sathorn-hotel",
+ "name": "Mode Sathorn Hotel",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Bangkok i okolice"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/bangkok-a-okoli/bangkok/mode-sathorn-hotel/7071_mode-1_bb__copy_.jpg",
+ "city": "Bangkok",
+ "intro": [
+  "Mode Sathorn Hotel to czterogwiazdkowy obiekt o charakterze biznesowo-miejskim, zlokalizowany w sercu Tajlandii, w Bangkoku, w dzielnicy Bang Rak przy ulicy N Sathon Rd. Nowoczesny wieżowiec znajduje się bezpośrednio naprzeciwko stacji skytrainu BTS Surasak, co zapewnia doskonałą bazę wypadową do zwiedzania miasta i załatwiania spraw służbowych.",
+  "Obiekt oferuje ponad 200 pokoi o różnym standardzie i jest dedykowany przede wszystkim parom, osobom podróżującym służbowo oraz turystom nastawionym na odkrywanie stolicy. Hotel nie posiada dostępu do plaży ani udogodnień typowo plażowych, skupiając się na miejskim komforcie i udogodnieniach takich jak basen typu infinity na dachu czy strefa spa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w centralnej części biznesowej i rozrywkowej Bangkoku w dzielnicy Silom i Sathorn. Naprzeciwko budynku znajduje się stacja skytrainu BTS Surasak, co ułatwia poruszanie się po mieście. Dojazd z międzynarodowego lotniska Suvarnabhumi zajmuje około 45 minut samochodem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest ponad 200 pokoi mieszczących się w wysokim wieżowcu liczącym od 32 do 38 pięter. W ofercie znajdują się m.in. pokoje Deluxe Mode, Business Studio, Executive Mode, a także apartamenty One i Two Bedroom Suites oraz Presidential Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, minibar, czajnik elektryczny, sejf oraz łazienkę z prysznicem lub wanną, suszarką, szlafrokami i kapciami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na wyższych kondygnacjach obiektu znajduje się jeden zewnętrzny basen typu infinity z widokiem na miasto. Goście mogą bezpłatnie korzystać z całodobowej siłowni oraz centrum odnowy biologicznej Borisud Pure Spa, które dysponuje sauną na podczerwień i łaźnią parową. W hotelu nie ma aquaparku, zjeżdżalni ani animacji."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka punktów gastronomicznych, w tym restauracje Secret M All Day Dining oraz The Sathorn serwujące dania kuchni międzynarodowej i lokalnej. Napoje i przekąski można zamawiać w barach, takich jak The Roof @38th Bar na dachu, Pool Bar czy Theater Bar. Oferty zazwyczaj nie zawierają wyżywienia typu all inclusive i ograniczają się do śniadań lub pobytu bez wyżywienia."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy stacji skytrainu BTS Surasak",
+  "Piękny widok z basenu infinity i baru na dachu",
+  "Stylowy design i nowoczesne wnętrza",
+  "Dobre zaplecze relaksacyjne z siłownią i spa"
+ ],
+ "cons": [
+  "Brak dostępu do morza i plaży w śródmieściu",
+  "Czasami występują drobne usterki techniczne w pokojach",
+  "Ograniczona przestrzeń wokół basenu na dachu",
+  "Brak formuły all inclusive i udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel mieści się w śródmieściu stolicy i nie ma dostępu do wybrzeża morskiego."
+  },
+  {
+   "q": "Ile trwa dojazd z lotniska?",
+   "a": "Dojazd samochodem z międzynarodowego lotniska Suvarnabhumi zajmuje około 45 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, znajduje się tu tylko jeden basen typu infinity."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, ale ma charakter głównie biznesowo-miejski i nie posiada stref dla dzieci, mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości hotelowych."
+  }
+ ],
+ "address": "144 N Sathon Rd, Si Lom, Bang Rak, Bangkok 10500, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Suvarnabhumi",
+ "amenities": [
+  "Basen infinity",
+  "Spa",
+  "Sauna",
+  "Łaźnia parowa",
+  "Siłownia 24h",
+  "Wi-Fi",
+  "Restauracje",
+  "Bary",
+  "Bar na dachu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bang Rak (Silom/Sathorn)",
+ "bars": 3,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Deluxe Mode",
+  "Business Studio",
+  "Executive Mode",
+  "One/Two Bedroom Suites",
+  "Presidential Suite"
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 13.7198321,
+  "lon": 100.521695,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "google.com.jm",
+  "booking.com",
+  "modesathorn.com",
+  "travelweekly-asia.com",
+  "trip.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-18"
+}
