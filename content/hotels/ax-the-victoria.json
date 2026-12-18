@@ -1,0 +1,126 @@
+{
+ "id": "x:malta:ax the victoria",
+ "slug": "ax-the-victoria",
+ "name": "Ax The Victoria",
+ "country": "malta",
+ "place": [
+  "malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/malta/ostrov-malta/sliema/ax-the-victoria-pl/3371/34356548a5797785bffb68ad6c9531fa_exterior-244.jpg",
+ "city": "Sliema",
+ "intro": [
+  "Hotel Ax The Victoria to elegancki hotel butikowy położony w malowniczej miejscowości Sliema na Malcie, w pobliżu ulicy Gorg Borg Olivier Street oraz lokalnej promenady. Obiekt znajduje się w miejskiej okolicy, oferując gościom dogodny dostęp do sklepów oraz punktów komunikacyjnych.",
+  "Obiekt ma charakter typowo miejski i jest polecany głównie dla par oraz osób poszukujących spokojnego wypoczynku połączonego ze zwiedzaniem wyspy. Hotel nie posiada klasycznej strefy dla dzieci ani programu animacyjnego, skupiając się na obsłudze gości dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 500-600 metrów od nadmorskiej promenady oraz lokalnego wybrzeża. W okolicy dominują plaże skaliste i betonowe platformy kąpielowe z wejściem do wody z drabinek. Plaża ma charakter miejski i ogólnodostępny, a obiekt nie dysponuje własną prywatną strefą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 137-140 pokoi zlokalizowanych w dziewięciokondygnacyjnym budynku. W ofercie znajdują się pokoje typu Classic oraz Superior, urządzone w stylu wiktoriańskim lub nowoczesnym śródziemnomorskim. Każdy pokój wyposażony jest w klimatyzację, telewizor Smart TV, zestaw do parzenia kawy i herbaty, sejf oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Copperfield's serwująca śniadania i dania kuchni międzynarodowej oraz bar Penny Black. Hotel nie oferuje formuły All Inclusive, a najpopularniejszymi wariantami są śniadania lub śniadania z obiadokolacją. Część posiłków w ramach opcji HB może być podawana w sąsiednim, połączonym hotelu AX The Palace."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości należą dwa baseny: odkryty basen na dachu z tarasem słonecznym oraz kryty, podgrzewany w sezonie zimowym basen w strefie wellness. W obiekcie znajduje się również siłownia oraz strefa spa z sauną i łaźnią parową. Hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w Sliemie blisko promów i sklepów",
+  "Urokliwy basen na dachu z widokiem",
+  "Smaczne śniadania i miła obsługa",
+  "Dostęp do strefy spa i krytego basenu"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do piaszczystej plaży",
+  "Ograniczona przestrzeń zewnętrzna wokół basenu",
+  "Brak formuły All Inclusive oraz udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do wybrzeża wynosi około 500-600 metrów, a plaża w okolicy jest skalista i miejska."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Port lotniczy Malta w miejscowości Luqa oddalony jest o około 10-11 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie ma dedykowanego mini klubu, animacji ani udogodnień dla najmłodszych, przez co jest nastawiony głównie na dorosłych i pary."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Gorg Borg Olivier Street, Sliema, SLM 1807, Malta",
+ "adultsOnly": false,
+ "airportKm": 10.5,
+ "airportName": "Port Lotniczy Malta",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "kryty basen",
+  "spa",
+  "sauna",
+  "siłownia",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tigné / centrum",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "skalista",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pory",
+  "wypoczynek miejski",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Superior"
+ ],
+ "rooms": 138,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9125634,
+  "lon": 14.5030038,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "hotels.com",
+  "britishairways.com",
+  "kayak.com",
+  "guestreservations.com",
+  "axhotelsmalta.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-18"
+}

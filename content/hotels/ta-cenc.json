@@ -1,0 +1,125 @@
+{
+ "id": 20250,
+ "slug": "ta-cenc",
+ "name": "Ta Cenc",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Gozo"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/ta-cenc-basen-1462791492-570-428.jpg",
+ "city": "Sannat",
+ "intro": [
+  "Hotel Ta Cenc znajduje się na wyspie Gozo na Malcie, w malowniczej miejscowości Sannat, w pobliżu spektakularnych klifów. Obiekt oferuje unikalny i zaciszny charakter dzięki zabudowie w formie tradycyjnych kamiennych bungalowów rozlokowanych na terenie o powierzchni 160 hektarów.",
+  "Miejsce to jest polecane dla par oraz osób szukających spokoju, bliskości natury i wypoczynku z dala od miejskiego zgiełku. Hotel nie jest obiektem tylko dla dorosłych, lecz przyjaznym dla gości poszukujących relaksu w otoczeniu unikalnej przyrody."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży na południowy zachód od Sannat, około 1 kilometra od centrum miejscowości oraz w sąsiedztwie klifów Ta' Cenc. Skalista plaża hotelowa Il-Kantra znajduje się nad zatoką Mġarr ix-Xini i oddalona jest o kilka minut jazdy, a goście mogą skorzystać z bezpłatnego minibusa. Na miejscu dostępny jest sprzęt plażowy taki jak leżaki i parasole."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Do dyspozycji gości oddano od 74 do 83 pokoi umieszczonych w parterowych, kamiennych bungalowach nawiązujących do tradycyjnych lokalnych chat. W ofercie znajdują się pokoje standardowe, typu superior, triple oraz przestronne suity. Każdy pokój wyposażony jest w klimatyzację, prywatny taras lub ogród, łazienkę, telewizor, sejf, minibar oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracja główna Il-Carrubo, serwująca dania kuchni włoskiej, gozitańskiej i międzynarodowej, oraz restauracja i bar Il-Kantra położony przy plaży. Zazwyczaj w ofertach dostępne są warianty ze śniadaniami lub śniadaniami i obiadokolacjami. Hotel nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 baseny, w tym dwa odkryte z wydzieloną częścią dla dorosłych oraz dzieci, a także kryty basen połączony z częścią zewnętrzną w strefie spa, który jest częściowo podgrzewany. W obiekcie działa także centrum wellness ze spa, siłownią, sauną fińską, łaźnią parową oraz jacuzzi. Obiekt nie posiada zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Unikalny i zaciszny charakter",
+  "Piękne widoki na klify",
+  "Profesjonalny personel",
+  "Relaksujące spa i baseny"
+ ],
+ "cons": [
+  "Przestarzały wystrój niektórych wnętrz",
+  "Wysokie ceny posiłków i napojów",
+  "Brak bezpośredniego dostępu do plaży pieszo"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża hotelowa Il-Kantra oddalona jest o kilka minut jazdy, a hotel zapewnia bezpłatny minibus."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy Malta w Luqa znajduje się około 27 kilometrów od hotelu, uwzględniając przeprawę promową."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel jest przyjazny rodzinom, jednak nie posiada dedykowanego mini klubu dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach publicznych oraz w pokojach."
+  }
+ ],
+ "address": "Cenc Street, Sannat SNT 9049, Gozo, Malta",
+ "adultsOnly": false,
+ "airportKm": 27,
+ "airportName": "Port lotniczy Malta (MLA)",
+ "amenities": [
+  "Klimatyzacja",
+  "Bezpłatne Wi-Fi",
+  "Minibus na plażę",
+  "Tarasy w pokojach",
+  "Sejf",
+  "Minibar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sannat",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "skalista",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe w bungalowach",
+  "Pokoje superior",
+  "Pokoje triple",
+  "Suity"
+ ],
+ "rooms": 83,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0210186,
+  "lon": 14.2513119,
+  "src": "osm"
+ },
+ "sources": [
+  "geonames.org",
+  "yachtcharterfleet.com",
+  "destinet.eu",
+  "hotels.com",
+  "cellophaneland.com",
+  "travelistica.ae",
+  "vjborg.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-18"
+}

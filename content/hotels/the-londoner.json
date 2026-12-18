@@ -1,0 +1,125 @@
+{
+ "id": 45166,
+ "slug": "the-londoner",
+ "name": "The Londoner",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/the-londoner-pokoj-1626641685-570-428.jpg",
+ "city": "Sliema",
+ "intro": [
+  "Hotel The Londoner to kameralny obiekt o charakterze miejskim, zlokalizowany w miejscowości Sliema na Malcie. Znajduje się przy nadmorskiej promenadzie The Strand, oferując widoki na zatokę i port oraz bezpośrednie sąsiedztwo przystani promowej.",
+  "Obiekt liczy 51 pokoi i ze względu na brak udogodnień dla najmłodszych, takich jak baseny czy animacje, a także obecność pokoi przeznaczonych wyłącznie dla dorosłych, jest polecany przede wszystkim dla par oraz osób szukających bazy wypadowej do zwiedzania wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum miejscowości Sliema, naprzeciwko przystani promowej kursującej do Valletty, około 8-9 km od międzynarodowego lotniska na Malcie. Najbliższa publiczna, kamienisto-skalista plaża Qui-Si-Sana oraz plaża Fond Ghadira oddalone są o około 800-900 metrów. Plaża nie jest prywatna i nie zapewnia bezpłatnych leżaków czy ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 51 pokoi dwuosobowych z możliwością wyboru wariantu z widokiem na miasto lub na morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor, sejf na laptopa, biurko do pracy, zestaw do parzenia kawy i herbaty oraz balkon. Goście mają również do dyspozycji bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja i pub w brytyjskim stylu o nazwie The Londoner Pub, gdzie serwowane są śniadania, lunche, kolacje oraz koktajle. Obiekt nie posiada oferty All Inclusive, a standardowe rezerwacje obejmują najczęściej śniadania lub śniadania i kolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada basenów wewnętrznych ani zewnętrznych, zjeżdżalni, aquaparku, strefy spa, siłowni ani zaplecza sportowego. Na miejscu nie są prowadzone również żadne animacje dla gości."
+  }
+ ],
+ "pros": [
+  "Swietna, centralna lokalizacja przy promenadzie",
+  "Bliskość przystani promowej do Valletty",
+  "Pomocny personel i dbałość o czystość",
+  "Bezpłatne Wi-Fi w pokojach i przestrzeniach ogólnych"
+ ],
+ "cons": [
+  "Hałas z ulicy i lokali rozrywkowych wieczorem",
+  "Brak basenu oraz zaplecza rekreacyjnego",
+  "Skromniejsze posiłki śniadaniowe",
+  "Dalsza odległość od plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Najbliższa publiczna plaża Qui-Si-Sana oddalona jest o około 800-900 metrów."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Międzynarodowe lotnisko na Malcie (Luqa) znajduje się w odległości około 8-9 km od obiektu."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub baseny?",
+   "a": "Nie, obiekt nie dysponuje basenami, zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada stref dla dzieci, mini klubu, animacji ani basenów, dlatego jest polecany głównie parom i dorosłym podróżnym."
+  }
+ ],
+ "address": "82-83 Triq Ix-Xatt (The Strand), Sliema, SLM 1022 / SLM 3022, Malta",
+ "adultsOnly": true,
+ "airportKm": 8.5,
+ "airportName": "Luqa - MLA",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja",
+  "Pub",
+  "Klimatyzacja",
+  "Sejf na laptopa",
+  "Zestaw do parzenia kawy i herbaty",
+  "Balkon"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "The Strand",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "kamienisto-skalista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "dorośli"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe z widokiem na miasto z klimatyzacją, łazienką i balkonem",
+  "Pokoje dwuosobowe z widokiem na morze z klimatyzacją, łazienką i balkonem"
+ ],
+ "rooms": 51,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 51.5096612,
+  "lon": -0.1304438,
+  "src": "osm"
+ },
+ "sources": [
+  "thelondonerhotels.mt",
+  "mapcarta.com",
+  "expedia.co.uk",
+  "booking.com",
+  "thomascook.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-18"
+}

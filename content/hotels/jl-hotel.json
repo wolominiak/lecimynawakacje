@@ -1,0 +1,125 @@
+{
+ "id": 266526,
+ "slug": "jl-hotel",
+ "name": "JL",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001731685-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel JL leży na Malcie, w miejscowości St. Julian's, w dzielnicy Paceville, bezpośrednio przy zatoce St. George’s Bay. Obiekt mieści się w centrum rozrywkowym i biznesowym miasta, w pobliżu zatoki Spinola oraz lokalnych marin.",
+  "Ten kameralny obiekt o charakterze miejskim polecany jest głównie dla par, osób podróżujących służbowo oraz dla turystów szukających aktywnego wypoczynku blisko nocnego życia. Hotel nie jest obiektem tylko dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt jest oddalony o około 360-400 metrów od publicznej, piaszczystej plaży St George's Beach, do której można dojść w 3-5 minut spacerem. Plaża nie jest własnością hotelu, a leżaki oraz ręczniki plażowe są płatne i we własnym zakresie. Odległość od międzynarodowego lotniska na Malcie wynosi około 9 km, a dojazd zajmuje 15-20 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W kameralnym budynku znajduje się około 25 pokoi w kategoriach Classic, Superior oraz Deluxe, z których część oferuje widok na dziedziniec lub częściowy widok na morze. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem, telewizor z płaskim ekranem, sejf, minilodówkę, biurko oraz zestaw do parzenia kawy i herbaty. Goście mają również do dyspozycji darmowe przybory toaletowe."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa bar lub lounge oraz restauracja śniadaniowa lub punkt gastronomiczny. Obiekt nie oferuje pakietów all inclusive, a standardowy pobyt obejmuje zazwyczaj śniadania lub opcję bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 sezonowy basen zewnętrzny, czynny zazwyczaj od 1 czerwca do 15 września w godzinach 11:00-20:00. Hotel nie posiada basenu krytego, basenu podgrzewanego, zjeżdżalni ani aquaparku. Na terenie obiektu nie ma również klasycznego SPA, siłowni, strefy dla dzieci, miniklubu ani animacji."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko zatoki St. George's Bay, marin i klubów",
+  "Bliskość publicznej, piaszczystej plaży",
+  "Darmowe Wi-Fi w pokojach i pomieszczeniach ogólnodostępnych",
+  "Pomocny personel i czystość w obiekcie"
+ ],
+ "cons": [
+  "Brak windy w niektórych częściach budynku",
+  "Brak własnego parkingu",
+  "Hałas z okolicy nocnego życia w Paceville",
+  "Brak dodatkowych udogodnień rekreacyjnych, takich jak siłownia czy całoroczny basen"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża St George's Beach znajduje się około 360-400 metrów od hotelu, co oznacza około 3-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od Międzynarodowego Lotniska na Malcie wynosi około 9 km, a transfer zajmuje około 15-20 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku, zjeżdżalni, basenu krytego ani podgrzewanego. Dostępny jest tylko 1 sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, miniklubu, animacji ani dodatkowych udogodnień dla najmłodszych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w pomieszczeniach ogólnodostępnych."
+  }
+ ],
+ "address": "52 St George's Road (lub Wilga Street), St. Julian's, Malta",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "bar",
+  "restauracja śniadaniowa",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville",
+ "bars": 1,
+ "beachDistanceM": 380,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "aktywny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic - pokój z klimatyzacją, prywatną łazienką, telewizorem, sejfem, minilodówką i zestawem do parzenia kawy",
+  "Superior - pokój z klimatyzacją, prywatną łazienką, telewizorem, sejfem, minilodówką i zestawem do parzenia kawy",
+  "Deluxe - pokój z klimatyzacją, prywatną łazienką, telewizorem, sejfem, minilodówką i zestawem do parzenia kawy"
+ ],
+ "rooms": 25,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0398689,
+  "lon": 103.8501334,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "guestreservations.com",
+  "hotelprio.com",
+  "kayak.com",
+  "booking.com",
+  "expedia.co.uk",
+  "agoda.com",
+  "ghotel.com.mt"
+ ],
+ "updated": "2026-12-18"
+}

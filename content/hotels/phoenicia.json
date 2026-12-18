@@ -1,0 +1,133 @@
+{
+ "id": 9051,
+ "slug": "phoenicia",
+ "name": "Phoenicia",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "La Valetta"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/phoenicia-obiekt-1528383846-570-428.jpg",
+ "city": "La Valetta",
+ "intro": [
+  "Hotel Phoenicia to pięciogwiazdkowy obiekt położony w miejscowości Floriana, tuż przy historycznej granicy stolicy Malty - Valletty, obok Bramy Miejskiej i Fontanny Tritona. Miejsce to wyróżnia się historycznym charakterem w stylu Art Deco oraz rozległymi, prywatnymi ogrodami o powierzchni około 7,5 akra.",
+  "Obiekt jest dedykowany przede wszystkim parami, miłośnikom historii, luksusu oraz podróżnym, którzy szukają eleganckiej bazy wypadowej do zwiedzania miasta i odkrywania uroków wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na obrzeżach Valletty, zaledwie kilka minut spacerem od ścisłego centrum i głównego dworca autobusowego. Obiekt nie leży bezpośrednio przy plaży, ponieważ ma charakter miejski nad portem. Najbliższe typowe plaże publiczne oddalone są o kilka lub kilkanaście kilometrów, a hotel organizuje lub ułatwia transfery. Nad samym hotelem dostępny jest taras słoneczny z basenem typu infinity położonym przy historycznych murach obronnych z widokiem na zatokę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 132 pokoi mieszczących się w jednym głównym budynku. Pokoje dzielą się na typy Standard, Superior, Deluxe oraz ekskluzywne Suite. Wyposażenie obejmuje klimatyzację, telewizor, minibar, zestaw do parzenia kawy i herbaty, sejf, łazienkę oraz bezpłatne Wi-Fi, a część pokoi posiada balkony lub widok na miasto i port."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracja główna i fine dining The Contessa, restauracja Beefbar in the City, salon Palm Court Lounge oraz bar The Club Bar. Formuła All Inclusive nie jest standardowo oferowana, a w ofertach domeniają śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dwóch basenów: zewnętrznego typu infinity z widokiem na port oraz krytego i podgrzewanego basenu w strefie spa. Hotel oferuje rozbudowane centrum Phoenicia Spa & Wellness z sauną fińską, łaźnią parową i grotą solną, a także w pełni wyposażoną siłownię. Obiekt nie posiada zjeżdżalni, aquaparku ani głośnych animacji resortowych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel nie jest obiektem typu adults only, jednak nie posiada dedykowanego mini klubu dla dzieci. Na życzenie dostępne są usługi opieki nad dzieckiem."
+  }
+ ],
+ "pros": [
+  "Wybitna i centralna lokalizacja tuż obok bram Valletty",
+  "Piękne, rozległe ogrody o powierzchni 7,5 akra",
+  "Wysoka jakość obsługi oraz elegancki, historyczny charakter",
+  "Basen infinity z widokiem na port i bastiony"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do piaszczystej plaży",
+  "Wysokie ceny",
+  "Brak formuły All Inclusive oraz głośnych animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel nie leży przy plaży, ponieważ ma charakter miejski. Najbliższe publiczne plaże oddalone są o kilka lub kilkanaście kilometrów, a hotel pomaga w organizacji transferów."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Port lotniczy Malta International Airport w Luqa oddalony jest o około 8 km, co stanowi około 15 do 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest obiektem tylko dla dorosłych, ale ma kameralny i luksusowy charakter. Brak tu mini klubu czy animacji, jednak dostępne są usługi opieki nad dzieckiem na życzenie."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  }
+ ],
+ "address": "The Mall, Floriana, FRN 1478, Malta",
+ "adultsOnly": false,
+ "airportKm": 8,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "basen infinity",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "restauracje",
+  "bary",
+  "ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Floriana",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "brak plaży bezpośrednio przy hotelu",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "miłośnicy historii",
+  "zwiedzanie",
+  "podróżni szukający bazy wypadowej"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1947,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Deluxe",
+  "Suite (np. Harbour View Suite, Valletta Suite, Pegasus Suite)"
+ ],
+ "rooms": 132,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.8953842,
+  "lon": 14.5070344,
+  "src": "osm"
+ },
+ "sources": [
+  "phoeniciamalta.com",
+  "wikipedia.org",
+  "onthebeach.co.uk",
+  "viamichelin.com",
+  "alterego.travel",
+  "mapy.com",
+  "forbestravelguide.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-18"
+}

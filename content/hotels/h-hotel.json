@@ -1,0 +1,127 @@
+{
+ "id": 35091,
+ "slug": "h-hotel",
+ "name": "H Hotel",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/h-hotel-basen-1775309406-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "H Hotel leży w malowniczej miejscowości St. Julian's na Malcie, a dokładniej w tętniącej życiem dzielnicy Paceville i tuż przy zatoce St. George's Bay. Obiekt otwarty został w 2017 roku i składa się z jednego, jedenastopiętrowego budynku o nowoczesnym charakterze.",
+  "Ten czterogwiazdkowy hotel przeznaczony jest wyłącznie dla dorosłych, co czyni go świetnym wyborem dla par oraz osób szukających rozrywki i nocnego życia w ścisłym centrum miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum życia rozrywkowego St. Julian's, około 12 km od międzynarodowego lotniska na Malcie. Zaledwie 200 metrów dzieli obiekt od publicznej, piaszczystej plaży St. George's Beach. Plaża nie jest prywatna, a hotel zapewnia ręczniki basenowe i plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 11-piętrowym budynku znajduje się 160 pokoi dwuosobowych oraz luksusowych suit z widokiem na miasto lub zatokę. Wybrane opcje wyposażone są w prywatne jacuzzi lub saunę bezpośrednio w pokoju. Standardowe wyposażenie obejmuje klimatyzację, bezpłatne Wi-Fi, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty, żelazko oraz łazienkę z prysznicem lub wanną, szlafroki i kapcie."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie kompleksu działa restauracja główna oraz kilka barów, w tym bar przy basenie. Oferta gastronomiczna nie opiera się na tradycyjnym systemie All Inclusive i zazwyczaj obejmuje opcje ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 baseny: kryty oraz zewnętrzny typu infinity na dachu, który jest otwarty sezonowo od maja do września. Na dachu organizowane są również okazjonalne imprezy z DJ-em. Miłośnicy relaksu mogą skorzystać z centrum wellness i spa oferującego saunę, łaźnię turecką i parową, grotę solną, prysznice wrażeń oraz gabinety masażu, a także z siłowni."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum St. Julian's",
+  "Nowoczesny design i basen infinity na dachu z widokiem",
+  "Bogate zaplecze spa i wellness",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Bardzo głośna okolica ze względu na sąsiedztwo klubów nocnych w dzielnicy Paceville",
+  "Brak tradycyjnej formuły All Inclusive",
+  "Plaża jest publiczna i nienależąca do hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 200 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Hotel oddalony jest o około 12 km od międzynarodowego lotniska na Malcie w miejscowości Luqa."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, jest to obiekt przeznaczony wyłącznie dla dorosłych, gdzie minimalny wiek gości to zazwyczaj 17 lat."
+  },
+  {
+   "q": "Czy na terenie hotelu działa internet?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "St Augustine St, San Ġiljan STJ 3310, Malta",
+ "adultsOnly": true,
+ "airportKm": 12,
+ "airportName": "Luqa - MLA",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Restauracja",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "imprezy"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2017,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe Luxury",
+  "Pokoje dwuosobowe Executive",
+  "Suity z widokiem na miasto lub zatokę",
+  "Suity z prywatnym jacuzzi lub sauną"
+ ],
+ "rooms": 160,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.1430742,
+  "lon": -5.4487284,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "hotels.com",
+  "trivago.com",
+  "expedia.com",
+  "skyscanner.net",
+  "travelweekly.com",
+  "hugoshotels.com",
+  "giatadrive.com"
+ ],
+ "updated": "2026-12-18"
+}

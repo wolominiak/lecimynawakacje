@@ -1,0 +1,125 @@
+{
+ "id": 947,
+ "slug": "bay-street",
+ "name": "Bay Street",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/bay-street-basen-6044-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Bay Street, funkcjonujący również jako be.HOTEL, znajduje się w miejscowości St. Julian's na Malcie, bezpośrednio przy kompleksie handlowym Bay Street Tourist Complex. Obiekt usytuowany jest w ścisłym centrum życia rozrywkowego tej malowniczej okolicy.",
+  "Ten czterogwiazdkowy hotel ma charakter miejski i zmodernizowany został w 2018 roku. Jest rekomendowany przede wszystkim dla par oraz grup znajomych, którzy nastawiają się na intensywne zwiedzanie i nocne życie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży w dzielnicy Paceville, zaledwie około 200 metrów od publicznej, piaszczystej plaży nad zatoką St. George's Bay. Dojście na plażę zajmuje zaledwie kilka minut spacerem. Ponieważ plaża jest publiczna, leżaki oraz ręczniki plażowe są dostępne za dodatkową opłatą lub we własnym zakresie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 293 pokoje o zróżnicowanej powierzchni od ok. 28 do 45 m², w tym warianty standardowe, rodzinne oraz suity. Wybrane opcje posiadają balkony, tarasy lub aneksy kuchenne. W standardowym wyposażeniu znajdują się klimatyzacja, telewizor smart/LCD, sejf, mała lodówka oraz łazienka z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Hotel oferuje wyżywienie w formacie ze śniadaniami lub śniadaniami i obiadokolacjami, nie posiadając w swojej ofercie tradycyjnego pakietu All Inclusive. Na terenie kompleksu działa restauracja główna, taka jak Fornelli, oraz sezonowy bar przy basenie na dachu o nazwie be.KINI."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu na dachowym tarasie na 11. piętrze, który oferuje panoramiczne widoki, oraz z krytego basenu z jacuzzi czynnego przez cały rok. Na terenie obiektu nie ma jednak zjeżdżalni, aquaparku, strefy dla dzieci ani animacji. Do dyspozycji pozostaje całodobowa siłownia."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja w centrum i blisko plaży",
+  "Basen na dachu z widokiem na zatokę",
+  "Nowoczesny design po modernizacji",
+  "Calodobowa siłownia na terenie obiektu"
+ ],
+ "cons": [
+  "Hałas z okolicznych klubów w nocy",
+  "Zintegrowanie z centrum handlowym",
+  "Płatne leżaki na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200 metrów od obiektu, co oznacza kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie w miejscowości Luqa wynosi około 12 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani basenu dla najmłodszych, a jego profil jest nastawiony głównie na rozrywkę."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Bay Street Tourist Complex, St. George's Bay, St. Julian's, STJ 3311",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Międzynarodowe lotnisko na Malcie (Luqa)",
+ "amenities": [
+  "Basen na dachu",
+  "Kryty basen",
+  "Jacuzzi",
+  "Siłownia całodobowa",
+  "Bezpłatne Wi-Fi",
+  "Restauracja",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville / St. George's Bay",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "zwiedzający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne",
+  "suity"
+ ],
+ "rooms": 293,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 16.0891323,
+  "lon": -86.8919298,
+  "src": "osm"
+ },
+ "sources": [
+  "baystreetgroup.com.mt",
+  "trivago.com",
+  "nusatrip.com",
+  "maltadvice.com",
+  "expedia.com",
+  "com-malta.com",
+  "oyster.com"
+ ],
+ "updated": "2026-12-18"
+}

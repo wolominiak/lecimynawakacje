@@ -1,0 +1,124 @@
+{
+ "id": 25406,
+ "slug": "carlton",
+ "name": "Carlton",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/carlton-basen-1003961378-570-428.jpg",
+ "city": "Sliema",
+ "intro": [
+  "Hotel Carlton to kameralny, wielopiętrowy obiekt położony w miejscowości Sliema na Malcie, bezpośrednio przy nadmorskiej promenadzie Tower Road, naprzeciwko zatoki Exiles Bay. Charakteryzuje się miejską zabudową i oferuje dogodną bazę wypadową do zwiedzania wyspy.",
+  "Obiekt jest przeznaczony głównie dla par, osób podróżujących w celach turystycznych oraz gości szukających noclegu w budżetowej opcji z łatwym dostępem do miejskiej infrastruktury i komunikacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się w Sliemie, zaledwie 12 km od międzynarodowego lotniska na Malcie. W odległości 50-100 metrów od budynku znajduje się publiczna plaża, na którą można dojść, przechodząc przez ulicę. W pobliżu zlokalizowana jest mała piaszczysta plaża oraz pas plaż skalistych i żwirowych z betonowymi pomostami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 52 pokoje mieszczące się w jednym wielopiętrowym budynku, który w ostatnich latach przeszedł gruntowne remonty. W ofercie znajdują się m.in. standardowe pokoje dwuosobowe oraz pokoje z widokiem na morze i balkonem. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, TV satelitarną, sejf, suszarkę do włosów oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się nieduży odkryty basen sezonowy połączony z tarasem słonecznym, z którego roztacza się widok na okolicę. Hotel nie posiada basenu krytego, zjeżdżalni, aquaparku ani dedykowanego centrum SPA czy siłowni. Na terenie obiektu nie są prowadzone animacje."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Śniadania podawane są w formie bufetu kontynentalnego w sali na 8. piętrze, z której widać morze. W obiekcie dostępne są automaty z napojami i przekąskami, natomiast ze względu na brak formuły All Inclusive goście mogą korzystać z licznych restauracji i barów zlokalizowanych w okolicy."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja przy promenadzie",
+  "Bliskość przystanków autobusowych",
+  "Ładne widoki z dachu i pokoi z widokiem na morze",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Mała winda w budynku",
+  "Nieduży basen na dachu",
+  "Plaża publiczna oddalona o 50-100 m, przechodząc przez ulicę",
+  "Brak urozmaiconego zaplecza rekreacyjnego i strefy SPA"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 50-100 metrów od hotelu, po przejściu przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi około 12 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, strefy dla dzieci ani animacji, dlatego jest polecany głównie dorosłym i parom."
+  }
+ ],
+ "address": "261 Tower Road, Sliema, Malta",
+ "adultsOnly": false,
+ "airportKm": 12,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Klimatyzacja",
+  "Sejf w pokoju",
+  "Czajnik"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tigné / Tower Road",
+ "bars": 0,
+ "beachDistanceM": 75,
+ "beachType": "publiczna, piaszczysta, skalista i żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące budżetowo",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standardowe pokoje dwuosobowe (Double/Twin)",
+  "Pokoje z widokiem na morze (Sea View) i balkonem"
+ ],
+ "rooms": 52,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9144665,
+  "lon": 14.4967394,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "guestreservations.com",
+  "geoview.info",
+  "hotels.com",
+  "amimir.com",
+  "kayak.com",
+  "carltonhotelmalta.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-18"
+}

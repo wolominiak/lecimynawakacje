@@ -1,0 +1,123 @@
+{
+ "id": 268372,
+ "slug": "miami-apartments",
+ "name": "Miami Apartments",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 0,
+ "photo": "/no-index/zdjecie/id/20001566785-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Miami Apartments to aparthotel położony w miejscowości St. Julian's na Malcie, a dokładniej w tętniącej życiem dzielnicy Paceville przy zatoce St. George's Bay. Obiekt otwarto w 2023 roku, co zapewnia nowoczesny wystrój i świeże warunki pobytu.",
+  "Hotel oferuje 103 pokoje w formie studiów oraz apartamentów z aneksami kuchennymi. Jest to propozycja polecana głównie dla par, osób szukających rozrywki oraz podróżnych niezależnych, którzy chcą korzystać z uroków okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się przy zatoce St. George's Bay pod adresem Dragonara Road, w odległości około 250-700 metrów od centrum St. Julian's. Odległość do najbliższej publicznej, piaszczystej plaży St. George's Bay wynosi około 250-300 metrów. Na plaży leżaki i parasole są płatne, a ręczniki plażowe trzeba zapewnić we własnym zakresie."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W 103 pokojach typu studio oraz w apartamentach jedno- i dwupokojowych znajduje się pełne wyposażenie zapewniające niezależność. Pokoje posiadają klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem oraz w pełni wyposażony aneks kuchenny z lodówką, piekarnikiem, kuchenką, tosterem i przyborami kuchennymi. Wybrane jednostki dysponują również balkonem lub tarasem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu lub tarasie budynku znajduje się jeden sezonowy basen zewnętrzny z widokiem. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni, aquaparku, strefy SPA ani siłowni. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie serwowane są śniadania w formie bufetu lub à la carte. Goście mają do dyspozycji także bar przy basenie. Aparthotel nie oferuje opcji wyżywienia typu all inclusive."
+  }
+ ],
+ "pros": [
+  "świetna i centralna lokalizacja blisko życia nocnego i plaży",
+  "nowoczesny wystrój, obiekt otwarty w 2023 roku",
+  "w pełni wyposażone aneksy kuchenne w pokojach",
+  "sezonowy basen zewnętrzny na dachu z widokiem"
+ ],
+ "cons": [
+  "hałaśliwa okolica ze względu na sąsiedztwo klubu i strefy rozrywkowej Paceville",
+  "ograniczone udogodnienia rekreacyjne na miejscu bez SPA i siłowni",
+  "brak opcji wyżywienia all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaża St. George's Bay oddalona jest o około 250-300 metrów od aparthotelu."
+  },
+  {
+   "q": "Jak daleko jest z hotelu na lotnisko?",
+   "a": "Odległość od Portu Lotniczego Malta wynosi około 9-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, dostępny jest tylko jeden sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje gości w każdym wieku, jednak ze względu na sąsiedztwo strefy rozrywkowej Paceville i profil nastawiony na rozrywkę jest polecany głównie dla par i osób szukających wrażeń."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym budynku."
+  }
+ ],
+ "address": "Dragonara Road (Triq Dragunara), St. Julian's, Malta",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Port Lotniczy Malta",
+ "amenities": [
+  "basen zewnętrzny",
+  "bar przy basenie",
+  "Wi-Fi",
+  "winda",
+  "aneksy kuchenne w pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville / St. George's Bay",
+ "bars": 1,
+ "beachDistanceM": 275,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające rozrywki",
+  "podróżni niezależni"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2023,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "studia z klimatyzacją, aneksem kuchennym i łazienką",
+  "apartamenty 1-pokojowe z aneksem kuchennym i łazienką",
+  "apartamenty 2-pokojowe z aneksem kuchennym i łazienką"
+ ],
+ "rooms": 103,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 25.7963053,
+  "lon": -80.1304603,
+  "src": "osm"
+ },
+ "sources": [
+  "agoda.com",
+  "miamiapartments.mt",
+  "planetofhotels.com",
+  "lastminute.com",
+  "booking.com",
+  "trip.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-18"
+}

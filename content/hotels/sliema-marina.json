@@ -1,0 +1,125 @@
+{
+ "id": 25404,
+ "slug": "sliema-marina",
+ "name": "Sliema Marina",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "Sliema"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/sliema-marina-basen-1465536639-570-428.jpg",
+ "city": "Sliema",
+ "intro": [
+  "Hotel Sliema Marina mieści się w miejscowości Sliema na Malcie, bezpośrednio przy nadbrzeżu Tigné Seafront w dzielnicy Tigné. Obiekt oferuje widoki na zatokę Marsamxett oraz Vallettę, stanowiąc dogodną bazę wypadową w ścisłym centrum miasta.",
+  "Ten miejski, ośmiopiętrowy hotel o zwartej zabudowie jest polecany dla par, osób podróżujących służbowo oraz turystów nastawionych na intensywne zwiedzanie i korzystanie z miejskiej infrastruktury Malty."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt znajduje się w ścisłym centrum miejscowości Sliema, około 11 km od międzynarodowego portu lotniczego na Malcie. Najbliższa publiczna plaża miejska oddalona jest o zaledwie 100 metrów od hotelu. Jest to plaża kamienisto-skalista z betonowymi platformami i wejściem do wody z pomostów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 76 pokojach rozmieszczonych w budynku zapewniono klimatyzację, telewizor LED, sejf, małą lodówkę oraz łazienkę z prysznicem lub wanną i suszarką do włosów. Dostępne są typy pokoi Economy, Standard, Superior oraz Sea View z balkonem i widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, w której serwowane są śniadania w formie bufetu, oraz bar na dachu. Hotel nie oferuje formuły All Inclusive i zapewnia zakwaterowanie zazwyczaj ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden mały basen lub jacuzzi na dachu z tarasem słonecznym. Hotel nie posiada zaplecza sportowego, spa, siłowni, zjeżdżalni ani animacji."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja w Sliemie",
+  "Piękny widok na morze i Vallettę z tarasu na dachu",
+  "Bliskość terminala promowego i sklepów",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Małe rozmiary pokoi ekonomicznych z oknami na szyb",
+  "Brak balkonu w tańszych typach pokoi",
+  "Ubogie zaplecze rekreacyjne bez siłowni i spa",
+  "Plaża miejska kamienisto-skalista bez hotelowego zaplecza"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższa publiczna, kamienisto-skalista plaża znajduje się około 100 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Port lotniczny Malta International Airport oddalony jest o około 11 km, a dojazd zajmuje w granicach 15 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada specjalnych obiektów dla dzieci, strefy dla najmłodszych, mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "163 Tigné Seafront, Tas-Sliema SLM 3010, Malta",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port Lotniczy Malta",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "bar",
+  "restauracja",
+  "windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tigné",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "kamienisto-skalista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1980,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2012,
+ "restaurants": 1,
+ "roomTypes": [
+  "Economy - mniejsze pokoje, okna wychodzące na szyb wewnętrzny",
+  "Standard",
+  "Superior",
+  "Sea View - pokoje z balkonem i widokiem na morze oraz Vallettę"
+ ],
+ "rooms": 76,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9085952,
+  "lon": 14.5064508,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "sliemamarinahotel.com",
+  "reserving.com",
+  "google.com.gh",
+  "vecteezy.com",
+  "agoda.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-18"
+}

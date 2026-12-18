@@ -1,0 +1,123 @@
+{
+ "id": 265937,
+ "slug": "fitch",
+ "name": "Fitch",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/fitch-basen-1785579424-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Fitch to nowoczesny obiekt o charakterze butikowym, położony w ścisłym centrum rozrywkowym miejscowości St. Julian's na Malcie. Miejski budynek oferuje kameralną atmosferę i znajduje się w otoczeniu licznych restauracji, klubów oraz sklepów.",
+  "Obiekt jest polecany dla par, osób szukających wypoczynku w mieście, a także miłośników życia nocnego i zwiedzania. Ze względu na swoją lokalizację i profil, najczęściej wybierają go osoby dorosłe."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum rozrywkowym St. Julian's, pod adresem 58 Wilga Street. Do najbliższej publicznej, piaszczystej plaży St George's Bay Beach można dojść pieszo w około 6 minut, pokonując dystans około 450 do 500 metrów. Plaża ma charakter miejski i nie jest własnością hotelu, a leżaki oraz parasole są tam dostępne komercyjnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 63 nowoczesnych pokoi i suit, w tym wybrane opcje z widokiem na morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, zestaw kosmetyków, kapcie, bezpłatne Wi-Fi oraz telewizor z kanałami kablowymi. Goście mogą korzystać także z sejfu, biurka, minibaru, czajnika elektrycznego oraz ekspresu do kawy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się zewnętrzny basen ze słodką wodą oraz taras słoneczny z widokiem. W obiekcie przygotowano również zaplecze spa i wellness, wannę z hydromasażem oraz salę fitness. Hotel nie dysponuje zjeżdżalniami, aquaparkiem, animacjami ani strefą dla dzieci."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania w formie bufetu kontynentalnego, włoskiego i wegetariańskiego, a także obiady i kolacje. Do dyspozycji gości jest również bar oraz lounge, w tym bar na dachu. W ofercie hotelu nie ma klasycznej formuły All Inclusive, a najczęściej wybierane opcje to śniadania lub wyżywienie częściowe."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum blisko klubów i restauracji",
+  "Nowoczesny wystrój i kameralny charakter butikowy",
+  "Basen na dachu z tarasem słonecznym",
+  "Bardzo dobre śniadania"
+ ],
+ "cons": [
+  "Położenie w rozrywkowej dzielnicy może oznaczać miejski hałas w nocy",
+  "Brak dużego terenu zielonego wokół budynku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży St George's Bay Beach jest około 450 do 500 metrów, co zajmuje około 6 minut drogi pieszo."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Odległość od najbliższego międzynarodowego lotniska na Malcie wynosi około 9 do 12 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu ani animacji i jest skierowany głównie do osób dorosłych, par oraz miłośników życia nocnego."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "58 Wilga Street, St. Julian's, STJ 3116, Malta",
+ "adultsOnly": false,
+ "airportKm": 10.5,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "Basen na dachu",
+  "Spa i wellness",
+  "Wanna z hydromasażem",
+  "Siłownia",
+  "Wi-Fi",
+  "Bar na dachu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville / centrum",
+ "bars": 2,
+ "beachDistanceM": 475,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "życie nocne",
+  "wypoczynek w mieście"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje i suity (w tym opcje z widokiem na morze)"
+ ],
+ "rooms": 63,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.923369,
+  "lon": 14.4917063,
+  "src": "osm"
+ },
+ "sources": [
+  "trip.com",
+  "geoview.info",
+  "booking.com",
+  "traveloka.com",
+  "expedia.com",
+  "hotelfitch.com",
+  "thomascook.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-18"
+}

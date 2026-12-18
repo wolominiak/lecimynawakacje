@@ -1,0 +1,126 @@
+{
+ "id": 41154,
+ "slug": "juliani",
+ "name": "Juliani",
+ "country": "malta",
+ "place": [
+  "Malta",
+  "Wyspa Malta",
+  "St. Julian's"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/juliani-basen-987293479-570-428.jpg",
+ "city": "St. Julian's",
+ "intro": [
+  "Hotel Juliani to elegancki obiekt o charakterze butikowym, położony bezpośrednio nad malowniczą zatoką Spinola Bay w miejscowości St. Julian's na Malcie. Mieści się w jedenastopiętrowym budynku w ścisłym centrum życia turystycznego, oferując kameralną atmosferę i ładne widoki.",
+  "Obiekt jest polecany głównie dla par, osób szukających wypoczynku w butikowym stylu oraz podróżnych nastawionych na zwiedzanie. Hotel akceptuje również rodziny z dziećmi, choć ze względu na swój profil i infrastrukturę nie jest typowym obiektem familijnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum St. Julian's, w dzielnicy Paceville, bezpośrednio nad zatoką Spinola Bay. Najbliższa publiczna, piaszczysta plaża St George's Beach oddalona jest o około 10-15 minut spacerem, a do plaży w zatoce Balluta Bay można dojść w około 10 minut. Plaża nie jest własnością hotelu, a leżaki i ręczniki plażowe na ogół nie wchodzą w skład ceny."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 65 pokoi zlokalizowanych w jednym, jedenastopiętrowym budynku. W ofercie znajdują się pokoje standardowe oraz typu Deluxe z widokiem na morze i zatokę, z których wybrane posiadają jacuzzi. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, szlafroki, suszarkę i kosmetyki, a także telewizor, minibar, zestaw do parzenia kawy i herbaty, sejf oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja Zest serwująca dania kuchni europejskiej i azjatyckiej, a także kawiarnia Café Juliani oraz bar przy basenie. Obiekt nie oferuje standardowej formuły All Inclusive. W ofercie dostępne są śniadania, natomiast pozostałe posiłki są dodatkowo płatne."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu sezonowego znajdującego się na dachu budynku, który posiada taras słoneczny i widok na zatokę. W hotelu działa również spa Spa Royale z ofertą masaży i zabiegów pielęgnacyjnych oraz sala fitness. Na terenie całego obiektu można korzystać z darmowego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum życia turystycznego",
+  "Piękny widok z basenu na dachu na zatokę",
+  "Pomocny personel",
+  "Kameralny, butikowy charakter"
+ ],
+ "cons": [
+  "W niektórych pokojach bywa głośno z uwagi na centralne usytuowanie w ruchliwej okolicy",
+  "Ograniczona przestrzeń wokół basenu na dachu",
+  "Brak formuły All Inclusive",
+  "Plaża oddalona o 10-15 minut spacerem i brak prywatnej plaży hotelowej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższa piaszczysta plaża publiczna St George's Beach znajduje się w odległości około 10-15 minut spacerem (ok. 1 km)."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska na Malcie wynosi około 7-11 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami, na terenie obiektu znajduje się jeden odkryty basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada typowych udogodnień familijnych, takich jak mini klub czy animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "25 St George's Road, St. Julian's STJ 3208, Malta",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Malta International Airport",
+ "amenities": [
+  "basen na dachu",
+  "spa",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "kawiarnia",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Paceville / Spinola Bay",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "wypoczynek w butikowym stylu"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, łazienką, minibarem, sejfem i Wi-Fi",
+  "Pokoje typu Deluxe z widokiem na morze/zatokę, wybrane z jacuzzi"
+ ],
+ "rooms": 65,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.9193539,
+  "lon": 14.4896831,
+  "src": "osm"
+ },
+ "sources": [
+  "travelistica.ae",
+  "booking.com",
+  "hoteles.com",
+  "google.com",
+  "geoview.info",
+  "hotels.com",
+  "thomascook.com",
+  "hoteljuliani.com"
+ ],
+ "updated": "2026-12-18"
+}
