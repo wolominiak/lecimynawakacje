@@ -1,0 +1,129 @@
+{
+ "id": "x:tajlandia:seaview",
+ "slug": "seaview",
+ "name": "Seaview",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Phuket"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/phuket-a-okoli/phuket/seaview-pl/5846/6f1ed05f866732156906b3119eeb55f3_pool_1-233.jpg",
+ "city": "Patong",
+ "intro": [
+  "Hotel Seaview to czterogwiazdkowy obiekt położony w Tajlandii na wyspie Phuket, w miejscowości Patong. Kompleks o kameralnym charakterze składa się z budynków w tradycyjnym stylu tajskim o niskiej zabudowie.",
+  "Obiekt jest polecany dla par oraz rodzin z dziećmi, które szukają spokojniejszego wypoczynku w dogodnej lokalizacji blisko plaży oraz centrum rozrywkowego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy samej plaży Patong Beach, w odległości około 50 do 100 metrów, od której dzieli go jedynie lokalna ulica. Plaże są piaszczyste i publiczne, a na miejscu goście mogą korzystać z dostępnych leżaków oraz ręczników plażowych. Odległość do międzynarodowego portu lotniczego Phuket wynosi około 35-40 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 141 pokoi rozmieszczonych w niskich budynkach. Do dyspozycji gości są pokoje typu Superior, Deluxe oraz suity i pokoje rodzinne, w tym wybrane z bezpośrednim wejściem do basenu. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, lodówkę, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Tamarind Restaurant, która serwuje dania kuchni lokalnej oraz międzynarodowej. Goście mogą również korzystać z baru przy basenie oraz baru przekąskowego. Obiekt nie oferuje formuły All Inclusive, a dostępne pakiety zazwyczaj zawierają śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny zewnętrzne ze słodką wodą oraz strefa spa i centrum fitness. Hotel nie posiada zjeżdżalni, aquaparku ani basenów krytych. Na terenie obiektu znajduje się również biblioteka, a w całym budynku dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel akceptuje rodziny z dziećmi, dla których przygotowano wydzieloną strefę oraz brodzik przy basenie. Obiekt nie zapewnia jednak animacji ani mini klubu dla najmłodszych gości."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży Patong Beach",
+  "Kameralna atmosfera w tradycyjnym stylu",
+  "Miła obsługa i smaczne śniadania",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Widoczny upływ czasu i starszy wystrój wnętrz",
+  "Brak formuły All Inclusive",
+  "Ograniczona liczba miejsc parkingowych",
+  "Brak animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Patong Beach znajduje się około 50-100 metrów od hotelu, wystarczy przejść przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Phuket oddalony jest o około 35-40 km, a czas dojazdu samochodem wynosi 50-60 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji są 2 odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich brodzik, jednak nie ma tu mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "2 Thawewong Rd, Patong Beach, Amphoe Kathu, Chang Wat Phuket 83150",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Port lotniczy Phuket (HKT)",
+ "amenities": [
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Biblioteka",
+  "Leżaki plażowe",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Patong Beach",
+ "bars": 2,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysta",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1993,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Suity i pokoje rodzinne (w tym wybrane z bezpośrednim wejściem do basenu)"
+ ],
+ "rooms": 141,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 34.0079837,
+  "lon": -118.4912242,
+  "src": "osm"
+ },
+ "sources": [
+  "yandex.com",
+  "youtube.com",
+  "travelocity.com",
+  "hotel-rez.com",
+  "trip.com",
+  "seaviewphuket.com",
+  "kayak.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-18"
+}

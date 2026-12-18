@@ -1,0 +1,124 @@
+{
+ "id": "x:tajlandia:deevana krabi resort",
+ "slug": "deevana-krabi-resort",
+ "name": "Deevana Krabi Resort",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Krabi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/oblast-krabi/krabi/deevana-krabi-resort/5594/rt-gallery-exterior03-263.jpg",
+ "city": "Krabi",
+ "intro": [
+  "Deevana Krabi Resort to kameralny obiekt usytuowany w miejscowości Ao Nang w regionie Krabi w Tajlandii. Hotel otoczony jest bujną tropikalną roślinnością i znajduje się na zboczu wzgórza, oferując spokojną atmosferę z dala od zgiełku.",
+  "Obiekt jest polecany głównie dla par oraz osób poszukujących wypoczynku w otoczeniu natury. Ze względu na swój charakter i brak typowych udogodnień dla najmłodszych, nie jest to typowy hotel rodzinny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w pobliżu plaż Ao Nang oraz Nopparat Thara. Odległość do najbliższej plaży wynosi około 1-1,2 km, co oznacza spacer trwający 10 do 15 minut. Plaża ma charakter publiczny, jest piaszczysta i oferuje łagodne wejście do morza. Odległość do lotniska w Krabi to około 25-30 km, a transfer zajmuje 45-50 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 66 pokoi ulokowanych w niskich budynkach mieszkalnych. W ofercie znajdują się pokoje typu Standard, Grand Deluxe oraz Duplex. Każdy z nich wyposażony jest w klimatyzację, telewizor, bezpłatne Wi-Fi, sejf, lodówkę lub mini bar, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Kingfisher Restaurant serwująca śniadania i dania kuchni międzynarodowej oraz Goan Bistro Krabi oferująca specjały kuchni indyjskiej. Do dyspozycji gości są również bary, w tym bar przy basenie Pakarang Pool Bar. W ofercie hotelu brak klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dwóch zewnętrznych basenów o nieregularnych kształtach: górnego Boat Pool oraz dolnego Pakarang Pool. Na terenie resortu znajduje się centrum spa Orientala Spa z jacuzzi i łaźnią parową, a także siłownia. Obiekt zapewnia bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Kameralna i zielona atmosfera pośród tropikalnej roślinności",
+  "Pomocny personel i wysoka czystość",
+  "Dobre śniadania w restauracji głównej",
+  "Centrum spa oraz siłownia na miejscu"
+ ],
+ "cons": [
+  "Odległość od plaży wynosząca ponad 1 km",
+  "Obecność owadów ze względu na tropikalne otoczenie",
+  "Brak prywatnej strefy plażowej",
+  "Brak podgrzewanych basenów i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 1-1,2 km od hotelu, co zajmuje pieszo około 10-15 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Lotnisko w Krabi jest oddalone o około 25-30 km, a dojazd zajmuje 45-50 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni. Znajdują się tu dwa baseny zewnętrzne."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani specjalnych udogodnień dla najmłodszych, jest polecany głównie dla par."
+  },
+  {
+   "q": "Czy na terenie hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "90 Moo 3, Aonang, Ao Nang, Krabi 81180",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Lotnisko w Krabi",
+ "amenities": [
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Bar przy basenie",
+  "Jacuzzi",
+  "Łaźnia parowa"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ao Nang",
+ "bars": 2,
+ "beachDistanceM": 1100,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Grand Deluxe",
+  "Duplex"
+ ],
+ "rooms": 66,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0423539,
+  "lon": 98.8182862,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "thomascook.com",
+  "hoteles.com",
+  "easemytrip.com",
+  "hotels.com",
+  "expedia.com",
+  "agoda.com",
+  "makemytrip.com"
+ ],
+ "updated": "2026-12-18"
+}

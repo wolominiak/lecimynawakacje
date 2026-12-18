@@ -1,0 +1,123 @@
+{
+ "id": "x:tajlandia:my beach resort phuket",
+ "slug": "my-beach-resort-phuket",
+ "name": "My Beach Resort Phuket",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Phuket"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/phuket-a-okoli/phuket/my-beach-resort-phuket/eg_1024__575_pikseli_-png.jpg",
+ "city": "Phuket",
+ "intro": [
+  "My Beach Resort Phuket znajduje się w miejscowości Wichit na południowo-wschodnim wybrzeżu Phuket w Tajlandii, usytuowany na malowniczym przylądku Cape Panwa bezpośrednio przy plaży Khao Khad. Ten butikowy obiekt położony jest na zboczu wzgórza opadającego ku morzu, oferując kameralną atmosferę z dala od zgiełku masowej turystyki.",
+  "Hotel oferuje 77 nowoczesnych pokoi i jest rekomendowany przede wszystkim dla par oraz osób poszukujących ciszy, relaksu i romantycznego wypoczynku. Obiekt akceptuje również rodziny z dziećmi, choć jego profil oraz brak typowych atrakcji dziecięcych skupiają się wokół spokojnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy małej, spokojnej zatoce z piaszczystą plażą Khao Khad, gdzie woda pozostaje spokojna przez cały rok. Podczas odpływu dno staje się bardziej kamieniste. Goście mają na miejscu do dyspozycji bezpłatne leżaki oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 77 jednostek mieszkalnych podzielonych na kilka typów, takich jak Deluxe Pool View, Premier Seaview, Private Pool Beachfront czy Family Room, o powierzchni od ok. 38 do 48 mkw. Pokoje wyposażone są w klimatyzację, telewizor, sejf, zestaw do parzenia kawy i herbaty, minibar, łazienkę oraz balkon lub taras. Wybrane opcje oferują bezpośredni dostęp do basenu lub prywatny basen typu plunge pool."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie ośrodka działają trzy punkty gastronomiczne: restauracja główna My Café, restauracja z barem na plaży oraz sky bar zlokalizowany na dachu. W ofercie pobytowej dostępne są zazwyczaj opcje ze śniadaniami lub śniadaniami i obiadokolacjami. Klasyczna formuła All Inclusive nie jest standardowo oferowana."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dwóch odkrytych basenów typu infinity z widokiem na zatokę, które nie są podgrzewane. Hotel zapewnia również bezpłatny dostęp do siłowni, centrum spa oferującego zabiegi i masaże, a także darmowe wypożyczenie kajaków, desek SUP oraz udział w sesjach jogi."
+  }
+ ],
+ "pros": [
+  "Kameralny, butikowy charakter i położenie na zboczu",
+  "Piękne widoki na zatokę i zachody słońca",
+  "Bezpośredni dostęp do spokojnej plaży",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Darmowe korzystanie z kajaków i desek SUP"
+ ],
+ "cons": [
+  "Widoczny odpływ wody na plaży w określonych godzinach",
+  "Ograniczona przestrzeń do spacerów poza hotelem",
+  "Spora odległość od głośnych centrów rozrywki",
+  "Brak zjeżdżalni, aquaparku i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od najbliższego lotniska?",
+   "a": "Lotnisko im. Fua Phuket (HKT) jest oddalone o około 41-45 km, a dojazd samochodem zajmuje około 45 minut."
+  },
+  {
+   "q": "Czy hotel znajduje się bezpośrednio przy plaży?",
+   "a": "Tak, obiekt położony jest bezpośrednio przy kameralnej, piaszczystej plaży Khao Khad w zatoce."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie dla dzieci?",
+   "a": "Nie, hotel nie posiada zjeżdżalni, aquaparku, strefy dla dzieci, mini klubu ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny z dziećmi i posiada w ofercie pokoje rodzinne, jednak jego profil jest nastawiony na ciszę i relaks dla par."
+  }
+ ],
+ "address": "105 Soi Ao-Yon Khaokhad, Wichit, Mueang Phuket District, Phuket 83000",
+ "adultsOnly": false,
+ "airportKm": 43,
+ "airportName": "Lotnisko Phuket (HKT)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen infinity",
+  "Kajaki",
+  "Deski SUP",
+  "Joga"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cape Panwa, Wichit",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "osoby szukające ciszy",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2017,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Deluxe Pool View",
+  "Premier Seaview",
+  "Private Pool Beachfront",
+  "Family Room"
+ ],
+ "rooms": 77,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8159536,
+  "lon": 98.3861099,
+  "src": "osm"
+ },
+ "sources": [
+  "phuket101.net",
+  "google.com",
+  "mybeachphuket.com"
+ ],
+ "updated": "2026-12-18"
+}

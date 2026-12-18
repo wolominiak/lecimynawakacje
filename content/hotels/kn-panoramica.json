@@ -1,0 +1,126 @@
+{
+ "id": 32581,
+ "slug": "kn-panoramica",
+ "name": "KN Panoramica",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/kn-panoramica-basen-1718701443-570-428.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "KN Panoramica to trzigwiazdkowy aparthotel położony w południowej części Teneryfy, w miejscowości Costa Adeje, a dokładnie w dzielnicy Torviscas Alto. Obiekt usytuowany jest na wzniesieniu, dzięki czemu oferuje gościom piękne panoramiczne widoki na ocean oraz spokojną atmosferę.",
+  "Ten kameralny obiekt dysponujący 106 pokojami został otwarty w 2010 roku. Hotel jest przyjazny rodzinom z dziećmi oraz parom, które szukają spokojniejszego wypoczynku w warunkach aparthotelu z możliwością samodzielnego przygotowywania posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Torviscas Alto, około 20 do 23 kilometrów od lotniska Tenerife Sur oraz 3 do 4,5 kilometra od centrum Adeje. Publiczna, piaszczysta plaża oddalona jest o około 2 kilometry, a dojście do niej lub powrót wiąże się z pokonywaniem wzgórza. Na plaży leżaki i parasole dostępne są za opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje 106 pokoi typu studio oraz apartamenty z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, telewizor z satelitą, płatny sejf, łazienkę oraz balkon lub taras. Do dyspozycji gości jest także aneks kuchenny z lodówką, płytą grzewczą oraz zestawem do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, bar przy basenie oraz bar typu snack-bar. W ofercie zazwyczaj znajduje się opcja własnego wyżywienia w apartamentach z aneksem, a także możliwość wykupienia śniadań lub wybranych pakietów gastronomicznych. Na miejscu dostępny jest również sklep spożywczy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen dla dorosłych i dzieci, który w sezonie zimowym bywa podgrzewany, a także jacuzzi i taras słoneczny. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Strefa rekreacyjna obejmuje m.in. stół do ping-ponga, bilard oraz bezpłatne Wi-Fi w miejscach ogólnodostępnych."
+  }
+ ],
+ "pros": [
+  "Piękne panoramiczne widoki na ocean",
+  "Przestronne apartamenty z w pełni wyposażonym aneksem kuchennym",
+  "Spokojna atmosfera sprzyjająca relaksowi",
+  "Dostęp do jacuzzi i tarasu słonecznego"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu wymagające pokonywania wzniesień",
+  "Duża odległość od plaży wynosząca około 2 km",
+  "Uboga strefa animacyjna",
+  "Brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 2 km od obiektu. Droga powrotna wiąże się z podejściem pod górę."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od najbliższego lotniska Tenerife Sur wynosi około 20 do 23 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami, posiada natomiast odkryty basen i jacuzzi."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom, choć nie jest to obiekt wyłącznie dla dorosłych."
+  }
+ ],
+ "address": "Calle Baleares 17, 38670 Adeje",
+ "adultsOnly": false,
+ "airportKm": 21.5,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "jacuzzi",
+  "taras słoneczny",
+  "sklep spożywczy",
+  "bilard",
+  "ping-pong"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Torviscas Alto",
+ "bars": 2,
+ "beachDistanceM": 2000,
+ "beachType": "piaszczysta",
+ "centerKm": 3.75,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "szukający spokoju"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2010,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym, klimatyzacją, łazienką i balkonem lub tarasem",
+  "Apartament z 1 sypialnią, aneksem kuchennym, klimatyzacją, łazienką i balkonem lub tarasem"
+ ],
+ "rooms": 106,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.086215,
+  "lon": -16.7203292,
+  "src": "osm"
+ },
+ "sources": [
+  "ecohotels.com",
+  "thomascook.com",
+  "expedia.co.uk",
+  "knhoteles.com",
+  "travelyalla.com",
+  "booking.com",
+  "adeje-hotels.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-18"
+}

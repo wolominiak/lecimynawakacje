@@ -1,0 +1,122 @@
+{
+ "id": "x:tajlandia:navinda krabi",
+ "slug": "navinda-krabi",
+ "name": "Navinda Krabi",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Krabi"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/oblast-krabi/krabi/navinda-krabi-pl/3841/fb9c_mmo_0057-768x512-233.jpg",
+ "city": "Ao Nang",
+ "intro": [
+  "Navinda Krabi to nowoczesny obiekt butikowy w Tajlandii, zlokalizowany w miejscowości Ao Nang w regionie Krabi. Hotel wyróżnia się stylem Asian chic i oferuje zaledwie 38 pokoi, co zapewnia kameralną atmosferę podczas wypoczynku.",
+  "Obiekt jest położony przy drodze nadmorskiej i stanowi dobrą bazę wypadową do zwiedzania okolicy. Hotel polecany jest przede wszystkim dla par oraz osób poszukujących spokojnego pobytu w pobliżu miejskiej infrastruktury turystycznej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Ao Nang, ok. 29 km od międzynarodowego lotniska w Krabi. Do ścisłego centrum turystycznego jest stąd około 1 km. Publiczna, piaszczysta plaża Ao Nang oddalona jest o 400-700 metrów, co wymaga kilkuminutowego spaceru."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 38 jednostek mieszkalnych, w tym pokoje typu Studio, opcje Pool Access z bezpośrednim wyjściem do basenu na parterze oraz apartamenty Moon Deck Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar, zestaw do kawy i herbaty oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny - jeden na parterze, a drugi na dachu z tarasem widokowym. Goście mogą korzystać z pełnowymiarowej strefy spa oferującej masaże i zabiegi. W hotelu nie ma animacji, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja The Parsley and Basil, która serwuje dania kuchni lokalnej i międzynarodowej, w tym opcje wegetariańskie. W ofercie gastronomicznej dominują pakiety ze śniadaniami lub śniadaniami i obiadokolacjami, bez klasycznej Formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "świetna i centralna lokalizacja blisko sklepów i restauracji",
+  "kameralny charakter i nowoczesny styl",
+  "basen na dachu z widokiem",
+  "bardzo miła obsługa"
+ ],
+ "cons": [
+  "odległość od plaży wymagająca spaceru",
+  "mniejszy wybór dań na śniadaniach",
+  "brak bezpośredniego położenia przy morzu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Ao Nang oddalona jest o około 400-700 metrów, co stanowi kilkuminutowy spacer."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Międzynarodowe lotnisko w Krabi (KBV) znajduje się w odległości około 29 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  },
+  {
+   "q": "Dla kogo przeznaczony jest ten hotel?",
+   "a": "Hotel polecany jest głównie dla par oraz osób szukających spokojnego wypoczynku blisko miejskiej infrastruktury."
+  }
+ ],
+ "address": "167 Moo 3, Ao Nang, Mueang Krabi 81000",
+ "adultsOnly": false,
+ "airportKm": 29,
+ "airportName": "Lotnisko Krabi",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Basen na dachu",
+  "Basen odkryty",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ao Nang",
+ "bars": null,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "Pool Access",
+  "Moon Deck Suite"
+ ],
+ "rooms": 38,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.038923,
+  "lon": 98.8172272,
+  "src": "osm"
+ },
+ "sources": [
+  "navindahotel.com",
+  "geoview.info",
+  "agoda.com",
+  "hrs.com",
+  "thomascook.com",
+  "trip.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,132 @@
+{
+ "id": "x:tajlandia:rest detail hotel",
+ "slug": "rest-detail-hotel",
+ "name": "Rest Detail Hotel",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Hua Hin i okolice",
+  "Hua Hin"
+ ],
+ "stars": 0,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/prachurap-khiri-khan/hua-hin/rest-detail-hotel/0170301-003-11__copy_.jpg",
+ "city": "Hua Hin",
+ "intro": [
+  "Rest Detail Hotel to obiekt o standardzie pięciu gwiazdek zlokalizowany w Tajlandii, bezpośrednio przy piaszczystej plaży nad Zatoką Tajlandzką w dzielnicy Hua Hin Beachfront. Hotel oferuje kameralną, niską zabudowę i dysponuje około 56 pokojami, co zapewnia spokojną atmosferę z dala od zgiełku.",
+  "Obiektywnie rzecz biorąc, miejsce to jest szczególnie polecane dla par, osób szukających relaksu oraz rodzin z dziećmi, które cenią sobie wysoki standard obsługi. W ofercie brakuje dużych parków wodnych i hucznych animacji, co podkreśla wypoczynkowy charakter resortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy publicznej, piaszczystej plaży nad Zatoką Tajlandzką, z bezpośrednim dostępem z terenu obiektu. Goście mają do dyspozycji bezpłatne leżaki oraz ręczniki plażowe. Odległość do centrum Hua Hin wynosi około 3,8-4 km, natomiast najbliższe lotnisko w Hua Hin jest oddalone o zaledwie 2,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 56 pokoi i willi, w tym pokoje standardowe, suity z widokiem na morze oraz luksusowe wille z prywatnymi basenami lub jacuzzi. Każde pomieszczenie jest wyposażone w klimatyzację, telewizor Smart TV, bezpłatne Wi-Fi, sejf, minibar, zestaw do parzenia kawy i herbaty oraz balkon lub patio. Łazienki posiadają suszarki do włosów oraz zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działają restauracje serwujące dania kuchni tajskiej i międzynarodowej oraz bary. Obiekt nie prowadzi klasycznej formuły All Inclusive, a w standardowych ofertach dominują śniadania lub pakiety zawierające śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny zewnętrzne, w tym duży basen główny z widokiem na morze oraz wydzielona strefa dla dzieci. W obiekcie brak aquaparku, zjeżdżalni oraz basenów krytych czy podgrzewanych. Goście mogą korzystać z w pełni profesjonalnego centrum spa Restfully Yours oraz sali fitness."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Resort skierowany jest głównie do par oraz rodzin z dziećmi szukających kameralnego wypoczynku w spokojnej okolicy. Hotel nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje najmłodszych gości, chociaż nie prowadzi rozbudowanego mini klubu ani głośnych animacji."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia lokalizacja przy piaszczystej plaży",
+  "Kameralna atmosfera i niska zabudowa",
+  "Miła i profesjonalna obsługa",
+  "Pokoje z opcją prywatnego basenu lub jacuzzi",
+  "Bliskość lotniska w Hua Hin"
+ ],
+ "cons": [
+  "Brak klasycznej formuły All Inclusive",
+  "Wyższe ceny usług i pobytu",
+  "Ograniczona oferta rozrywek i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy piaszczystej plaży nad Zatoką Tajlandzką."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko w Hua Hin oddalone jest o około 2,5 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi, posiada basen dla dzieci, jednak nie oferuje rozbudowanego mini klubu ani głośnych animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "19/119 Soi Hua Hin 19, Tambol Hua Hin, 77110, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": 2.5,
+ "airportName": "Lotnisko Hua Hin",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłwnia",
+  "Basen odkryty",
+  "Restauracja",
+  "Bar",
+  "Leżaki plażowe"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Hua Hin Beachfront",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, minibarem i sejfem",
+  "Pokoje z widokiem na morze",
+  "Suity",
+  "Wille z prywatnymi basenami lub jacuzzi"
+ ],
+ "rooms": 56,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.6043644,
+  "lon": 99.9545163,
+  "src": "osm"
+ },
+ "sources": [
+  "travelrepublic.co.uk",
+  "restdetailhotel.com",
+  "expedia.com",
+  "hotelplanner.com",
+  "google.co.th",
+  "bookstaygo.com",
+  "hotels.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-18"
+}

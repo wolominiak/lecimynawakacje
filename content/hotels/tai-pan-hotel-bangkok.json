@@ -1,0 +1,117 @@
+{
+ "id": "x:tajlandia:tai pan hotel bangkok",
+ "slug": "tai-pan-hotel-bangkok",
+ "name": "Tai-Pan Hotel Bangkok",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Bangkok i okolice"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/bangkok-a-okoli/bangkok/tai-pan-hotel-bangkok/2-91336cb596e8__copy_.jpg",
+ "city": "Bangkok",
+ "intro": [
+  "Tai-Pan Hotel Bangkok to obiekt miejski położony w Tajlandii, w ścisłym centrum Bangkoku, a dokładnie w dzielnicy Sukhumvit / Watthana pod adresem 25 Soi Sukhumvit 23. Hotel znajduje się w kilkunastopiętrowym budynku głównym i oferuje zakwaterowanie w 146 pokojach, stanowiąc dogodną bazę wypadową do zwiedzania miasta i korzystania z życia nocnego.",
+  "Obiekt jest polecany głównie dla osób podróżujących służbowo, par oraz turystów nastawionych na odkrywanie atrakcji metropolii. Ze względu na swój miejski charakter oraz brak plaży w Bangkoku, hotel nie posiada typowej infrastruktury kurortowej, oferując za to bliskość stacji metra i transportu publicznego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum handlowo-rozrywkowym Bangkoku. Do stacji metra MRT Sukhumvit oraz stacji skytrain BTS Asok i centrum handlowego Terminal 21 można dojść w kilka minut spacerem. Odległość od najbliższego portu lotniczego Suvarnabhumi wynosi około 30-40 minut jazdy samochodem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 146 pokoi rozmieszczonych na 17 piętrach w jednym budynku głównym. W ofercie znajdują się między innymi pokoje typu Superior oraz Tai-Pan Suite. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, sejf, minibar, zestaw do parzenia kawy i herbaty oraz łazienkę z wanną lub prysznicem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden odkryty, niekryty i niespogrzewany basen zewnętrzny, nad który szybko pada cień. Goście mogą również korzystać z siłowni i centrum fitness wyposażonego w saunę oraz łaźnię parową. Dostępne jest także spa oferujące tradycyjne masaże tajskie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja główna Pan Kitchen, która serwuje potrawy kuchni tajskiej, japońskiej i europejskiej, a także bar lub lounge. Opcje wyżywienia obejmują śniadania, ponieważ ze względu na miejski charakter obiekt nie oferuje klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Doskonała i centralna lokalizacja",
+  "Bliskość stacji metra i transportu publicznego",
+  "Przestronne pokoje",
+  "Pomocna obsługa"
+ ],
+ "cons": [
+  "Starszy wystrój wnętrz",
+  "Przestarzałe lub ograniczone niektóre udogodnienia",
+  "Szybki cień padający na basen",
+  "Brak plaży i infrastruktury kurortowej"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel mieści się w Bangkoku, gdzie nie ma dostępu do plaży."
+  },
+  {
+   "q": "Jak dojechać z najbliższego lotniska?",
+   "a": "Dojazd z portu lotniczego Suvarnabhumi (BKK) zajmuje około 30-40 minut samochodem."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, strefy zabaw dla dzieci ani animacji, ponieważ jest nastawiony głównie na klientów biznesowych i pary."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "25 Soi Sukhumvit 23, Khlong Toei Nuea, Bangkok 10110, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Suvarnabhumi (BKK)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "siłownia",
+  "spa",
+  "sauna",
+  "łaźnia parowa",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sukhumvit / Watthana",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje typu Superior",
+  "Tai-Pan Suite"
+ ],
+ "rooms": 146,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 13.7385085,
+  "lon": 100.5625283,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-18"
+}

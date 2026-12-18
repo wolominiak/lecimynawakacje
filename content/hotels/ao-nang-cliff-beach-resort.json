@@ -1,0 +1,128 @@
+{
+ "id": "x:tajlandia:ao nang cliff beach resort",
+ "slug": "ao-nang-cliff-beach-resort",
+ "name": "Ao Nang Cliff Beach Resort",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Krabi"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/oblast-krabi/krabi/ao-nang-cliff-beach-resort-pl/8124/772f1ff4cb9335a1ec9381847a13e2ca_373162501-233.jpg",
+ "city": "Ao Nang",
+ "intro": [
+  "Ao Nang Cliff Beach Resort położony jest w Tajlandii, w prowincji Krabi, w samym centrum miejscowości turystycznej Ao Nang. Obiekt usytuowany jest na wzniesieniu i oferuje widoki na morze oraz okolicę.",
+  "Hotel jest polecany głównie dla par oraz osób poszukujących wypoczynku blisko miejskiej infrastruktury i plaży. Obiekt przyjmuje również rodziny z dziećmi, oferując im podstawowe udogodnienia."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum życia turystycznego miejscowości Ao Nang. Odległość do publicznej, piaszczystej plaży wynosi około 500 metrów, co zajmuje około 5 minut spacerem. Plaża posiada łagodne wejście do morza, ale nie jest plażą hotelową i brak na niej dedykowanej strefy z prywatnymi leżakami. Odległość od międzynarodowego lotniska w Krabi to około 25-30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje 178 pokoi oraz willi zlokalizowanych w dziewięciokondygnacyjnym budynku głównym na klifie. Dostępne typy to m.in. pokoje Superior, Deluxe, Suite oraz wille z widokiem na morze, wzgórza lub basen. Standardowe wyposażenie obejmuje klimatyzację, balkon lub taras, łazienkę z prysznicem deszczowym, telewizor oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen główny typu infinity z widokiem na morze i okolicę, który nie jest podgrzewany. Na terenie obiektu nie ma aquaparku ani zjeżdżalni. Goście mogą korzystać z centrum spa AvaniSpa, sauny oraz siłowni AvaniFit."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca śniadania oraz dania kuchni lokalnej i międzynarodowej, a także bary przy basenie i bar na dachu z widokiem na ocean. Obiekt nie oferuje formuły All Inclusive, a najczęstszymi opcjami wyżywienia są śniadania lub HB."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano wydzieloną płytką sekcję basenową oraz mini klub. Hotel nie prowadzi rozbudowanych animacji zespołowych dla dzieci."
+  }
+ ],
+ "pros": [
+  "Piekne widoki z tarasu i basenu na dachu",
+  "Dogodna lokalizacja blisko sklepów i restauracji w centrum",
+  "Czyste i nowoczesne pokoje po remoncie"
+ ],
+ "cons": [
+  "Polozenie na wzniesieniu wymagające pokonywania schodów lub podejść",
+  "Mniejsza przestrzeń wokół basenu w szczycie sezonu",
+  "Brak prywatnej plaży z hotelowymi leżakami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do publicznej plaży wynosi około 500 metrów, czyli około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Krabi wynosi około 25-30 km, a czas dojazdu samochodem to około 35 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni, jest natomiast odkryty basen typu infinity."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne wyżywienie All Inclusive?",
+   "a": "Nie, hotel nie oferuje formuły All Inclusive. Dostępne opcje to zazwyczaj śniadania lub HB."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, w tym w pokojach."
+  }
+ ],
+ "address": "328 Moo 2, Ao Nang, Amphoe Mueang Krabi, Chang Wat Krabi 81180, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Lotnisko Krabi",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Rooftop bar",
+  "Basen infinity"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ao Nang",
+ "bars": 2,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające wypoczynku blisko centrum"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2008,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Suite",
+  "Wille"
+ ],
+ "rooms": 178,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0335382,
+  "lon": 98.8255242,
+  "src": "osm"
+ },
+ "sources": [
+  "avanihotels.com",
+  "trip.com",
+  "travelweekly.com",
+  "google.com",
+  "booking.com",
+  "h-rez.com",
+  "agoda.com",
+  "klook.com"
+ ],
+ "updated": "2026-12-18"
+}

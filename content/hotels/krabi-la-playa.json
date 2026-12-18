@@ -1,0 +1,126 @@
+{
+ "id": 12458,
+ "slug": "krabi-la-playa",
+ "name": "Krabi La Playa",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Krabi"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001455669-570-428.jpg",
+ "city": "Krabi",
+ "intro": [
+  "Hotel Krabi La Playa zlokalizowany jest w Tajlandii, w prowincji Krabi, w popularnej turystycznej miejscowości Ao Nang. Obiekt otoczony jest dwuakrowym, tropikalnym ogrodem i składa się z kompleksu budynków w tajskim stylu współczesnym.",
+  "Obiekt jest chętnie odwiedzany zarówno przez pary, jak i rodziny z dziećmi szukające spokojnego wypoczynku. Położenie w zacisznej okolici, a zarazem blisko centrum miasteczka oraz plaży, zapewnia dogodne warunki do zwiedzania i rekreacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Ao Nang, w pobliżu plaż Ao Nang oraz Nopparat Thara. Do publicznej, piaszczystej plaży jest około 150 metrów. Plaża nie jest prywatna, a leżaki i parasole są zazwyczaj płatne, jednak hotel zapewnia bezpłatne ręczniki oraz maty i koszyki plażowe. Do centrum handlowego i rozrywkowego Ao Nang można dojść w kilka minut spacerem."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje w typach Superior, Deluxe, Premier oraz opcje z bezpośrednim wejściem do wody. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon lub taras, telewizor, sejf, zestaw do parzenia kawy i herbaty, minibar, lodówkę oraz łazienkę z prysznicem. Wybrane pokoje posiadają również oddzielną wannę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się kilka odkrytych basenów z częścią wodną oraz hydromasażem. Baseny nie są podgrzewane, a w hotelu nie ma dużego aquaparku ani zjeżdżalni. Goście mogą korzystać z centrum spa oferującego masaże tajskie, siłowni oraz bezpłatnego Wi-Fi w całym obiekcie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja The Spice Restaurant serwująca dania kuchni tajskiej, zachodniej oraz owoce morza. Do dyspozycji gości są także bar przy basenie z częścią wodną oraz bar w ogrodzie. Standardowe oferty zazwyczaj obejmują śniadania lub śniadania z obiadokolacją."
+  }
+ ],
+ "pros": [
+  "Piękny i zadbany, tropikalny ogród",
+  "Klimatyczna strefa basenowa",
+  "Bliskość centrum Ao Nang",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Plaża jest publiczna i leżaki są płatne",
+  "Okresowo niestabilne ciśnienie wody pod prysznicem",
+  "Mała liczba gniazdek elektrycznych koło łóżka"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej, piaszczystej plaży wynosi około 150 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko Krabi oddalone jest o około 19-20 km, a dojazd zajmuje 25-40 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma dużego aquaparku ani zjeżdżalni, są natomiast odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi - na najmłodszych czeka brodzik, mini klub oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu i w pokojach."
+  }
+ ],
+ "address": "143 Moo 3, Ao Nang, Mueang Krabi 81000",
+ "adultsOnly": false,
+ "airportKm": 19,
+ "airportName": "Lotnisko Krabi",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bary",
+  "Klub dla dzieci"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ao Nang",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Premier",
+  "Pool Access"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0389665,
+  "lon": 98.818228,
+  "src": "osm"
+ },
+ "sources": [
+  "krabilaplaya.com",
+  "hotel-rez.com",
+  "thailandtourismdirectory.go.th",
+  "oyster.com",
+  "trip.com",
+  "virginatlantic.com",
+  "booking.com",
+  "amimagazine.global"
+ ],
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "x:tajlandia:thai garden resort",
+ "slug": "thai-garden-resort",
+ "name": "Thai Garden Resort",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Pattaya"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/chonburi/pattaya/thai-garden-resort/sort-pattaya-thailand.jpg",
+ "city": "Pattaya",
+ "intro": [
+  "Thai Garden Resort położony jest w Tajlandii, w dzielnicy North Pattaya, naprzeciwko centrum handlowego Terminal 21. Obiekt otacza rozległy, tropikalny ogród o powierzchni około 28 000 metrów kwadratowych, w którym dominują niska zabudowa i bungalowy.",
+  "Hotel oferuje spokojny wypoczynek i dedykowany jest zarówno dla par, osób poszukujących relaksu, jak i dla rodzin z dziećmi. Goście mają tu do dyspozycji duży basen w formie laguny oraz bliskość licznych lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Północnej Pattayi, około 1 km od ścisłego centrum miasta. Odległość do publicznej, piaszczystej plaży Pattaya Beach wynosi około 1 kilometra, co oznacza spacer trwający 10 do 15 minut. Plaża nie jest prywatna i nie posiada dedykowanej strefy hotelowej z bezpłatnymi leżakami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 228 pokojach rozlokowanych w niskich budynkach i bungalowach na gości czeka klimatyzacja oraz balkon lub prywatny taras. Wyposażenie obejmuje telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty, sejf oraz łazienkę z prysznicem. Dostępne są m.in. pokoje typu Deluxe z widokiem na ogród lub basen."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden duży basen ze słoną wodą o długości 63 metrów, wyposażony w cztery hydromasaže. Woda w basenie nie jest podgrzewana. Do dyspozycji gości jest także siłownia, oferta masaży tajskich na świeżym powietrzu oraz plac zabaw dla dzieci."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie resortu działa główna restauracja Oasis Restaurant oraz bar przy basenie. Standardowa oferta nie obejmuje formuły all inclusive, a rezerwacje najczęściej opierają się na śniadaniach lub pakietach ze śniadaniami i obiadokolacjami."
+  }
+ ],
+ "pros": [
+  "Piękny i zadbany tropikalny ogród",
+  "Bardzo duży i czysty basen w formie laguny",
+  "Świetna lokalizacja naprzeciwko centrum handlowego Terminal 21",
+  "Pomocna obsługa"
+ ],
+ "cons": [
+  "Około 1 km do plaży i brak prywatnego odcinka",
+  "Starszy styl budownictwa niektórych budynków",
+  "Hałas z pobliskiej ruchliwej ulicy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do publicznej plaży wynosi około 1 km, co zajmuje pieszo 10 do 15 minut."
+  },
+  {
+   "q": "Jakie są odległości do lotnisk?",
+   "a": "Najbliższe lotnisko U-Tapao oddalone jest o ok. 46 km, a port lotniczy Suvarnabhumi w Bangkoku o ok. 120 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i posiada dla nich plac zabaw."
+  }
+ ],
+ "address": "179/168 M.5, North Pattaya Road, Bang Lamung District, Chon Buri 20150",
+ "adultsOnly": false,
+ "airportKm": 46,
+ "airportName": "U-Tapao",
+ "amenities": [
+  "basen ze słoną wodą",
+  "siłownia",
+  "masaže tajskie",
+  "bar przy basenie",
+  "restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "North Pattaya",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1985,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2010,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Garden View",
+  "Deluxe Pool View",
+  "Bungalowy",
+  "Apartamenty"
+ ],
+ "rooms": 228,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 12.9517728,
+  "lon": 100.891925,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "klook.com",
+  "google.com",
+  "google.co.th",
+  "thaigarden.com",
+  "hotels.com",
+  "trip.com",
+  "travelweekly-asia.com"
+ ],
+ "updated": "2026-12-18"
+}

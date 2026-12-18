@@ -1,0 +1,130 @@
+{
+ "id": "x:tajlandia:anantara riverside bangkok resort",
+ "slug": "anantara-riverside-bangkok-resort",
+ "name": "Anantara Riverside Bangkok Resort",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Bangkok i okolice"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/bangkok-a-okoli/bangkok/anantara-riverside-bangkok-resort/_shot_exterior__copy_.jpg",
+ "city": "Bangkok",
+ "intro": [
+  "Anantara Riverside Bangkok Resort to pięciogwiazdkowy hotel położony w stolicy Tajlandii, w dzielnicy Thonburi. Obiekt znajduje się na zachodnim brzegu rzeki Menam i ma charakter rozległego, tropikalnego kurortu z ogrodami, oferującego ucieczkę od zgiełku wielkiego miasta.",
+  "Hotel jest polecany głównie dla par, rodzin z dziećmi oraz turystów planujących zwiedzanie Bangkoku. Dzięki swojemu unikalnemu położeniu nad rzeką i bogatej infrastrukturze łączy luksusowy wypoczynek z łatwym dostępem do atrakcji turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio nad rzeką Chao Phraya w dzielnicy Thonburi. Obiekt nie dysponuje dostępem do morskiej plaży ani nadmorskimi leżakami. Odległość od międzynarodowego lotniska Suvarnabhumi wynosi około 35 do 45 kilometrów, a do lotniska Don Mueang dojeżdża się w czasie od 30 do 45 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 376 pokojami i suitami rozmieszczonymi w niskiej i średniowysokiej zabudowie sięgającej do 7 pięter. W ofercie znajdują się pokoje typu Deluxe, Premier, Deluxe Premier oraz Suity z widokami na miasto, ogród lub rzekę. Każdy pokój wyposażony jest w klimatyzację, telewizor, minibar, sejf, bezpłatne Wi-Fi, zestaw do kawy i herbaty, balkon oraz łazienkę."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka restauracji i barów serwujących między innymi dania kuchni tajskiej, włoskiej, japońskiej oraz specjały z grilla i owoce morza w miejscach takich jak Trader Vic's, Benihana czy Riverside Terrace. Standardowe oferty biur podróży uwzględniają śniadania lub pobyt bez wyżywienia. Hotel nie posiada tradycyjnej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden duży odkryty basen odsłonięty, który posiada wydzieloną sekcję dla dzieci. W obiekcie nie ma basenów krytych, podgrzewanych ani aquaparku ze zjeżdżalniami. Goście mogą korzystać z centrum spa, siłowni, kortów tenisowych oraz lekcji boksu tajskiego."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano miniklub Chang Noi Kids Club oraz możliwość skorzystania z profesjonalnej opieki nad dziećmi. Hotel zapewnia także basenową sekcję dla dzieci, co czyni go przyjaznym dla rodzin podróżujących z dziećmi."
+  }
+ ],
+ "pros": [
+  "Piękny, zielony teren z klimatem tropikalnego kurortu w środku miasta",
+  "Bezpłatne łodzie wahadłowe ułatwiające transport rzeką",
+  "Bardzo dobre śniadania i wysoka jakość obsługi",
+  "Bogate zaplecze rekreacyjne i restauracyjne"
+ ],
+ "cons": [
+  "Brak dostępu do morskiej plaży",
+  "Nieco oddalony od ścisłego centrum lądowego",
+  "Wyższe ceny w restauracjach hotelowych",
+  "Brak klasycznej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Czy hotel posiada plażę?",
+   "a": "Nie, obiekt jest położony nad rzeką i nie ma dostępu do morskiej plaży ani leżaków plażowych."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Do lotniska Suvarnabhumi jest około 35-45 km, a do lotniska Don Mueang czas dojazdu wynosi około 30-45 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji gości jest jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje miniklub Chang Noi Kids Club, sekcję dla dzieci w basenie oraz opcję opieki nad dziećmi."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "257/1-3 Charoen Nakhon Rd, Samrae, Thon Buri, Bangkok 10600",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Suvarnabhumi",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Korty tenisowe",
+  "Łodzie wahadłowe",
+  "Miniklub"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Thonburi",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": null,
+ "goodFor": [
+  "Pary",
+  "Rodziny z dziećmi",
+  "Turyści"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1992,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 4,
+ "roomTypes": [
+  "Deluxe",
+  "Premier",
+  "Deluxe Premier",
+  "Suity"
+ ],
+ "rooms": 376,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 13.7043007,
+  "lon": 100.4920941,
+  "src": "osm"
+ },
+ "sources": [
+  "anantara.com",
+  "travelweekly.com",
+  "google.com",
+  "bitec.co.th",
+  "virginatlantic.com",
+  "teneohg.com",
+  "spabusiness.com",
+  "luxurytraveladvisor.com"
+ ],
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,117 @@
+{
+ "id": "x:tajlandia:amari vogue krabi",
+ "slug": "amari-vogue-krabi",
+ "name": "Amari Vogue Krabi",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Krabi"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/oblast-krabi/krabi/amari-vogue-krabi/8099/a6b26d555f09826b81bdb88296f745a9_aerial-3-263.jpg",
+ "city": "Krabi",
+ "intro": [
+  "Amari Vogue Krabi to kameralny, pięciogwiazdkowy obiekt butikowy położony w Tajlandii, w prowincji Krabi, w miejscowości Nong Thale na północnym końcu plaży Tubkaek Beach. Hotel usytuowany jest u podnóża wzgórza Dragon Crest, oferując spokojną i zaciszną lokalizację z dala od miejskiego zgiełku.",
+  "Obiekt jest polecany przede wszystkim dla par, nowożeńców oraz osób szukających luksusowego wypoczynku w otoczeniu natury. Ze względu na swoją atmosferę i udogodnienia, hotel chętnie odwiedzany jest również przez rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy naturalnej, piaszczystej plaży z widokiem na formacje skalne i pobliskie wyspy, takie jak Koh Hong. Plaja jest częściowo prywatna i wyposażona w bezpłatne leżaki, parasole oraz ręczniki plażowe. Należy pamiętać, że podczas odpływów woda znacznie się cofa. Obiekt oddalony jest o około 35-40 km od międzynarodowego lotniska w Krabi."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 64 pokoi, suit oraz willi zlokalizowanych w budynku głównym oraz niskich budynkach i willach w stylu północnotajlandzkim Lanna. W ofercie znajdują się pokoje typu Superior, Deluxe, Grand Deluxe oraz wille z prywatnym basenem. Standardowe wyposażenie obejmuje klimatyzację, telewizor, minibar, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania kuchni tajskiej i międzynarodowej oraz restauracja i bar przy plaży. Standardowe oferty opierają się głównie na śniadaniach lub śniadaniach i obiadokolacjach. Obiekt nie oferuje powszechnej formuły All Inclusive w europejskim rozumieniu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 3 odkrytych basenów, w tym basenu głównego oraz brodzika dla dzieci. Hotel oferuje luksusowe spa, w pełni wyposażone centrum fitness oraz możliwość uprawiania sportów wodnych, takich jak kajaki czy wycieczki łodziami longtail. Na terenie całego obiektu dostępne jest bezpłatne WiFi."
+  }
+ ],
+ "pros": [
+  "Piękna i zaciszna lokalizacja bezpośrednio przy plaży",
+  "Wspaniałe widoki na zachody słońca i pobliskie wyspy",
+  "Kameralny, butikowy charakter i wysoki standard obsługi",
+  "Przestronne pokoje i wille z prywatnymi basenami"
+ ],
+ "cons": [
+  "Duża odległość od centrum Ao Nang wymagająca dojazdu taksówką",
+  "Pływy morskie znacznie cofające wodę podczas odpływów",
+  "Brak tradycyjnego mini klubu dla dzieci oraz masowych animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Krabi wynosi około 35-40 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, choć nie posiada tradycyjnego mini klubu dla dzieci ani zorganizowanych animacji masowych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "149 Moo 3, Tubkaek Beach, Nong Thale, Muang, Krabi 81000, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": 37.5,
+ "airportName": "Międzynarodowy port lotniczy Krabi",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Spa",
+  "Centrum fitness",
+  "Leżaki i parasole plażowe",
+  "Sporty wodne"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Tubkaek Beach",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 22.5,
+ "goodFor": [
+  "pary",
+  "nowożeńcy",
+  "osoby szukające spokoju",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2007,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": 2019,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Grand Deluxe",
+  "One Bedroom Pool Villa",
+  "Two Bedroom Pool Villa"
+ ],
+ "rooms": 64,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0938101,
+  "lon": 98.7478987,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-18"
+}
