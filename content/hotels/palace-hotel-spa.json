@@ -1,0 +1,124 @@
+{
+ "id": "x:albania:palace hotel and spa",
+ "slug": "palace-hotel-spa",
+ "name": "Palace Hotel & Spa",
+ "country": "albania",
+ "place": [
+  "albania",
+  "Durrës"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/albanie/durres/drac/palace-hotel-a-spa/f1_imageconverter__8_.jpg",
+ "city": "Durrës",
+ "intro": [
+  "Palace Hotel & Spa to pięciogwiazdkowy obiekt o charakterze miejsko-kurortowym, usytuowany bezpośrednio nad brzegiem Morza Adriatyckiego w albańskim mieście Durrës. Hotel mieści się w jednym głównym budynku i oferuje ok. 65 elegancko urządzonej przestrzeni noclegowej.",
+  "Obiekt jest polecany głównie dla par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku nad morzem w malowniczej zatoce Durrës. Dzięki dogodnemu położeniu stanowi świetną bazę wypadową do zwiedzania okolicy i korzystania z lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio nad brzegiem Morza Adriatyckiego w zatoce Durrës, zaledwie około 4 km od centrum miasta. Tuż przy obiekcie znajduje się piaszczysta plaża z wydzieloną prywatną strefą dla gości. Na miejscu można bezpłatnie korzystać z przygotowanych leżaków oraz ręczników plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 65 elegancko urządzonych pokoi, w tym opcje standardowe oraz suity z widokiem na morze. Każde pomieszczenie wyposażono w klimatyzację, telewizor, łazienkę z prysznicem lub wanną oraz bezpłatny dostęp do internetu Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna, bar przy basenie oraz bar na plaży. W ofercie gastronomicznej znajdują się m.in. śniadania w wariantach kontynentalnych i amerykańskich, uwzględniające opcje wegetariańskie oraz bezglutenowe."
+  },
+  {
+   "title": "Baseny i wellness",
+   "text": "Goście mogą korzystać z zewnętrznego basenu oraz krytego basenu znajdującego się w pełnowymiarowej strefie spa. Obiekt nie posiada aquaparku ani zjeżdżalni wodnych. Dodatkowo strefa wellness oferuje sauny, jacuzzi oraz siłownię i salę fitness."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej strefy na piaszczystej plaży",
+  "Pełnowymiarowa strefa spa z krytym basenem, saunami i jacuzzi",
+  "Miła obsługa i spokojna atmosfera",
+  "Bliskość centrum miasta Durrës"
+ ],
+ "cons": [
+  "Czasem zbyt mały basen kryty",
+  "Skromniejszy standard łazienki w wybranych pokojach",
+  "Niewielki rozmiar obiektu liczącego ok. 65 pokoi"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży bezpośrednio przy piaszczystej plaży z wydzieloną prywatną strefą."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego w Tiranie wynosi około 23-36 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany m.in. dla rodzin szukających spokojnego wypoczynku nad morzem."
+  }
+ ],
+ "address": "Rruga Pavaresia 54, Durrës, Albania",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Tirana im. Matki Teresy",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Jacuzzi",
+  "Sauna",
+  "Leżaki plażowe"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "zatoka Durrës",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standard",
+  "suity z widokiem na morze"
+ ],
+ "rooms": 65,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3140898,
+  "lon": 19.4741635,
+  "src": "osm"
+ },
+ "sources": [
+  "palacehotel.al",
+  "booking.com",
+  "hoteles.com",
+  "trip.com",
+  "amimagazine.global",
+  "google.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:miramar",
+ "slug": "miramar",
+ "name": "Miramar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/miramar/4a884_piscina-miramar.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel Miramar znajduje się w Lloret de Mar na Costa Brava w Hiszpanii, położony bezpośrednio przy promenadzie oraz głównej plaży miejskiej. Obiekt mieści się w historycznym, siedmiopiętrowym budynku działającym od 1926 roku i oferuje 54 pokoje.",
+  "Ten miejski hotel nie posiada typowego zaplecza rekreacyjnego dla dzieci ani animacji, dlatego jest polecany przede wszystkim dla par oraz osób szukających wypoczynku blisko plaży i centrum miejscowości."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w samym sercu Lloret de Mar, tuż przy promenadzie i zaledwie 20 do 50 metrów od szerokiej, piaszczystej plaży miejskiej. Najbliższe lotnisko w Gironie oddalone jest o około 30 do 32 kilometrów, natomiast port lotniczy w Barcelonie leży w odległości 75 do 96 kilometrów. Goście mogą korzystać z publicznej plaży, gdzie leżaki oraz ręczniki plażowe dostępne są za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W siedmiopiętrowym budynku obsługiwanym windami znajduje się 54 pokoje standardowe oraz pokoje z widokiem na morze, z których część dysponuje balkonem lub tarasem. Każdy pokój wyposażony jest w klimatyzację i ogrzewanie, telewizor z kanałami satelitarnymi, sejf oraz małą lodówkę. W łazienkach znajduje się wanna lub prysznic, suszarka do włosów oraz bidet."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest jedna restauracja główna z widokiem na morze oraz bar lub lounge. W obiekcie nie ma standardowej oferty All Inclusive, a najczęściej spotykanymi formami wyżywienia są śniadania lub HB obejmujące śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 basen zewnętrzny, zlokalizowany zazwyczaj na dachu lub tarasie widokowym. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Dla gości przygotowano strefę spa z sauną i solarium oraz małą salę fitness."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja tuż przy plaży",
+  "Piękne widoki na morze z tarasu i niektórych pokoi",
+  "Darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak własnego parkingu",
+  "Hałas z ulicy oraz pobliskich dzwonów kościelnych",
+  "Skromniejsze zaplecze rekreacyjne bez basenów krytych i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, w odległości zaledwie około 20 do 50 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do lotniska Girona wynosi około 30-32 km, a do lotniska Barcelona około 75-96 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani basenu dla najmłodszych, dlatego jest polecany głównie dla par."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Passeig de Jacint Verdaguer 6, 17310 Lloret de Mar",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Girona",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Sauna",
+  "Solarium",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 1,
+ "beachDistanceM": 35,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku blisko plaży i miejskiego życia"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1926,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, TV, sejfem, lodówką i łazienką",
+  "pokoje z widokiem na morze i z dostępem do balkonu lub tarasu"
+ ],
+ "rooms": 54,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6990505,
+  "lon": 2.8479711,
+  "src": "osm"
+ },
+ "sources": [
+  "guestreservations.com",
+  "google.com",
+  "visitacostabrava.com",
+  "easemytrip.com",
+  "hotels.com",
+  "metropolmiramar.com",
+  "wego.com"
+ ],
+ "updated": "2026-12-18"
+}

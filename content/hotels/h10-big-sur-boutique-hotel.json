@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:h10 big sur boutique hotel",
+ "slug": "h10-big-sur-boutique-hotel",
+ "name": "H10 Big Sur Boutique Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Los Cristianos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/los-cristianos/h10-big-sur-boutique-hotel-pl/9_vistasdesdemar_0001.jpg",
+ "city": "Los Cristianos",
+ "intro": [
+  "H10 Big Sur Boutique Hotel to kameralny obiekt o charakterze butikowym, położony w południowej części Teneryfy w miejscowości Los Cristianos. Hotel znajduje się bezpośrednio przy porcie i nadmorskiej promenadzie, w ścisłym centrum miasta. Obiekt oferuje odświeżone wnętrza urządzone w stylu śródziemnomorsko-vintage.",
+  "Hotel jest przeznaczony wyłącznie dla osób dorosłych i polecany jest przede wszystkim parom oraz klientom szukającym spokojnego wypoczynku. Dzięki dogodnej lokalizacji blisko centrum oraz plaż stanowi dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum miejscowości Los Cristianos, zaledwie 100 m od jej serca oraz około 15 km od lotniska Tenerife South. Najbliższa publiczna, piaszczysta plaża Los Cristianos oddalona jest o około 300 m, a popularna plaża Las Vistas znajduje się w odległości około 700 m. Serwis plażowy jest płatny, a obiekt nie posiada własnej prywatnej plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 167 pokoi w takich typach jak Double Room, Superior Double Room Sea View oraz Double Panoramic Sea View Room. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor LCD, ekspres Nespresso, zestaw do parzenia kawy i herbaty, sejf, minibar oraz balkon z widokiem na góry, miasto lub morze. W łazienkach znajduje się suszarka, szlafroki, kapcie i ekologiczne dozowniki kosmetyków, a łóżka posiadają komfortowe materace typu pillow-top."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonują 2 restauracje, w tym restauracja główna Blue Ray, oraz 3 bary. Goście mogą korzystać z wyżywienia między innymi w opcji All Inclusive. Oferta gastronomiczna obejmuje różnorodne posiłki serwowane na miejscu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 odkryty basen podgrzewany zimą, zewnętrzne jacuzzi oraz tarasy widokowe typu chill-out zlokalizowane na ósmym piętrze. W hotelu działa centrum wellness Despacio Beauty Centre z masażami i zabiegami, siłownia oraz stoły do bilarda i tenisa stołowego. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest dedykowany wyłącznie dla osób dorosłych, co zapewnia spokój i kameralną atmosferę. Jest to idealny wybór dla par oraz osób dorosłych poszukujących wypoczynku w butikowym obiekcie blisko miejskiej infrastruktury i atrakcji Los Cristianos."
+  }
+ ],
+ "pros": [
+  "kameralna i butikowa atmosfera",
+  "doskonała lokalizacja w centrum i blisko plaży",
+  "tarasy widokowe typu chill-out na dachu",
+  "smaczne posiłki i miła obsługa"
+ ],
+ "cons": [
+  "mniejszy teren zewnętrzny i basen w porównaniu do dużych resortów",
+  "brak prywatnej plaży hotelowej",
+  "wysokie ceny niektórych usług dodatkowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do publicznej plaży Los Cristianos jest około 300 m, a do plaży Las Vistas około 700 m."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z lotniska Tenerife South wynosi około 15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla osób dorosłych i nie posiada udogodnień ani stref dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenida Juan Carlos I, 28, 38650 Los Cristianos, Arona",
+ "adultsOnly": true,
+ "airportKm": 15,
+ "airportName": "Tenerife South",
+ "amenities": [
+  "basen odkryty",
+  "basen podgrzewany",
+  "jacuzzi",
+  "centrum wellness",
+  "siłownia",
+  "Wi-Fi",
+  "taras widokowy",
+  "bilard",
+  "tenis stołowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Los Cristianos",
+ "bars": 3,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pory",
+  "dorośli",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Double Room",
+  "Superior Double Room Sea View",
+  "Double Panoramic Sea View Room"
+ ],
+ "rooms": 167,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.049408,
+  "lon": -16.71265,
+  "src": "web"
+ },
+ "sources": [
+  "google.com.ng",
+  "aquatour.bg",
+  "traveltime.nl",
+  "expedia.com",
+  "h10hotels.com",
+  "hotels.com",
+  "hotel-rez.com",
+  "youtube.com"
+ ],
+ "updated": "2026-12-18"
+}

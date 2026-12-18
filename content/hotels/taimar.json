@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:taimar",
+ "slug": "taimar",
+ "name": "Taimar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Costa Calma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/costa-calma/taimar/pted-pool-02-taimar-244.jpg",
+ "city": "Costa Calma",
+ "intro": [
+  "Hotel Taimar to czterogwiazdkowy obiekt położony w miejscowości Costa Calma na Fuerteventurze, w dzielnicy mieszkalno-turystycznej. Hotel oferuje kameralną atmosferę i składa się z około 100 pokoi rozmieszczonych w niskiej, dwupiętrowej zabudowie z windą.",
+  "Obiekt przeszedł generalny remont w 2020 roku, dzięki czemu oferuje nowoczesny standard zakwaterowania. Jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku, choć ze względu na brak animacji i dedykowanych atrakcji dla dzieci sprawdzi się przede wszystkim u dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości spacerowej od centrum Costa Calma, gdzie dostępne są liczne sklepy i punkty usługowe. Publiczna, piaszczysta plaża z jasnym piaskiem oddalona jest o około 800-900 metrów od obiektu. Droga na plażę odbywa się pieszo. Odległość od lotniska na Fuerteventurze wynosi około 61-64 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie hotelu znajdują się pokoje typu Junior Suite oraz Premium Suite, a także jednostki przystosowane dla osób z niepełnosprawnościami. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem typu walk-in, sejf, minibar lub czajnik elektryczny oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca dania w formie bufetu z kuchnią międzynarodową i pokazami kulinarnymi show cooking. Na terenie obiektu działa również bar przy basenie oraz snack bar. Dostępne opcje wyżywienia obejmują śniadania (BB) oraz pakiet All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się zewnętrzny basen, który jest podgrzewany w sezonie zimowym. Obiekt nie posiada zjeżdżalni, aquaparku ani tradycyjnego, dużego centrum SPA. Do dyspozycji gości jest natomiast strefa solarium oraz strefa premium tylko dla dorosłych z prywatnymi basenami."
+  }
+ ],
+ "pros": [
+  "Generalny remont przeprowadzony w 2020 roku",
+  "Czyste, duże i nowoczesne pokoje",
+  "Smaczne jedzenie i miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Konieczność dojścia na plażę na piechotę (ok. 800-900 m)",
+  "Brak wieczornych animacji i rozrywek",
+  "Brak butelkowanej wody w pokojach (dostępne dystrybutory)",
+  "Brak zjeżdżalni i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 800-900 metrów od hotelu, a dojście do niej wymaga spaceru."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Lotnisko Fuerteventura (FUE) znajduje się w odległości około 61-64 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada dedykowanego mini klubu, placu zabaw ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Valle de los Mosquitos 4, 35627 Costa Calma, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 62.5,
+ "airportName": "Lotnisko Fuerteventura (FUE)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen podgrzewany zimą",
+  "restauracja główna",
+  "bar przy basenie",
+  "strefa adults-only",
+  "winda",
+  "pokoje dla niepełnosprawnych"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Costa Calma",
+ "bars": 1,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": null,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1989,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite (klimatyzacja, telewizor, łazienka z prysznicem walk-in, sejf, minibar/czajnik, balkon lub taras)",
+  "Premium Suite (klimatyzacja, telewizor, łazienka z prysznicem walk-in, sejf, minibar/czajnik, balkon lub taras)"
+ ],
+ "rooms": 100,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.1719874,
+  "lon": -14.2222005,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "trivago.com",
+  "mapy.com",
+  "reserving.com",
+  "hoteltaimar.com",
+  "booking.com",
+  "trip.com",
+  "utc.travel"
+ ],
+ "updated": "2026-12-18"
+}

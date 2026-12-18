@@ -1,0 +1,130 @@
+{
+ "id": 66213,
+ "slug": "the-nature-phuket",
+ "name": "The Nature Phuket",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket",
+  "Patong"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/the-nature-phuket-teren-hotelu-1583367617-570-428.jpg",
+ "city": "Patong",
+ "intro": [
+  "The Nature Phuket to nowoczesny hotel pięciogwiazdkowy położony na Phuket w Tajlandii, w malowniczej dzielnicy Kalim Bay. Obiekt znajduje się na wzniesieniu, oferując gościom piękne widoki na morze oraz okoliczne góry i zapewniając spokojny wypoczynek z dala od miejskiego zgiełku.",
+  "Hotel jest otwarty zarówno na pary, jak i na rodziny z dziećmi, które szukają komfortowego miejsca na urlop. Dzięki bezpłatnemu transportowi businem do centrum Patong goście mają łatwy dostęp do głównych atrakcji i rozrywek regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Kalim Bay, naprzeciwko publicznej, piaszczystej plaży Kalim Beach, od której dzieli go przejście przez ulicę oraz dystans około 100-500 metrów. Do popularnej i ruchliwej plaży Patong Beach jest około 1 kilometra. Międzynarodowe lotnisko Phuket oddalone jest o około 32-33 kilometry, a do ścisłego centrum Patong są 3 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 300 pokojami zlokalizowanymi w nowoczesnych budynkach. W ofercie znajdują się pokoje typu Deluxe, suity, a także zakwaterowanie z bezpośrednim dostępem do basenu lub prywatnym jacuzzi. Każdy pokój wyposażony jest w klimatyzację, telewizor, zestaw do parzenia kawy i herbaty, sejf, łazienkę oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 odkryte baseny zewnętrzne wyposażone w zjeżdżalnie wodne. Na terenie obiektu działa także centrum spa oferujące saunę i łaźnię parową oraz w pełni wyposażone centrum fitness. Goście mogą korzystać z bezpłatnego Wi-Fi na terenie całego hotelu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa kilka restauracji serwujących dania kuchni lokalnej oraz międzynarodowej, z opcjami dań halal. Do dyspozycji gości są również bary, w tym bar przy basenie oraz lounge zlokalizowany na dachu budynku. Oferty pobytowe dostępne są zazwyczaj w wariancie ze śniadaniami lub z możliwością dokupienia wyżywienia na miejscu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany do potrzeb rodzin podróżujących z dziećmi. Na najmłodszych czeka dedykowany brodzik i strefa wodna, a także mini klub oraz plac zabaw. Obecność zjeżdżalni wodnych dodatkowo uatrakcyjnia pobyt rodzinny."
+  }
+ ],
+ "pros": [
+  "Ładne baseny ze zjeżdżalniami wodnymi",
+  "Ładne widoki na morze i góry ze wzniesienia",
+  "Bezpłatny transport typu shuttle bus do centrum Patong",
+  "Przyjazna obsługa i nowoczesne zaplecze"
+ ],
+ "cons": [
+  "Konieczność przechodzenia przez ulicę, aby dojść do brzegu morza",
+  "Położenie na wzniesieniu wymagające chodzenia po pochyłym terenie",
+  "Brak bezpośredniego serwisu plażowego na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel znajduje się naprzeciwko publicznej plaży Kalim Beach, oddalonej o około 100-500 metrów w zależności od części obiektu. Do plaży trzeba przejść przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Międzynarodowe lotnisko Phuket (HKT) jest oddalone od hotelu o około 32-33 kilometry."
+  },
+  {
+   "q": "Czy w hotelu są zjeżdżalnie wodne?",
+   "a": "Tak, na terenie obiektu znajdują się odkryte baseny z dostępnymi zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje brodzik, mini klub oraz plac zabaw."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "322 Prabaramee Road (Kammala - Patong Rd), Pa Tong, Kathu District, Phuket 83150",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Phuket International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Sauna",
+  "Łaźnia parowa",
+  "Shuttle bus do centrum",
+  "Bar przy basenie",
+  "Rooftop lounge"
+ ],
+ "animations": null,
+ "aquapark": true,
+ "area": "Kalim Bay",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2018,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje typu Deluxe",
+  "Suity",
+  "Pokoje z bezpośrednim dostępem do basenu (pool access)",
+  "Pokoje z prywatnym jacuzzi"
+ ],
+ "rooms": 300,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.9152839,
+  "lon": 98.2929871,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "thenaturephuket.com",
+  "yandex.com",
+  "almosafer.com",
+  "agoda.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-18"
+}

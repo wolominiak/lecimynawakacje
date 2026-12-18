@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:la palmera",
+ "slug": "la-palmera",
+ "name": "La Palmera",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/la-palmera/58cfb3c1c068b7838de5717100f485fb_881262665.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel La Palmera położony jest w ścisłym centrum Lloret de Mar na Costa Brava w Hiszpanii. Obiekt o charakterze miejskim znajduje się w bliskiej odległości od plaży, sklepów, restauracji oraz lokalnych dyskotek.",
+  "Obiektywnie rzecz biorąc, hotel dobrze sprawdzi się dla par, osób szukających wypoczynku w centrum życia rozrywkowego oraz niezależnych podróżnych. Hotel nie jest obiektem tylko dla dorosłych i akceptuje pobyt z psami."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w samym centrum miejscowości Lloret de Mar, około 300 do 400 metrów od głównej, publicznej i piaszczystej plaży Platja de Lloret. Obiekt nie dysponuje prywatną plażą, a leżaki oraz ręczniki na plaży są dodatkowo płatne. Najbliższe lotnisko w Gironie oddalone jest o około 30 km, natomiast port lotniczy w Barcelonie znajduje się w odległości około 90 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 124 jasne i zewnętrzne pokoje jedno- oraz dwuosobowe, które przeszły renowację i posiadają nowoczesny oraz funkcjonalny styl. W wyposażeniu każdego pokoju znajduje się klimatyzacja, telewizor z kanałami satelitarnymi, balkon lub taras oraz łazienka z prysznicem lub wanną i suszarką do włosów. Korzystanie z sejfu w pokoju jest dodatkowo płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca dania kuchni śródziemnomorskiej i międzynarodowej w formie bufetu oraz bar z tarasem. Hotel oferuje różne opcje wyżywienia, w tym śniadania, pełne wyżywienie lub formułę all inclusive, przy czym dokładny zakres zależy od oferty danego biura podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 zewnętrzny basen ze słoną wodą, wyposażony w wodospady oraz hydromasaż i dwie zewnętrzne jacuzzi. Hotel nie posiada krytego basenu ani klasycznej siłowni, brak tu także zjeżdżalni, aquaparku, mini klubu czy dedykowanych animacji dla dzieci. Dostępna jest natomiast strefa spa oferująca saunę suchą oraz łaźnię turecką lub parową."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży, sklepów, restauracji i dyskotek",
+  "Miła obsługa i zachowany wysoki standard czystości",
+  "Strefa relaksu z basenem ze słoną wodą i jacuzzi",
+  "Nowoczesny i funkcjonalny styl po renowacji"
+ ],
+ "cons": [
+  "Hałas wynikający z centralnego położenia i bliskości życia nocnego",
+  "Skromniejsze udogodnienia dla rodzin z dziećmi",
+  "Brak prywatnej plaży oraz dodatkowo płatne leżaki",
+  "Brak klasycznej siłowni i krytego basenu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od głównej, piaszczystej plaży Platja de Lloret wynosi około 300 do 400 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Girona-Costa Brava (GRO) oddalone o ok. 30 km, a alternatywnym jest lotnisko w Barcelonie (BCN) oddalone o ok. 90 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, ma natomiast jeden basen zewnętrzny ze słoną wodą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada skromniejsze udogodnienia dla rodzin z dziećmi i nie oferuje mini klubu ani dedykowanych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer de Narcís Fors, 24",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "jacuzzi",
+  "strefa spa",
+  "sauna",
+  "łaźnia parowa",
+  "bar",
+  "restauracja",
+  "windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "ścisłe centrum",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające rozrywki",
+  "niezależni podróżni"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe i dwuosobowe (zewnętrzne, jasne, z klimatyzacją, łazienką i balkonem lub tarasem)"
+ ],
+ "rooms": 124,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7015692,
+  "lon": 2.847725,
+  "src": "osm"
+ },
+ "sources": [
+  "hotellapalmera.com",
+  "google.com",
+  "mapcarta.com",
+  "booking.com",
+  "catalunya.com"
+ ],
+ "updated": "2026-12-18"
+}

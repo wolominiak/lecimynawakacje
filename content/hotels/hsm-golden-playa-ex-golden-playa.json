@@ -1,0 +1,128 @@
+{
+ "id": 5083,
+ "slug": "hsm-golden-playa-ex-golden-playa",
+ "name": "HSM Golden Playa (ex. Golden Playa)",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Majorka",
+  "Playa de Palma"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/hsm-golden-playa-ex-golden-playa-basen-1731018196-570-428.jpg",
+ "city": "Playa de Palma",
+ "intro": [
+  "Hotel HSM Golden Playa (ex. Golden Playa) to czterogwiazdkowy obiekt położony w miejscowości Playa de Palma na Majorce. Obiekt oferuje kameralną atmosferę i funkcjonuje jako hotel tylko dla dorosłych (Adults Only).",
+  "To propozycja skierowana przede wszystkim do par, miłośników kolarstwa oraz osób szukających spokojnego wypoczynku w pobliżu plaży oraz w dogodnej odległości od lotniska."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Platja de Palma, około 100-250 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do morza. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej płatne. W pobliżu obiektu znajduje się przystanek autobusowy, z którego można dojechać do centrum Palmy oddalonego o około 12 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W zwartym budynku hotelowym znajduje się około 122 pokoje, w tym pokoje dwuosobowe oraz suity z widokiem na morze i tarasem. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor z płaskim ekranem, sejf, minilodówkę oraz balkon lub taras. Niektóre pokoje mogą cechować się mniejszym metrażem."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu z pokazami gotowania na żywo. Dostępne są opcje wyżywienia obejmujące śniadania oraz śniadania i obiadokolacje. Na terenie obiektu działają również bar główny oraz bar przy basenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen oraz basen kryty, który jest podgrzewany sezonowo lub zimą. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Dla gości przygotowano skromne animacje, takie jak muzyka na żywo organizowana kilka razy w tygodniu."
+  },
+  {
+   "title": "Sport, SPA i udogodnienia",
+   "text": "Obiekt oferuje strefę SPA z sauną, łaźnią turecką, jacuzzi i ofertą masaży oraz siłownię. Ze względu na profil gości, hotel przygotował specjalne zaplecze dla kolarzy obejmujące pomieszczenie na rowery, stojaki oraz profesjonalny serwis. W całym budynku dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i lotniska",
+  "Miła obsługa i wysoki poziom czystości",
+  "Smaczne posiłki w restauracji głównej",
+  "Dobre zaplecze dla kolarzy",
+  "Strefa SPA i basen kryty"
+ ],
+ "cons": [
+  "Cienkie ściany i słaba izolacja akustyczna",
+  "Mniejszy metraż niektórych pokoi",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-250 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od lotniska w Palma de Mallorca wynosi około 4,5-5 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel funkcjonuje jako obiekt tylko dla dorosłych (Adults Only) i nie posiada zaplecza dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Carrer de Marbella, 14, 07610 Platja de Palma",
+ "adultsOnly": true,
+ "airportKm": 4.8,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "strefa SPA",
+  "siłownia",
+  "pomieszczenie na rowery",
+  "windy"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Platja de Palma",
+ "bars": 2,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 12,
+ "goodFor": [
+  "pary",
+  "kolarze",
+  "dorosłych"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Suity (Junior Suite, pokoje z widokiem na morze i tarasem)"
+ ],
+ "rooms": 122,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5286334,
+  "lon": 2.731785,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "playadepalmahotels.com",
+  "trip.com",
+  "h-rez.com",
+  "youtube.com",
+  "amimir.com",
+  "luxuryescapes.com"
+ ],
+ "updated": "2026-12-18"
+}

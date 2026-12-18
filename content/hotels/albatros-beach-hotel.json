@@ -1,0 +1,125 @@
+{
+ "id": "x:wlochy:albatros beach hotel",
+ "slug": "albatros-beach-hotel",
+ "name": "Albatros Beach Hotel",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Listy"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/letojani/albatros-beach-hotel/6c38c159548bf160cde0cf1ad51e7101_332451886.jpg",
+ "city": "Letojanni",
+ "intro": [
+  "Albatros Beach Hotel to obiekt o standardzie 4 gwiazdek, który znajduje się w malowniczej miejscowości Letojanni na Sycylii we Włoszech. Hotel ma charakter miejsko-nadmorski i ekologiczny, oferując swoim gościom spokojny wypoczynek tuż obok morskiego brzegu.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób, które szukają relaksu w pobliżu Taorminy. Hotel akceptuje rodziny z dziećmi oraz zwierzęta domowe, zapewniając kameralną atmosferę w otoczeniu pięknych widoków na morze i Etnę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel położony jest bezpośrednio przy prywatnej plaży, która ma charakter piaszczysto-żwirowy z wydzieloną częścią dla gości. Na miejscu dostępne są leżaki i parasole, choć w wybranych okresach mogą być one dodatkowo płatne. Obiekt znajduje się w odległości krótkiego spaceru od centrum miejscowości Letojanni."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 76 do 77 pokoi, w tym wersje standardowe oraz klasyczne z widokiem na morze. Każdy pokój został wyposażony w klimatyzację, balkon, telewizor z płaskim ekranem, sejf oraz minibar. W łazienkach znajduje się bidet, suszarka do włosów oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni śródziemnomorskiej, gdzie można wykupić opcję ze śniadaniami lub śniadaniami i obiadokolacjami w formule HB. Do dyspozycji gości jest również bar lub lounge, w którym można napić się ulubionego napoju."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt nie posiada dużego zewnętrznego basenu pełnowymiarowego ani aquaparku, jednak w strefie relaksu dostępny jest mini-basen z hydromasażem i jacuzzi. Goście mogą korzystać także z małej strefy relaksu, siłowni oraz bezpłatnego Wi-Fi na terenie całego obiektu i w pokojach."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia bliskość plaży",
+  "Piękny widok na morze i Etnę",
+  "Czystość i miła obsługa",
+  "Darmowe Wi-Fi w pokojach"
+ ],
+ "cons": [
+  "Brak dużego basenu",
+  "Ograniczone zaplecze rekreacyjne",
+  "Dodatkowe opłaty za serwis plażowy w niektórych ofertach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy prywatnej, piaszczysto-żwirowej plaży."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe duże lotnisko to port lotniczny Katania-Fontanarossa, oddalony o około 58 do 60 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub duży basen?",
+   "a": "Nie, hotel nie posiada aquaparku ani dużego basenu pełnowymiarowego, dostępny jest jedynie mini-basen z hydromasażem i jacuzzi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada rozbudowanego mini-klubu ani hucznych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno na terenie hotelu, jak i w pokojach."
+  }
+ ],
+ "address": "Via Luigi Rizzo, 98037 Letojanni",
+ "adultsOnly": false,
+ "airportKm": 59,
+ "airportName": "Catania-Fontanarossa Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Jacuzzi",
+  "Restauracja",
+  "Bar",
+  "Plaża prywatna",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Letojanni",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje klasyczne z widokiem na morze"
+ ],
+ "rooms": 76,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.588809,
+  "lon": -4.5306891,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "kayak.com",
+  "kj-tours.ee",
+  "expedia.com",
+  "guestreservations.com",
+  "hotel-albatros.it",
+  "hotels.com",
+  "hotels-sicily.net"
+ ],
+ "updated": "2026-12-18"
+}

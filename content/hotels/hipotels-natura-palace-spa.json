@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:hipotels natura palace and spa",
+ "slug": "hipotels-natura-palace-spa",
+ "name": "Hipotels Natura Palace & Spa (Adults Only)",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Playa Blanca"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/playa-blanca/hipotels-natura-palace-a-spa-adults-only/ria-naturapalace-1758.jpg",
+ "city": "Playa Blanca",
+ "intro": [
+  "Hipotels Natura Palace & Spa (Adults Only) położony jest w miejscowości Playa Blanca na południowym Lanzarote w Hiszpanii, tuż przy nadmorskiej promenadzie i linii brzegowej w dzielnicy przy wulkanie Montaña Roja. Obiekt oferuje spokojną atmosferę i przeznaczony jest wyłącznie dla osób dorosłych.",
+  "Ten 4-gwiazdkowy hotel zapewnia wypoczynek bez dzieci, co czyni go dobrym wyborem dla par oraz osób szukających relaksu. Goście mają do dyspozycji przestronne ogrody, zaplecze rekreacyjne oraz widoki na ocean."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy nadmorskiej promenadzie i linii brzegowej w Playa Blanca. Najbliższa piaszczysta plaża oddalona jest o około 800 metrów i jest to obiekt ogólnodostępny, gdzie leżaki i parasole są płatne. Odległość do lotniska na Lanzarote wynosi około 35 do 37 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 269 pokoi zlokalizowanych w 5-kondygnacyjnym budynku głównym oraz aneksie. Pokoje dwuosobowe i typu suite wyposażone są w klimatyzację, telewizor, minibar, sejf, łazienkę oraz balkon lub taras. Wybrane pokoje oferują widok na ocean lub bezpośredni dostęp do basenu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają restauracje główne serwujące posiłki w formie bufetu oraz bary, w tym bar przy basenie i bar typu lounge. Dostępne opcje wyżywienia obejmują śniadania oraz pakiet zawierający śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie o powierzchni około 52 000 metrów kwadratowych znajdują się dwa zewnętrzne baseny ze słoną wodą, w tym jeden z zewnętrznym jacuzzi. Hotel nie posiada zjeżdżalni ani aquaparku. Dla gości przygotowano strefę spa, saunę, siłownię oraz kort tenisowy, a także dzienne i wieczorne animacje oraz muzykę na żywo."
+  }
+ ],
+ "pros": [
+  "miła i pomocna obsługa",
+  "smaczne jedzenie",
+  "czystość na terenie hotelu",
+  "przestronne pokoje",
+  "malownicze widoki na ocean"
+ ],
+ "cons": [
+  "odległość od ścisłego centrum",
+  "oddalenie od głównej plaży wymagające spaceru",
+  "brak strefy dla dzieci i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Najbliższa piaszczysta plaża oddalona jest o około 800 metrów."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Port lotniczny Lanzarote oddalony jest o około 35-37 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, jest to obiekt przeznaczony wyłącznie dla osób dorosłych (wiek 16+)."
+  },
+  {
+   "q": "Czy na terenie hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Calle Lanzarote 9, 35580 Playa Blanca, Las Palmas",
+ "adultsOnly": true,
+ "airportKm": 36,
+ "airportName": "Port lotniczy Lanzarote",
+ "amenities": [
+  "spa",
+  "sauna",
+  "siłownia",
+  "kort tenisowy",
+  "jacuzzi",
+  "Wi-Fi",
+  "bar przy basenie",
+  "ogród"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Montaña Roja",
+ "bars": 2,
+ "beachDistanceM": 800,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double",
+  "Suite"
+ ],
+ "rooms": 269,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.86223,
+  "lon": -13.85187,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "hipotels.com",
+  "mapcarta.com",
+  "google.es",
+  "britishairways.com",
+  "turismolanzarote.com",
+  "canariaslovers.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-18"
+}

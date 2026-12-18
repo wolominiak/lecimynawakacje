@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:hsm sandalo beach",
+ "slug": "hsm-sandalo-beach",
+ "name": "Hsm Sandalo Beach",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Magalluf"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/magalluf/hsm-sandalo-beach-pl/2532/697f64ef52f6d321b986c64112ee2748_6-244.jpg",
+ "city": "Magalluf",
+ "intro": [
+  "Hsm Sandalo Beach to obiekt położony w miejscowości Magalluf na Majorce, w dzielnicy Torrenova. Usytuowany na malowniczym klifie budynek oferuje piękne widoki na morze i dogodne położenie w pobliżu lokalnych plaż.",
+  "Ten kameralny aparthotel dysponuje 78 pokojami i ma charakter dobry zarówno dla par, jak i grup przyjaciół szukających wypoczynku w pobliżu życia nocnego, a także dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Hiszpanii na Majorce, w miejscowości Magalluf, pod adresem Calle Torrenova 37. Odległość od publicznej, piaszczystej plaży wynosi około 150-300 metrów. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje 78 pokoi w jednym budynku, na co składają się studia typu open-plan oraz apartamenty z sypialnią. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor, sejf oraz aneks kuchenny z lodówką, mikrofalówką i naczyniami. Większość pokoi posiada balkon lub taras z widokiem na morze."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze strefą hydromasażu oraz taras słoneczny. W obiekcie nie ma aquaparku, zjeżdżalni, basenu krytego ani siłowni. Dostępne są usługi masażu, a przy basenie organizowane są okazjonalne sesje z muzyką DJ-a."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel nie posiada klasycznej restauracji głównej ani formuły All Inclusive. W ofercie znajduje się sala śniadaniowa oraz bar przy basenie i snack bar. Goście mogą korzystać ze śniadań lub opcji bez wyżywienia, dzięki aneksom kuchennym w pokojach."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na morze z pokoi i tarasu basenowego",
+  "Nowoczesny wystrój po remoncie kapitalnym",
+  "Bezpłatne WiFi na terenie całego obiektu",
+  "Aneks kuchenny w pokojach"
+ ],
+ "cons": [
+  "Położenie na klifie ze stromymi podejsciami",
+  "Hałaśliwa okolica w sezonie nocnym",
+  "Brak pełnego zaplecza gastronomicznego i sportowego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel jest oddalony o około 150-300 metrów od publicznej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od lotniska w Palma de Mallorca wynosi około 28-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak brak tu dedykowanej strefy dla najmłodszych czy mini klubu."
+  }
+ ],
+ "address": "Calle Torrenova 37, 07181 Magaluf",
+ "adultsOnly": false,
+ "airportKm": 29,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "WiFi",
+  "Basen odkryty",
+  "Jacuzzi",
+  "Aneks kuchenny",
+  "Masaż"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Torrenova",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "grupy przyjaciół",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1976,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2016,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia typu open-plan z aneksem kuchennym",
+  "Apartamenty z sypialnią i aneksem kuchennym"
+ ],
+ "rooms": 78,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5091896,
+  "lon": 2.5421274,
+  "src": "osm"
+ },
+ "sources": [
+  "reserving.com",
+  "saintmichel.net",
+  "oyster.com",
+  "booking.com",
+  "hutchgo.com.cn",
+  "onthebeach.ie",
+  "thomascook.com",
+  "google.co.uk"
+ ],
+ "updated": "2026-12-18"
+}

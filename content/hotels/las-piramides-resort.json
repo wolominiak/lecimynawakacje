@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:las piramides resort",
+ "slug": "las-piramides-resort",
+ "name": "Las Piramides Resort",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Playa de Las Américas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/playa-de-las-americas/las-piramides-resort-pl/3533/1711_laspiramidespool-244.jpg",
+ "city": "Playa de las Américas",
+ "intro": [
+  "Las Piramides Resort to kompleks o charakterze aparthotelowym, położony w centralnej dzielnicy miejscowości Playa de las Américas na Teneryfie. Obiekt składa się z budynku głównego oraz budynków przyległych, w których znajduje się blisko 380 pokoi.",
+  "Hotel jest polecany głównie parom szukającym rozrywki oraz młodym podróżnym, którzy cenią bliskość życia nocnego i niską cenę pobytu. Obiekt nie jest przeznaczony wyłącznie dla dorosłych i przyjmuje gości różnego typu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości 200 do 500 metrów od ścisłego centrum i strefy rozrywkowej. Najbliższa publiczna, piaszczysta plaża oddalona jest o około 500 do 800 metrów. Plaża nie jest własnością hotelu, a leżaki, parasole oraz ręczniki są dodatkowo płatne. Lotnisko Tenerife South znajduje się około 18-19 km od obiektu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu studio oraz apartamenty z jedną lub dwiema sypialniami. Wyposażenie obejmuje aneks kuchenny z lodówką i płytą grzewczą lub mikrofalą, łazienkę z wanną lub prysznicem, telewizor, telefon oraz balkon lub taras. Sejf oraz klimatyzacja mogą wymagać dodatkowej opłaty."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu, kawiarnia oraz bary przy basenie. Formuła All Inclusive zawiera śniadania, obiady, kolacje, wybrane przekąski oraz lokalne napoje alkoholowe i bezalkoholowe podawane do późnego wieczora."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 4 odkryte baseny, z których dwa są podgrzewane w sezonie zimowym, a także wydzielona sekcja lub basen dla dzieci. Hotel nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi. W obiekcie nie ma także profesjonalnej siłowni ani klasycznego Spa."
+  }
+ ],
+ "pros": [
+  "Bardzo centralna lokalizacja blisko życia nocnego",
+  "Cztery odkryte baseny na terenie kompleksu",
+  "Przystępna cena pobytu",
+  "Aneks kuchenny w pokojach"
+ ],
+ "cons": [
+  "Przestarzałe wyposażenie pokoi",
+  "Hałas w okolicy",
+  "Dodatkowe opłaty za WiFi i sejf",
+  "Niska jakość serwowanych posiłków"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 500 do 800 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko Tenerife South (TFS) jest oddalone o około 18-19 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne WiFi?",
+   "a": "Tak, WiFi jest dostępne na terenie hotelu, zazwyczaj za dodatkową opłatą."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany głównie parom i młodym podróżnym ze względu na bliskość życia nocnego, choć posiada basen dla dzieci."
+  }
+ ],
+ "address": "Calle Víctor Zurita Soler 4, 38660 Playa de las Américas",
+ "adultsOnly": false,
+ "airportKm": 18.5,
+ "airportName": "Tenerife South (TFS)",
+ "amenities": [
+  "Baseny odkryte",
+  "Baseny podgrzewane",
+  "Restauracja",
+  "Bary przy basenie",
+  "Aneks kuchenny",
+  "WiFi"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Dzielnica centralna",
+ "bars": null,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysta",
+ "centerKm": 0.35,
+ "goodFor": [
+  "pary",
+  "młodzież"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "Apartament z 1 sypialnią",
+  "Apartament z 2 sypialniami"
+ ],
+ "rooms": 377,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.065,
+  "lon": -16.728,
+  "src": "web"
+ },
+ "sources": [
+  "laspiramidesresort.com",
+  "guestreservations.com",
+  "broadwaytravel.com",
+  "joinup.ee",
+  "thomascook.com",
+  "oyster.com",
+  "onthebeach.ie"
+ ],
+ "updated": "2026-12-18"
+}

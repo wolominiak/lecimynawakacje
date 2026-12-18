@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:livvo coloradamar",
+ "slug": "livvo-coloradamar",
+ "name": "Livvo Coloradamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Playa Blanca"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/playa-blanca/livvo-coloradamar-playa-blanca/_bungalowsinterior_15.jpg",
+ "city": "Playa Blanca",
+ "intro": [
+  "Livvo Coloradamar to kameralny kompleks o charakterze apartamentowo-bungalowym, zlokalizowany w miejscowości Playa Blanca na Lanzarote. Obiekt usytuowany jest w spokojnej dzielnicy Los Colorados, oferując budynki wzniesione na różnych poziomach z widokami na ocean lub okolicę.",
+  "Obiekt jest polecany przede wszystkim dla par oraz rodzin poszukujących niezależnego wypoczynku z dala od zgiełku. Dzięki w pełni wyposażonym kuchniom w apartamentach, goście mogą cieszyć się elastycznością podczas pobytu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 300-500 metrów od wulkanicznej plaży Las Coloradas, do której można dojść w pięć minut spacerem. W pobliżu, w odległości około 15 minut, położone są również słynne, naturalne plaże Papagayo. Odległość do ścisłego centrum Playa Blanca wynosi około 2,5 do 3 kilometrów, a tuż przy kompleksie zatrzymuje się autobus liniowy."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są przestronne, dwupokojowe apartamenty i bungalowy w wersjach takich jak standard, sea view plus, hydromasaż plus oraz bali plus. Każdy z nich mieści sypialnię, salon z rozkładaną sofą, dwie łazienki oraz w pełni wyposażoną kuchnię z lodówką, płytą grzewczą i mikrofalówką. Standardem jest także prywatny taras lub ogródek ze sprzętem do grillowania i leżakami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty, niepodgrzewany basen główny z wydzieloną częścią dla dzieci oraz hydromasaż lub jacuzzi. Dla aktywnych przygotowano kort tenisowy, boisko do piłki nożnej oraz koszykówkę. W okolicy dostępne są także lokalne restauracje i sklepy."
+  },
+  {
+   "title": "Usługi i udogodnienia",
+   "text": "W ogólnodostępnych strefach hotelu, takich jak recepcja i basen, można korzystać z bezpłatnego Wi-Fi. Obiekt posiada udogodnienia w postaci ramp dla osób z niepełnosprawnościami. Ponadto dozwolony jest pobyt zwierząt domowych do określonej wagi za dodatkową opłatą."
+  }
+ ],
+ "pros": [
+  "Duże, czyste apartamenty z prywatnymi tarasami",
+  "Cicha i spokojna okolica",
+  "Pomocny personel",
+  "Bliskość przystanku autobusowego i sklepów"
+ ],
+ "cons": [
+  "Ograniczone godziny pracy recepcji",
+  "Twardsze materace w łóżkach",
+  "Brak podgrzewania wody w basenie głównym",
+  "Brak formy wyżywienia all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Odległość do wulkanicznej plaży Las Coloradas wynosi około 300-500 metrów, co zajmuje około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Lanzarote oddalony jest o około 30-35 km, a dojazd samochodem zajmuje około 30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku, dostępny jest natomiast odkryty basen główny z wydzieloną częścią dla dzieci."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie all inclusive?",
+   "a": "Nie, obiekt nie oferuje formy all inclusive. Apartamenty posiadają w pełni wyposażone kuchnie do samodzielnego przygotowywania posiłków."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych strefach, takich jak recepcja i basen."
+  }
+ ],
+ "address": "Calle de las Buganvillas 4, 35570 Yaiza, Las Palmas, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Port lotniczy Lanzarote",
+ "amenities": [
+  "Bezpłatne Wi-Fi w miejscach publicznych",
+  "Udogodnienia dla niepełnosprawnych",
+  "Zwierzęta domowe dozwolone",
+  "Parking",
+  "Sprzęt do grillowania"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Los Colorados/Las Coloradas",
+ "bars": null,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Standard",
+  "Sea view plus",
+  "Hydromasaż plus",
+  "Bali plus"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.859,
+  "lon": -13.819,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "coloradamar.com",
+  "trivago.co.uk",
+  "tui.co.uk",
+  "thomascook.com",
+  "cachet-travel.co.uk"
+ ],
+ "updated": "2026-12-18"
+}

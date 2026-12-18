@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:ona los claveles",
+ "slug": "ona-los-claveles",
+ "name": "Ona Los Claveles",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Los Cristianos"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/los-cristianos/ona-los-claveles/be43cf477dfe95b198154.jpg",
+ "city": "Los Cristianos",
+ "intro": [
+  "Hotel Ona Los Claveles to skromny aparthotel położony w miejscowości Los Cristianos na Teneryfie w Hiszpanii. Kompleks składa się z niskiej, jasnej zabudowy w stylu śródziemnomorskim otoczonej zielonymi ogrodami.",
+  "Obiekt oferuje 105 pokoi i jest polecany głównie dla par oraz rodzin szukających spokojnego wypoczynku z własnym wyżywieniem. To dobra baza wypadowa do zwiedzania okolicy i korzystania z lokalnych udogodnień."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Arona, około 900 metrów do 1,2 kilometra od ścisłego centrum Los Cristianos. Publiczna, piaszczysta plaża jest oddalona o około 1,3 do 2 kilometrów od obiektu. Leżaki i parasole na plaży są płatne, natomiast hotel zapewnia ręczniki basenowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się studia o powierzchni około 40 metrów kwadratowych, apartamenty z jedną sypialnią o powierzchni około 60 metrów kwadratowych oraz apartamenty z dwiema sypialniami o powierzchni 70 do 90 metrów kwadratowych. Każdy pokój wyposażony jest w aneks kuchenny z lodówką, płytą grzewczą, mikrofalówką i czajnikiem lub ekspresem do kawy. Do dyspozycji gości jest także łazienka z prysznicem, klimatyzacja, telewizor z kanałami satelitarnymi, sejf, bezpłatne Wi-Fi oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie aparthotelu działa restauracja oraz bar przy basenie oferujący przekąski i posiłki. Obiekt nie posiada klasycznej oferty All Inclusive, ponieważ apartamenty dysponują w pełni wyposażonymi aneksami kuchennymi do samodzielnego przygotowywania dań."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen ze słodką wodą oraz wydzielona część lub brodzik dla dzieci. Na terenie obiektu nie ma aquaparku ani zjeżdżalni. Dla aktywnych przygotowano kort tenisowy, stół do ping-ponga oraz bilard."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano skromny plac zabaw oraz wydzieloną część basenu. Obiekt nie prowadzi zorganizowanych animacji dla dzieci."
+  }
+ ],
+ "pros": [
+  "Czystość i miła obsługa",
+  "Urokliwy basen i zielone otoczenie",
+  "Dobra baza wypadowa i spokojna okolica",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Spora odległość od plaży",
+  "W niektórych pokojach występują kręcone schody utrudniające poruszanie się",
+  "Dość wczesna godzina wymeldowania do godziny 10:00"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża jest oddalona o około 1,3 do 2 kilometrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od lotniska Tenerife Sur wynosi około 15 do 17 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik oraz skromny plac zabaw, choć nie prowadzi zorganizowanych animacji."
+  },
+  {
+   "q": "Czy w pokojach jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Calle Andorra 2, 38650 Los Cristianos, Teneryfa",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "basen odkryty",
+  "restauracja",
+  "bar przy basenie",
+  "kort tenisowy",
+  "ping-pong",
+  "bilard",
+  "plac zabaw",
+  "recepcja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Arona",
+ "bars": 1,
+ "beachDistanceM": 1500,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studia ok. 40 m2 z aneksami kuchennymi",
+  "apartamenty z 1 sypialnią ok. 60 m2",
+  "apartamenty z 2 sypialniami ok. 70-90 m2"
+ ],
+ "rooms": 105,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0556888,
+  "lon": -16.7068078,
+  "src": "osm"
+ },
+ "sources": [
+  "onahotels.com",
+  "travelyalla.com",
+  "booking.com",
+  "kayak.com",
+  "expedia.com",
+  "google.com.ng",
+  "guestreservations.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-18"
+}

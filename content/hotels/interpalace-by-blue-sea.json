@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:interpalace by blue sea",
+ "slug": "interpalace-by-blue-sea",
+ "name": "Interpalace By Blue Sea",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/interpalace-by-blue-sea-pl/9758/_302900058264325033_o-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Interpalace By Blue Sea to czterogwiazdkowy hotel położony w miejscowości Puerto de la Cruz na Teneryfie, w spokojnej dzielnicy La Paz. Obiekt oferuje 234 pokoje i stanowi dobrą bazę wypadową do zwiedzania wyspy dla osób szukających zakwaterowania w przystępnej cenie.",
+  "Hotel jest polecany głównie parom oraz turystom nastawionym na odkrywanie uroków okolicy. Obiekt nie jest przeznaczony wyłącznie dla dorosłych, dlatego goszczą tu również rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy La Paz, około 1,5 do 2 kilometrów od ścisłego centrum oraz portu Puerto de la Cruz. Obiekt nie leży bezpośrednio przy plaży, a droga do najbliższych miejskich plaż z ciemnym wulkanicznym piaskiem oraz kompleksu basenów morskich Costa Martiánez wynosi również około 1,5-2 km. Plaża jest publiczna, a leżaki i parasole są na niej płatne. Najbliższe lotnisko Teneryfa Północ oddalone jest o około 25-30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 234 pokoi zlokalizowanych w 6-7 piętrowym budynku, którego ostatni większy remont przeprowadzono w 2006 roku. Standardowe pokoje dwuosobowe mają powierzchnię około 28 m² i oferują widok na ocean lub wulkan Teide. W wyposażeniu znajduje się klimatyzacja, telewizja satelitarna, prywatna łazienka z suszarką, balkon lub taras oraz dodatkowo płatny minibar."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Zaplecze gastronomiczne obejmuje główną restaurację bufetową oraz bary, w tym bar zlokalizowany przy basenie. Formuła All Inclusive zawiera podstawowe posiłki w formie bufetu oraz wybrane lokalne napoje i przekąski serwowane w wyznaczonych godzinach. Kuchnia w hotelu bywa oceniana jako dość monotonna i podstawowa."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się odkryty basen w stylu laguny oraz kryty basen, natomiast hotel nie posiada dużego aquaparku ze zjeżdżalniami. Goście mogą korzystać ze strefy spa z łaźnią turecką i masażami, siłowni oraz kortu tenisowego. W ofercie znajdują się także animacje dla dorosłych i dzieci, zajęcia sportowe takie jak joga oraz programy rozrywkowe organizowane wieczorem."
+  }
+ ],
+ "pros": [
+  "Czystość i miła obsługa",
+  "Ładne widoki na ocean lub góry",
+  "Korzystny stosunek jakości do ceny",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Duża odległość od plaży i centrum (ok. 1,5-2 km)",
+  "Przestarzałe lub wymagające odświeżenia elementy infrastruktury",
+  "Dość monotonna i podstawowa kuchnia",
+  "Skromne wieczorne animacje"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel jest oddalony od najbliższych plaż i kompleksu basenów morskich Costa Martiánez o około 1,5 do 2 kilometrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Najbliższe lotnisko to Lotnisko Teneryfa Północ (TFN), które znajduje się w odległości około 25-30 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie dysponuje dużym aquaparkiem ze zjeżdżalniami, ale posiada basen zewnętrzny w stylu laguny oraz basen kryty."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w ogólnodostępnych miejscach hotelu, jak i w pokojach."
+  },
+  {
+   "q": "Kiedy odbył się ostatni remont hotelu?",
+   "a": "Ostatni większy remont budynku przeprowadzono w 2006 roku."
+  }
+ ],
+ "address": "Calle Aceviño 21, 38400 Puerto de la Cruz, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Lotnisko Teneryfa Północ (TFN)",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty",
+  "spa",
+  "łaźnia turecka",
+  "siłownia",
+  "kort tenisowy",
+  "Wi-Fi",
+  "animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "La Paz",
+ "bars": 2,
+ "beachDistanceM": 1750,
+ "beachType": "piaszczysta z ciemnym wulkanicznym piaskiem",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające bazy wypadowej"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2006,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (o powierzchni ok. 28 m², z klimatyzacją, łazienką z suszarką, TV satelitarną, balkonem lub tarasem i płatnym minibarem)"
+ ],
+ "rooms": 234,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4157,
+  "lon": -16.53567,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "youtube.com",
+  "geoview.info",
+  "trip.com",
+  "reserving.com",
+  "meetings-conventions.com",
+  "booking.com",
+  "blueseahotels.com"
+ ],
+ "updated": "2026-12-18"
+}

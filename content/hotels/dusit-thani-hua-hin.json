@@ -1,0 +1,132 @@
+{
+ "id": 20021,
+ "slug": "dusit-thani-hua-hin",
+ "name": "Dusit Thani Hua Hin",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Bangkok",
+  "Hua Hin"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001398513-570-428.jpg",
+ "city": "Hua Hin",
+ "intro": [
+  "Hotel Dusit Thani Hua Hin położony jest na pograniczu regionów Cha-Am i Hua Hin w Tajlandii, bezpośrednio przy piaszczystej plaży nad Zatoką Tajlandzką. Obiekt oferuje luksusowy wypoczynek w otoczeniu rozległego, tropikalnego ogrodu ze stawami z liliami i sztucznym jeziorem.",
+  "Kompleks dysponuje 296 pokojami i suitami w siedmiopiętrowym budynku głównym. Jest to obiekt przyjazny rodzinom z dziećmi, a także parom szukającym spokojnego i komfortowego wypoczynku w malowniczej scenerii."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt leży przy piaszczystej plaży, która przylega bezpośrednio do terenu kurortu, umożliwiając szybki dostęp nad wodę. Goście mogą korzystać z bezpłatnych leżaków i ręczników plażowych. Odległość do ścisłego centrum Hua Hin wynosi około 10-14 km, a najbliższe lotnisko Hua Hin oddalone jest o ok. 3,5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 296 pokoi i suit w wersjach takich jak Superior, Deluxe, Lanai oraz Dusit Club. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar, lodówkę oraz zestaw do parzenia kawy i herbaty. Wybrane pokoje typu Lanai na parterze zapewniają bezpośrednie wyjście do ogrodu i basenu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka restauracji serwujących potrawy kuchni międzynarodowej, tajskiej i włoskiej oraz bary, w tym przy basenie i plaży. Standardowe oferty opierają się zazwyczaj na śniadaniach lub częściowym wyżywieniu, a pakiety Club oferują dostęp do salonu executive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji dwa duże odkryte baseny ze słoną wodą, otoczone zielenią. Na terenie obiektu znajduje się luksusowe Devarana Spa, siłownia oraz korty tenisowe. Hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt przygotował udogodnienia dla najmłodszych gości w postaci bezpłatnego mini klubu oraz możliwości skorzystania z usługi opieki nad dziećmi. Dzięki zielonemu terenowi i bezpiecznym strefom basenowym hotel jest chętnie wybierany przez rodziny."
+  }
+ ],
+ "pros": [
+  "Piekny, zadbany teren tropikalny z ogrodem",
+  "Bezpośrednia bliskość piaszczystej plaży",
+  "Miła i bardzo pomocna obsługa",
+  "Wysoka jakość serwowanych śniadań"
+ ],
+ "cons": [
+  "Duża odległość od centrum Hua Hin wymagająca dojazdów",
+  "Wyższe ceny usług dodatkowych na terenie hotelu",
+  "Brak aquaparku i zjeżdżalni wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy piaszczystej plaży."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym lotniskiem jest port lotniczy w Hua Hin oddalony o ok. 3,5 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, ale oferuje dwa duże baseny zewnętrzne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje bezpłatny mini klub oraz usługi opiekunki."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "1349 Petchkasem Road, Cha-Am, Petchburi 76120, Tajlandia",
+ "adultsOnly": false,
+ "airportKm": 3.5,
+ "airportName": "Hua Hin (HHQ)",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny",
+  "Spa",
+  "Siłownia",
+  "Korty tenisowe",
+  "Mini klub",
+  "Restauracje",
+  "Bary"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Cha-Am / Hua Hin",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 12,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Lanai",
+  "Dusit Club",
+  "Presidential Suites"
+ ],
+ "rooms": 296,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.6562018,
+  "lon": 99.9548714,
+  "src": "osm"
+ },
+ "sources": [
+  "dusit.com",
+  "ttgmice.com",
+  "youtube.com",
+  "google.com",
+  "agoda.com",
+  "booking.com",
+  "hotel.info",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-18"
+}

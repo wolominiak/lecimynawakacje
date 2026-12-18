@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:cordial mogan valle",
+ "slug": "cordial-mogan-valle",
+ "name": "Cordial Mogan Valle",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Mogán"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/mogan/cordial-mogan-valle-pl/7524/c4a5_cordial_mogan_v3-244.jpg",
+ "city": "Mogán",
+ "intro": [
+  "Hotel Cordial Mogan Valle położony jest w miejscowości Puerto de Mogán na południowo zachodnim wybrzeżu Gran Canarii, w malowniczej dolinie. Kompleks składa się z niskiej zabudowy i oferuje zakwaterowanie w apartamentach z aneksami kuchennymi.",
+  "Obiekt jest przyjazny rodzinom z dziećmi oraz parom szukającym spokojnego wypoczynku. Dzięki bogatej infrastrukturze wodnej i licznym udogodnieniom stanowi dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się ok. 600 metrów od publicznej, piaszczystej plaży w osłoniętej zatoce. Droga na plażę zajmuje pieszko ok. 10 do 15 minut. Odległość od lotniska na Gran Canarii wynosi ok. 54 do 68 kilometrów, a transfer zajmuje od 44 do 120 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada łącznie 303 pokoje w budynku głównym oraz 12 niskich budynkach, częściowo odnowionych w 2023 roku. Do dyspozycji gości są apartamenty z 1 lub 2 sypialniami oraz wersje Plus i Superior. Każdy pokój wyposażony jest w salon z rozkładaną sofą, aneks kuchenny, łazienkę oraz duży balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 3 odkryte baseny ze słodką wodą, które są podgrzewane zimą, oraz 2 zewnętrzne jacuzzi. Goście mogą bezpłatnie korzystać z siłwni. Centrum spa i wellness oraz kort tenisowy dostępne są za dodatkową opłatą."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wodny plac zabaw Splash Park, brodzik oraz tradycyjny plac zabaw. W obiekcie działa mini klub przeznaczony dla dzieci w wieku od 4 do 12 lat. Organizowane są także codzienne animacje dzienne i wieczorne."
+  }
+ ],
+ "pros": [
+  "Przestronne i czyste apartamenty z dużymi balkonami",
+  "Zadbane otoczenie oraz baseny podgrzewane zimą",
+  "Bogate zaplecze dla dzieci ze Splash Parkiem",
+  "Pomocny personel"
+ ],
+ "cons": [
+  "Wzniesione położenie wymagające spaceru pod górę z plaży",
+  "Dodatkowo płatna klimatyzacja lub sejf w podstawowych typach pokoi",
+  "Plaża jest ogólnodostępna i oddalona o ok. 600 metrów"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości ok. 600 metrów od hotelu, a dojście pieszo zajmuje ok. 10-15 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "W hotelu znajduje się wodny plac zabaw dla dzieci typu Splash Park."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodzik, Splash Park, plac zabaw, mini klub oraz animacje dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska na Gran Canarii wynosi ok. 54-68 km, a czas dojazdu autokarem to ok. 44-120 minut."
+  }
+ ],
+ "address": "Avenida de los Marrero 4, 35138 Puerto de Mogán, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 54,
+ "airportName": "Port Lotniczy Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Jacuzzi",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Puerto de Mogán",
+ "bars": 2,
+ "beachDistanceM": 600,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament z 1 sypialnią i aneksem kuchennym",
+  "Apartament z 2 sypialniami i aneksem kuchennym",
+  "Apartament Plus/Superior z aneksem kuchennym"
+ ],
+ "rooms": 303,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.8240569,
+  "lon": -15.7582286,
+  "src": "osm"
+ },
+ "sources": [
+  "guestreservations.com",
+  "wyspy-szczesliwe.pl",
+  "expedia.com",
+  "firstchoice.co.uk",
+  "becordial.com",
+  "onthebeach.ie",
+  "britishairways.com",
+  "easemytrip.com"
+ ],
+ "updated": "2026-12-18"
+}

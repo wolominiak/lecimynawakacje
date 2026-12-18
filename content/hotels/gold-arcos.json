@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:gold arcos",
+ "slug": "gold-arcos",
+ "name": "Gold Arcos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/gold-arcos/1588/_13-05-2022_ponce_101-263.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Gold Arcos mieści się w hiszpańskim Benidormie na wybrzeżu Costa Blanca, a dokładnie w dzielnicy Rincon de Loix. Obiekt otwarto w maju 2022 roku i ma on formę nowoczesnego budynku wieżowcowego w miejskiej zabudowie. Charakteryzuje się nowoczesnym designem oraz bliskością plaży i miejskich atrakcji.",
+  "Obiekt nie jest hotelem tylko dla dorosłych, jednak ze względu na swój charakter i brak szerokiej infrastruktury dziecięcej jest polecany przede wszystkim dla par oraz osób szukających nowoczesnego wypoczynku blisko plaży i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Rincon de Loix, blisko popularnej plaży Levante. Odległość do piaszczystej, publicznej plaży wynosi około 400 metrów. Plaża nie jest prywatna, a leżaki i ręczniki są na niej dodatkowo płatne. Najbliższe lotnisko w Alicante oddalone jest o około 60 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W dziewięćdziesięciosześcio pokojowym budynku znajdują się m.in. standardowe pokoje z tarasem oraz wyższe kategorie, takie jak Gold Platinum z dużym tarasem i leżakami. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę oraz umeblowany balkon lub taras. Obiekt mieści się w jednym wysokogazowym budynku."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden basen typu infinity usytuowany na dachu, skąd roztacza się widok na miasto i morze. Na dachu znajduje się również taras słoneczny z solarium oraz jacuzzi. W obiekcie nie ma krytego basenu, podgrzewania wody, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz Sky Bar na dachu. Oferty pobytowe najczęściej obejmują śniadania lub wyżywienie częściowe, ponieważ brak jest szczegółowych danych potwierdzających dostępność pełnej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design",
+  "Basen infinity na dachu z widokiem",
+  "Dobra lokalizacja blisko plaży",
+  "Darmowe Wi-Fi w całym obiekcie"
+ ],
+ "cons": [
+  "Brak dużego terenu zielonego",
+  "Ograniczenia przestrzenne przy basenie w sezonie",
+  "Płatne leżaki i ręczniki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do piaszczystej plaży Levante wynosi około 400 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy Alicante-Elche oddalony jest od hotelu o około 60 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani rozbudowanych animacji dla dzieci, przez co jest polecany głównie dla par i dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Port lotniczy Alicante-Elche (ALC)",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Basen infinity",
+  "Jacuzzi",
+  "Taras słoneczny",
+  "Restauracja bufetowa",
+  "Sky Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Rincón de Loix",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "osoby szukające życia nocnego"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2022,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z tarasem",
+  "pokoje Gold Platinum z dużym tarasem i leżakami"
+ ],
+ "rooms": 96,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5381075,
+  "lon": -0.1145089,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelgoldarcos.com",
+  "agoda.com",
+  "youtube.com",
+  "jet2holidays.com",
+  "onthebeach.co.uk",
+  "booking.com"
+ ],
+ "updated": "2026-12-18"
+}

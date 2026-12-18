@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:ganivet",
+ "slug": "ganivet",
+ "name": "Ganivet",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/ganivet-pl/5966/cdc4693152eab645e9ba8e2680ffce56_ganivet-hotel-263.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Hotel Ganivet to trzygwiazdkowy obiekt miejski położony w Madrycie, w dzielnicy Centro / Embajadores. Znajduje się tuż przy stacji metra Puerta de Toledo oraz w bliskiej odległości od najważniejszych zabytków ścisłego centrum miasta.",
+  "Obiektywnie jest to miejsce przeznaczone głównie dla par, turystów nastawionych na zwiedzanie stolicy Hiszpanii oraz osób podróżujących służbowo. Hotel oferuje zwartą zabudowę i zaplecze odpowiednie na krótkie pobyty miejskie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w ścisłym centrum Madrytu przy ulicy Calle de Toledo, około 800-900 metrów pieszo od Plaza Mayor. Obiekt mieści się bezpośrednio przy stacji metra Puerta de Toledo, co ułatwia poruszanie się po mieście. Odległość od lotniska Adolfo Suarez Madryt-Barajas wynosi około 20 km. Ponieważ hotel znajduje się w śródlądowej stolicy kraju, nie ma tu dostępu do morza ani plaży."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajduje się około 151-157 pokoi w różnych wariantach, w tym jednoosobowe, dwuosobowe Twin i Double, potrójne oraz rodzinne i suites. Każdy pokój wyposażony jest w klimatyzację, ogrzewanie, łazienkę z prysznicem lub wanną, suszarkę do włosów, zestaw kosmetyków, telewizor płaskoekranowy, sejf na laptopa, biurko, telefon oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie obiektu działa restauracja lub sala śniadaniowa serwująca posiłki w formie bufetu oraz bar lub snack bar. Hotel nie oferuje formuły All Inclusive, a pobyty rezerwowane są najczęściej ze śniadaniami lub bez wyżywienia. Do dyspozycji gości jest także bezpłatne Wi-Fi dostępne na terenie całego budynku."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden zewnętrzny basen sezonowy umieszczony na dachu budynku wraz z tarasem słonecznym. Obiekt nie posiada pełnowymiarowego centrum SPA ani siłowni. W ofercie brakuje również animacji, strefy dla dzieci, aquaparku oraz miniklubu."
+  }
+ ],
+ "pros": [
+  "Swietna centralna lokalizacja w pobliżu metra i zabytków",
+  "Bliskość stacji metra Puerta de Toledo",
+  "Basen sezonowy na dachu z tarasem słonecznym",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Pomocny personel i czystość"
+ ],
+ "cons": [
+  "Mniejsze rozmiary niektórych pokoi standardowych",
+  "Brak siłowni i centrum SPA",
+  "Brak udogodnień i animacji dla dzieci",
+  "Brak dostępu do plaży w śródlądowej lokalizacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest w śródlądowej stolicy Hiszpanii i nie ma dostępu do plaży, morza ani oceanu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z lotniska Adolfo Suarez Madryt-Barajas do hotelu wynosi około 20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni. Na dachu znajduje się jedynie jeden zewnętrzny basen sezonowy."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada stref dla dzieci, animacji, mini klubu ani zaplecza rekreacyjnego najmłodszych, przez co nie jest specjalnie dedykowany rodzinom z dziećmi."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy obiekt posiada siłownię lub SPA?",
+   "a": "Nie, w hotelu nie ma ani pełnowymiarowego centrum SPA, ani siłowni."
+  }
+ ],
+ "address": "Calle de Toledo 111-113, 28005 Madryt, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Adolfo Suarez Madryt-Barajas",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen na dachu",
+  "Taras słoneczny",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro / Embajadores",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2008,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2007,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe Twin i Double",
+  "Pokoje potrójne",
+  "Pokoje rodzinne i suites"
+ ],
+ "rooms": 154,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4082574,
+  "lon": -3.7107133,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "porcelhoteles.com",
+  "agoda.com",
+  "tt-traveltime.de",
+  "topvacations.com",
+  "travelweekly.com",
+  "travelyalla.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-18"
+}

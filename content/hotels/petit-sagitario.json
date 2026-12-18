@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:petit sagitario",
+ "slug": "petit-sagitario",
+ "name": "Petit Sagitario (Adults Only)",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Minorka"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/menorca/ciutadella/petit-sagitario-adults-only/0b9_petit_sagitario_6-png.jpg",
+ "city": "Ciutadella de Menorca",
+ "intro": [
+  "Hotel Petit Sagitario (Adults Only) położony jest na hiszpańskiej Menorce, w miejscowości Ciutadella de Menorca, dokładnie w okolicy Cala Santandria. Ten kameralny, butikowy obiekt o niskiej zabudowie został otwarty w 2021 roku i dysponuje łącznie 39 pokojami.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych i stworzony z myślą o parach oraz osobach szukających spokojnego wypoczynku w relaksującej atmosferze. Bliskość zatoki oraz lokalne zaplecze sportowe sprzyjają miłośnikom aktywnego spędzania czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w drugiej linii brzegowej, w odległości około 200 do 300 metrów od publicznej, piaszczystej plaży Cala Santandria z łagodnym wejściem do wody. Droga na plażę zajmuje zaledwie kilka minut spacerem, a leżaki i parasole na miejscu są dodatkowo płatne. Odległość od historycznego centrum Ciutadelli wynosi około 2,5 do 3 kilometrów, a dojazd zajmuje kilka minut taksówką lub autobusem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje w typach Standard Double/Twin, Superior Deluxe oraz Suite. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z suszarką do włosów i szlafrokami, telewizor 4K, minibar, biurko oraz balkon lub taras. Nowoczesne wykończenie i wysoki standard zapewniają komfortowy pobyt."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, która serwuje dania kuchni śródziemnomorskiej oraz potrawy przygotowane z lokalnych produktów pochodzących z własnych gospodarstw sieci Sagitario. Do dyspozycji gości jest również bar w lobby oraz bar przy basenie. W ofercie dominuje opcja ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu ze słodką wodą oraz krytego, podgrzewanego basenu znajdującego się w strefie spa. Hotel oferuje ekskluzywną strefę Ona Spa z sauną, jacuzzi, łaźnią parową, prysznicem Vichy oraz grotą haloterapiową. Dodatkowo na terenie obiektu dostępna jest siłownia oraz wypożyczalnia rowerów z zapleczem dla cyklistów."
+  }
+ ],
+ "pros": [
+  "Kameralny i nowoczesny obiekt tylko dla dorosłych",
+  "Smaczna kuchnia bazująca na lokalnych produktach",
+  "Rozbudowana strefa spa i zaplecze dla rowerzystów",
+  "Krótki spacer do piaszczystej plaży"
+ ],
+ "cons": [
+  "Brak infrastruktury dla dzieci i brak zjeżdżalni",
+  "Mniejszy, ograniczony teren typowy dla obiektów butikowych",
+  "Leżaki i parasole na plaży są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Cala Santandria oddalona jest o około 200 do 300 metrów, co oznacza kilka minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość z hotelu do międzynarodowego lotniska na Menorce w Mahón wynosi około 45 do 50 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych i nie posiada udogodnień dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt posiada aquapark?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni wodnych."
+  }
+ ],
+ "address": "Carrer des Falciot 20, 07760 Cala Santandria, Minorka, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 47.5,
+ "airportName": "Mahón",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Wypożyczalnia rowerów",
+  "Basen zewnętrzny",
+  "Basen kryty podgrzewany",
+  "Bar przy basenie",
+  "Bar w lobby"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cala Santandria",
+ "bars": 2,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 2.75,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający",
+  "miłośnicy spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double/Twin z klimatyzacją, łazienką i balkonem",
+  "Superior Deluxe z klimatyzacją, łazienką i balkonem",
+  "Suite z klimatyzacją, łazienką i balkonem"
+ ],
+ "rooms": 39,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9767625,
+  "lon": 3.8391349,
+  "src": "osm"
+ },
+ "sources": [
+  "sagitariohotels.com",
+  "hotels-balearic-islands.com",
+  "tt-traveltime.de",
+  "thomascook.com",
+  "booking.com",
+  "hotels-in-menorca-island.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-18"
+}

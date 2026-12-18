@@ -1,0 +1,119 @@
+{
+ "id": "x:grecja:alkyonis",
+ "slug": "alkyonis",
+ "name": "Alkyonis",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/nea-kallikratia/alkyonis-pl/9843/55_1-alkyonis-eisodos-244.jpg",
+ "city": "Nea Kallikratia",
+ "intro": [
+  "Hotel Alkyonis to kameralny obiekt o standardzie 2 gwiazdek, położony w miejscowości Nea Kallikratia na półwyspie Kassandra w regionie Chalkidiki w Grecji. Obiekt mieści się w budynku głównym, oferując łącznie 41 odnowionych pokoi i przytulną atmosferę.",
+  "Hotel jest polecany dla par oraz osób, które szukają spokojnego wypoczynku w pobliżu plaży i centrum miasteczka. Dzięki dogodnej lokalizacji stanowi dobrą bazę wypadową do zwiedzania okolicy i korzystania z miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się blisko centrum miejscowości Nea Kallikratia i około 30-33 km od międzynarodowego lotniska w Salonikach. Publiczna plaża piaszczysto-żwirowa oddalona jest od obiektu o około 200 metrów, co pozwala na dotarcie do niej w zaledwie 2 minuty spacerem."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 41 pokoi w budynkach głównych, w tym pokoje standardowe, rodzinne oraz typu superior z widokiem na miasto lub morze. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, telefon, minibar, balkon oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu funkcjonuje restauracja serwująca śniadania. Goście mogą również korzystać z dwóch barów: baru głównego oraz baru na dachu zwanego Roof Garden."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się jeden odkryty basen zewnętrzny. Dla gości poszukujących relaksu dostępna jest strefa spa z zabiegami na życzenie, natomiast hotel nie oferuje animacji ani mini klubu."
+  }
+ ],
+ "pros": [
+  "bliskość plaży",
+  "blisko centrum miejscowości",
+  "miła obsługa i czystość",
+  "bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "skromna infrastruktura typowa dla obiektu o niższym standardzie",
+  "brak aquaparku i animacji",
+  "plaża miejska, a nie prywatna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 200 metrów od hotelu, co zajmuje około 2 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Salonikach wynosi około 30 do 33 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt posiada aquapark lub animacje?",
+   "a": "Nie, hotel nie posiada aquaparku, nie prowadzi także animacji ani mini klubu dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem tylko dla dorosłych i oferuje m.in. pokoje rodzinne."
+  }
+ ],
+ "address": "ul. Katsirma 11, Nea Kallikratia, Grecja",
+ "adultsOnly": false,
+ "airportKm": 31.5,
+ "airportName": "Lotnisko Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "bar na dachu",
+  "basen odkryty"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje rodzinne",
+  "pokoje superior z widokiem na morze lub miasto"
+ ],
+ "rooms": 41,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.3114078,
+  "lon": 23.0657209,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "grecomap.com",
+  "alkyonis.com",
+  "loveholidays.com",
+  "google.com.gi",
+  "trip.com"
+ ],
+ "updated": "2026-12-18"
+}

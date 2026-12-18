@@ -1,0 +1,132 @@
+{
+ "id": "x:wlochy:michelangelo",
+ "slug": "michelangelo",
+ "name": "Michelangelo",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania",
+  "Sorrento"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/sorrento/michelangelo-pl/5803/o-giorno-8_1564390939-244.jpg",
+ "city": "Sorrento",
+ "intro": [
+  "Hotel Michelangelo to czterogwiazdkowy obiekt położony w samym centrum Sorrento, w regionie Kampania we Włoszech, zaledwie kilka kroków od Piazza Tasso. Sześciokondygnacyjny budynek otoczony jest ogrodem i stanowi dogodną bazę wypadową do zwiedzania Wybrzeża Amalfi oraz Pompejów.",
+  "Obiekt funkcjonuje od 1973 roku i oferuje 121 pokoi w nowoczesnym, choć miejscami starszym stylu. Jest to propozycja polecana głównie dla par oraz osób poszukujących noclegu blisko miejskich atrakcji i środków transportu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Sorrento, w pobliżu placu Piazza Tasso oraz stacji kolejowej. Odległość do wybrzeża i plaż wynosi około 1 kilometra. W okolicy dominują plaże kamieniste, żwirowe oraz typowe dla wybrzeża Amalfi platformy kąpielowe bez prywatnej strefy hotelowej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 121 pokoi w typach standard, classic oraz deluxe lub triple, z których część posiada balkony lub widok. Każdy pokój wyposażony jest w klimatyzację sezonową, łazienkę z prysznicem lub wanną, telewizor, minibar, sejf oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej, tradycyjny bar oraz panoramiczny sky bar na dachu budynku, oferujący widok na morze. Standardowe oferty obejmują śniadania lub wyżywienie w formule HB, czyli śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden sezonowy basen zewnętrzny połączony z tarasem słonecznym. W obiekcie działa strefa spa z wanną z hydromasażem oraz jacuzzi, natomiast brak tu klasycznej siłowni, zjeżdżalni i aquaparku."
+  },
+  {
+   "title": "Dla dzieci i rodziny",
+   "text": "Hotel nie posiada dedykowanej strefy dla najmłodszych, mini klubu, placu zabaw ani programu animacyjnego. Z uwagi na brak udogodnień dla dzieci oraz charakter obiektu miejskiego, nie jest to miejsce typowo rodzinne."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum Sorrento blisko stacji kolejowej",
+  "Panoramiczny sky bar na dachu z widokiem na morze",
+  "Darmowe Wi-Fi w pokojach i pomieszczeniach ogólnodostępnych",
+  "Dostęp do strefy spa z jacuzzi"
+ ],
+ "cons": [
+  "Starszy wystrój niektórych wnętrz z uwagi na wiek budynku",
+  "Odległość od plaży wynosi około 1 kilometra",
+  "Brak parkingu w cenie pobytu",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Odległość od plaży wynosi około 1 kilometra, a w okolicy znajdują się plaże publiczne i prywatne typu kamienistego oraz platformy kąpielowe."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Najbliższy port lotniczy w Neapolu oddalony jest o około 53 km, a podróż samochodem trwa zazwyczaj od 1 do 1,5 godziny."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni. Na zewnątrz znajduje się jeden sezonowy basen z tarasem słonecznym."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest nastawiony na obsługę rodzin z dziećmi - brak tu mini klubu, animacji oraz placu zabaw."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Corso Italia 275, 80067 Sorrento (NA), Włochy",
+ "adultsOnly": false,
+ "airportKm": 53,
+ "airportName": "Port lotniczy Neapol",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Jacuzzi",
+  "Basen zewnętrzny",
+  "Taras słoneczny",
+  "Restauracja",
+  "Bar na dachu",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "centrum miasta",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "dorośli"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1973,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2004,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, telewizorem i łazienką",
+  "pokoje classic z balkonem lub widokiem",
+  "pokoje deluxe / triple z dodatkowym wyposażeniem"
+ ],
+ "rooms": 121,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.626605,
+  "lon": 14.3814442,
+  "src": "osm"
+ },
+ "sources": [
+  "meetings-conventions.com",
+  "michelangelosorrento.com",
+  "trip.com",
+  "travelweekly.com",
+  "google.com",
+  "expedia.com",
+  "google.com.ng",
+  "booking.com"
+ ],
+ "updated": "2026-12-18"
+}

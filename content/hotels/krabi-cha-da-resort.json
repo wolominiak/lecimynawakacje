@@ -1,0 +1,127 @@
+{
+ "id": 23385,
+ "slug": "krabi-cha-da-resort",
+ "name": "Krabi Cha-Da Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Krabi"
+ ],
+ "stars": 3.5,
+ "photo": "/no-index/hotel/krabi-cha-da-resort-balkon-taras-basen-1466423274-570-428.jpg",
+ "city": "Ao Nang",
+ "intro": [
+  "Krabi Cha-Da Resort to obiekt o charakterze orientalnym, położony na zboczu wzgórza w centralnej części Ao Nang w prowincji Krabi w Tajlandii. Hotel oferuje ładne widoki na Morze Andamańskie oraz okoliczne wzgórza, łącząc spokojną atmosferę z bliskością miejskiej infrastruktury i lokalnych atrakcji.",
+  "Obiekt jest odpowiedni zarówno dla par szukających spokojniejszego wypoczynku z widokami, jak i dla osób ceniących bliskość rozrywek oraz rodzin z dziećmi. Goście mają do dyspozycji 83 pokoje, basen infinity oraz zaplecze rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centralnej części Ao Nang na zboczu wzgórza, niedaleko Ao Nang Walking Street. Do publicznej, piaszczystej plaży Ao Nang z łagodnym wejściem do morza jest około 1 kilometra. Na plażę można dojechać organizowanym przez hotel transportem lub płatnym busem do klubów plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 83 pokoi w budynku w stylu orientalnym. Dostępne są typy Standard, Deluxe, Deluxe Pool View oraz Deluxe Pool Access z bezpośrednim wyjściem na basen z parteru. Wyposażenie obejmuje klimatyzację, telewizor, zestaw do kawy i herbaty, minibar, lodówkę, sejf, łazienkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Jinda Coffee House serwująca dania kuchni tajskiej i międzynarodowej. Dostępny jest także bar przy basenie Cha-Da Pool Bar ze zintegrowanym barem wodnym oraz bar na dachu View Point Bar. Hotel oferuje pakiety z wyżywieniem obejmującym m.in. śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen typu infinity z widokiem na morze oraz wydzielona strefa dla dzieci. W obiekcie znajduje się również centrum spa oferujące masaże i zabiegi, siłownia oraz bezpłatne Wi-Fi na terenie całego resortu."
+  }
+ ],
+ "pros": [
+  "ładne widoki z tarasów i dachu",
+  "miła obsługa",
+  "urozmaicone śniadania",
+  "ciekawy basen infinity oraz pokoje z bezpośrednim wyjściem do wody"
+ ],
+ "cons": [
+  "położenie na wzniesieniu wymagające pokonywania podejść",
+  "odległość około 1 km od plaży",
+  "starszy styl niektórych elementów wyposażenia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży Ao Nang wynosi około 1 km. Hotel organizuje transport lub shuttle bus do klubów plażowych."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Hotel znajduje się około 28 km od międzynarodowego lotniska w Krabi."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel gości rodziny z dziećmi i posiada wydzieloną strefę dla najmłodszych przy basenie, choć nie ma tu mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "500 Moo 2 Tambol Ao-Nang, Amphur Muang, Krabi 81180",
+ "adultsOnly": false,
+ "airportKm": 28,
+ "airportName": "Międzynarodowe lotnisko w Krabi",
+ "amenities": [
+  "basen infinity",
+  "spa",
+  "siłownia",
+  "bar przy basenie",
+  "bar na dachu",
+  "restauracja",
+  "Wi-Fi",
+  "transport na plażę"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ao Nang",
+ "bars": 2,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające widoków i bliskości centrum"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Deluxe",
+  "Deluxe Pool View",
+  "Deluxe Pool Access"
+ ],
+ "rooms": 83,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0358792,
+  "lon": 98.8293675,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "krabichada.com",
+  "google.com",
+  "onthebeach.ie",
+  "kayak.com",
+  "bookengine.com",
+  "expedia.com",
+  "hotel-rez.com"
+ ],
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:blue sea copacabana",
+ "slug": "blue-sea-copacabana",
+ "name": "Blue Sea Copacabana",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/blue-sea-copacabana-pl/4189/91bac671bdc3b608bbeaf-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel Blue Sea Copacabana znajduje się w Lloret de Mar na hiszpańskiej Costa Brava, pod adresem Avinguda de Frederic Mistral 40-48. Obiekt mieści się w jednym budynku i oferuje łącznie 165 pokoi standardowych.",
+  "Obiekt jest polecany dla par, osób szukających budżetowego wypoczynku oraz turystów nastawionych na zwiedzanie miasteczka i korzystanie z lokalnego życia nocnego. Hotel nie jest obiektem tylko dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 700 metrów od ścisłego centrum Lloret de Mar. Publiczna, piaszczysta plaża Platja de Lloret znajduje się w odległości około 450-750 metrów od obiektu, co oznacza spacer trwający 7-10 minut z przejściem przez ulicę. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 165 pokoi standardowych o powierzchni około 18 m2, które posiadają balkon lub taras. Każdy pokój wyposażony jest w klimatyzację, telewizję satelitarną, telefon oraz łazienkę z wanną lub prysznicem i WC. Korzystanie z sejfu w pokoju jest dodatkowo płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz bar, w tym bar przy basenie. Dostępna jest opcja All Inclusive, która obejmuje śniadania, obiady, kolacje, przekąski w ciągu dnia oraz wybrane lokalne napoje alkoholowe i bezalkoholowe w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zewnętrzny, przy czym obiekt nie posiada basenu krytego, podgrzewanego wody, zjeżdżalni ani aquaparku. Na miejscu nie ma siłowni ani strefy spa, natomiast za dodatkową opłatą można skorzystać z bilarda oraz tenisa stołowego. W sezonie organizowane są lekkie animacje lub program rozrywkowy."
+  }
+ ],
+ "pros": [
+  "Atrakcyjna cena pobytu",
+  "Dobra lokalizacja blisko centrum i plaży",
+  "Smaczne posiłki",
+  "Miła obsługa",
+  "Darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Starszy wystrój i widoczne lata świetności",
+  "Skromny standard łazienek wymagający odnowienia",
+  "Hałaśliwa okolica",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 450-750 metrów, co zajmuje około 7-10 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliżej jest do lotniska Girona-Costa Brava oddalonego o około 30-41 km oraz do portu lotniczego Barcelona-El Prat oddalonego o 76-91 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami, na terenie znajduje się tylko jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "W restauracji dostępne są krzesełka dla dzieci, a w pokojach łóżeczka na życzenie, jednak hotel nie posiada dedykowanej strefy dziecięcej ani mini klubu."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "Avinguda de Frederic Mistral 40-48, 17310 Lloret de Mar",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Bar",
+  "Restauracja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 2,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 0.7,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek",
+  "turyści nastawieni na życie nocne i zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z balkonem lub tarasem o powierzchni ok. 18 m2 z klimatyzacją, TV sat, telefonem, łazienką i płatnym sejfem."
+ ],
+ "rooms": 165,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.703611,
+  "lon": 2.851111,
+  "src": "web"
+ },
+ "sources": [
+  "mapcarta.com",
+  "geoview.info",
+  "booking.com",
+  "wakacje.pl",
+  "travelplanet.pl",
+  "exim.pl",
+  "guestreservations.com",
+  "jump2spain.com"
+ ],
+ "updated": "2026-12-18"
+}
