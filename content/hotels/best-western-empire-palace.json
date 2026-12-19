@@ -1,0 +1,125 @@
+{
+ "id": "x:turcja:best western empire palace",
+ "slug": "best-western-empire-palace",
+ "name": "Best Western Empire Palace",
+ "country": "turcja",
+ "place": [
+  "turcja",
+  "Stambuł"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/turecko/istanbul/istanbul/best-western-empire-palace-pl/282d03_imageconverter.jpg",
+ "city": "Stambuł",
+ "intro": [
+  "Hotel Best Western Empire Palace położony jest w historycznym centrum Stambułu, w dzielnicy Fatih / Sirkeci, naprzeciwko parku Gülhane oraz pałacu Topkapi. Obiekt mieści się w siedmiopiętrowym budynku głównym z windą i funkcjonuje od 2004 roku, a w 2020 roku przeszedł częściowy remont pokoi.",
+  "Obiekt jest polecany przede wszystkim dla par, osób podróżujących służbowo oraz turystów nastawionych na intensywne zwiedzanie zabytków. Ze względu na swoją lokalizację w śródmieściu, hotel nie posiada typowego zaplecza rekreacyjnego, takiego jak baseny czy oferta plażowa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Stambułu w dzielnicy Fatih / Sirkeci, zaledwie kilkaset metrów od placu Sułtana Ahmeda i świątyni Hagia Sophia. Najbliższy port lotniczny Stambuł (IST) oddalony jest od obiektu o około 52 kilometry. Obiekt nie oferuje bezpośredniego dostępu do plaży ani typowych udogodnień nadmorskich."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe typu Twin i Double, trzyosobowe oraz rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, minibar, sejf, zestaw do parzenia kawy i herbaty, biurko oraz bezpłatne Wi-Fi. Łazienki posiadają suszarki do włosów, przy czym niektóre pokoje i łazienki mogą charakteryzować się mniejszą powierzchnią."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna Empire Restaurant oraz cocktail bar. Oferty pobytowe obejmują zazwyczaj śniadania serwowane w formie bogatego bufetu. Hotel nie prowadzi klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Rekreacja i relaks",
+   "text": "W obiekcie dostępna jest strefa spa, która obejmuje tradycyjną łaźnię turecką (hammam), saunę oraz usługi masażu. Hotel nie posiada tradycyjnej siłowni, obiektów sportowych, basenów, zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja blisko zabytków",
+  "Pomocna obsługa",
+  "Strefa spa z łaźnią turecką",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Mała powierzchnia pokoi i łazienek",
+  "Starszy standard budynku",
+  "Hałas z ulicy",
+  "Brak basenu i zaplecza rekreacyjnego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel mieści się w śródmieściu Stambułu i nie ma bezpośredniego dostępu do plaży ani oferty plażowej."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczny Stambuł (IST) jest oddalony o około 52 kilometry."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub basen?",
+   "a": "Nie, w obiekcie nie ma basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu, w tym w pokojach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada stref dla dzieci, mini klubu, animacji ani zaplecza rekreacyjnego, przez co nie jest dedukowany specjalnie dla najmłodszych."
+  }
+ ],
+ "address": "Hocapaşa Mah. Hüdavendigar Cad. 17/19, 34110 Stambuł, Turcja",
+ "adultsOnly": false,
+ "airportKm": 52,
+ "airportName": "Port lotniczny Stambuł (IST)",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "łaźnia turecka",
+  "sauna",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Fatih / Sirkeci",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2004,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2020,
+ "restaurants": 1,
+ "roomTypes": [
+  "jednoosobowe",
+  "dwuosobowe (Twin/Double)",
+  "trzyosobowe",
+  "rodzinne"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.0129164,
+  "lon": 28.977672,
+  "src": "osm"
+ },
+ "sources": [
+  "bestwestern.de",
+  "gohotels.com",
+  "booking.com",
+  "coral.ge",
+  "bestwestern.it",
+  "hotelempirepalace.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-19"
+}

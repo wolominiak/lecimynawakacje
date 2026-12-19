@@ -1,0 +1,129 @@
+{
+ "id": "x:grecja:lindos white",
+ "slug": "lindos-white",
+ "name": "Lindos White",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/kalathos/lindos-white/ive-suites-panoramic.jpg",
+ "city": "Lindos",
+ "intro": [
+  "Hotel Lindos White położony jest w malowniczej zatoce Vlycha na wyspie Rodos, około 3 do 4 kilometrów od centrum miasteczka Lindos. Obiekt oferuje kameralną atmosferę i składa się z budynku głównego, aneksów oraz bungalowów rozlokowanych na terenie o powierzchni 12 tysięcy metrów kwadratowych.",
+  "Obiekt jest odpowiedni zarówno dla par szukających spokojnego wypoczynku, jak i dla rodzin z dziećmi. Na gości czeka urozmaicona oferta gastronomiczna, strefa spa oraz codzienne animacje, a bliskość zatoki zapewnia piękne widoki na wschody słońca."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w rejonie Vlycha Beach, około 45-50 kilometrów od lotniska na Rodos. Publiczna plaża z wyznaczonym prywatnym odcinkem hotelowym oddalona jest o około 200 metrów, a droga na nią wymaga przejścia przez ulicę. Plaża jest piaszczysto-żwirowa, a na miejscu dostępne są leżaki, parasole oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się około 100 pokoi, w tym pokoje dwuosobowe z widokiem na ogród lub morze, junior suity, standardowe suity oraz suity z prywatnym basenem lub jacuzzi. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizję satelitarną, lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła All Inclusive obejmuje śniadania, obiady i kolacje w formie bufetu serwowane w restauracji głównej z tarasem. Do dyspozycji gości są również restauracje a'la carte, bary przy basenach oraz naleśnikarnia serwująca przekąski w wyznaczonych godzinach. W pakiecie zawarte są także wybrane lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny główne, przy których zlokalizowane są bary. Goście mogą bezpłatnie korzystać z siłowni, kortu tenisowego oraz strefy spa oferującej saunę. Hotel zapewnia również regularne animacje dzienne i wieczorne, w tym muzykę na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano 2 brodziki, plac zabaw oraz mini klub z opieką. Na terenie hotelu organizowane są także dedykowane animacje dla dzieci, co ułatwia spędzanie czasu rodzinom."
+  }
+ ],
+ "pros": [
+  "miła i pomocna obsługa",
+  "smaczne i urozmaicone jedzenie",
+  "bliskość urokliwej zatoki i malownicze widoki",
+  "darmowe Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "konieczność przejścia przez ulicę w drodze na plażę",
+  "brak basenów krytych oraz podgrzewanych",
+  "brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 200 metrów od hotelu, a w drodze na nią trzeba przejść przez ulicę."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy na Rodos oddalony jest od obiektu o około 45-50 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przystosowany dla rodzin z dziećmi i oferuje dla nich 2 brodziki, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Vlycha Beach, Lindos, 85107, Rodos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Rhodes Airport - RHO",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "siłownia",
+  "kort tenisowy",
+  "restauracje a'la carte",
+  "bary przy basenie",
+  "pokoje z prywatnym basenem"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Vlycha Beach",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1996,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": 2012,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje dwuosobowe z widokiem na ogród lub morze",
+  "pokoje typu junior suite",
+  "suity",
+  "suity z prywatnym basenem lub jacuzzi"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.1076634,
+  "lon": 28.0641792,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "coraltravel.pl",
+  "tripcetera.com",
+  "sunshine.co.uk",
+  "hotels.com",
+  "trip.com",
+  "kayak.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-19"
+}

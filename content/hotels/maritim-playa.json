@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:maritim playa",
+ "slug": "maritim-playa",
+ "name": "Maritim Playa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/maritim-playa-pl/6678/5_maritim_playa_hotel-227.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Maritim Playa to kameralny kompleks apartamentowy położony w hiszpańskim kurorcie Playa del Inglés na Gran Canarii. Hotel znajduje się w ścisłym centrum rozrywkowym, bezpośrednio naprzeciwko centrów handlowych Kasbah, Plaza i Metro.",
+  "Obiekt jest chętnie wybierany przez pary oraz grupy znajomych szukające wypoczynku blisko lokalnych atrakcji, sklepów i życia nocnego. Dzięki obecności aneksów kuchennych w pokojach, sprawdzi się także u osób preferujących samodzielne przygotowywanie posiłków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 27-30 km od lotniska na Gran Canarii. Publiczna, szeroka i piaszczysta plaża Playa del Inglés z charakterystycznymi wydmami Maspalomas oddalona jest o około 350-600 metrów. Plaża nie jest własnością hotelu, a leżaki oraz parasole są tam płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się około 60 pokoi w formie apartamentów z jedną sypialnią lub pokoi economy. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę z suszarką do włosów, salon, balkon lub taras oraz aneks kuchenny z lodówką, czajnikiem i naczyniami. Korzystanie z sejfu jest dodatkowo płatne."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja serwująca posiłki w formie bufetu oraz bar przy basenie. Oferty pobytu obejmują zazwyczaj śniadania lub opcję bez wyżywienia, ponieważ obiekt funkcjonuje jako aparthotel. Klasyczna formuła All Inclusive może być niedostępna."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny, podgrzewany basen oraz brodzik dla dzieci. Obiekt nie dysponuje aquaparkiem ani zjeżdżalniami. Na terenie rekreacyjnym znajduje się również sauna, jacuzzi oraz centrum fitness."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja w ścisłym centrum",
+  "Bliskość plaży i sklepów",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Hałas z okolicy ze względu na położenie w strefie rozrywkowej",
+  "Płatne leżaki i parasole na plaży",
+  "Ograniczona oferta wyżywienia w formule aparthotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 350 do 600 metrów od obiektu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z portu lotniczego na Gran Canarii wynosi około 27-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalnii, do dyspozycji gości jest basen zewnętrzny i brodzik."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, na terenie obiektu dostępne jest Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest polecany głównie dla par i grup znajomych z uwagi na rozrywkową lokalizację oraz brak animacji i mini klubu dla dzieci."
+  }
+ ],
+ "address": "Avda. Tenerife 10, 35100 Playa del Inglés, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Lotnisko Gran Canaria (LPA)",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "basen podgrzewany",
+  "sauna",
+  "jacuzzi",
+  "siłownia",
+  "restauracja",
+  "bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": 1,
+ "beachDistanceM": 475,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "osoby szukające rozrywki"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "apartamenty z jedną sypialnią z aneksem kuchennym i salonem",
+  "pokoje typu economy"
+ ],
+ "rooms": 60,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7606614,
+  "lon": -15.5688907,
+  "src": "osm"
+ },
+ "sources": [
+  "maritimplaya.com",
+  "thomascook.com",
+  "expedia.com",
+  "booking.com",
+  "hotel-playa-de-lingles.com",
+  "gites.fr",
+  "mercuryholidays.co.uk",
+  "agoda.com"
+ ],
+ "updated": "2026-12-19"
+}

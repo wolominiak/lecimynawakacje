@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:riviera",
+ "slug": "riviera-santa-susanna",
+ "name": "Riviera",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Santa Susanna"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/stsusanna/riviera-pl/2898/39c21ffcafb25b2c21e0d-244.JPG",
+ "city": "Santa Susanna",
+ "intro": [
+  "Hotel Riviera znajduje się w miejscowości Santa Susanna na wybrzeżu Costa Brava w Hiszpanii, bezpośrednio przy nadmorskiej promenadzie. Obiekt oferuje standard trzygwiazdkowy i składa się z jednego wielopiętrowego budynku głównego z windami.",
+  "Obiekt jest chętnie wybierany przez rodziny z dziećmi oraz pary, które szukają wypoczynku blisko morza i lokalnych atrakcji. Położenie w pobliżu plaży i centrum zapewnia dogodne warunki do spędzania czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 100 metrów od szerokiej, piaszczystej plaży publicznej Platja Susana. Do centrum miejscowości jest około 500-900 metrów, co pozwala na dotarcie tam w kilka minut spacerem. Odległość od lotniska w Gironie wynosi około 30-35 km, natomiast od lotniska w Barcelonie około 75-80 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, jednoosobowe oraz rodzinne, mogące pomieścić różną liczbę osób. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, telewizor, balkon oraz sejf, który bywa płatny dodatkowo."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna, w której posiłki serwowane są w formie bufetu i obejmują dania kuchni śródziemnomorskiej oraz międzynarodowej. Dostępny jest także bar hotelowy. W zależności od oferty można wykupić pobyt ze śniadaniami, połową wyżywienia, pełnym wyżywieniem lub opcją All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu sezonowego. Hotel oferuje także strefę spa i wellness z sauną, jacuzzi oraz łaźnią turecką, a także siłownię i bilard. W wyznaczonych terminach organizowany jest program animacyjny dla dorosłych i dzieci."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano plac zabaw oraz miniklub, który działa w zależności od sezonu. W ofercie animacyjnej uwzględniono również zajęcia dedykowane dzieciom."
+  }
+ ],
+ "pros": [
+  "Bliskie sąsiedztwo plaży i nadmorskiej promenady",
+  "Smaczne posiłki w formie bufetu",
+  "Dostęp do strefy spa i siłowni",
+  "Bliskość centrum Santa Susanna"
+ ],
+ "cons": [
+  "Cienkie ściany i słaba dźwiękoszczelność w pokojach",
+  "Płatne leżaki i ręczniki na publicznej plaży",
+  "Ograniczone udogodnienia w standardowych pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od piaszczystej plaży wynosi około 100 metrów."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliżej jest do lotniska Girona-Costa Brava (około 30-35 km), a do lotniska Barcelona-El Prat odległość wynosi około 75-80 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, do dyspozycji jest tylko zewnętrzny basen sezonowy."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi, dla których przygotowano plac zabaw, miniklub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "Avinguda del Mar, 21, 08398 Santa Susanna, Barcelona",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Spa i wellness",
+  "Siłownia",
+  "Wi-Fi",
+  "Plac zabaw",
+  "Miniklub",
+  "Animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava / Costa del Maresme",
+ "bars": 1,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0.7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1970,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (double/twin)",
+  "Pokoje jednoosobowe",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 270,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6359992,
+  "lon": 2.7247708,
+  "src": "osm"
+ },
+ "sources": [
+  "youtube.com",
+  "booking.com",
+  "kayak.co.uk",
+  "hotelriviera.cat",
+  "lastminute.com",
+  "trip.com",
+  "hotel.info",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-19"
+}

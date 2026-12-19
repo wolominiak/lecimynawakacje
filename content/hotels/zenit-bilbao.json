@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:zenit bilbao",
+ "slug": "zenit-bilbao",
+ "name": "Zenit Bilbao",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Bilbao i okolice",
+  "Bilbao"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/bilbao/bilbao/zenit-bilbao/4529adf2dbb3ca7079503.jpg",
+ "city": "Bilbao",
+ "intro": [
+  "Hotel Zenit Bilbao to nowoczesny obiekt miejski położony w Hiszpanii, w Bilbao, w dzielnicy Abando (Indautxu) pod adresem Autonomia Kalea 58. Obiekt przeszedł gruntowną, całkowitą renowację i został ponownie otwarty w 2024 roku, oferując wysoki standard i nowoczesny wystrój.",
+  "Hotel jest usytuowany w głębi lądu, co czyni go doskonałym wyborem dla par, osób podróżujących służbowo oraz turystów planujących intensywne zwiedzanie miasta i odkrywanie lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w centralnej części Bilbao, w odległości kilkunastu minut spacerem od ścisłego centrum, czyli Starego Miasta. Bliskość stacji metra oraz głównych punktów turystycznych, takich jak Muzeum Guggenheima czy stadion San Mamés, ułatwia poruszanie się po mieście. Najbliższy port lotniczy w Bilbao oddalony jest o około 15 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje jednoosobowe, dwuosobowe typu double lub twin, a także pokoje z tarasem oraz przestronne suity. Każdy pokój wyposażony jest w klimatyzację i ogrzewanie sterowane indywidualnie, telewizor Smart TV, sejf, minibar, czajnik elektryczny oraz biurko. W łazienkach znajduje się suszarka do włosów i zestaw bezpłatnych kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja Zenit Bilbao, która w swojej ofercie posiada między innymi tradycyjne dania kuchni baskijskiej. Goście mogą korzystać także z działającej na miejscu kawiarni lub baru. Hotel nie oferuje formuły all inclusive, a w ramach pobytu dostępne jest wyżywienie obejmujące między innymi śniadania."
+  },
+  {
+   "title": "Rekreacja i udogodnienia",
+   "text": "Jako typowy obiekt miejski, hotel nie posiada na swoim terenie basenów, aquaparku, zjeżdżalni, animacji ani mini klubu dla dzieci. Na terenie całego budynku goście mogą korzystać z darmowego Wi-Fi. W dostępnych danych nie uwzględniono rozbudowanego centrum spa ani profesjonalnej siłowni."
+  }
+ ],
+ "pros": [
+  "Doskonała i centralna lokalizacja w Bilbao",
+  "Nowoczesny wystrój po gruntownym remoncie w 2024 roku",
+  "Bliskość metra i głównych atrakcji turystycznych",
+  "Bardzo miła obsługa oraz dobre śniadania",
+  "Darmowe Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak dostępu do plaży nadmorskiej",
+  "Ciasny wjazd i utrudnione manewrowanie na parkingu podziemnym",
+  "Brak basenów i strefy rekreacyjnej",
+  "Brak opcji wyżywienia all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel Zenit Bilbao to obiekt miejski położony w głębi lądu, co oznacza brak bezpośredniego dostępu do plaży nadmorskiej."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy w Bilbao oddalony jest od hotelu o około 15 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen lub aquapark?",
+   "a": "Nie, ze względu na miejski charakter obiektu hotel nie dysponuje basenami, zjeżdżalniami ani aquaparkiem."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Dla kogo polecany jest ten hotel?",
+   "a": "Hotel jest polecany dla par, osób podróżujących służbowo oraz turystów zwiedzających miasto."
+  }
+ ],
+ "address": "Autonomia Kalea 58, 48012 Bilbao",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Port lotniczy Bilbao",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Restauracja",
+  "Bar/kawiarnia",
+  "Parking podziemny",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Abando (Indautxu)",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie miasta"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe (double/twin z łóżkiem małżeńskim lub dwoma pojedynczymi)",
+  "Pokoje z tarasem",
+  "Suity"
+ ],
+ "rooms": null,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.2579095,
+  "lon": -2.9444208,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com.gh",
+  "zenithoteles.com",
+  "agoda.com",
+  "keytours.com",
+  "euskadi.eus",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-19"
+}

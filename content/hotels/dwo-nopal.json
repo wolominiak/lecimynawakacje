@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:dwo nopal",
+ "slug": "dwo-nopal",
+ "name": "Dwo Nopal",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/dwo-nopal/2522/4a464f53fcd37c3a44006-263.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Dwo Nopal znajduje się w ścisłym centrum Puerto de la Cruz na Teneryfie, tuż obok placu Plaza del Charco w dzielnicy San Telmo. Obiekt, otwarty po całkowitym remoncie w 2019 roku, charakteryzuje się nowoczesnym stylem połączonym z motywami art déco oraz zwartą miejską zabudową.",
+  "Obiekt dysponuje 64 pokojami i jest polecany głównie dla par oraz osób szukających aktywnego zwiedzania i miejskiego wypoczynku. Dzięki swojej lokalizacji i profilowi stanowi dobrą bazę wypadową dla dorosłych podróżnych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio w centrum miejscowości, w strefie pieszej obok placu Plaza del Charco, co zapewnia łatwy dostęp do miejskich atrakcji. Najbliższe plaże, takie jak Playa del Muelle oraz San Telmo, oddalone są o około 250 metrów. Są to publiczne, piaszczysto-kamieniste i wulkaniczne plaże, a w okolicy nie ma prywatnej strefy hotelowej z darmowymi leżakami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 64 indywidualnie urządzone pokoje w kategoriach takich jak standard oraz pokoje z widokiem. Każde pomieszczenie wyposażone jest w klimatyzację z funkcją ogrzewania, telewizor z płaskim ekranem, sejf, minibar, biurko oraz łazienkę z prysznicem i suszarką do włosów. Niektóre pokoje nie posiadają balkonu."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Hotelowa restauracja oraz kawiarnia serwują śniadania w formie bufetu oraz brunch. Do dyspozycji gości oddano również bar przy basenie oraz bar typu lounge. Obiekt nie działa w formule typowego All Inclusive, a najczęściej spotykane oferty obejmują śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na dachu budynku znajduje się jeden odkryty basen z tarasem słonecznym, który oferuje ładne widoki na okolice. W ofercie rekreacyjnej dostępne są zajęcia takie jak joga czy pilates, jednak hotel nie organizuje klasycznych animacji masowych. Na terenie obiektu nie ma także aquaparku ani rozbudowanego centrum SPA."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w ścisłym centrum Puerto de la Cruz",
+  "Basen na dachu z tarasem i widokiem",
+  "Nowoczesny wystrój po remoncie z 2019 roku",
+  "Smaczne śniadania i miła obsługa"
+ ],
+ "cons": [
+  "Hałas z ulicy i pobliskich klubów ze względu na centralne położenie",
+  "Brak balkonu w niektórych pokojach",
+  "Plaża jest miejska, piaszczysto-kamienista i bez serwisu plażowego w cenie",
+  "Brak udogodnień i stref dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 250 metrów od hotelu, co oznacza kilkuminutowy spacer do miejskich plaż Playa del Muelle lub San Telmo."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko leży?",
+   "a": "Najbliższym portem lotniczym jest Lotnisko Tenerife Norte (TFN), które jest oddalone o około 22-26 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie dla dzieci?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni, a obiekt nie jest nastawiony na obsługę najmłodszych gości."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest wyżywienie All Inclusive?",
+   "a": "Nie, hotel nie funkcjonuje w formule All Inclusive. W ofercie znajdują się głównie śniadania lub opcja ze śniadaniami i obiadokolacjami."
+  }
+ ],
+ "address": "Calle San Juan 17, 38400 Puerto de la Cruz, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Lotnisko Tenerife Norte (TFN)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Taras słoneczny",
+  "Restauracja",
+  "Bar przy basenie",
+  "Bar lounge",
+  "Joga i pilates"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "San Telmo",
+ "bars": 2,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "dorośli",
+  "pory",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2019,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standard",
+  "pokoje z widokiem"
+ ],
+ "rooms": 64,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4159052,
+  "lon": -16.5494819,
+  "src": "osm"
+ },
+ "sources": [
+  "azoresgetaways.com",
+  "dwohotels.com",
+  "google.com",
+  "wego.com",
+  "booking.com",
+  "trip.com",
+  "expedia.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-19"
+}

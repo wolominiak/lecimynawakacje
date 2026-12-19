@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:apartamentos oasis san antonio",
+ "slug": "apartamentos-oasis-san-antonio",
+ "name": "Apartamentos Oasis San Antonio",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "La Palma",
+  "Los Cancajos"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/la-palma/los-cancajos/apartamentos-oasis-san-antonio-pl/7758/asis_san_antonio_9733-227.jpg",
+ "city": "Los Cancajos",
+ "intro": [
+  "Apartamentos Oasis San Antonio to kameralny kompleks wakacyjny położony w miejscowości Los Cancajos na wschodnim wybrzeżu wyspy La Palma w Hiszpanii. Obiekt oferuje spokojne otoczenie w tradycyjnym stylu kanaryjskim, otoczone bujnymi ogrodami tropikalnymi.",
+  "Hotel jest polecany głównie parom oraz turystom szukającym bazy wypadowej do zwiedzania wyspy z możliwością samodzielnego przygotowywania posiłków. Nie jest to obiekt typu all inclusive ani miejsce z bogatą infrastrukturą rozrywkową."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 2-3 km od lotniska w La Palma oraz ok. 750 metrów od centrum miejscowości Los Cancajos. Do stolicy wyspy, Santa Cruz de La Palma, jest około 4 km. Odległość do publicznej, piaszczysto-wulkanicznej plaży wynosi w zależności od punktu wyjścia od 200 do 900 metrów. Leżaki i parasole na plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 68 apartamentami z jedną sypialnią o powierzchni około 45 m2, które mogą pomieścić maksymalnie 3 dorosłych lub 2 dorosłych i 2 dzieci. Każdy pokój posiada sypialnię, salon z rozkładaną sofą, łazienkę oraz aneks kuchenny z lodówką, kuchenką mikrofalową i płytą ceramiczną. Do dyspozycji gości jest także balkon lub taras, telewizor, telefon oraz płatny sejf."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 odkryty basen główny w kształcie laguny z łagodnym wejściem oraz przylegający mały brodzik dla dzieci. Hotel nie posiada zjeżdżalni, aquaparku, krytego basenu ani animacji. Na terenie kompleksu goście mogą skorzystać m.in. z minigolfa."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Obiekt nie posiada własnej dużej restauracji głównej ani formy all inclusive, oferując opcje bez wyżywienia, ze śniadaniami lub połową wyżywienia. Posiłki serwowane są w obiekcie partnerskim La Caleta Apartments położonym naprzeciwko. Wokół kompleksu działa wiele zewnętrznych restauracji i barów, a na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i zadbane ogrody tropikalne",
+  "Pomocny personel i czystość w obiekcie",
+  "Dobre wyposażenie aneksów kuchennych",
+  "Bezpłatne Wi-Fi na terenie całego kompleksu"
+ ],
+ "cons": [
+  "Skromne, starsze wyposażenie budynków i pokoi",
+  "Brak własnej restauracji i formuły all inclusive na miejscu",
+  "Brak urozmaiconej infrastruktury rozrywkowej, mini klubu i animacji",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się w odległości około 200 do 900 metrów od obiektu, w zależności od punktu wyjścia."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od portu lotniczego La Palma wynosi około 2-3 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu znajduje się tylko jeden basen główny oraz brodzik dla dzieci. Brak aquaparku i zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje brodzik dla dzieci, jednak brak tu mini klubu, placu zabaw z prawdziwego zdarzenia czy animacji dla najmłodszych."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego kompleksu, w tym w pokojach."
+  }
+ ],
+ "address": "Calle El Cardón 58, 38712 Los Cancajos, La Palma, Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 2.5,
+ "airportName": "Port lotniczy La Palma",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "brodzik dla dzieci",
+  "minigolf",
+  "ogród tropikalny",
+  "aneksy kuchenne"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Los Cancajos",
+ "bars": null,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-wulkaniczna",
+ "centerKm": 0.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "turystów szukających bazy do zwiedzania"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartament z jedną sypialnią (ok. 45 m2) dla maksymalnie 3 dorosłych lub 2 dorosłych i 2 dzieci, z sypialnią, salonem, łazienką i aneks kuchennym"
+ ],
+ "rooms": 68,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.6457994,
+  "lon": -17.759958,
+  "src": "osm"
+ },
+ "sources": [
+  "lapalmacit.com",
+  "expedia.com",
+  "booking.com",
+  "loveholidays.com",
+  "firstchoice.co.uk",
+  "tt-traveltime.de",
+  "tui.co.uk",
+  "oasis-sanantonio.com"
+ ],
+ "updated": "2026-12-19"
+}

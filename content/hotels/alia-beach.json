@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:alia beach",
+ "slug": "alia-beach",
+ "name": "Alia Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Hersonissos"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/hersonissos/alia-beach-pl/6074/a91d4fdddb3f6d3240c0b9fcb9cb7db6_2-244.jpg",
+ "city": "Hersonissos",
+ "intro": [
+  "Hotel Alia Beach znajduje się w miejscowości Hersonissos na Kretcze w Grecji, w centralnej części portowej przy ulicy Nearhou Navarhou 20. Obiekt usytuowany jest zaledwie kilkadziesiąt metrów od publicznej, piaszczystej plaży nad Zatoką Malia, od której dzieli go jedynie ulica. Obok plaży i bliskiej odległości od ścisłego centrum, hotel oferuje kameralną atmosferę w jednym budynku głównym.",
+  "Obiekt dysponuje 67 pokojami i jest polecany przede wszystkim dla par oraz osób poszukujących wakacji w sąsiedztwie miejskiego życia nocnego i plaży. Hotel nie jest przeznaczony wyłącznie dla dorosłych. Wyróżnia się dobrą bazą wypadową, dogodnym dojazdem z lotniska w Heraklionie oraz podstawowym zapleczem rekreacyjnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 23 do 25 kilometrów od lotniska w Heraklionie oraz około 300 metrów od ścisłego centrum miejscowości Hersonissos. Piaszczysta plaża publiczna Zatoki Malia znajduje się naprzeciwko budynku, w odległości kilkudziesięciu metrów, po drugiej stronie ulicy. Korzystanie z leżaków i parasoli na plaży wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W budynku głównym znajduje się łącznie 67 pokoi o różnym standardzie. Goście mogą wybierać spośród pokoi dwuosobowych z widokiem na dziedziniec, basen lub bocznym widokiem na morze, a także pokoi rodzinnych i suit typu Junior, Superior oraz Executive z widokiem na morze. Standardowe wyposażenie obejmuje klimatyzację, telewizję satelitarną, lodówkę, łazienkę z prysznicem lub wanną i suszarką oraz balkon lub patio."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, która serwuje posiłki. Do dyspozycji gości oddano również bar przy basenie oraz restaurację lub bar zlokalizowany przy plaży. Oferta gastronomiczna w opiniach gości bywa określana jako smaczna."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen ze słodką wodą oraz kryty basen wewnętrzny. Obiekt nie posiada aquaparku ani zjeżdżalni wodnych. Na miejscu działa mała siłownia lub centrum fitness, a dodatkowo można skorzystać z płatnego bilardu oraz masażów na życzenie za opłatą."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko morza i centrum",
+  "Bliskość publicznej piaszczystej plaży",
+  "Pomocny personel",
+  "Smaczne jedzenie",
+  "Niewielka odległość od lotniska w Heraklionie"
+ ],
+ "cons": [
+  "Ulica oddzielająca hotel od plaży",
+  "Płatne leżaki i parasole na plaży",
+  "Skromniejsze zaplecze rekreacyjne bez aquaparku",
+  "Uwagi dotyczące czystości lub przestarzałego wyposażenia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się kilkadziesiąt metrów od hotelu, naprzeciwko budynku, po drugiej stronie ulicy."
+  },
+  {
+   "q": "Jak daleko jest na najbliższe lotnisko?",
+   "a": "Odległość od portu lotniczego w Heraklionie wynosi około 23 do 25 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, oferuje natomiast basen odkryty i basen wewnętrzny."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępny jest internet Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, obiekt nie jest przeznaczony wyłącznie dla dorosłych."
+  }
+ ],
+ "address": "Nearhou Navarhou 20, 700 14 Chersonissos",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Basen kryty",
+  "Siłownia",
+  "Restauracja główna",
+  "Bar przy basenie",
+  "Bar przy plaży",
+  "Masaże",
+  "Bilard"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "centrum/port",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "osoby szukające wakacji blisko życia nocnego"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "pokoje rodzinne",
+  "suity Junior, Superior i Executive"
+ ],
+ "rooms": 67,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "expedia.com",
+  "reserve-online.net",
+  "google.com.ng",
+  "trip.com",
+  "hotels.com",
+  "hotelscombined.com",
+  "booking.com",
+  "kayak.com"
+ ],
+ "updated": "2026-12-19"
+}

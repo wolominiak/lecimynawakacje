@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:odyssey",
+ "slug": "odyssey",
+ "name": "Odyssey",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Lefkada"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/lefkada/agios-nikitas/odyssey/9ffb1_odyssey_hotel10.jpg",
+ "city": "Agios Nikitas",
+ "intro": [
+  "Hotel Odyssey to kameralny, dwugwiazdkowy obiekt położony w samym centrum tradycyjnej osady Agios Nikitas na wyspie Lefkada w Grecji. Obiekt oferuje tradycyjną architekturę z tarasami i widokami na morze.",
+  "Hotel jest polecany dla par, osób szukających spokojnego miejsca oraz turystów planujących zwiedzanie wyspy, dla których ważna jest bliskość lokalnej infrastruktury i morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum miejscowości Agios Nikitas, około 20-30 km od lotniska Aktion w Prevezie. Od publicznej, piaszczysto-żwirowej plaży Agios Nikitas dzieli obiekt odległość około 100-200 metrów. Leżaki i parasole na plaży są płatne dodatkowo, a hotel nie dysponuje prywatną strefą plażową."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W kompleksie liczącym około 40 pokoi dostępne są pokoje standardowe, studia oraz apartamenty. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, lodówkę oraz balkon lub patio z widokiem na morze. Wybrane studia posiadają dodatkowo aneks kuchenny wyposażony w płytę grzewczą, piekarnik i toster."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden sezonowy basen zewnętrzny usytuowany na wyższej kondygnacji z widokiem na morze, czynny od maja do października. Na terenie obiektu nie ma basenów krytych, podgrzewanych, aquaparku, zjeżdżalni, siłowni ani centrum SPA."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Hotel oferuje bar przy basenie połączony z salonem oraz śniadania podawane w sali śniadaniowej lub przy basenie. Obiekt nie posiada oferty All Inclusive i zapewnia pobyty ze śniadaniami lub bez wyżywienia. Na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Fantastyczna obsługa",
+  "Świetna lokalizacja blisko morza i centrum wioski",
+  "Ładne widoki z basenu na dachu",
+  "Pokoje z balkonami i widokiem na morze"
+ ],
+ "cons": [
+  "Zróżnicowany standard pokoi, część wymaga modernizacji",
+  "Bardzo ograniczona liczba miejsc parkingowych",
+  "Pokoje na najniższych kondygnacjach mogą mieć mniej światła słonecznego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Agios Nikitas znajduje się około 100-200 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska Aktion w Prevezie wynosi około 20-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest typowo rodzinny, nie posiada mini klubu ani animacji, ale gośćmi bywają również rodziny."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie obiektu."
+  }
+ ],
+ "address": "Agios Nikitas, 31080 Lefkada, Grecja",
+ "adultsOnly": false,
+ "airportKm": 25,
+ "airportName": "Aktion",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "bar przy basenie",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agios Nikitas",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające kameralnego miejsca",
+  "turyści planujący zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "pokoje standardowe",
+  "studia",
+  "apartamenty"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7884959,
+  "lon": 20.61206,
+  "src": "osm"
+ },
+ "sources": [
+  "odysseyhotel.gr",
+  "admiral.travel",
+  "trivago.com",
+  "travelmaniac.org",
+  "gtp.gr",
+  "agoda.com",
+  "hotels.com",
+  "olympicholidays.com"
+ ],
+ "updated": "2026-12-19"
+}

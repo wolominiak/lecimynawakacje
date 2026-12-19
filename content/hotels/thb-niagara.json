@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:thb niagara",
+ "slug": "thb-niagara",
+ "name": "Thb Niagara",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Playa de Palma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/playa-de-palma/thb-niagara/1ca0d024779fde7fae12c.jpg",
+ "city": "Playa de Palma",
+ "intro": [
+  "Thb Niagara to 4-gwiazdkowy hotel położony w miejscowości Playa de Palma na Majorce. Obiekt znajduje się w dzielnicy Les Meravelles, w sąsiedztwie znanych miejsc rozrywki takich jak Bierkönig czy Balneario 6.",
+  "Hotel ma charakter przeznaczony wyłącznie dla osób dorosłych i jest kierowany przede wszystkim do par oraz grup znajomych, którzy szukają bliskości plaży oraz lokalnego życia nocnego i imprez."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy ulicy Padre Bartolomé Salvà w Playa de Palma, około 6 km od lotniska w Palma de Mallorca oraz 10-12 km od ścisłego centrum Palmy. Obiekt dzieli odległość około 200 metrów od rozległej, piaszczystej plaży Bahía de Palma z łagodnym wejściem do wody. Plaża jest publiczna, a leżaki i parasole są na niej płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 142 pokoje jedno- i dwuosobowe o powierzchni około 18 m², które przeszły renowację. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor LCD, sejf, czajnik oraz balkon lub taras z widokiem na basen lub ulicę."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna serwująca śniadania w formie bufetu oraz bar przy basenie. W ofercie biur podróży dostępne są najczęściej opcje bez wyżywienia lub ze śniadaniami, a obiekt nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na zewnątrz znajduje się jeden basen sezonowy otoczony strefą solarium z leżakami i łóżkami. Hotel nie posiada krytego basenu, zjeżdżalni, aquaparku ani animacji, a rozrywka skupia się wokół zewnętrznej infrastruktury turystycznej."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i klubów",
+  "Nowoczesny wystrój po renowacji",
+  "Smaczne śniadania i czystość w obiekcie",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Hałas w nocy z okolicznych pubów i ulicy imprezowej",
+  "Brak klasycznej formuły All Inclusive",
+  "Płatne leżaki i parasole na plaży",
+  "Brak spa, siłowni i basenu krytego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się około 200 metrów od publicznej, piaszczystej plaży Bahía de Palma."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od lotniska w Palma de Mallorca wynosi około 6 km."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla dzieci?",
+   "a": "Nie, hotel funkcjonuje w formule Adults Only i jest przeznaczony wyłącznie dla osób dorosłych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy w hotelu działa aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji jest jeden basen zewnętrzny."
+  }
+ ],
+ "address": "Calle Padre Bartolomé Salvà 5, 07610 Playa de Palma",
+ "adultsOnly": true,
+ "airportKm": 6,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Solarium",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Les Meravelles",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 11,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "znajomi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe standardowe",
+  "pokoje dwuosobowe standardowe"
+ ],
+ "rooms": 142,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5165,
+  "lon": 2.7485,
+  "src": "web"
+ },
+ "sources": [
+  "thbhotels.com",
+  "expedia.com",
+  "kayak.ie",
+  "travelyalla.com",
+  "hoteles.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-19"
+}

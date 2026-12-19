@@ -1,0 +1,122 @@
+{
+ "id": "x:grecja:georgalas sun beach resort",
+ "slug": "georgalas-sun-beach-resort",
+ "name": "Georgalas Sun Beach Resort",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/nea-kallikratia/georgalas-sun-beach-resort/791167112611060_small-244.jpg",
+ "city": "Nea Kallikratia",
+ "intro": [
+  "Georgalas Sun Beach Resort to kameralny hotel położony w Grecji na regionie Chalkidiki, w miejscowości Nea Kallikratia w dzielnicy Geoponika. Obiekt usytuowany jest bezpośrednio przy piaszczystej plaży i oferuje spokojną, rodzinną atmosferę w otoczeniu ogrodów.",
+  "Hotel jest polecany głównie dla par oraz osób poszukujących wypoczynku z dala od zgiełku. Obiekt posiada 18 pokoi w budynku głównym oraz dodatkowe budynki i apartamenty aneksowe."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy publicznej, piaszczystej plaży Geoponika Beach z łagodnym wejściem do wody, na której dostępny jest serwis plażowy. Odległość od międzynarodowego lotniska w Salonikach wynosi około 30 do 34 kilometrów. Do centrum miasteczka Nea Kallikratia oraz lokalnych tawern jest około 3,5 do 4 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, trzykondygnacyjne i suity oraz apartamenty rodzinne zlokalizowane w budynku głównym oraz w budynkach aneksowych. Standardowe wyposażenie obejmuje klimatyzację, balkon z widokiem na morze lub ogród, lodówkę oraz telewizor Smart TV."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja oraz kawiarnia i bar na plaży, które są czynne przez cały dzień. W ofercie znajdują się między innymi śniadania. Hotel nie prowadzi klasycznego, masowego pakietu All Inclusive znanego z dużych resortów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt dysponuje zewnętrznym basenem zlokalizowanym w części z domkami i apartamentami aneksowymi. Basen nie jest podgrzewany, a w hotelu nie ma aquaparku ani krytego basenu. Goście mogą korzystać z bezpłatnego internetu Wi-Fi na terenie całego obiektu."
+  }
+ ],
+ "pros": [
+  "Bezpośrednia lokalizacja przy piaszczystej plaży",
+  "Kameralna i rodzinna atmosfera",
+  "Pomocna obsługa i czystość w obiekcie",
+  "Piękne widoki na morze lub ogród z pokoi"
+ ],
+ "cons": [
+  "Oddalenie od centrum miasteczka wymagające dojazdu",
+  "Skromniejsza infrastruktura rekreacyjna",
+  "Brak bogatego zaplecza animacyjnego oraz spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy piaszczystej plaży Geoponika Beach."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Salonikach wynosi około 30-34 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje spokojną atmosferę, ale nie posiada rozbudowanego mini klubu ani animacji dla dzieci."
+  }
+ ],
+ "address": "Geoponika Beach, 63080 Nea Kallikratia, Chalkidiki",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Lotnisko w Salonikach",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar na plaży",
+  "Basen zewnętrzny",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Geoponika",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 3.7,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2002,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "pokoje trzykondygnacyjne",
+  "suity",
+  "apartamenty rodzinne"
+ ],
+ "rooms": 18,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.2992158,
+  "lon": 23.1028662,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelgeorgalas.gr",
+  "reserve-online.net",
+  "booking.com",
+  "google.gr",
+  "reserving.com",
+  "hotels.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-19"
+}

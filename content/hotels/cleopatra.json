@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:cleopatra",
+ "slug": "cleopatra",
+ "name": "Cleopatra",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/cleopatra/63d3449de4d5708602382.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Hotel Cleopatra to czterogwiazdkowy obiekt położony w ścisłym centrum handlowo-rozrywkowym miejscowości Lloret de Mar na hiszpańskim wybrzeżu Costa Brava. Architektura budynku oraz motyw przewodni obiektu wyraźnie nawiązują do starożytnego Egiptu, nadając mu unikalny charakter.",
+  "Obiekt oferuje 135 pokoi usytuowanych w jednym budynku głównym. Jest to miejsce polecane przede wszystkim dla par oraz osób, które chcą połączyć wypoczynek z aktywnym korzystaniem z miejskich atrakcji, zakupami oraz życiem nocnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centralnej dzielnicy Lloret de Mar, około 31 km od lotniska w Gironie oraz około 116 km od lotniska w Barcelonie. Odległość do publicznej, piaszczystej plaży miejskiej Platja de Lloret wynosi około 350-600 metrów. Na plaży leżaki oraz parasole dostępne są za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje standardowe typu Twin lub Double oraz pokoje wyposażone w wannę z hydromasażem. Każde pomieszczenie posiada klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów, telewizor satelitarny, minibar, balkon oraz płatny sejf."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, bar przy basenie oraz kawiarnia. Goście mogą wybrać pobyt ze śniadaniami, śniadaniami z obiadokolacjami lub pełnym wyżywieniem. W niektórych ofertach napoje do obiadów i kolacji nie są wliczone w cenę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt dysponuje jednym odkrytym basenem, który w wyznaczonych okresach bywa podgrzewany. W strefie wellness znajduje się sauna fińska, aromatyczna łaźnia turecka oraz jacuzzi. Hotel nie posiada dużej siłowni, zjeżdżalni ani rozbudowanego aquaparku."
+  },
+  {
+   "title": "Dla dzieci i rozrywka",
+   "text": "Dla najmłodszych przygotowano mały plac zabaw. W salonie-barze organizowana jest okazjonalna muzyka na żywo oraz wieczorne animacje. Hotel nie jest obiektem przeznaczonym wyłącznie dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum i blisko plaży",
+  "Uprzejmy personel i czyste pokoje",
+  "Chwalona strefa spa z sauną i jacuzzi",
+  "Smaczne posiłki w formie bufetu"
+ ],
+ "cons": [
+  "Brak bezpłatnego parkingu przy hotelu",
+  "Płatne napoje do obiadów i kolacji w podstawowych wariantach",
+  "Mniejszy rozmiar basenu",
+  "Możliwy hałas z uwagi na centralne położenie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży miejskiej wynosi około 350-600 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliżej położone jest lotnisko Girona oddalone o około 31 km, natomiast lotnisko w Barcelonie znajduje się w odległości około 116 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, na terenie obiektu znajduje się jeden odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel nie jest przeznaczony wyłącznie dla dorosłych, a dla najmłodszych przygotowano mały plac zabaw."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "C/ Narcís Fors, 22, 17310 Lloret de Mar",
+ "adultsOnly": false,
+ "airportKm": 31,
+ "airportName": "Girona",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "sauna",
+  "jacuzzi",
+  "basen odkryty",
+  "restauracja",
+  "bar przy basenie",
+  "kawiarnia",
+  "placu zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "dzielnica centralna/handlowa",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające zwiedzania",
+  "życie nocne"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (Twin/Double) z klimatyzacją, łazienką, TV, minibarem, balkonem i sejfem",
+  "Pokoje z wanną z hydromasażem"
+ ],
+ "rooms": 135,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7015862,
+  "lon": 2.8472609,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels.com",
+  "onthebeach.ie",
+  "easemytrip.com",
+  "easyjet.com",
+  "hotelcleopatra.com",
+  "expedia.com",
+  "booking.com",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-19"
+}

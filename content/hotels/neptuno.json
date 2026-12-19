@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:neptuno",
+ "slug": "neptuno",
+ "name": "Neptuno",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Calella"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/calella/neptuno/a04e6b_imageconverter.jpg",
+ "city": "Calella",
+ "intro": [
+  "Hotel Neptuno to czterogwiazdkowy obiekt położony w sercu miejscowości Calella na hiszpańskim wybrzeżu Costa Brava. Znajduje się w centralnej części miasteczka, w bezpośrednim sąsiedztwie strefy handlowej oraz urokliwego parku Dalmau.",
+  "Obiekt ma charakter miejski i oferuje wygodną bazę wypadową dla par oraz rodzin z dziećmi. Dzięki bliskości plaży oraz miejskiej infrastruktury jest odpowiedni dla osób szukających aktywnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest usytuowany w ścisłym centrum Calelli, przy ulicy Carrer de Sant Josep. Odległość do szerokiej, piaszczystej plaży miejskiej wynosi około 250 do 300 metrów, co pozwala na dotarcie do niej w kilka minut spacerem. Plaża ma charakter publiczny, a leżaki oraz parasole są na niej płatne. Najbliższe porty lotnicze to Girona oddalona o około 42-44 km oraz Barcelona oddalona o 57-60 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się łącznie od 109 do 119 pokoi zlokalizowanych w jednym głównym budynku. Do dyspozycji gości oddano pokoje typu Comfort, Superior, a także pokoje rodzinne oraz suity junior. Każdy pokój posiada klimatyzację, telewizor satelitarny, sejf, minilodówkę, zestaw do parzenia kawy i herbaty, łazienkę z suszarką do włosów oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główny serwująca posiłki w formie bufetu opartego na kuchni śródziemnomorskiej. Goście mogą korzystać również z baru przekąskowego oraz baru przy basenie. W ofercie dostępne są różne warianty wyżywienia, od śniadań po pakiety z kilkoma posiłkami dziennie, przy czym obiekt nie funkcjonuje w typowej rozbudowanej formule All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są trzy baseny odkryte, w tym basen typu rooftop na dachu budynku, z którego roztacza się panoramiczny widok na okolice. W strefie wellness Shama Spa znajduje się sauna, łaźnia turecka, jacuzzi oraz gabinety masażu dostępne za dodatkową opłatą. Dla aktywnych przygotowano małą salę fitness oraz bezpłatną wypożyczalnię rowerów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik wodny oraz mini klub działający sezonowo. W wybrane dni dla dzieci organizowane są także animacje. Hotel akceptuje pobyt rodzin z dziećmi, a także zwierząt domowych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i centrum miasteczka",
+  "Basen na dachu z panoramicznym widokiem",
+  "Smaczne posiłki w formie bufetu",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Pokoje standardowe bywają stosunkowo niewielkie",
+  "Dodatkowo płatny dostęp do strefy spa",
+  "Brak typowej formuły All Inclusive",
+  "Plaża jest miejska i ogólnodostępna, leżaki są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 250 do 300 metrów, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku, do dyspozycji są trzy baseny odkryte, w tym jeden na dachu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezprzewodowy internet jest dostępny bezpłatnie na terenie całego hotelu."
+  },
+  {
+   "q": "Jakie lotniska znajdują się najbliżej hotelu?",
+   "a": "Najbliżej jest do lotniska Girona-Costa Brava (ok. 42-44 km) oraz do lotniska Barcelona-El Prat (ok. 57-60 km)."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi i oferuje dla nich brodzik, sezonowy mini klub oraz animacje."
+  }
+ ],
+ "address": "Carrer de Sant Josep 84, 08370 Calella, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 43,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i wellness",
+  "Siłownia",
+  "Wypożyczalnia rowerów",
+  "Basen na dachu",
+  "Zwierzęta akceptowane"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 2,
+ "beachDistanceM": 275,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "wypoczynek miejski"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Comfort",
+  "Pokoje Superior",
+  "Pokoje rodzinne",
+  "Suity junior"
+ ],
+ "rooms": 114,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.615411,
+  "lon": 2.6603476,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelneptuno.com",
+  "hotelscombined.com",
+  "priceline.com",
+  "thomascook.com",
+  "expedia.com",
+  "trip.com",
+  "google.com.gh",
+  "easemytrip.com"
+ ],
+ "updated": "2026-12-19"
+}

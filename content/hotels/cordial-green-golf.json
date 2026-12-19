@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:cordial green golf",
+ "slug": "cordial-green-golf",
+ "name": "Cordial Green Golf",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Maspalomas"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/maspalomas/cordial-green-golf/3b63559649cf44f2cb76d7b5e615c694_pool_5.jpeg",
+ "city": "Maspalomas",
+ "intro": [
+  "Hotel Cordial Green Golf położony jest w Maspalomas na Gran Canarii, w malowniczej dzielnicy Campo International. Kompleks składa się z dwukondygnacyjnych bungalowów w stylu duplex rozlokowanych w otoczeniu pola golfowego.",
+  "Obiektywnie rzecz biorąc, obiekt jest rekomendowany głównie dla rodzin z dziećmi oraz par poszukujących spokojnego wypoczynku. Dzięki aneksom kuchennym w pokojach dobrze sprawdza się przy wariantach z własnym wyżywieniem."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 3 km od piaszczystej, publicznej plaży w Maspalomas oraz rezerwatu wydmowego. Dla wygody gości ośrodek organizuje bezpłatny transport autobusem. Odległość do najbliższego lotniska wynosi około 33-34 km, a do centrum handlowego i sklepów jest około 1 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 266 bungalowów z jedną lub dwiema sypialniami. Każdy domowy domek posiada salon z rozkładaną sofą, w pełni wyposażony aneks kuchenny, łazienkę, telewizję satelitarną oraz taras z ogródkiem. Pokoje typu Superior posiadają dodatkowo klimatyzację."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ośrodka mieszczą się dwa duże baseny zewnętrzne, z których jeden jest podgrzewany w okresie zimowym. Hotel nie posiada tradycyjnego centrum SPA ani krytej siłowni, jednak w bezpośrednim sąsiedztwie zlokalizowane jest pole golfowe oraz korty tenisowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzielony brodzik zewnętrzny oraz plac zabaw. Dodatkowo organizowane są codzienne animacje dzienne i wieczorne oraz mini disco, które zapewniają rozrywkę dzieciom."
+  }
+ ],
+ "pros": [
+  "Zadbany i przestronny teren",
+  "Czyste baseny zewnętrzne",
+  "Dobra relacja jakości do ceny",
+  "Bezpłatny transport busem na plażę"
+ ],
+ "cons": [
+  "Brak bezpłatnej klimatyzacji w standardowych bungalowach",
+  "Odległość 3 km od plaży wymagająca dojazdu",
+  "Brak tradycyjnego SPA i pełnowymiarowej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża w Maspalomas znajduje się około 3 km od hotelu, ale obiekt zapewnia dla gości bezpłatny autobus."
+  },
+  {
+   "q": "Jak daleko jest od lotniska?",
+   "a": "Lotnisko Gran Canaria jest oddalone o około 33 do 34 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w ogólnodostępnych miejscach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin i oferuje brodzik, plac zabaw oraz mini disco."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "W faktach nie ma informacji o obecności aquaparku, hotel dysponuje dwoma dużymi basenami i brodzikiem."
+  }
+ ],
+ "address": "Avda. de TTOO Tjaereborg 2, 35100 Maspalomas",
+ "adultsOnly": false,
+ "airportKm": 33.5,
+ "airportName": "Lotnisko Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Bezpłatny bus na plażę",
+  "Aneks kuchenny w pokoju",
+  "Sejf płatny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Campo International / Campo de Golf",
+ "bars": 1,
+ "beachDistanceM": 3000,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "szukający spokoju"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Bungalow z 1 sypialnią z aneksem kuchennym i salonem",
+  "Bungalow z 2 sypialniami z aneksem kuchennym i salonem",
+  "Bungalow Superior z dodatkową klimatyzacją"
+ ],
+ "rooms": 266,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 36.5566487,
+  "lon": -4.6698407,
+  "src": "osm"
+ },
+ "sources": [
+  "grancanaria.com",
+  "mapcarta.com",
+  "trip.com",
+  "google.com",
+  "britishairways.com",
+  "onthebeach.co.uk",
+  "businesstravelnews.com",
+  "cordialresortholidays.com"
+ ],
+ "updated": "2026-12-19"
+}

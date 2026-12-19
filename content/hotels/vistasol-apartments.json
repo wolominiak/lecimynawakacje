@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:vistasol apartments",
+ "slug": "vistasol-apartments",
+ "name": "Vistasol Apartments",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Magalluf"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/magalluf/vistasol-apartments/apartamentos-vistasol.jpg",
+ "city": "Magalluf",
+ "intro": [
+  "Vistasol Apartments to trzykwiazdkowy obiekt położony w miejscowości Magalluf na Majorce. Hotel usytuowany jest na wzniesieniu, w ścisłym centrum życia rozrywkowego, na granicy z Palmanovą.",
+  "Obiektywnie rzecz biorąc, miejsce to sprawdzi się przede wszystkim dla par, grup znajomych oraz osób poszukujących rozrywkowego wypoczynku w pobliżu licznych klubów, sklepów i piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 350-500 metrów od publicznej, piaszczystej plaży w Magalluf. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej płatne. Obiekt leży na stromym wzgórzu, co może utrudniać podejście osobom o ograniczonej mobilności."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest 176 pokoi w jednym 9-piętrowym budynku. W ofercie znajdują się apartamenty z jedną sypialnią oraz wersje Superior z widokiem na morze, wyposażone w klimatyzację, aneks kuchenny oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden duży odkryty basen z tarasem słonecznym oraz kryty, podgrzewany basen w strefie spa. Hotel nie posiada zjeżdżalni, aquaparku ani dedykowanego mini klubu dla dzieci."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie działa restauracja bufetowa oferująca pokazy gotowania na żywo oraz bar przy basenie. Dostępne opcje wyżywienia to od bez wyżywienia po All Inclusive, zależnie od wybranej oferty."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko plaży i sklepów",
+  "Pokoje z dobrze wyposażonym aneksem kuchennym",
+  "Miły i pomocny personel",
+  "Ładne widoki z wyższych pięter"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu",
+  "Przestarzała infrastruktura niektórych wnętrz",
+  "Słabszy zasięg Wi-Fi w pokojach",
+  "Brak bezpłatnych leżaków na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się w odległości około 350-500 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość do lotniska Palma de Mallorca wynosi około 25-27 km, co zajmuje 20-25 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi, choć w pokojach mogą występować problemy z zasięgiem."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla najmłodszych, przez co jest polecany głównie parom i znajomym."
+  }
+ ],
+ "address": "Carrer Alta, 5, 07181 Calvià, Baleary",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Port lotniczny Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Basen kryty podgrzewany",
+  "Spa",
+  "Siłownia",
+  "Restauracja bufetowa",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Magalluf / Palmanova",
+ "bars": 1,
+ "beachDistanceM": 425,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "osoby szukające rozrywki"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1980,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2000,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty z jedną sypialnią",
+  "Apartamenty Superior z widokiem na morze"
+ ],
+ "rooms": 176,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5075,
+  "lon": 2.5353,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "thomascook.com",
+  "vistasolmallorca.com",
+  "guestreservations.com",
+  "majorca-mallorca.co.uk",
+  "lastminute.com",
+  "kayak.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-19"
+}

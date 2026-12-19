@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:sol mogan suites adult only",
+ "slug": "sol-mogan-suites-adult-only",
+ "name": "Sol Mogan Suites Adult Only",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Mogán"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/mogan/sol-mogan-suites-adult-only/afce813444b32f1cd72960a1e291ebfc_pool_4.JPG",
+ "city": "Mogan",
+ "intro": [
+  "Sol Mogan Suites Adult Only to kameralny aparthotel zlokalizowany w miejscowości Mogan na Gran Canarii w Hiszpanii. Obiekt rozlokowany jest na kilku poziomach i składa się z zaledwie 14 apartamentów oraz studiów otoczonych bujnym ogrodem.",
+  "Hotel przeznaczony jest wyłącznie dla osób dorosłych, co zapewnia spokojną atmosferę z dala od miejskiego zgiełku. To odpowiedni wybór dla par oraz podróżnych szukających relaksu w kameralnych warunkach."
+ ],
+ "sections": [
+  {
+   "title": "Polozenie i plaz",
+   "text": "Obiekt jest oddalony o około 3,5 do 4 kilometrów od publicznej, piaszczystej plaży Playa de Mogan oraz centrum portowego. Dojazd samochodem zajmuje około 6 minut, a spacer trwa w granicach 35 minut. Odległość od lotniska Gran Canaria wynosi około 42 kilometry, co przekłada się na 40-45 minut jazdy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu studio oraz apartamenty typu suite z balkonem lub tarasem. Każdy z nich wyposażony jest w klimatyzację, telewizor, łazienkę, pościel wysokiej jakości oraz praktyczny aneks kuchenny z lodówką i mikrofalówką."
+  },
+  {
+   "title": "Wyzywienie",
+   "text": "Obiekt oferuje codzienne śniadania kontynentalne serwowane lub dostarczane na miejsce. W hotelu nie ma formuły All Inclusive, jednak dzięki aneksom kuchennym w pokojach goście mogą samodzielnie przygotowywać posiłki."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest całoroczny, podgrzewany basen zewnętrzny otoczony ogrodem. Na terenie obiektu działa również strefa spa z masażami, sauna oraz sala fitness. Dodatkowo goście mogą bezpłatnie wypożyczyć rowery."
+  }
+ ],
+ "pros": [
+  "Piekny i zadbany ogrod",
+  "Kameralna atmosfera i obiekt tylko dla doroslych",
+  "Caloroczny, podgrzewany basen",
+  "Darmowe wypozyczenie rowerow"
+ ],
+ "cons": [
+  "Oddalenie od plazy i centrum",
+  "Brak wlasnych miejsc parkingowych przy hotelu",
+  "Slaba slyszalnosc dziegow miedzy pokojami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plazy?",
+   "a": "Odleglosc od plazy Playa de Mogan wynosi ok. 3,5-4 km, co daje ok. 6 minut jazdy samochodem lub 35 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odleglosc od lotniska Gran Canaria wynosi ok. 42 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, jest to obiekt wylacznie dla doroslych (Adults Only), bez udogodnień i animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, w obiekcie nie ma aquaparku ani zjezdzalni."
+  },
+  {
+   "q": "Czy dostepne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  }
+ ],
+ "address": "Calle Antonito el Molinero 12, 35149 Mogan, Las Palmas",
+ "adultsOnly": true,
+ "airportKm": 42,
+ "airportName": "Gran Canaria",
+ "amenities": [
+  "Basen zewnetrzny",
+  "Podgrzewany basen",
+  "Spa",
+  "Sauna",
+  "Silownia",
+  "Wypozyczalnia rowerow",
+  "Wi-Fi",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Dolina Mogan / Puerto de Mogan",
+ "bars": null,
+ "beachDistanceM": 3750,
+ "beachType": "piaszczysta",
+ "centerKm": 3.75,
+ "goodFor": [
+  "pary",
+  "osoby szukajace spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Studio z balkonem lub tarasem i aneksem kuchennym",
+  "Apartament/suite z balkonem lub tarasem i aneksem kuchennym"
+ ],
+ "rooms": 14,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.876,
+  "lon": -15.766,
+  "src": "web"
+ },
+ "sources": [
+  "solmogansuites.com",
+  "almosafer.com",
+  "hotels.com",
+  "trivago.com",
+  "booking.com",
+  "youtube.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-19"
+}

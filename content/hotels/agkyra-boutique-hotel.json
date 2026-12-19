@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:agkyra boutique hotel",
+ "slug": "agkyra-boutique-hotel",
+ "name": "Agkyra Boutique Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Miasto Rodos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/rhodos/agkyra-boutique-hotel/6ecebd6b0579bbcf5e6e0.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Agkyra Boutique Hotel to kameralny, nowoczesny obiekt miejski położony w greckim mieście Rodos. Hotel oferuje 52 pokoje i charakteryzuje się minimalistycznym designem oraz spokojną atmosferą.",
+  "Obiekt jest dedykowany przede wszystkim dla par oraz osób szukających miejskiego wypoczynku, zwiedzania zabytków oraz bliskości lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w rejonie miasta Rodos, około 1,1 do 1,5 km od ścisłego centrum i starówki. Do najbliższej publicznej plaży Zefyros można dojść w około 16 minut spacerem (ok. 70-700 m w zależności od trasy), natomiast popularna plaża Elli oddalona jest o około 3,8 km. Odległość od międzynarodowego lotniska wynosi 13-15 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 52 pokoi w wersjach Double oraz Suites, w tym suity z dostępem do współdzielonego basenu. Wszystkie pomieszczenia są dźwiękoszczelne i wyposażone w klimatyzację, telewizor, sejf, minibar oraz zestaw do parzenia kawy i herbaty. Do dyspozycji gości jest także prywatna łazienka z prysznicem, suszarką, kosmetykami oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna lub a la carte oraz kawiarnia i bar. Obiekt nie posiada klasycznej oferty All Inclusive, a w standardowych ofertach dominują opcje ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen typu infinity. W obiekcie można skorzystać z zabiegów masażu i strefy wellness, natomiast brak tu rozbudowanej siłowni, zjeżdżalni, aquaparku oraz animacji."
+  }
+ ],
+ "pros": [
+  "Wysoka czystość i nowoczesny design",
+  "Bardzo miły i pomocny personel",
+  "Świetna lokalizacja blisko Starego Miasta",
+  "Smaczne posiłki i kameralna atmosfera"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia przy szerokiej plaży",
+  "Ograniczona infrastruktura typowa dla dużych resortów",
+  "Brak animacji, dużego terenu zielonego oraz rozrywek dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości od ok. 70 do 700 metrów od hotelu w zależności od trasy, a spacer do plaży Zefyros zajmuje około 16 minut."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Rodos wynosi około 13-15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni, aquaparku ani krytych basenów."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla dzieci, takich jak miniklub, animacje czy łóżeczka dziecięce w standardzie, dlatego preferowany jest przez dorosłych."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Str. Stratigou Zisi 76, 85100 Rodos",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Masaże i wellness",
+  "Klimatyzacja",
+  "Windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kallithea / centrum miasta",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1.3,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "wypoczynek miejski"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double (z widokiem na miasto lub basen)",
+  "Suites (w tym suity ze współdzielonym basenem)"
+ ],
+ "rooms": 52,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.43,
+  "lon": 28.22,
+  "src": "web"
+ },
+ "sources": [
+  "agkyrahotel.com",
+  "lastminute.com",
+  "booking.com",
+  "hotels.com",
+  "travelyalla.com",
+  "planetofhotels.com",
+  "onthebeach.co.uk",
+  "agoda.com"
+ ],
+ "updated": "2026-12-19"
+}

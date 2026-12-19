@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:hovima panorama",
+ "slug": "hovima-panorama",
+ "name": "Hovima Panorama",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/hovima-panorama/2170/anorama-piscina-_1_-244.jpg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Hovima Panorama to trzygwiazdkowy obiekt apartamentowy położony w hiszpańskiej miejscowości Costa Adeje na Teneryfie, a dokładnie w dzielnicy San Eugenio Bajo. Hotel oferuje spokojny wypoczynek i znajduje się zaledwie kilka minut spacerem od sklepów, centrów handlowych oraz mariny Puerto Colón.",
+  "Obiekt jest polecany dla par oraz osób szukających ekonomicznego zakwaterowania, które preferują samodzielne przygotowywanie posiłków. Hotel nie jest obiektem typu tylko dla dorosłych i sprawdzi się również u turystów nastawionych na zwiedzanie okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 400 do 600 metrów od publicznych, piaszczystych plaż takich jak Playa de la Pinta czy Playa del Bobo, które posiadają łagodne wejście do wody. Obiekt nie dysponuje własną, prywatną plażą, a leżaki i parasole na wybrzeżu są płatne. Najbliższy port lotniczy Teneryfa Południe oddalony jest o około 16 do 19 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Kompleks oferuje 174 jednostki mieszkalne w formie studiów oraz apartamentów z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z lodówką i podstawowymi przyborami, łazienkę z prysznicem lub wanno-prysznicem, telewizor z płaskim ekranem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz bar przy basenie. W zależności od wybranej oferty goście mogą skorzystać ze śniadań, obiadokolacji lub formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen ze strefą relaksacyjną, tarasem słonecznym oraz wydzieloną częścią dla dzieci. Hotel nie posiada zjeżdżalni, aquaparku, krytego basenu, profesjonalnej siłowni ani tradycyjnego centrum SPA. W ofercie znajdują się sporadyczne animacje dla dorosłych lub wieczorne występy."
+  }
+ ],
+ "pros": [
+  "Świetna i centralna lokalizacja blisko plaży oraz portu",
+  "Pokoje z aneksami kuchennymi",
+  "Pomocny personel i dbanie o czystość",
+  "Atrakcyjny stosunek jakości do ceny"
+ ],
+ "cons": [
+  "Skromne i nieco przestarzałe wyposażenie pokoi",
+  "Brak prywatnej plaży oraz opłaty za leżaki",
+  "Brak rozbudowanych atrakcji i mini klubu dla dzieci",
+  "Brak tradycyjnego SPA i profesjonalnej siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 400-600 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy Teneryfa Południe jest oddalony o około 16-19 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne w wyznaczonych ogólnodostępnych miejscach hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel oferuje brodzik dla dzieci, jednak brak tu rozbudowanego mini klubu czy wielu atrakcji dla najmłodszych."
+  }
+ ],
+ "address": "Calle Gran Bretaña 8, 38660 Costa Adeje",
+ "adultsOnly": false,
+ "airportKm": 17.5,
+ "airportName": "Port lotniczy Teneryfa Południe",
+ "amenities": [
+  "basen odkryty",
+  "restauracja bufetowa",
+  "bar przy basenie",
+  "balkon lub taras",
+  "aneks kuchenny",
+  "klimatyzacja",
+  "WiFi w miejscach publicznych"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "San Eugenio Bajo",
+ "bars": 1,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "turyści nastawieni na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studia z klimatyzacją, aneksem kuchennym i łazienką",
+  "Apartamenty z jedną sypialnią, aneksem kuchennym i balkonem"
+ ],
+ "rooms": 174,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.067,
+  "lon": -16.738,
+  "src": "web"
+ },
+ "sources": [
+  "hovimapanorama.com",
+  "yandex.com",
+  "guestreservations.com",
+  "agoda.com",
+  "trip.com",
+  "hrs.com",
+  "oyster.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-19"
+}

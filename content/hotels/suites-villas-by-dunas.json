@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:suites and villas by dunas",
+ "slug": "suites-villas-by-dunas",
+ "name": "Suites & Villas By Dunas",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Maspalomas"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/maspalomas/suites-a-villas-by-dunas-pl-maspalomas-6/_dunas_suites_villas4-244.jpg",
+ "city": "Maspalomas",
+ "intro": [
+  "Hotel Suites & Villas By Dunas to czterogwiazdkowy obiekt położony w Maspalomas na Gran Canarii w Hiszpanii. Rozległy kompleks zajmuje powierzchnię ponad 124 000 metrów kwadratowych i składa się z parterowych oraz piętrowych bungalowów otoczonych bujnymi ogrodami.",
+  "Obiekt jest doskonałym wyborem zarówno dla rodzin z dziećmi, jak i dla par poszukujących spokojnego wypoczynku w urokliwej scenerii. Hotel oferuje wygodne formuły wyżywienia, bezpłatny transport na pobliską plażę oraz rozbudowaną infrastrukturę rekreacyjną."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Campo Internacional w Maspalomas, około 1,5 do 2 kilometrów od szerokiej, piaszczystej plaży przy rezerwacie wydm. Plaża jest ogólnodostępna, a leżaki i parasole są na niej płatne. Z myślą o gościach hotel zapewnia bezpłatny bus kursujący na plażę. Odległość do najbliższego portu lotniczego wynosi około 30-35 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 233 jednostkami mieszkalnymi w formie suit i willi z jedną lub dwiema sypialniami. Pokoje wyposażone są w klimatyzację, telewizję satelitarną, telefon, łazienkę z suszarką do włosów oraz prywatny taras. Korzystanie z sejfu oraz minibaru wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 odkryte baseny główne, które w sezonie zimowym są podgrzewane. Na terenie obiektu nie ma zjeżdżalni ani aquaparku. Goście mogą korzystać ze strefy spa i wellness z sauną, hammamem i masażami, a także z siłowni, tenisa stołowego, petanki i możliwości wypożyczenia rowerów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest dobrze przygotowany na pobyt najmłodszych gości. Na terenie kompleksu znajdują się brodziki dla dzieci, mini klub oraz placówka zapewniająca dzienne i wieczorne animacje wraz z minidisco."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Hotelowa restauracja główna serwuje posiłki w formie bufetu z towarzyszącymi wieczorami tematycznymi. Na terenie obiektu działają także bary przy basenie i w lobby. Formuła All Inclusive obejmuje śniadania, obiady, kolacje, przekąski, lody oraz wybrane lokalne napoje."
+  }
+ ],
+ "pros": [
+  "Urokliwy kompleks w formie domków pośród ogrodów",
+  "Bezpłatny transport busur na plażę",
+  "Smaczne posiłki i urozmaicone wieczory tematyczne",
+  "Bogate zaplecze dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Duża odległość spacerem od samej plaży",
+  "Miejscami widoczne ślady upływu czasu w pokojach",
+  "Dodatkowo płatny sejf oraz minibar w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,5-2 km od hotelu, jednak obiekt zapewnia dla gości bezpłatny transport busem."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku, ale są 3 odkryte baseny główne i brodziki dla dzieci."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z portu lotniczego Gran Canaria do hotelu wynosi około 30-35 km."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe WiFi?",
+   "a": "Tak, WiFi jest dostępne bezpłatnie na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodziki, mini klub, animacje oraz minidisco, dzięki czemu jest bardzo dobrze przystosowany dla rodzin z dziećmi."
+  }
+ ],
+ "address": "Avda. T.O. Sunair s/n, 35100 Maspalomas",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny podgrzewane",
+  "Spa i wellness",
+  "Siłownia",
+  "Mini klub",
+  "Animacje",
+  "Restauracja bufetowa",
+  "Bary",
+  "Bezpłatny bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Campo Internacional",
+ "bars": 2,
+ "beachDistanceM": 1750,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1990,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2019,
+ "restaurants": 1,
+ "roomTypes": [
+  "Suity z jedną lub dwiema sypialniami z klimatyzacją, TV, łazienką i tarasem",
+  "Wille z jedną lub dwiema sypialniami z klimatyzacją, TV, łazienką i tarasem"
+ ],
+ "rooms": 233,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.748,
+  "lon": -15.578,
+  "src": "web"
+ },
+ "sources": [
+  "grancanaria.com",
+  "travelyalla.com",
+  "thomascook.com",
+  "mapcarta.com",
+  "billabook.com",
+  "firstchoice.co.uk",
+  "onthebeach.ie",
+  "coral.ge"
+ ],
+ "updated": "2026-12-19"
+}

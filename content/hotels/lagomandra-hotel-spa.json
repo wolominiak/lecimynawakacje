@@ -1,0 +1,132 @@
+{
+ "id": 32403,
+ "slug": "lagomandra-hotel-spa",
+ "name": "Lagomandra Hotel & Spa",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Chalkidiki",
+  "Neos Marmaras"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/lagomandra-hotel-spa-basen-826173467-570-428.jpg",
+ "city": "Neos Marmaras",
+ "intro": [
+  "Lagomandra Hotel & Spa to czterogwiazdkowy obiekt położony w Grecji, na malowniczym półwyspie Sithonia w regionie Chalkidiki. Hotel znajduje się u stóp góry Itamos, w otoczeniu ogrodów, drzew piniowych oraz oliwnych, oferując spokojny wypoczynek z dala od miejskiego zgiełku.",
+  "Obiekt jest rekomendowany przede wszystkim dla rodzin z dziećmi oraz par szukających relaksu w otoczeniu przyrody. Składa się z budynków o niskiej zabudowie i zapewnia odpowiednie warunki do komfortowego spędzenia urlopu na półwyspie Sithonia."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w regionie Lagomandra, około 6 km od centrum Neos Marmaras. Odległość od międzynarodowego lotniska w Salonikach wynosi około 95-100 km. Piaszczysta, publiczna plaża Lagomandra, wyróżniona Błękitną Flagą, znajduje się w odległości 150-250 metrów od obiektu i prowadzi do niej krótki spacer przez lokalną drogę oraz pas drzew piniowych. Leżaki i parasole na plaży są zazwyczaj płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Superior Double, Deluxe Double z widokiem na basen, ogród lub boczkiem na morze, a także Deluxe Family Rooms, Junior Suites oraz Suites. Wszystkie pokoje posiadają klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów. Wyposażenie obejmuje również telewizor, lodówkę, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni greckiej i międzynarodowej w formie bufetu, restauracja lub tawerna a la carte oraz bar przy basenie z przekąskami i napojami. W zależności od wybranej oferty dostępne jest wyżywienie ze śniadaniami i obiadokolacjami lub opcja All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen sezonowy ze słodką wodą oraz centrum wellness i SPA oferujące zabiegi, masaże i jacuzzi. Obiekt dysponuje również siłownią, a w pobliżu plaży dostępne są sporty wodne. Na terenie całego hotelu można bezpłatnie korzystać z sieci Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano wydzieloną sekcję basenową czyli brodzik, plac zabaw oraz miniklub przeznaczony dla dzieci w wieku 4-10 lat. W ofercie znajdują się także lekkie animacje i programy rozrywkowe."
+  }
+ ],
+ "pros": [
+  "Piaszczysta, zacieniona plaża z Błękitną Flagą w pobliżu",
+  "Smaczne posiłki i czystość w obiekcie",
+  "Malownicze otoczenie w piniowym lesie u stóp góry Itamos",
+  "Udogodnienia dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Pagórkowaty teren utrudniający poruszanie się",
+  "Leżaki i parasole na plaży są dodatkowo płatne",
+  "Odległość od większych miast wymagająca transportu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-250 metrów od hotelu, co oznacza kilkuminutowy spacer przez drogę i pas drzew piniowych."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Salonikach (SKG) wynosi około 95-100 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i oferuje brodzik, miniklub dla dzieci w wieku 4-10 lat, plac zabaw oraz lekkie animacje."
+  },
+  {
+   "q": "Czy w hotelu jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się SPA?",
+   "a": "Tak, na terenie obiektu działa centrum wellness i SPA (Elixir Spa) z ofertą zabiegów, masaży i jacuzzi."
+  }
+ ],
+ "address": "Lagomandra, Sithonia, Chalkidiki, 630 88, Grecja",
+ "adultsOnly": false,
+ "airportKm": 98,
+ "airportName": "Lotnisko Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "SPA",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie",
+  "Plac zabaw",
+  "Miniklub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Lagomandra",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 6,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior Double",
+  "Deluxe Double (widok na basen, ogród lub boczny na morze)",
+  "Deluxe Family Rooms",
+  "Junior Suites",
+  "Suites"
+ ],
+ "rooms": 120,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.1368976,
+  "lon": 23.7487174,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "lagomandra.gr",
+  "kayak.com",
+  "santorinisecrets.com",
+  "booking.com",
+  "expedia.com",
+  "thomascook.com",
+  "lagomandra-amea.gr"
+ ],
+ "updated": "2026-12-19"
+}

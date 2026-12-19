@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:valle mar",
+ "slug": "valle-mar",
+ "name": "Valle Mar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/puerto-de-la-cruz/valle-mar-pl/8585/ffbf2da4b02dc4ccc72d3c81a4446d8a_1-244.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Valle Mar to czterogwiazdkowy obiekt położony w ścisłym centrum turystycznym miejscowości Puerto de la Cruz na Teneryfie. Znajduje się tuż przy nadmorskiej promenadzie oraz słynnym kompleksie basenów z wodą morską Lago Martiánez.",
+  "Obiekt sprawdzi się przede wszystkim dla par oraz dorosłych podróżnych, którzy szukają wypoczynku blisko miejskich atrakcji. Hotel mieści się w jednym budynku głównym i oferuje widoki na ocean lub ogród."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum Puerto de la Cruz, około 20-25 km od lotniska Teneryfa Północ. Najbliższe publiczne plaże, w tym plaża San Telmo z czarnym wulkanicznym piaskiem lub kamieniste, oddalone są o 100-300 metrów. Obiekt nie dysponuje własną, prywatną plażą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen zlokalizowany na dachu, który jest panoramiczny i podgrzewany. Na tarasie słonecznym znajduje się również jacuzzi. Hotel nie posiada zjeżdżalni, aquaparku ani dedykowanej strefy dla dzieci, a w ofercie rozrywkowej pojawia się muzyka na żywo lub wieczory tematyczne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz restauracja a la carte lub kawiarnia i bar przy basenie. Dostępne pakiety żywieniowe to zazwyczaj śniadania lub śniadania z obiadokolacją, bez standardowej formuły All Inclusive."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Budynek mieści około 153-171 pokoi z widokiem na ocean lub ogród. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon, telewizor satelitarny oraz minibar, a w łazience znajduje się suszarka do włosów i bidet."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja tuż przy promenadzie i Lago Martiánez",
+  "Basen na dachu z panoramicznym widokiem na ocean",
+  "Wysoka jakość posiłków i czystość w obiekcie",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak własnego terenu zielonego lub ogrodu wokół budynku",
+  "Położenie przy ruchliwej strefie turystycznej",
+  "Brak prywatnej plaży hotelowej",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższe publiczne plaże znajdują się w odległości około 100-300 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od lotniska Teneryfa Północ wynosi około 20-25 km, a transfer zajmuje 15-25 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji jest jeden basen na dachu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani placu zabaw, dlatego jest polecany głównie dla par i dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Avenida de Colón, 4, 38400 Puerto de la Cruz, Teneryfa, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Teneryfa Północ",
+ "amenities": [
+  "Basen na dachu",
+  "Jacuzzi",
+  "Wi-Fi",
+  "Restauracja",
+  "Bar przy basenie",
+  "Bilard"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "centrum turystyczne",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje z widokiem na ocean lub ogród wyposażone w klimatyzację, balkon, telewizor, minibar oraz łazienkę z suszarką i bidetem."
+ ],
+ "rooms": 162,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.417904,
+  "lon": -16.5442234,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelvallemar.com",
+  "easemytrip.com",
+  "booking.com",
+  "hotelsinpuertodelacruz.com",
+  "thomascook.com",
+  "amimir.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-19"
+}

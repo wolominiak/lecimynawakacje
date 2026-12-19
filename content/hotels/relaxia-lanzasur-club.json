@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:relaxia lanzasur club",
+ "slug": "relaxia-lanzasur-club",
+ "name": "Relaxia Lanzasur Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Playa Blanca"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/playa-blanca/relaxia-lanzasur-club-pl/62832ed8c8d3c730822d2.jpg",
+ "city": "Playa Blanca",
+ "intro": [
+  "Relaxia Lanzasur Club to rozłożysty kompleks o charakterze niskiej zabudowy bungalowowej, otoczony ogrodami w południowej części wyspy Lanzarote. Hotel leży w miejscowości Playa Blanca, niedaleko znanej plaży Playa Flamingo.",
+  "Obiekt jest nastawiony głównie na rodziny z dziećmi oraz pary szukające spokojniejszego wypoczynku. Dzięki bogatej infrastrukturze wodnej i sąsiedztvu parku wodnego zapewnia atrakcje dla każdego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 150 do 200 metrów od publicznej, piaszczystej plaży Playa Flamingo, do której można dojść w około 8 minut spacerem. Plaża posiada łagodne wejście do wody, a leżaki, parasole i ręczniki są dodatkowo płatne. Odległość do centrum Playa Blanca wynosi około 1,5 do 2 km."
+  },
+  {
+   "title": "Baseny i park wodny",
+   "text": "Na terenie obiektu mieszczą się baseny zewnętrzne dla dorosłych, w tym jeden podgrzewany zimą, oraz brodzik dla dzieci. Największą atrakcją jest bezpłatny i nielimitowany wstęp do sąsiadującego Aqualava Waterpark, oferującego zjeżdżalnie oraz leniwą rzekę."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje ponad 200 apartamentami typu bungalow. Każdy pokój posiada jedną sypialnię, salonik z rozkładaną sofą, telewizor satelitarny, płatny sejf, aneks kuchenny z lodówką, mikrofalówką i czajnikiem oraz łazienkę i prywatne patio."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Restauracja główna serwuje posiłki w formie bufetu oraz organizuje wieczory tematyczne. Formuła All Inclusive obejmuje śniadania, obiady, kolacje oraz lokalne napoje bezalkoholowe i wybrane alkohole serwowane w barze przy basenie i barze w lobby."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik, plac zabaw, pokój gier oraz mini klub. W obiekcie prowadzony jest dzienny i wieczorny program animacyjny dedykowany dla całej rodziny."
+  }
+ ],
+ "pros": [
+  "Nielimitowany wstęp do parku wodnego Aqualava w cenie",
+  "Wygodne domki bungalow z aneksami kuchennymi",
+  "Bliskość ładnej plaży Playa Flamingo",
+  "Dobre warunki dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Starsza infrastruktura wymagająca gdzieniegdzie odświeżenia",
+  "Dodatkowa opłata za korzystanie z sejfu",
+  "Płatne leżaki i parasole na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Playa Flamingo oddalona jest o około 150-200 metrów, co stanowi około 8 minut spacerem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, goście mają w cenie nielimitowany wstęp do sąsiadującego Aqualava Waterpark."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z portu lotniczego Lanzarote (ACE) do hotelu wynosi około 31-33 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest nastawiony głównie na rodziny z dziećmi i oferuje m.in. brodzik, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy dostępne jest Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie obiektu."
+  }
+ ],
+ "address": "Calle Gran Canaria 26, 35580 Playa Blanca, Lanzarote, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "Lanzarote",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "sauna",
+  "spa",
+  "kort tenisowy",
+  "minigolf",
+  "sklep"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Playa Flamingo",
+ "bars": 2,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "bungalow z jedną sypialnią, salonikiem z sofą, aneksem kuchennym i tarasem"
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.8614207,
+  "lon": -13.8434646,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "wanderlog.com",
+  "trip.com",
+  "google.com",
+  "google.es",
+  "sunshine.co.uk",
+  "guestreservations.com",
+  "relaxia.net"
+ ],
+ "updated": "2026-12-19"
+}

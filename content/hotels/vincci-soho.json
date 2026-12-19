@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:vincci soho",
+ "slug": "vincci-soho",
+ "name": "Vincci Soho",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Madryt i okolice",
+  "Madryt"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/madrid/madrid/vincci-soho/2849/31de46d904a67c16638a0-244.jpg",
+ "city": "Madryt",
+ "intro": [
+  "Vincci Soho to czterogwiazdkowy hotel zlokalizowany w samym historycznym centrum Madrytu, w malowniczej dzielnicy Barrio de las Letras. Obiekt mieści się w pięciu połączonych ze sobą zabytkowych budynkach objętych ochroną konserwatorską, które zachwycają swoim klimatem i posiadają urokliwe wewnętrzne patio.",
+  "Hotel jest polecany przede wszystkim parom, turystom nastawionym na zwiedzanie miasta oraz gościom podróżującym służbowo. Doskonała lokalizacja ułatwia piesze dotarcie do najważniejszych muzeów i atrakcji stolicy Hiszpanii."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Madrytu, przy ulicy Calle del Prado, 18, w dzielnicy Cortes (Barrio de las Letras). W pobliżu obiektu zlokalizowane są główne muzea miasta, takie jak Muzeum Prado oraz Thyssen-Bornemisza, a także plac Puerta del Sol. Odległość do najbliższego portu lotniczego Madryt-Barajas wynosi około 13-15 kilometrów od centrum."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt dysponuje łącznie 169 pokojami rozmieszczonymi w pięciu historycznych budynkach. W ofercie znajdują się pokoje typu Vincci Room, pokoje Superior (w tym z widokiem na dziedziniec lub balkonem) oraz suity Deluxe, z których wybrane posiadają prywatny taras. Standardowe wyposażenie obejmuje klimatyzację, ogrzewanie, telewizor z płaskim ekranem, minibar, sejf oraz łazienkę z prysznicem lub wanną i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni śródziemnomorskiej oraz lokalne tapas, a także bar typu lounge. Codziennie rano serwowane są śniadania w formie bufetu, które są płatne dodatkowo. Hotel nie posiada oferty typu all inclusive."
+  },
+  {
+   "title": "Usługi i rekreacja",
+   "text": "W całym obiekcie goście mogą korzystać z bezpłatnego i stabilnego dostępu do sieci Wi-Fi. Hotel nie posiada na swoim terenie basenu, siłowni ani centrum spa. Obiekt nie jest hotelem przeznaczonym wyłącznie dla dorosłych."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w ścisłym centrum Madrytu",
+  "Bliskość głównych muzeów oraz placu Puerta del Sol",
+  "Czystość i pomocny personel",
+  "Klimatyczny budynek z wewnętrznym patio"
+ ],
+ "cons": [
+  "Brak basenu, siłowni oraz centrum spa",
+  "Możliwość wystąpienia hałasu w pokojach od strony ulicy",
+  "Śniadania płatne dodatkowo"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Madryt-Barajas znajduje się około 13-15 km od centrum miasta, w którym położony jest hotel."
+  },
+  {
+   "q": "Czy w hotelu jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  },
+  {
+   "q": "Czy hotel posiada basen lub aquapark?",
+   "a": "Nie, na terenie hotelu nie ma basenu ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt oferuje wyżywienie all inclusive?",
+   "a": "Nie, hotel nie posiada formuły all inclusive. Dostępna jest restauracja, bar oraz śniadania w formie bufetu płatne dodatkowo."
+  }
+ ],
+ "address": "Calle del Prado, 18, 28014 Madryt, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Port lotniczy Madryt-Barajas",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja",
+  "Bar/lounge",
+  "Wewnętrzne patio",
+  "Winda",
+  "Całodobowa recepcja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Barrio de las Letras (Cortes)",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "podróżujący służbowo"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Vincci Room",
+  "Pokoje Superior (widok na dziedziniec lub z balkonem)",
+  "Pokoje i suity Deluxe (wybrane z prywatnym tarasem)"
+ ],
+ "rooms": 169,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.4148044,
+  "lon": -3.6983471,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "google.com.gh",
+  "trivago.com",
+  "mapy.com",
+  "vinccihoteles.com",
+  "vinccisoho.com",
+  "trip.com",
+  "easemytrip.com"
+ ],
+ "updated": "2026-12-19"
+}
