@@ -1,0 +1,130 @@
+{
+ "id": 267403,
+ "slug": "krabi-front-bay-resort",
+ "name": "Krabi Front Bay Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Krabi"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001785068-570-428.jpg",
+ "city": "Krabi",
+ "intro": [
+  "Krabi Front Bay Resort to czterogwiazdkowy hotel położony w Krabi Town w Tajlandii, na południowym krańcu miasta w pobliżu ujścia rzeki Krabi do Morza Andamańskiego. Obiekt charakteryzuje się spokojną atmosferą i profilem w pełni przyjaznym społeczności muzułmańskiej, co oznacza brak alkoholu oraz dań wieprzowych na terenie całego obiektu.",
+  "Hotel oferuje 82 pokoje i stanowi doskonałą bazę wypadową dla par oraz rodzin z dziećmi, które poszukują kameralnego miejsca blisko lokalnych atrakcji, a zarazem z dala od zgiełku głównych kurortów. Obiekt zapewnia wygodne warunki do wypoczynku i zwiedzania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Krabi Town przy estuarium rzeki i parku Thara, około 5 minut jazdy od centrum miasta. Obiekt nie leży bezpośrednio przy plaży i nie dysponuje własnym terenem plażowym. Do popularnych plaż, takich jak Ao Nang Beach, trzeba dojechać samochodem w około 30 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 82 pokoi w wersjach takich jak Deluxe oraz Premier, z których część oferuje widok na rzekę. Każde pomieszczenie jest klimatyzowane i wyposażone w telewizor, balkon, czajnik elektryczny, lodówkę oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja posiadająca certyfikat halal, która serwuje potrawy kuchni tajskiej oraz międzynarodowej. Do dyspozycji gości jest również bar przy basenie. Hotel ma charakter bezalkoholowy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z odkrytego basenu zewnętrznego oraz wanny z hydromasażem. Dla utrzymania kondycji przygotowano centrum fitness, czyli siłownię. W miejscach publicznych dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i nie jest hotelem tylko dla dorosłych. Najmłodsi goście mogą korzystać z dedykowanego basenu dla dzieci. Na terenie resortu nie ma jednak aquaparku ani zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Czyste i przestronne pokoje",
+  "Miła i pomocna obsługa",
+  "Cicha i spokojna okolica",
+  "Certyfikowana kuchnia halal"
+ ],
+ "cons": [
+  "Duża odległość od głównych plaż turystycznych takich jak Ao Nang",
+  "Brak alkoholu na terenie całego obiektu",
+  "Brak własnej plaży przy hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel nie posiada własnej plaży i nie leży przy morzu. Do popularnej plaży Ao Nang Beach trzeba dojechać samochodem w około 30 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Lotnisko w Krabi oddalone jest od obiektu o około 9-10 km, co stanowi około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu znajduje się odkryty basen oraz basen dla dzieci, ale brak tam zjeżdżalni i aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, obiekt jest przyjazny rodzinom i posiada basen dla dzieci, choć nie jest to typowy hotel nastawiony na intensywne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu można kupić alkohol?",
+   "a": "Nie, obiekt ma charakter bezalkoholowy i w pełni przyjazny społeczności muzułmańskiej (brak alkoholu oraz wieprzowiny)."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach publicznych hotelu."
+  }
+ ],
+ "address": "140/1 M.7 T.Saithai A.Muang Krabi",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Lotnisko w Krabi (KBV)",
+ "amenities": [
+  "basen odkryty",
+  "basen dla dzieci",
+  "siłownia",
+  "wanna z hydromasażem",
+  "restauracja halal",
+  "bar przy basenie",
+  "Wi-Fi"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Krabi Town",
+ "bars": 1,
+ "beachDistanceM": 15000,
+ "beachType": "brak własnej plaży",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "podróżnicy szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe",
+  "Premier (część z widokiem na rzekę)"
+ ],
+ "rooms": 82,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0480449,
+  "lon": 98.9151027,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "gites.fr",
+  "skyscanner.com",
+  "rimigo.com",
+  "krabifrontbayresort.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-19"
+}

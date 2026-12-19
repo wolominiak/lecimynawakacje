@@ -1,0 +1,127 @@
+{
+ "id": 35423,
+ "slug": "country-inn",
+ "name": "Country Inn",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Chalkidiki",
+  "Kalithea"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/country-inn-basen-teren-hotelu-obiekt-1813399379-570-428.jpg",
+ "city": "Kalithea",
+ "intro": [
+  "Country Inn to kameralny hotel o tradycyjnej zabudowie, zlokalizowany w miejscowości Kalithea na półwyspie Chalkidiki w Grecji. Obiekt leży niedaleko Zatoki Toroneos i oferuje gościom spokojną atmosferę z dala od wielkich kurortów.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób, które szukają ciszy, miłej obsługi i pięknych widoków. Bliskość centrum miejscowości oraz komfortowe warunki sprawiają, że to dobre miejsce na relaksujący wyjazd."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1 km od centrum miejscowości Kalithea. Do najbliższej piaszczystej plaży z łagodnym wejściem do wody można dojść w około 6 minut, pokonując dystans 500-600 metrów. Plaża jest publiczna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest łącznie 18 pokoi o różnym typie, w tym pokoje dwuosobowe typu Double lub Twin, pokoje typu Loft, suity oraz pokoje typu Boheme. Każdy pokój wyposażony jest w klimatyzację, sejf, telewizor z płaskim ekranem, lodówkę lub minibar, czajnik elektryczny, suszarkę do włosów, łazienkę z prysznicem, zestaw kosmetyków, dźwiękoszczelne okna oraz balkon z widokiem na morze, ogród lub basen."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania w formie bufetu lub kontynentalne, a także bar lub salon wypoczynkowy. Hotel nie funkcjonuje w formule typowego All Inclusive znanego z dużych kurortów, a jego oferta opiera się głównie na śniadaniach lub wyżywieniu częściowym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się zewnętrzny basen typu infinity z tarasem słonecznym. Hotel oferuje płatne usługi masażu ciała, natomiast nie dysponuje podgrzewanymi basenami, krytymi basenami, aquaparkiem, zjeżdżalniami ani profesjonalną siłownią."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany głównie dla par oraz osób szukających kameralnej atmosfery blisko nadmorskiej miejscowości. Hotel nie jest przeznaczony wyłącznie dla dorosłych, jednak ze względu na brak animacji, mini klubu i strefy dla dzieci nie jest to typowy obiekt rodzinny."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i tylko 18 pokoi w obiekcie",
+  "Piękny widok na Zatokę Toroneos",
+  "Spokojna lokalizacja w pobliżu centrum Kalithea",
+  "Bezpłatne Wi-Fi w całym obiekcie",
+  "Zewnętrzny basen typu infinity z tarasem słonecznym"
+ ],
+ "cons": [
+  "Brak bezpośredniego położenia przy plaży",
+  "Plaża jest publiczna, a leżaki i parasole są płatne",
+  "Bardzo ograniczona dostępność pokoi z uwagi na kameralny charakter",
+  "Brak formuły All Inclusive, animacji oraz udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 500-600 metrów od hotelu, co stanowi około 6-minutowy spacer."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Saloniki-Macedonia (SKG), oddalony o około 77 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu, animacji ani placu zabaw, dlatego nie jest to typowy obiekt nastawiony na rodziny z dziećmi."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Kallithea Chalkidiki, 63077, Grecja",
+ "adultsOnly": false,
+ "airportKm": 77,
+ "airportName": "Port lotniczy Saloniki-Macedonia (SKG)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny infinity",
+  "Restauracja",
+  "Bar",
+  "Masaże",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra, Zatoka Toroneos",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające ciszy i spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double / Twin)",
+  "Pokoje typu Loft",
+  "Suity",
+  "Pokoje typu Boheme"
+ ],
+ "rooms": 18,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": -1.9242665,
+  "lon": 30.0961808,
+  "src": "osm"
+ },
+ "sources": [
+  "countryinn.gr",
+  "planetofhotels.com",
+  "thomascook.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-19"
+}

@@ -1,0 +1,128 @@
+{
+ "id": 28031,
+ "slug": "sandalay-resort",
+ "name": "Sandalay Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Chon Buri",
+  "Pattaya"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/sandalay-resort-basen-1806609011-570-428.jpg",
+ "city": "Pattaya",
+ "intro": [
+  "Sandalay Resort to trwgwiazdkowy hotel położony w Tajlandii, w miejscowości Pattaya w prowincji Chon Buri. Obiekt usytuowany jest przy ruchliwej ulicy nadmorskiej Beach Road, zaledwie kilkadziesiąt metrów od publicznej plaży.",
+  "Hotel oferuje kameralną atmosferę i stanowi dobrą bazę wypadową dla osób szukających niedrogiego noclegu blisko morza, sklepów oraz atrakcji i życia nocnego. Jest to obiekt odpowiedni zarówno dla par, jak i dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Północnej Pattayi, około 3 km na północ od ścisłego centrum miasta. Publiczna, piaszczysta plaża oddalona jest o zaledwie 50 metrów i dzieli ją od budynku jedynie ulica nadmorska Beach Road. Ręczniki plażowe dostępne są dla gości za opłatą."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są pokoje typu Superior, Deluxe oraz suity, w tym wybrane opcje z widokiem na miasto, morze lub prywatnym jacuzzi. Wszystkie pomieszczenia wyposażone są w klimatyzację, telewizor, łazienkę z prysznicem lub wanną, minibar, lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna The Redsteps serwująca dania kuchni lokalnej i międzynarodowej oraz bar. Standardowa oferta nie obejmuje formuły All Inclusive, a pobyty oferowane są najczęściej ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu zewnętrznego z wydzieloną częścią dla dzieci. W obiekcie dostępny jest punkt spa oferujący masaże oraz jacuzzi, natomiast brak tu klasycznej siłowni, zjeżdżalni, aquaparku oraz zorganizowanych animacji."
+  }
+ ],
+ "pros": [
+  "Doskonała i centralna lokalizacja tuż przy plaży",
+  "Bliskość sklepów oraz atrakcji turystycznych",
+  "Smaczne śniadania i miła obsługa",
+  "Darmowe Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Ruchliwa ulica przed hotelem",
+  "Starszy stan techniczny niektórych elementów infrastruktury",
+  "Ograniczone zaplecze rekreacyjne i brak siłowni",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 50 metrów od obiektu, po drugiej stronie ulicy Beach Road."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko U-Tapao oddalone jest o około 45-55 km, a port lotniczy Suvarnabhumi w Bangkoku o około 120 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel dysponuje jednym odkrytym basenem z brodzikiem dla dzieci, ale nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i posiada brodzik, jednak nie oferuje mini klubu ani zorganizowanych animacji."
+  }
+ ],
+ "address": "389 Moo 9, Beach Road, Nongprue, Banglamung, Chon Buri 20150",
+ "adultsOnly": false,
+ "airportKm": 50,
+ "airportName": "U-Tapao",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Jacuzzi",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Północna Pattaya",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "zwiedzanie",
+  "życie nocne"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2006,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Suity z widokiem na miasto lub morze",
+  "Suity z jacuzzi"
+ ],
+ "rooms": 82,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.946479,
+  "lon": 100.8854131,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "trip.com",
+  "makemytrip.global",
+  "coral.ge",
+  "booking.com",
+  "agoda.com",
+  "meetings-conventions.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-19"
+}

@@ -1,0 +1,130 @@
+{
+ "id": 42222,
+ "slug": "my-beach-resort",
+ "name": "My Beach Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket",
+  "Panwa Beach"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/my-beach-resort-basen-1467105505-570-428.jpg",
+ "city": "Phuket",
+ "intro": [
+  "My Beach Resort to pięciogwiazdkowy hotel położony w spokojnej okolicy Cape Panwa na wyspie Phuket w Tajlandii. Obiekt usytuowany jest bezpośrednio przy kameralnej plaży Khao Khad nad zatoką Ao Yon, z dala od głośnych kurortów zachodniego wybrzeża.",
+  "Hotel oferuje nowoczesny design oraz tarasową zabudowę na stoku wzgórza. Jest przeznaczony przede wszystkim dla par, dorosłych oraz wszystkich osób szukających ciszy, relaksu i ładnych widoków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy małej, piaszczystej plaży Khao Khad ze spokojną i płytką wodą. Plaża ma charakter publiczno-hotelowy, a goście mają do dyspozycji darmowe leżaki i ręczniki. W czasie odpływu dno staje się kamieniste, dlatego przydatne mogą być buty do wody. Odległość do międzynarodowego lotniska Phuket wynosi około 41-45 km, a do centrum Phuket Town jest około 10 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 77 pokojami o powierzchni od ok. 38 do 48 mkw, rozmieszczonymi na stoku wzgórza. Wśród typów pokoi znajdują się między innymi Deluxe, Family Deluxe, Pool View, Premier Pool Access, Premier Seaview, Premier Beachfront oraz Private Pool Beachfront. Standardowe wyposażenie obejmuje klimatyzację, balkon lub taras, telewizor, zestaw do parzenia kawy i herbaty, minibar, sejf, bezpłatne Wi-Fi oraz łazienkę. Wybrane pokoje posiadają prywatny basen typu plunge pool lub bezpośredni dostęp do basenu."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie ośrodka działa restauracja główna My Cafe, serwująca dania kuchni lokalnej i międzynarodowej, a także kawiarnia oraz dwa bary, w tym bar przy basenie i bar na dachu. W ofertach nie ma klasycznego, pełnego programu All Inclusive, a standardem są zazwyczaj opcje ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa zewnętrzne baseny typu infinity bez podgrzewania. Hotel nie posiada krytych basenów, zjeżdżalni ani aquaparku. Na terenie obiektu działa strefa spa oferująca masaże, siłownia oraz centrum fitness, a goście mogą bezpłatnie wypożyczyć kajaki i deski SUP."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki i ładne otoczenie",
+  "Kameralna i spokojna atmosfera",
+  "Nowoczesny design obiektu",
+  "Pomocny personel"
+ ],
+ "cons": [
+  "Strome podejścia na terenie hotelu ze względu na położenie na wzgórzu",
+  "Ograniczona możliwość pływania w czasie odpływu z uwagi na kamieniste dno",
+  "Duża odległość od głównych centrów rozrywki na wyspie",
+  "Brak klasycznego programu All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy plaży Khao Khad."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Phuket wynosi około 41-45 km, a czas dojazdu to około 45-66 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku. Do dyspozycji są jedynie dwa zewnętrzne baseny typu infinity."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie jest obiektem typu tylko dla dorosłych i przyjmuje rodziny, jednak nie posiada dedykowanego mini klubu ani animacji, preferując ciszę i spokój."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "105 Soi Ao-Yon Khaokhad, Wichit, Mueang Phuket District, Phuket 83000",
+ "adultsOnly": false,
+ "airportKm": 43,
+ "airportName": "Międzynarodowy Port Lotniczy Phuket",
+ "amenities": [
+  "Basen infinity",
+  "Spa",
+  "Siłownia",
+  "Bezpłatne kajaki i deski SUP",
+  "Wi-Fi",
+  "Parking"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Cape Panwa / Ao Yon",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 10,
+ "goodFor": [
+  "Pary",
+  "Osoby szukające spokoju",
+  "Rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2017,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe",
+  "Family Deluxe",
+  "Pool View",
+  "Premier Pool Access",
+  "Premier Seaview",
+  "Premier Beachfront",
+  "Private Pool Beachfront"
+ ],
+ "rooms": 77,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8159536,
+  "lon": 98.3861099,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "phuket101.net",
+  "mybeachphuket.com",
+  "trip.com",
+  "hotels.com",
+  "yandex.com",
+  "michelin.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-19"
+}

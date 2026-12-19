@@ -1,0 +1,134 @@
+{
+ "id": 8453,
+ "slug": "thai-garden",
+ "name": "Thai Garden",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Chon Buri",
+  "Pattaya"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/thai-garden-teren-hotelu-basen-1461894496-570-428.jpg",
+ "city": "Pattaya",
+ "intro": [
+  "Hotel Thai Garden leży w Tajlandii, w prowincji Chon Buri, w północnej części Pattayi przy North Pattaya Road. Obiekt składa się z niskich budynków w stylu tajskim otoczonych tropikalnym ogrodem.",
+  "Miejsce jest polecane głównie dla par oraz osób szukających spokojnego wypoczynku w pobliżu miejskiej infrastruktury. Hotel nie jest obiektem tylko dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 1-1,5 km od publicznej, piaszczystej plaży miejskiej Pattaya Beach. Droga na plażę zajmuje około 15-20 minut spacerem lub wymaga krótkiego dojazdu. Obiekt nie posiada prywatnej plaży, a leżaki i ręczniki są dostępne przy basenie na terenie hotelu. Najbliższe lotnisko U-Tapao znajduje się w odległości około 46-50 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe Twin i Double, apartamenty, suity oraz bungalowy. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty oraz sejf. Każdy pokój posiada także łazienkę z prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa główna restauracja Oasis, która serwuje dania kuchni lokalnej i międzynarodowej. Goście mogą również korzystać z baru przy basenie. W ofercie dominuje wyżywienie ze śniadaniami lub dwoma posiłkami, ponieważ hotel nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Główną atrakcją rekreacyjną jest jeden duży, centralny basen lagunowy z częścią jacuzzi, który jest odkryty i niepodgrzewany. Hotel nie posiada zjeżdżalni ani aquaparku. W ogrodzie dostępna jest strefa masażu tajskiego, natomiast zaplecze fitness ma ograniczony zakres i brak tu profesjonalnej siłowni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano plac zabaw. Obiekt nie posiada dedykowanego mini klubu dla dzieci ani rozbudowanego programu animacyjnego."
+  }
+ ],
+ "pros": [
+  "Zadbany i piękny tropikalny ogród",
+  "Duży, czysty basen lagunowy z jacuzzi",
+  "Bardzo miła i pomocna obsługa",
+  "Smaczne posiłki i śniadania"
+ ],
+ "cons": [
+  "Odległość około 1-1,5 km od plaży",
+  "Brak prywatnej plaży hotelowej",
+  "Położenie przy ruchliwej arterii komunikacyjnej",
+  "Brak profesjonalnej siłowni oraz formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży miejskiej wynosi około 1-1,5 km, co odpowiada 15-20 minutom spaceru."
+  },
+  {
+   "q": "Czy hotel posiada prywatną plażę?",
+   "a": "Nie, plaża jest publiczna i piaszczysta, a leżaki hotelowe znajdują się przy basenie."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami, do dyspozycji jest jeden basen lagunowy."
+  },
+  {
+   "q": "Jakie lotnisko jest najbliżej hotelu?",
+   "a": "Najbliższe jest międzynarodowe lotnisko U-Tapao-Rayong-Pattaya, oddalone o około 46-50 km."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje plac zabaw, jednak nie posiada mini klubu ani rozbudowanych animacji."
+  }
+ ],
+ "address": "179/168 Moo 5, N Pattaya Rd, Bang Lamung District, Chon Buri 20150",
+ "adultsOnly": false,
+ "airportKm": 48,
+ "airportName": "U-Tapao-Rayong-Pattaya",
+ "amenities": [
+  "Basen odkryty",
+  "Jacuzzi",
+  "Restauracja",
+  "Bar przy basenie",
+  "Masaże tajskie",
+  "Plac zabaw",
+  "Bezpłatne Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "North Pattaya",
+ "bars": 1,
+ "beachDistanceM": 1200,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Twin/Double)",
+  "Apartamenty",
+  "Suity",
+  "Bungalowy"
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.9517728,
+  "lon": 100.891925,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "booking.com",
+  "trip.com",
+  "momondo.com",
+  "com-pattaya.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-19"
+}

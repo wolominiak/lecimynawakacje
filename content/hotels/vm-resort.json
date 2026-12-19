@@ -1,0 +1,126 @@
+{
+ "id": 36183,
+ "slug": "vm-resort",
+ "name": "VM Resort",
+ "country": "albania",
+ "place": [
+  "Albania",
+  "Riwiera Albańska",
+  "Durres"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/vm-resort-basen-829405586-570-428.jpg",
+ "city": "Durres",
+ "intro": [
+  "Hotel VM Resort położony jest w miejscowości Golem koło Durrës w Albanii, bezpośrednio przy piaszczystej plaży nad Morzem Adriatyckim. Obiekt oferuje kameralną atmosferę i składa się z głównego budynku mieszczącego około 84 pokoje z widokiem na ląd lub morze.",
+  "Ten pięciogwiazdkowy hotel jest polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku nad morzem. Goście mają do dyspozycji prywatną plażę, strefę spa oraz zaplecze gastronomiczne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się tuż przy szerokiej, piaszczystej i prywatnej plaży, do której można dojść w kilka kroków. Dla gości przygotowano bezpłatne leżaki, parasole oraz ręczniki plażowe. Odległość do centrum Golem wynosi około 1 km, a do Durrës około 14-16 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje dwuosobowe, trójosobowe oraz rodzinne. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon, telewizor z płaskim ekranem oraz łazienkę z prysznicem lub wanną, bidetem i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania kuchni lokalnej, międzynarodowej oraz owoce morza w formie bufetu lub à la carte. Do dyspozycji gości jest także bar oraz bar przy plaży, a podstawowa oferta wyżywienia obejmuje najczęściej śniadania lub śniadania i kolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano dwa baseny - jeden zewnętrzny oraz jeden kryty. Hotelowa strefa wellness obejmuje saunę, jacuzzi, pokój solny oraz ofertę masaży. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej i czystej plaży",
+  "Bezpłatny serwis plażowy z leżakami i parasolami",
+  "Dostępna strefa spa z sauną i jacuzzi",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Dobiegająca wieczorami muzyka na żywo powodująca hałas",
+  "Ograniczone udogodnienia dla dzieci i brak mini klubu",
+  "Miejscami widoczne ślady zużycia wyposażenia",
+  "Brak oficjalnych danych o roku otwarcia i remoncie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży, zaledwie kilka kroków od morza."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego w Tiranie wynosi około 42-43 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy plaża jest prywatna?",
+   "a": "Tak, plaża przy hotelu jest prywatna i piaszczysta, a leżaki oraz parasole są bezpłatne dla gości."
+  }
+ ],
+ "address": "Bulevardi i Pishave, Kavajë 2504",
+ "adultsOnly": false,
+ "airportKm": 42,
+ "airportName": "Port lotniczy im. Matki Teresy w Tiranie",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i wellness",
+  "Sauna",
+  "Jacuzzi",
+  "Prywatna plaża",
+  "Serwis plażowy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Golem",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Room",
+  "Triple Room",
+  "Family Room"
+ ],
+ "rooms": 84,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.2535784,
+  "lon": 19.5205334,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "vmresort.al",
+  "booking.com",
+  "agoda.com",
+  "trivago.com",
+  "lastminute.com",
+  "nsuna.com",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-19"
+}
