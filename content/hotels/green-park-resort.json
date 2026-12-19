@@ -1,0 +1,125 @@
+{
+ "id": 11900,
+ "slug": "green-park-resort",
+ "name": "Green Park Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Chon Buri",
+  "Pattaya"
+ ],
+ "stars": 4,
+ "photo": null,
+ "city": "Pattaya",
+ "intro": [
+  "Green Park Resort to czterogwiazdkowy hotel położony w Tajlandii, w prowincji Chon Buri, w dzielnicy North Pattaya / Naklua. Obiekty usytuowane są w zielonym otoczeniu tropikalnego ogrodu, co zapewnia spokojną atmosferę mimo bliskości miejskiej infrastruktury.",
+  "Kompleks skierowany jest głównie do par oraz rodzin z dziećmi, które poszukują wygodnego zakwaterowania w pobliżu piaszczystej plaży oraz lokalnych atrakcji turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 250 metrów od publicznej, piaszczystej plaży. Odległość do ścisłego centrum Pattaya wynosi około 3,5 km. Dojazd z najbliższego lotniska U-Tapao zajmuje około 40-50 minut."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się duży basen odkryty o charakterze lagunowym z wbudowanym barem oraz jacuzzi. Goście mogą korzystać ze zjeżdżalni wodnych oraz siłowni z widokiem na ogród. Dostępne jest również bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Baza noclegowa obejmuje pokoje Standard, Superior, Junior Suite, Family Suite oraz bungalowy. Wyposażenie obejmuje klimatyzację, telewizor, minibar, sejf oraz balkon lub taras. Pokoje rodzinne posiadają dodatkowo oddzielny salon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna Green Park Restaurant serwująca dania kuchni tajskiej i międzynarodowej oraz bar przy basenie. W ofercie dostępne są opcje ze śniadaniami lub śniadaniami i obiadokolacjami."
+  }
+ ],
+ "pros": [
+  "Piękny i rozległy tropikalny ogród",
+  "Duży basen ze zjeżdżalniami wodnymi",
+  "Spokojna lokalizacja w North Pattaya",
+  "Smaczne śniadania i miła obsługa"
+ ],
+ "cons": [
+  "Miejscami widoczny upływ czasu i starsze wyposażenie",
+  "Brak wind w niektórych budynkach",
+  "Brak prywatnej plaży i formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 250 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe międzynarodowe lotnisko U-Tapao oddalone jest o około 32-33 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Na terenie basenowym dostępne są zjeżdżalnie wodne dla dzieci i dorosłych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt oferuje formułę All Inclusive?",
+   "a": "Nie, w ofercie biur podróży najczęściej dostępne są opcje ze śniadaniami lub śniadaniami i obiadokolacjami."
+  }
+ ],
+ "address": "240/5 Moo 5 Soi Ping Pa, North Pattaya, Chonburi 20150",
+ "adultsOnly": false,
+ "airportKm": 32,
+ "airportName": "U-Tapao",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Basen odkryty",
+  "Zjeżdżalnie",
+  "Bar przy basenie",
+  "Ogród"
+ ],
+ "animations": false,
+ "aquapark": true,
+ "area": "North Pattaya / Naklua",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Superior z widokiem na basen",
+  "Junior Suite",
+  "Family Suite z oddzielnym salonem",
+  "Bungalowy"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.9515807,
+  "lon": 100.8852055,
+  "src": "osm"
+ },
+ "sources": [
+  "greenparkpattaya.com",
+  "allpattayahotels.com",
+  "fitruums.com",
+  "kayak.com",
+  "booking.com",
+  "expedia.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-19"
+}

@@ -1,0 +1,128 @@
+{
+ "id": 66074,
+ "slug": "aspery",
+ "name": "Aspery",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket",
+  "Patong"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/aspery-basen-1581207951-570-428.jpg",
+ "city": "Patong",
+ "intro": [
+  "Hotel Aspery to trzygwiazdkowy obiekt położony w miejscowości Patong na wyspie Phuket w Tajlandii. Znajduje się on przy drodze nadmorskiej, naprzeciwko publicznej, piaszczystej plaży Patong.",
+  "Obiektywnie rzecz biorąc, hotel ma charakter miejski i jest polecany głównie dla par oraz osób, które chcą spędzić czas blisko lokalnego życia nocnego, sklepów i restauracji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Patong Beach, około 100 do 250 metrów od publicznej, piaszczystej plaży, do której można dojść w około 3 minuty. Plaża nie jest własnością hotelu, a leżaki i parasole są na niej płatne dodatkowo, jednak hotel udostępnia swoim gościom ręczniki plażowe. Odległość od międzynarodowego portu lotniczego Phuket wynosi około 38 kilometrów, a do ścisłego centrum rozrywkowego Bangla Road jest zaledwie około 800 metrów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden basen zewnętrzny usytuowany na dachu, który oferuje widok na okolicę. Basen ten nie jest podgrzewany i nie posiada zjeżdżalni ani aquaparku. Przy basenie znajduje się wydzielona mała część przeznaczona dla dzieci. Na terenie obiektu działa również centrum spa, które oferuje między innymi masaże tajskie i aromaterapię, natomiast hotel nie posiada klasycznej, w pełni wyposażonej siłowni."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie znajduje się restauracja główna, taka jak Red Peppers, w której serwowane są śniadania oraz dania kuchni lokalnej i europejskiej. Do dyspozycji gości jest także bar lub lounge. Hotel nie posiada w swojej ofercie klasycznej formuły All Inclusive, a standardowo w rezerwacjach dostępne są śniadania lub wyżywienie częściowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje pokojami w typach Standard, Superior, Deluxe oraz Classic. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem i kanałami satelitarnymi, sejf, minibar lub lodówkę oraz zestaw do przygotowywania kawy i herbaty. W prywatnych łazienkach znajduje się prysznic lub wanna, suszarka do włosów oraz bezpłatny zestaw kosmetyków, a dodatkowym udogodnieniem jest balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko plaży",
+  "Bliskość sklepów, restauracji i centrum",
+  "Basen na dachu z widokiem",
+  "Miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Brak parkingu",
+  "Starszy standard niektórych pomieszczeń",
+  "Głośniejsza okolica ze względu na bliskość centrum rozrywkowego",
+  "Brak pełnej siłowni",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-250 metrów od hotelu, co zajmuje około 3 minuty spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Międzynarodowy port lotniczy Phuket (HKT) jest oddalony od hotelu o około 38 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni. Znajduje się tam jeden basen zewnętrzny na dachu z wydzieloną małą częścią dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji, ale przy basenie znajduje się mały brodzik dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "5/41-51 Hatpatong Rd, Pa Tong, Kathu District, Phuket 83150",
+ "adultsOnly": false,
+ "airportKm": 38,
+ "airportName": "Międzynarodowy port lotniczy Phuket",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "spa",
+  "restauracja",
+  "bar",
+  "ręczniki plażowe"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Patong Beach",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku blisko życia nocnego"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Deluxe",
+  "Classic"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8998893,
+  "lon": 98.2991804,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "guestreservations.com",
+  "h-rez.com",
+  "mapcarta.com",
+  "google.co.th",
+  "expedia.com",
+  "booking.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-19"
+}

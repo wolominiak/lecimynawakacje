@@ -1,0 +1,125 @@
+{
+ "id": 61365,
+ "slug": "riva-park",
+ "name": "Riva Park",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Słoneczny Brzeg"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/riva-park-basen-1539870667-570-428.jpg",
+ "city": "Słoneczny Brzeg",
+ "intro": [
+  "Hotel Riva Park leży w północnej części Słonecznego Brzegu w Bułgarii, niedaleko głównego deptaku i centralnej promenady pieszej. Obiekt wybudowany w 2017 roku dzieli teren o powierzchni około 13 tysięcy metrów kwadratowych z hotelem Riva 3*, tworząc jeden wspólny kompleks.",
+  "Ten czterogwiazdkowy hotel ma charakter rekreacyjny i jest polecany głównie rodzinom z dziećmi oraz parom, które szukają wypoczynku blisko centrum i plaży. Obiekt oferuje formułę All Inclusive oraz udogodnienia nastawione na aktywne spędzanie czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 100 metrów od centralnej promenady pieszej oraz kilkaset metrów od ścisłego centrum kurortu. Publiczna, piaszczysta plaża ze złotym piaskem i łagodnym wejściem do morza oddalona jest o 150-200 metrów. Plaża nie jest prywatna, a leżaki, parasole oraz ręczniki są dodatkowo płatne lub dostępne za kaucją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są trzy odkryte baseny zewnętrzne, w tym jeden ze słoną wodą i jacuzzi. Na terenie kompleksu nie ma basenów krytych ani podgrzewanych. Goście mogą korzystać z animacji dla dorosłych, jednak hotel nie posiada profesjonalnego centrum SPA ani dedykowanej siłowni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest dobrze przystosowany do potrzeb najmłodszych gości. Znajduje się tu basen dla dzieci z małą zjeżdżalnią wodną, plac zabaw oraz miniklub. Dzieci mogą również brać udział w organizowanych animacjach."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Wyżywienie w formule All Inclusive obejmuje śniadania, obiady i kolacje w formie bufetu serwowane w restauracji głównej z tarasem. W ciągu dnia dostępne są wybrane przekąski, a także lokalne napoje alkoholowe i bezalkoholowe w trzech barach: lobby barze, snack barze oraz barze przy basenie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada łącznie 93 pokoje, w tym pokoje typu superior przeznaczone dla 2, 3 lub 4 osób. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem i suszarką do włosów, telewizor satelitarny, telefon, małą lodówkę, czajnik oraz balkon lub taras."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży oraz centrum kurortu",
+  "Ładny, zielony i zadbany teren ogrodowy",
+  "Urozmaicone baseny zewnętrzne z wodą morską i jacuzzi",
+  "Bogate zaplecze i animacje dla dzieci"
+ ],
+ "cons": [
+  "Tłok w restauracji w godzinach szczytu",
+  "Cienkie ściany między pokojami o słabej izolacji akustycznej",
+  "Kolejki do wind na terenie obiektu",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od obiektu."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska i odległości do nich?",
+   "a": "Odległość z lotniska w Burgas wynosi około 30-37 km, natomiast z lotniska w Warnie około 120 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "W hotelu nie ma dużego aquaparku, ale dla dzieci przygotowano basen z małą zjeżdżalnią wodną."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi i oferuje plac zabaw, miniklub, basen ze zjeżdżalnią oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego kompleksu."
+  }
+ ],
+ "address": "Słoneczny Brzeg, 8240 Bułgaria",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Burgas",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Jacuzzi",
+  "Winda",
+  "Ogród"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "północna część kurortu",
+ "bars": 3,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2017,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje typu superior (2-, 3-, 4-osobowe)"
+ ],
+ "rooms": 93,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 42.7025961,
+  "lon": 27.7157753,
+  "src": "osm"
+ },
+ "sources": [
+  "rivahotelbg.com",
+  "trivago.com",
+  "youtube.com",
+  "booking.com",
+  "sunfun.pl",
+  "itaka.pl",
+  "planetofhotels.com",
+  "thomascook.com"
+ ],
+ "updated": "2026-12-19"
+}

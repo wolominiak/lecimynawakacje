@@ -1,0 +1,135 @@
+{
+ "id": 12544,
+ "slug": "krabi-tipa-resort",
+ "name": "Krabi Tipa Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Krabi"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/krabi-tipa-resort-teren-hotelu-basen-1464848591-570-428.jpg",
+ "city": "Ao Nang",
+ "intro": [
+  "Krabi Tipa Resort to czterogwiazdkowy kompleks położony w miejscowości Ao Nang w prowincji Krabi w Tajlandii. Obiekty otoczone są tropikalną zielenią i łączą budynki w stylu kolonialnym, tradycyjne drewniane domy oraz domki na wzgórzu.",
+  "Hotel leży w ścisłym centrum turystycznym, blisko lokalnych sklepów i restauracji, stanowiąc dogodną bazę wypadową dla par oraz rodzin z dziećmi szukających wypoczynku w pobliżu plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 100-200 metrów od publicznej, piaszczystej plaży Ao Nang, do której można dojść w kilka minut spacerem. Odległość do międzynarodowego lotniska w Krabi wynosi około 26-27 km, a przejazd zajmuje 40-50 minut. Obiekt usytuowany jest w ścisłym centrum turystycznym w otoczeniu sklepów i restauracji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym basen typu infinity umieszczony na wzniesieniu, z którego roztacza się widok na morze i klify. Na terenie obiektu działa centrum spa oferujące masaże tajskie i zabiegi pielęgnacyjne, a także siłownia. Hotel nie posiada krytych basenów, aquaparku ani zorganizowanych animacji."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie ośrodka działają restauracje i bary, w tym Aqua Cafe & Bistro. Oferty biur podróży najczęściej obejmują śniadania lub opcje z wyżywieniem częściowym. W obiekcie nie ma klasycznego programu All Inclusive znanego z kurortów śródziemnomorskich."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Ośówka oferuje zakwaterowanie w pokojach typu Deluxe, Grand Deluxe oraz suitach z jacuzzi. Każdy pokój wyposażony jest w klimatyzację, balkon z widokiem na ogród, basen lub góry, telewizor, lodówkę lub minibar, zestaw do parzenia kawy i herbaty, sejf oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest otwarty dla rodzin z dziećmi i nie jest hotelem przeznaczonym wyłącznie dla dorosłych. Dla najmłodszych przygotowano plac zabaw znajdujący się w ogrodzie. Hotel nie posiada profesjonalnego mini klubu."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum Ao Nang blisko sklepów i restauracji",
+  "Bliskiej odległości od piaszczystej plaży Ao Nang",
+  "Basen infinity na wzniesieniu z pięknym widokiem",
+  "Zielona, zaciszna atmosfera na terenie ośrodka",
+  "Dostęp do centrum spa i siłowni"
+ ],
+ "cons": [
+  "Ukształtowanie terenu na wzgórzu z dużą ilością schodów",
+  "Brak klasycznej formy All Inclusive",
+  "Brak aquaparku i profesjonalnego mini klubu",
+  "Brak zorganizowanych animacji dla dorosłych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Ao Nang oddalona jest o około 100-200 metrów, co pozwala na dotarcie do niej kilkuminutowym spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Krabi znajduje się w odległości około 26-27 km, a transfer trwa zazwyczaj 40-50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje dla nich plac zabaw w ogrodzie, choć nie posiada profesjonalnego mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel oferuje formułę All Inclusive?",
+   "a": "Nie, standardowe oferty zawierają zazwyczaj śniadania lub wyżywienie częściowe, bez klasycznego All Inclusive."
+  }
+ ],
+ "address": "121/1 Moo 2, Ao Nang, Mueang Krabi, Krabi 81000",
+ "adultsOnly": false,
+ "airportKm": 26.5,
+ "airportName": "Lotnisko w Krabi",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen infinity",
+  "spa",
+  "siłownia",
+  "restauracja",
+  "bar",
+  "plac zabaw",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Ao Nang",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Twin/Double",
+  "Grand Deluxe",
+  "Suita z jacuzzi"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 8.0342271,
+  "lon": 98.8234468,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "booking.com",
+  "adventure-life.com",
+  "h-rez.com",
+  "trip.com",
+  "krabi-tiparesort.com",
+  "expedia.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-19"
+}
