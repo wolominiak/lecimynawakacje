@@ -1,0 +1,125 @@
+{
+ "id": 7880,
+ "slug": "st-george-pomorie",
+ "name": "St. George (Pomorie)",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Słoneczny Brzeg",
+  "Pomorie"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/st-george-pomorie-obiekt-825697083-570-428.jpg",
+ "city": "Pomorie",
+ "intro": [
+  "Hotel St. George w Pomorie to czterogwiazdkowy obiekt położony w starej, historycznej części miasta, tuż nad Zatoką Burgaską przy bulwarze nadmorskim. To propozycja dla osób szukających spokojnego wypoczynku, a także dla tych, którzy chcą połączyć urlop z zabiegami uzdrowiskowymi.",
+  "Obiekt mieści się w jednym głównym budynku i jest polecany głównie dla par oraz klientów zainteresowanych ofertą Medical SPA. Dogodna lokalizacja w centrum umożliwia łatwe poznawanie okolicy i korzystanie z uroków nadmorskiego kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w historycznym centrum starej części Pomorie, bezpośrednio przy bulwarze nadmorskim. Odległość od najbliższych publicznych, piaszczystych plaż wynosi w przybliżeniu od 10 do 700 metrów. Plaża nie jest obiektem prywatnym i należy do przestrzeni miejskiej."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonują restauracje serwujące posiłki. Do dyspozycji gości oddano również bar na dachu, tak zwany rooftop bar, z którego roztaczają się widoki i w którym znajduje się jacuzzi."
+  },
+  {
+   "title": "Spa i rekreacja",
+   "text": "Hotel słynie z rozbudowanego centrum Medical SPA i wellness, które oferuje m.in. zabiegi z wykorzystaniem unikalnego błota z jeziora Pomorie. Goście mogą korzystać także z sauny, gabinetów masażu oraz krytego basenu będącego częścią zaplecza spa."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie noclegowej znajdują się pokoje standardowe oraz apartamenty typu suites. Wszystkie pomieszczenia wyposażono w klimatyzację, telewizor oraz łazienkę, a większość posiada również balkon, z którego roztacza się widok na morze."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja w starej części miasta",
+  "Bardzo dobre zabiegi Medical SPA",
+  "Pyszne jedzenie i miła obsługa",
+  "Bar na dachu z jacuzzi i widokiem"
+ ],
+ "cons": [
+  "Brak prywatnej plaży przy hotelu",
+  "Skromna infrastruktura basenowa na zewnątrz",
+  "Brak dużego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznych, piaszczystych plaż wynosi w przybliżeniu od 10 do 700 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Burgas wynosi około 11 do 17 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie dysponuje dużym aquaparkiem ani rozbudowaną strefą zewnętrzną ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, goście mogą korzystać z bezpłatnego Internetu Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, obiekt nie jest przeznaczony wyłącznie dla dorosłych (adults only)."
+  }
+ ],
+ "address": "ul. P. K. Javorov 15, 8200 Pomorie",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Burgas Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Medical SPA",
+  "sauna",
+  "masaże",
+  "basen kryty",
+  "bar na dachu",
+  "jacuzzi",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "stara część miasta",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające wypoczynku",
+  "kuracje uzdrowiskowe i spa"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2000,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, telewizorem, łazienką i balkonem",
+  "Apartamenty (suites) z klimatyzacją, telewizorem, łazienką i balkonem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.441748,
+  "lon": -120.6305783,
+  "src": "osm"
+ },
+ "sources": [
+  "saintgeorgepomorie.com",
+  "booking.com",
+  "google.com",
+  "st-george-bg.com",
+  "mapy.com",
+  "trip.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-21"
+}

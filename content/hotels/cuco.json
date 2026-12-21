@@ -1,0 +1,134 @@
+{
+ "id": "x:hiszpania:cuco",
+ "slug": "cuco",
+ "name": "Cuco",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/cuco-pl/3119/51c16a3be2a867a0e0acc-244.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Cuco to trzygwiazdkowy obiekt zlokalizowany w hiszpańskim Benidormie, na wybrzeżu Costa Blanca, w dzielnicy Poniente. Znajduje się w odległości około 700 metrów od ścisłego centrum oraz Starego Miasta, co ułatwia korzystanie z miejskich atrakcji.",
+  "Obiekt ma charakter miejski i oferuje kameralną atmosferę. Jest polecany przede wszystkim parom oraz rodzinom z dziećmi, które szukają budżetowego wypoczynku w pobliżu piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Poniente, około 700-800 metrów od szerokiej i piaszczystej plaży o tej samej nazwie, do której można dojść w około 9-10 minut spacerem. Najbliższe lotnisko w Alicante oddalone jest o około 58-65 kilometrów. Plaża jest publiczna, a leżaki, parasole oraz ręczniki plażowe są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W 114 pokojach o różnym standardzie, takich jak pokoje jedno- i dwuosobowe, Basic, Superior, Junior Suite oraz Suite Premium, goście mają do dyspozycji klimatyzację lub ogrzewanie, łazienkę z suszarką, telewizor oraz telefon. Większość pokoi posiada balkon lub taras. Korzystanie z sejfu oraz mini lodówki wiąże się z dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu z daniami kuchni lokalnej i międzynarodowej, z możliwością zamówienia diet specjalnych, takich jak dieta bezglutenowa. Dostępny jest również bar przy basenie oraz bar w salonie. W ofercie znajduje się opcja All Inclusive obejmująca bufety i wybrane napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen typu plunge pool zlokalizowany na tarasie słonecznym. Hotel nie posiada rozbudowanego centrum SPA, profesjonalnej siłowni, zjeżdżalni ani aquaparku. W obiekcie organizowane są sezonowe animacje dzienne i wieczorne, w tym występy i muzyka na żywo."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do przyjmowania rodzin z dziećmi. Na terenie hotelu przygotowano specjalną strefę dla najmłodszych oraz plac zabaw. W ramach animacji dzieci mogą korzystać z dedykowanych programów rozrywkowych."
+  }
+ ],
+ "pros": [
+  "Uprzejmy i pomocny personel",
+  "Smaczne i urozmaicone posiłki",
+  "Dobra lokalizacja blisko plaży i Starego Miasta",
+  "Darmowe WiFi na terenie hotelu"
+ ],
+ "cons": [
+  "Pokoje o mniejszym metrażu",
+  "Słaba izolacja akustyczna i cienkie ściany",
+  "Widok z niektórych pokoi na ulicę lub patio",
+  "Dodatkowe opłaty za sejf i mini lodówkę"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 700-800 metrów od publicznej, piaszczystej plaży Playa de Poniente, co stanowi około 9-10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do portu lotniczego Alicante wynosi około 58-65 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych, do dyspozycji gości jest zewnętrzny basen."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich plac zabaw oraz sezonowe animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Calle de la Montera 10, 03502 Benidorm, Alicante",
+ "adultsOnly": false,
+ "airportKm": 61.5,
+ "airportName": "Port lotniczy Alicante",
+ "amenities": [
+  "WiFi",
+  "Basen zewnętrzny",
+  "Taras słoneczny",
+  "Restauracja bufetowa",
+  "Bary",
+  "Plac zabaw",
+  "Sezonowe animacje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Poniente",
+ "bars": 2,
+ "beachDistanceM": 750,
+ "beachType": "piaszczysta",
+ "centerKm": 0.7,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1978,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2000,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe",
+  "Basic",
+  "Superior",
+  "Junior Suite",
+  "Suite Premium"
+ ],
+ "rooms": 114,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5412,
+  "lon": -0.1332,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "visitbenidorm.es",
+  "guestreservations.com",
+  "thomascook.com",
+  "trivago.com",
+  "thebenidormguide.com",
+  "reserving.com",
+  "hotelcuco.com"
+ ],
+ "updated": "2026-12-21"
+}

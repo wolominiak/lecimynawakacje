@@ -1,0 +1,122 @@
+{
+ "id": 30364,
+ "slug": "miramare-vodice",
+ "name": "Miramare (Vodice)",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Dalmacja Północna",
+  "Vodice"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/miramare-vodice-basen-obiekt-1726261880-570-428.jpg",
+ "city": "Vodice",
+ "intro": [
+  "Hotel Miramare znajduje się w miejscowości Vodice w Dalmacji Północnej w Chorwacji. Obiekt położony jest we wschodniej części kurortu, blisko nadmorskiej promenady i około 800 metrów od centrum miasteczka.",
+  "Obiekt oferuje kameralny charakter z 61 pokojami otoczonymi parkiem. Jest to propozycja polecana przede wszystkim dla par oraz osób szukających spokojnego wypoczynku blisko plaży i centrum."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży we wschodniej części kurortu Vodice, tu przy nadmorskiej promenadzie i około 800-900 metrów od centrum miejscowości, do którego można dojść w 10 minut spacerem. Odległość do najbliższej plaży wynosi około 50 metrów. Plaża jest żwirowo-kamienista, ogólnodostępna i miejska, co oznacza, że nie jest wyłączną własnością hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 61 pokoi w jednym głównym budynku hotelowym. Dostępne są pokoje jednoosobowe oraz dwuosobowe z możliwością dostawki, z widokiem na park lub morze. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor, minibar, sejf, telefon, bezpłatne Wi-Fi oraz w większości przypadków balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna i à la carte serwująca dania kuchni narodowej oraz międzynarodowej. Do dyspozycji gości jest także bar przy basenie oraz bar muzyczny i klub nocny. Standardowe oferty zazwyczaj opierają się na śniadaniach w formie bufetu lub opcji ze śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego sezonowego basenu zewnętrznego z tarasem słonecznym oraz strefy fitness. W okolicy dostępne są także sporty wodne, takie jak nurkowanie, windsurfing czy skutery wodne. Na terenie całego hotelu działa bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i centrum",
+  "Bardzo miła i pomocna obsługa",
+  "Czystość na wysokim poziomie",
+  "Smaczne posiłki"
+ ],
+ "cons": [
+  "Płatny parking",
+  "Brak własnej plaży z darmowymi leżakami",
+  "Ograniczona infrastruktura dla małych dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 50 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe porty lotnicze to Zadar oddalony o około 65 km oraz Split oddalony o około 70 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, a na terenie znajduje się jeden sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada ograniczoną infrastrukturę dla małych dzieci, ponieważ nie ma tu dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ul. Ljudevita Gaja 4, 22211 Vodice",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Port lotniczy Zadar",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "restauracja",
+  "bary",
+  "strefa fitness",
+  "sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "wschodnia część kurortu",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe z widokiem na park lub morze",
+  "pokoje dwuosobowe z możliwością dostawki i widokiem na park lub morze"
+ ],
+ "rooms": 61,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.7564477,
+  "lon": 15.7848326,
+  "src": "osm"
+ },
+ "sources": [
+  "miramare-vodice.com",
+  "booking.com",
+  "google.com",
+  "sembo.com",
+  "travelyalla.com",
+  "expedia.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-21"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "x:wlochy:torino roma",
+ "slug": "torino-roma",
+ "name": "Torino - Roma",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Rzym i okolice",
+  "Rzym"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/rim/rim/torino-roma-pl/3133/76af72517336da469a782-244.jpg",
+ "city": "Rzym",
+ "intro": [
+  "Hotel Torino - Roma to czterogwiazdkowy obiekt miejski położony we Włoszech, w ścisłym centrum Rzymu, w dzielnicy Esquilino. Obiekt znajduje się w pobliżu stacji Termini oraz bazyliki Santa Maria Maggiore, co czyni go doskonałą bazą wypadową do odkrywania zabytków.",
+  "Obiekt o charakterze miejskim i biznesowym przeznaczony jest głównie dla par, osób podróżujących służbowo oraz turystów nastawionych na intensywne zwiedzanie miasta. Hotel nie posiada udogodnień rekreacyjnych takich jak baseny czy animacje, skupiając się na wygodnym noclegu w centrum."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Rzymu przy ulicy Via Principe Amedeo, zaledwie 100 do 200 metrów od głównego dworca Termini. Dzięki temu goście mają ułatwiony dostęp do miejskiej komunikacji oraz najważniejszych atrakcji turystycznych stolicy Włoch. Odległość od lotniska Rzym-Fiumicino wynosi około 30 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Budynek liczy 7 pięter i mieści łącznie 103 pokoje w wariantach jedno-, dwu-, trzy- i czteroosobowych. Każde pomieszczenie jest wyposażone w klimatyzację, telewizor z płaskim ekranem, sejf, minibar, biurko oraz łazienkę z prysznicem i suszarką do włosów. Wnętrza odzwierciedlają miejski charakter obiektu, a ostatni większy remont przeprowadzono w 2005 roku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie serwowane są śniadania w formie bufetu, które w wybrane dni mogą być podawane na tarasie słonecznym. Na terenie hotelu do dyspozycji gości pozostaje także bar lub lounge. Formuła All Inclusive nie występuje w ofercie tego hotelu."
+  },
+  {
+   "title": "Infrastruktura i usługi",
+   "text": "Hotel Torino - Roma nie dysponuje stacją spa, siłownią, basenami ani zapleczem sportowym, ponieważ ma profil typowo miejski i biznesowy. Goście mogą bezpłatnie korzystać z sieci Wi-Fi dostępnej na terenie całego obiektu. Do dyspozycji odwiedzających jest również taras słoneczny z widokiem na miasto."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w ścisłym centrum",
+  "Bliskość głównego dworca Termini i komunikacji",
+  "Pomocny personel",
+  "Taras na dachu z widokiem na miasto",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Starszy wystrój niektórych wnętrz",
+  "Mniejszy rozmiar pokoi standardowych",
+  "Brak udogodnień rekreacyjnych takich jak basen czy siłownia",
+  "Brak dostępu do plaży i morza"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel mieści się w ścisłym centrum śródlądowego miasta, dlatego nie ma dostępu do plaży i morza."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Lotnisko Rzym-Fiumicino jest oddalone o około 30 kilometrów, a podróż samochodem zajmuje około 42 minuty. Lotnisko Rzym-Ciampino znajduje się w odległości około 20 minut jazdy."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, obiekt nie posiada basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma charakter miejski i biznesowy, nie posiada stref dla dzieci, mini klubu ani animacji."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Via Principe Amedeo 8, 00185 Rzym, Włochy",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Rzym-Fiumicino",
+ "amenities": [
+  "Wi-Fi",
+  "Klimatyzacja",
+  "Bar",
+  "Taras słoneczny",
+  "Winda",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Esquilino / Centrum Rzymu",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2005,
+ "restaurants": 0,
+ "roomTypes": [
+  "Standard - pokój jednoosobowy z klimatyzacją, telewizorem, sejfem, minibarem, biurkiem oraz łazienką",
+  "Double/Twin - pokój dwuosobowy z klimatyzacją, telewizorem, sejfem, minibarem, biurkiem oraz łazienką",
+  "Triple - pokój trzyosobowy z pełnym wyposażeniem",
+  "Quadruple - pokój czteroosobowy z pełnym wyposażeniem"
+ ],
+ "rooms": 103,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 45.7370398,
+  "lon": 7.3245962,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "leonardihotels.com",
+  "hotels.com",
+  "agoda.com",
+  "hoteltorinoroma.it",
+  "travelweekly.com",
+  "kayak.com",
+  "easemytrip.com"
+ ],
+ "updated": "2026-12-21"
+}

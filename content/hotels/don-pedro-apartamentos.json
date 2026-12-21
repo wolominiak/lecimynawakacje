@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:don pedro apartamentos",
+ "slug": "don-pedro-apartamentos",
+ "name": "Don Pedro Apartamentos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/don-pedro-apartamentos/2775307ccf94a3f9d6385.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Don Pedro Apartamentos to kameralny, dwugwiazdkowy kompleks położony na Gran Canarii w miejscowości Playa del Inglés. Obiekt znajduje się niedaleko centrum turystycznego, w pobliżu rezerwatu przyrody Dunas de Maspalomas oraz centrum handlowego Yumbo.",
+  "Ten budżetowy i niezależny obiekt oferuje zakwaterowanie w formule bez wyżywienia. Jest to propozycja polecana przede wszystkim dla par oraz osób szukających ekonomicznego wypoczynku i samodzielności."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 200 do 300 metrów od publicznej, piaszczystej plaży Playa del Inglés, do której można dojść w około 5 minut. Plaża nie jest prywatna, a leżaki oraz parasole są na niej płatne. W bliskim sąsiedztwie obiektu znajduje się centrum miasteczka oraz liczne sklepy i lokale gastronomiczne."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Kompleks dysponuje łącznie 24 apartamentami rozmieszczonymi na 2 piętrach budynku. W pokojach znajduje się aneks kuchenny z lodówką i mikrofalówką, łazienka z prysznicem, telewizor satelitarny oraz balkon lub taras. Goście mogą korzystać także z płatnego sejfu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się dwa odkryte baseny zewnętrzne wraz z tarasem słonecznym i solarium. W hotelu nie ma zjeżdżalni, aquaparku, animacji ani profesjonalnej strefy spa czy siłowni. Goście mogą liczyć na spokojną atmosferę i sprzyjające warunki do relaksu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje pobyty bez wyżywienia, a wszystkie apartamenty posiadają własne aneksy kuchenne. Na terenie samego kompleksu nie ma restauracji ani barów. Duży wybór restauracji i sklepów znajduje się jednak w bezpośrednim sąsiedztwie hotelu."
+  }
+ ],
+ "pros": [
+  "Swietna i centralna lokalizacja blisko plaży",
+  "Kameralna i spokojna atmosfera",
+  "Dobry stosunek jakości do ceny",
+  "Aneks kuchenny w każdym apartamencie"
+ ],
+ "cons": [
+  "Skromne wyposażenie",
+  "Umeblowanie miejscami wymagające odświeżenia",
+  "Brak własnej gastronomii w obiekcie",
+  "Brak miejsc parkingowych w okolicy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200-300 metrów od obiektu, co oznacza około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 30 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni, dostępne są dwa odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu ani animacji dla dzieci, jest skierowany głównie do par i osób szukających niezależności."
+  },
+  {
+   "q": "Czy w obiekcie działa darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Avenida de Estados Unidos 5-7, 35100 San Bartolomé de Tirajana",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Lotnisko Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "solarium",
+  "aneks kuchenny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": 0,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "osoby szukające ekonomicznego wypoczynku",
+  "podróżni preferujący niezależność"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Apartamenty z 1 lub 2 sypialniami i salonem, z aneksem kuchennym, łazienką i balkonem lub tarasem"
+ ],
+ "rooms": 24,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7554645,
+  "lon": -15.5702727,
+  "src": "osm"
+ },
+ "sources": [
+  "hotels-gran-canaria.net",
+  "grancanaria.com",
+  "youtube.com",
+  "booking.com",
+  "agoda.com",
+  "sonnenklar.tv",
+  "loveholidays.com",
+  "vakantiediscounter.nl"
+ ],
+ "updated": "2026-12-21"
+}

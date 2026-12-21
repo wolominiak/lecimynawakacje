@@ -1,0 +1,133 @@
+{
+ "id": 10899,
+ "slug": "le-royal-hammamet",
+ "name": "Le Royal Hammamet",
+ "country": "tunezja",
+ "place": [
+  "Tunezja",
+  "Hammamet"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001631547-570-428.jpg",
+ "city": "Hammamet",
+ "intro": [
+  "Hotel Le Royal Hammamet leży w Tunezji, w turystycznej dzielnicy Yasmine Hammamet, bezpośrednio nad Morzem Śródziemnym. Obiekt funkcjonuje od 1996 roku na rozległym terenie o powierzchni około 80 000 metrów kwadratowych, oferując gościom budynek główny oraz dodatkowe budynki i bungalowy.",
+  "Obiekt jest polecany zarówno dla par, jak i dla rodzin z dziećmi, które szukają spokojnego wypoczynku blisko morza i lokalnej mariny. Hotel nie jest przeznaczony wyłącznie dla dorosłych i zapewnia różnorodne zaplecze rekreacyjne oraz animacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży. Do dyspozycji gości są bezpłatne leżaki i parasole, a ręczniki plażowe wydawane są za kaucją. Odległość do portu Yasmine Hammamet wynosi około 2 km, do historycznego centrum Hammametu około 10 km, a najbliższe lotnisko w Enfidhie oddalone jest o ok. 55 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 266 jednostek mieszkalnych, w tym pokoje Standard, Superior, Family oraz luksusowe Suity i Wille. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z wanną lub prysznicem i suszarką do włosów, telewizor satelitarny, minibar, sejf, telefon oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna Shehrazade oraz restauracje à la carte, takie jak włoska Capri czy lokale serwujące kuchnię śródziemnomorską. Dostępne są również bary, w tym bar przy basenie oraz bar na plaży. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać łącznie z 5 basenów, w tym basenów zewnętrznych oraz jednego krytego, który jest podgrzewany w sezonie zimowym. Hotel nie posiada rozbudowanego aquaparku ze zjeżdżalniami. Do dyspozycji jest także centrum Thalasso i Spa z sauną, łaźnią turecką i masażami, a także siłownia, korty tenisowe i boisko do siatkówki."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik, plac zabaw oraz mini klub. Na terenie całego obiektu organizowane są dzienne i wieczorne animacje przeznaczone dla gości w każdym wieku."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej, piaszczystej plaży",
+  "Duży, zielony teren o powierzchni 80 000 m2",
+  "Bogate zaplecze sportowe i basenowe, w tym kryty basen",
+  "Bliskość mariny w Yasmine Hammamet"
+ ],
+ "cons": [
+  "Widoczne ślady upływu czasu i konieczność odświeżenia niektórych pokoi",
+  "Brak rozbudowanego aquaparku ze zjeżdżalniami",
+  "Ręczniki plażowe dostępne za kaucją"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, która jest prywatna i piaszczysta."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe lotnisko znajduje się w Enfidhie (Enfidha-Hammamet International Airport) i jest oddalone o około 55 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada rozbudowanego aquaparku ze zjeżdżalniami, ale oferuje łącznie 5 basenów."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany rodzinom z dziećmi i oferuje dla nich brodzik, plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, Le Royal Hammamet nie jest obiektem tylko dla dorosłych (adults-only)."
+  }
+ ],
+ "address": "B.P. 237, 8050 Yasmine Hammamet, Tunezja",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Enfidha-Hammamet International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i Thalasso",
+  "Siłownia",
+  "Korty tenisowe",
+  "Basen kryty podgrzewany",
+  "Baseny zewnętrzne"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Yasmine Hammamet",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1996,
+ "pools": 5,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Family",
+  "Suity (Ambassador, Presidential, Royal)",
+  "Wille"
+ ],
+ "rooms": 266,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.381225,
+  "lon": 10.5475183,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "1atravel.rs",
+  "discovertunisia.com",
+  "mapcarta.com",
+  "com-tunisia.com",
+  "businesstravelnews.com",
+  "amimagazine.global",
+  "liberta.travel"
+ ],
+ "updated": "2026-12-21"
+}

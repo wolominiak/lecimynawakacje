@@ -1,0 +1,116 @@
+{
+ "id": 5260,
+ "slug": "maistra-select-astarea",
+ "name": "Maistra Select Astarea",
+ "country": "chorwacja",
+ "place": [
+  "Chorwacja",
+  "Dalmacja Południowa",
+  "Mlini"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/maistra-select-astarea-plaza-obiekt-1712218997-570-428.jpg",
+ "city": "Mlini",
+ "intro": [
+  "Maistra Select Astarea to trzygwiazdkowy hotel położony w miejscowości Mlini w południowej Dalmacji, bezpośrednio nad malowniczą zatoką Župa dubrovačka. Obiekt usytuowany jest tuż przy plaży oraz nadmorskiej promenadzie, w samym centrum miejscowości.",
+  "Kompleks składa się z budynku głównego oraz budynku aneksowego, oferując łącznie 307 pokoi. Hotel stanowi dobrą bazę wypadową dla par oraz rodzin z dziećmi szukających spokojnego wypoczynku w pobliżu Dubrownika."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży tuż przy żwirowej i kamienistopiaszczystej plaży, do której dzieli go tylko kilka kroków. Plaża jest publiczna, a leżaki i parasole są na niej dodatkowo płatne. W pobliżu znajduje się przystań taksówek wodnych kursujących do Dubrownika i Cavtatu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W całym obiekcie znajduje się 307 pokoi zlokalizowanych w budynku głównym oraz aneksie, który nie posiada wind. Pokoje przeszedł ostatni większy remont w 2024 roku. Wyposażone są w klimatyzację, telewizor satelitarny, sejf, minibar, łazienkę oraz większość z nich posiada balkon z widokiem na morze lub park."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu do dyspozycji gości jest basen zewnętrzny ze słoną wodą, basen kryty z wodą słodką (podgrzewany) oraz brodzik dla dzieci. Obiekt nie posiada zjeżdżalni ani aquaparku. Dla miłośników aktywnego wypoczynku przygotowano salę fitness oraz strefę spa i wellness z saunami i masażami."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Gastronomia obejmuje restaurację główną serwującą posiłki, restauracje à la carte, pizzerie oraz bary, w tym bar przy basenie. Oferty dostępne są najczęściej w opcji ze śniadaniami lub śniadaniami i obiadokolacjami. Hotel nie oferuje klasycznej formuły All Inclusive."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja nad samą wodą i promenadą",
+  "Bliskość przystani taksówek wodnych do Dubrownika",
+  "Basen kryty z podgrzewaną wodą",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Brak wind w budynku aneksowym",
+  "Ograniczona liczba leżaków przy basenie",
+  "Leżaki na plaży dodatkowo płatne",
+  "Brak tradycyjnej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się tuż przy hotelu, zaledwie kilka kroków od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Dubrowniku oddalone jest o około 10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Šetalište Marka Marojice 40, 20207 Mlini",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Dubrownik",
+ "amenities": [
+  "Wi-Fi",
+  "Strefa spa",
+  "Siłownia",
+  "Basen kryty",
+  "Basen zewnętrzny"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Župa dubrovačka",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "żwirowo-kamienistopiaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje z klimatyzacją, telewizorem, sejfem, minibarem i balkonem"
+ ],
+ "rooms": 307,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.6316,
+  "lon": 18.2097,
+  "src": "web"
+ },
+ "sources": [
+  "maistra.com",
+  "guestreservations.com",
+  "trip.com",
+  "trivago.com",
+  "mapy.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-21"
+}

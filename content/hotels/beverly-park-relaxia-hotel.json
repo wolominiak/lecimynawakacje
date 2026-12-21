@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:beverly park relaxia hotel",
+ "slug": "beverly-park-relaxia-hotel",
+ "name": "Beverly Park Relaxia Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/beverly-park-relaxia-hotel/134c4c_hotel_exterior.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Beverly Park Relaxia Hotel to trzygwiazdkowy obiekt położony w miejscowości Playa del Inglés na Gran Canarii w Hiszpanii. Duży kilkunastogondygnacyjny budynek otoczony jest ogrodem i oferuje ponad 400 pokoi w pobliżu popularnej plaży.",
+  "Hotel ma charakter budżetowy i jest chętnie wybierany przez pary oraz rodziny z dziećmi szukające spokojnego wypoczynku z dostępem do zaplecza rekreacyjnego i formuły All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 100 do 300 metrów od publicznej, piaszczystej plaży Las Burras i El Veril, do której można dojść w kilka minut spacerem. Plaża nie jest prywatna, a leżaki, parasole oraz ręczniki plażowe są dostępne za dodatkową opłatą. Odległość od lotniska na Gran Canarii wynosi około 27 do 30 kilometrów, natomiast do ścisłego centrum Playa del Inglés jest około 1,5 kilometra."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są trzy odkryte baseny, w tym jeden podgrzewany w sezonie zimowym, oraz wanny z hydromasażem. Obiekt nie posiada typowego aquaparku ze zjeżdżalniami. Wśród udogodnień rekreacyjnych znajduje się mini golf, siłwnia oraz strefa spa oferująca saunę i masaże."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Główna restauracja serwuje posiłki w formie bufetu oraz organizuje wieczory tematyczne. Na terenie hotelu działają również bar przy basenie oraz bar główny. Formuła All Inclusive obejmuje śniadania, obiady, kolacje, przekąski w wyznaczonych godzinach oraz wybrane lokalne napoje."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje ponad 400 pokoi, w tym pokoje standardowe z możliwością dostawki oraz pokoje z widokiem na morze i w wersji superior. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, suszarkę do włosów, telewizor satelitarny, telefon oraz balkon lub taras."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przyjazny rodzinom z dziećmi i nie jest obiektem typu adults only. Dla najmłodszych przygotowano plac zabaw oraz mini klub. W ciągu dnia i wieczorami organizowane są animacje oraz programy show dla całej rodziny."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży",
+  "Urozmaicone posiłki w formie bufetu",
+  "Trzy baseny w tym jeden podgrzewany zimą",
+  "Dobre zaplecze animacyjne dla dzieci"
+ ],
+ "cons": [
+  "Starszy wystrój wnętrz i ślady upływu czasu",
+  "Płatne leżaki i parasole na plaży",
+  "Hałas w szczycie sezonu turystycznego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100 do 300 metrów od obiektu, co pozwala na dojście w kilka minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do portu lotniczego na Gran Canarii wynosi około 27 do 30 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni, ale oferuje trzy odkryte baseny i jacuzzi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje mini klub, plac zabaw oraz dzienne i wieczorne animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości hotelowych."
+  }
+ ],
+ "address": "Calle Hamburgo 10, 35100 Playa del Inglés, Gran Canaria, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Lotnisko Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "baseny",
+  "jacuzzi",
+  "spa",
+  "siłwnia",
+  "mini golf",
+  "animacje",
+  "mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "San Bartolomé de Tirajana",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 1.2,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "turystów szukających budżetowego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z możliwością dostawki",
+  "pokoje z widokiem na morze",
+  "pokoje superior"
+ ],
+ "rooms": 469,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7647858,
+  "lon": -15.5584562,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "relaxia.net",
+  "trivago.com",
+  "mitmagazine.co.uk",
+  "booking.com",
+  "almosafer.com",
+  "google.com",
+  "super.com"
+ ],
+ "updated": "2026-12-21"
+}

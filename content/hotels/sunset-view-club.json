@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:sunset view club",
+ "slug": "sunset-view-club",
+ "name": "Sunset View Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Golf de Sur"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/golf-de-sur/sunset-view-club/1887/e30_sunset_view_club3-png-244.jpg",
+ "city": "San Miguel de Abona",
+ "intro": [
+  "Sunset View Club to nieduży aparthotel położony w dzielnicy Golf del Sur w miejscowości San Miguel de Abona na Teneryfie. Obiekty charakteryzują się białą, niską zabudową w stylu hiszpańskim oraz kameralną atmosferą z dala od wielkomiejskiego zgiełku.",
+  "Hotel jest polecany dla par, rodzin szukających spokojnego wypoczynku oraz miłośników golfa. Dzięki w pełni wyposażonym aneksom kuchennym w apartamentach oraz braku formuły All Inclusive, oferta skierowana jest do osób preferujących samodzielność."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w sercu kurortu Golf del Sur, w odległości 8 do 10 km od lotniska Tenerife South Airport. Do publicznej, piaszczysto-kamienistej plaży San Blas jest około 300 do 800 metrów, co oznacza kilka minut spacerem. Plaża nie posiada dedykowanej strefy hotelowej, a leżaki i ręczniki plażowe są niedostępne w ramach serwisu plażowego."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest około 52 do 54 apartamentów, w tym wersje 1-pokojowe dla maksymalnie 4 osób oraz 2-pokojowe dla maksymalnie 6 osób. W każdym apartamencie znajduje się klimatyzacja, telewizor z płaskim ekranem, balkon lub taras, łazienka oraz aneks kuchenny wyposażony w lodówkę, mikrofalówkę lub piekarnik, ekspres do kawy lub czajnik oraz naczynia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen, który jest podgrzewany, a także zewnętrzna wanna z hydromasażem oraz taras słoneczny. Hotel nie posiada zjeżdżalni, aquaparku, strefy SPA ani siłowni. W obiekcie nie prowadzi się również animacji ani zorganizowanych zajęć dla dzieci."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje pobyty bez wyżywienia lub ze śniadaniami serwowanymi w restauracji na miejscu. Formuła All Inclusive nie występuje w standardowej ofercie hotelowej, jednak apartamenty posiadają własne aneksy kuchenne do samodzielnego przygotowywania posiłków."
+  }
+ ],
+ "pros": [
+  "Przestronne i czyste apartamenty z aneksami kuchennymi",
+  "Spokojna atmosfera sprzyjający wypoczynkowi",
+  "Podgrzewany basen zewnętrzny z jacuzzi",
+  "Darmowe Wi-Fi w całym obiekcie",
+  "Bliskość pola golfowego i lokalnych punktów handlowych"
+ ],
+ "cons": [
+  "Brak wind w budynku",
+  "Ograniczona infrastruktura gastronomiczna na miejscu",
+  "Plaża oddalona o kilkaset metrów bez serwisu plażowego",
+  "Konieczność poruszania się po schodach i wzniesieniach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża San Blas znajduje się w odległości około 300-800 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość z lotniska Tenerife South Airport wynosi około 8-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, formuła All Inclusive nie występuje w standardowej ofercie. Dostępne są pobyty bez wyżywienia lub ze śniadaniami, a apartamenty posiadają aneksy kuchenne."
+  }
+ ],
+ "address": "Calle San Blas, s/n, Urbanización Golf del Sur, 38639 San Miguel de Abona, Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 9,
+ "airportName": "Tenerife South Airport",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Basen zewnętrzny podgrzewany",
+  "Jacuzzi",
+  "Taras słoneczny",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Golf del Sur",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy golfa",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty 1-pokojowe dla maks. 4 osób z aneks kuchennym i balkonem lub tarasem",
+  "Apartamenty 2-pokojowe dla maks. 6 osób z aneks kuchennym i balkonem lub tarasem"
+ ],
+ "rooms": 53,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0286753,
+  "lon": -16.6015197,
+  "src": "osm"
+ },
+ "sources": [
+  "hiltongrandvacations.com",
+  "google.com",
+  "cleartrip.com",
+  "expedia.com",
+  "momondo.com",
+  "travelandleisure.co.uk",
+  "google.com.ng",
+  "booking.com"
+ ],
+ "updated": "2026-12-21"
+}
