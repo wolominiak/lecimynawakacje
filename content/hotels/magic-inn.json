@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:magic inn",
+ "slug": "magic-inn",
+ "name": "Magic Inn",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Azahar"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-del-azahar/oropesa-del-mar/magic-inn/pa_magic_world_resort.jpg",
+ "city": "Oropesa del Mar",
+ "intro": [
+  "Hotel Magic Inn mieści się w miejscowości Oropesa del Mar na Costa del Azahar w Hiszpanii, w dzielnicy Marina d'Or będącej częścią kompleksu Magic World Resort. Obiekt oferuje kameralną bazę noclegową w jednym budynku otwartym w 2003 roku.",
+  "Ten trzygwiazdkowy hotel skierowany jest przede wszystkim do rodzin z dziećmi oraz turystów poszukujących ekonomicznego noclegu z dostępem do bogatej infrastruktury rozrywkowej dużego resortu i bliskości plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy ulicy Carrer l'Antina 9 w Oropesa del Mar, około 200-400 metrów od publicznej, piaszczystej plaży Les Amplaries. Dojazd z najbliższego lotniska Castellón-Costa Azahar zajmuje pokonanie dystansu około 27-30 km, natomiast do centrum Oropesa del Mar jest około 2 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Budynek dysponuje niewielką liczbą pokoi jednoosobowych, dwuosobowych oraz trzyosobowych. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, telewizor z płaskim ekranem, minibar, sejf, czajnik elektryczny oraz bezpłatne przybory toaletowe."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mogą korzystać z restauracji i barów dostępnych w obrębie całego resortu Magic World. Formuła All Inclusive lub Ultra All Inclusive obejmuje wybrane posiłki, przekąski oraz napoje w wyznaczonych punktach kompleksu."
+  },
+  {
+   "title": "Baseny i rozrywka",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny oraz basen kryty. W ramach wyższych opcji pakietowych goście mają zapewniony dostęp do atrakcji i aquaparku Magic Splash lub Polinesia, a także do animacji i mini klubu."
+  }
+ ],
+ "pros": [
+  "Bardzo dobry stosunek ceny do jakości",
+  "Bliskość piaszczystej plaży",
+  "Dostęp do bogatej infrastruktury aquaparku i rozrywek resortu",
+  "Miła obsługa i czystość"
+ ],
+ "cons": [
+  "Skromniejsze wyposażenie niektórych dostawek",
+  "Podstawowy standard mniejszych pokoi",
+  "Leżaki i ręczniki na plaży są zazwyczaj płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Les Amplaries oddalona jest o około 200-400 metrów, co pozwala dojść do niej w kilka minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest Castellón-Costa Azahar, położone w odległości około 27-30 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Goście mają zapewniony dostęp do atrakcji i aquaparku na terenie całego resortu Magic World w ramach wyższych opcji pakietowych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi, które mogą korzystać z mini klubu, animacji oraz aquaparku w kompleksie."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu zapewniono bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Carrer l'Antina 9, 12594 Oropesa del Mar (Castellón), Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Castellón-Costa Azahar (CDT)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Siłwnia",
+  "Strefa wellness",
+  "Wi-Fi",
+  "Sejf w pokoju",
+  "Minibar"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Marina d'Or",
+ "bars": null,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 2.05,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "osoby szukające ekonomicznego noclegu"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2003,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Pokoje jednoosobowe z klimatyzacją, łazienką, telewizorem, minibarem i sejfem",
+  "Pokoje dwuosobowe z klimatyzacją, łazienką, telewizorem, minibarem i sejfem",
+  "Pokoje trzyosobowe z klimatyzacją, łazienką, telewizorem, minibarem i sejfem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.1082154,
+  "lon": 0.149975,
+  "src": "osm"
+ },
+ "sources": [
+  "magicworldresort.com",
+  "expedia.com",
+  "costaazaharhoteles.com",
+  "booking.com",
+  "agoda.com",
+  "planetofhotels.com",
+  "exim.pl",
+  "r.pl"
+ ],
+ "updated": "2026-12-21"
+}

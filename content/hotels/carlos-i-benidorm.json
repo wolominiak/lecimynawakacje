@@ -1,0 +1,124 @@
+{
+ "id": "x:hiszpania:carlos i benidorm",
+ "slug": "carlos-i-benidorm",
+ "name": "Carlos I Benidorm",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/carlos-i-benidorm/7955/d8c8269fbb0eca8df13dd1b0ad51e170_piscina-3-263.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Carlos I Benidorm położony jest w hiszpańskim kurorcie Benidorm na Costa Blanca, w dzielnicy w pobliżu parku Foietes. Obiekt znajduje się około 10 minut spacerem od piaszczystej plaży Poniente oraz centrum miejscowości, co zapewnia dogodny dostęp do miejskich atrakcji w nieco spokojniejszej okolicy.",
+  "Ten 4-gwiazdkowy obiekt mieści się w jednym głównym budynku i oferuje 205 pokoi. Hotel stanowi dobrą propozycję zarówno dla par, jak i dla rodzin z dziećmi, które szukają komfortowego miejsca na wypoczynek z dostępem do basenów, mini klubu oraz strefy relaksu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Benidormie przy ulicy Avenida Foietes, około 550-600 metrów od publicznej, piaszczystej plaży Poniente, na którą można dojść w około 10 minut. Plaża wyróżniona jest Błękitną Flagą, nie jest jednak obiektem prywatnym, a serwis plażowy i leżaki są płatne. Odległość do najbliższego lotniska w Alicante wynosi około 56 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 205 pokojami rozmieszczonymi na 7-9 piętrach głównego budynku, z których ostatni większy remont przeprowadzono w 2017 roku. Dostępne są pokoje standardowe 2-, 3- oraz 4-osobowe, w tym warianty z widokiem na basen lub park oraz z tarasem. W każdym pokoju znajduje się klimatyzacja, ogrzewanie, telewizor, prywatna łazienka z prysznicem, minibar oraz balkon lub taras w wybranych opcjach."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu z kuchnią śródziemnomorską, pokazami gotowania na żywo oraz menu dla osób z alergiami. Goście mogą również korzystać z baru przekąskowego i kawiarni. Obiekt oferuje różnorodne opcje wyżywienia dostosowane do potrzeb podróżnych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 baseny, w tym główny basen odkryty na niższym tarasie oraz basen na dachu z solarium przeznaczony wyłącznie dla dorosłych 18+. Na miejscu nie ma zjeżdżalni ani aquaparku. Strefa spa obejmuje saunę parową i jacuzzi, a goście mogą korzystać także z centrum fitness."
+  }
+ ],
+ "pros": [
+  "Miły i pomocny personel",
+  "Czystość w obiekcie",
+  "Smaczne i urozmaicone posiłki w formie bufetu",
+  "Basen na dachu z ładnym widokem"
+ ],
+ "cons": [
+  "Mniejszy rozmiar niektórych standardowych pokoi",
+  "Potencjalny hałas",
+  "Plaża oddalona o ok. 550-600 metrów",
+  "Płatny serwis plażowy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży Poniente wynosi około 550-600 metrów, co zajmuje w przybliżeniu 10 minut spacerem."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Najbliższy port lotniczy Alicante (ALC) oddalony jest o około 56 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku. Do dyspozycji gości są 3 baseny, w tym brodzik dla dzieci oraz basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel posiada udogodnienia dla rodzin z dziećmi, w tym brodzik, mini klub oraz program animacyjny dla całej rodziny."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, w obiekcie dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Avenida Foietes, 6, 03502 Benidorm",
+ "adultsOnly": false,
+ "airportKm": 56,
+ "airportName": "Port lotniczy Alicante (ALC)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Jacuzzi",
+  "Sauna parowa",
+  "Siłownia",
+  "Basen na dachu",
+  "Winda"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "w pobliżu parku Foietes",
+ "bars": 1,
+ "beachDistanceM": 550,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe 2-, 3- oraz 4-osobowe z klimatyzacją, telewizorem i łazienką"
+ ],
+ "rooms": 205,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.5423567,
+  "lon": -0.1354858,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelcarlosi.com",
+  "mapcarta.com",
+  "agoda.com",
+  "thomascook.com",
+  "reserving.com",
+  "visitbenidorm.es",
+  "trivago.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-21"
+}

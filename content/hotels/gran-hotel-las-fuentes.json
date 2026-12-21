@@ -1,0 +1,136 @@
+{
+ "id": "x:hiszpania:gran hotel las fuentes",
+ "slug": "gran-hotel-las-fuentes",
+ "name": "Gran Hotel Las Fuentes",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Azahar",
+  "Alcocéber"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-del-azahar/alcoceber/gran-hotel-las-fuentes/58630cb8c906c1fbb7ae0.jpg",
+ "city": "Alcocéber",
+ "intro": [
+  "Gran Hotel Las Fuentes znajduje się w nadmorskiej miejscowości Alcocéber na hiszpańskim wybrzeżu Costa del Azahar, tuż przy plaży i deptaku w dzielnicy Las Fuentes. Ten czterogwiazdkowy obiekt leży w pobliżu portu jachtowego i około kilometra od ścisłego centrum miasta.",
+  "Hotel oferuje 207 pokoi i charakteryzuje się rodzinną atmosferą oraz bogatym zapleczem rekreacyjnym. To propozycja przeznaczona głównie dla rodzin z dziećmi oraz par, które szukają spokojnego wypoczynku nad morzem z dostępem do animacji i basenów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio przy publicznej plaży Las Fonts, która słynie z drobnego piasku oraz naturalnych źródeł słodkiej wody tryskających na jej terenie. Obiekt leży w pierwszej linii brzegowej, tuż przy promenadzie i w sąsiedztwie portu jachtowego. Do ścisłego centrum Alcocéber jest stąd około jednego kilometra."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 207 pokoi mieszczących się w jednym czterokondygnacyjnym budynku. W ofercie znajdują się pokoje standardowe dla maksymalnie czterech osób oraz pokoje typu superior i rodzinne, z których część oferuje widok na morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką, telewizor, sejf, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotelowa restauracja główna serwuje posiłki w formie bufetu, w tym dania kuchni śródziemnomorskiej, opcje bezglutenowe oraz pokazy gotowania na żywo. Obiekt oferuje różne warianty wyżywienia, od śniadań i opcji półpensji oraz pełnego wyżywienia, po formułę all inclusive obejmującą posiłki bufetowe oraz wybrane napoje. Na terenie obiektu działają również bary."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z kilku odkrytych basenów zewnętrznych, przy których dostępne są bezpłatne leżaki i parasole. Hotel dysponuje bezpłatną salą fitness oraz kortem tenisowym. Płatne centrum spa oferuje hydromasaż, saunę, łaźnię turecką i zabiegi, a kryty basen dostępny jest wyłącznie w strefie spa."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiektywnie przygotowano tu bogate zaplecze dla najmłodszych, w tym miniklub Fanty Club dla dzieci w wieku od 2 do 14 lat, plac zabaw oraz pokój gier. Na terenie hotelu organizowany jest urozmaicony program dziennych i wieczornych animacji oraz pokazów, w których udział bierze maskotka żółw Fanty."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży i promenadzie",
+  "Bardzo dobre zaplecze i animacje dla dzieci",
+  "Bezpłatna sala fitness i darmowe Wi-Fi",
+  "Wybór różnych wariantów wyżywienia z all inclusive"
+ ],
+ "cons": [
+  "Płatna strefa spa oraz dodatkowo płatny parking",
+  "Brak prywatnej plaży z hotelowymi leżakami na piasku",
+  "W szczycie sezonu bywa głośno z uwagi na rodzinny profil",
+  "Brak bezpłatnego krytego basenu oraz zjeżdżalni wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży, w pierwszej linii brzegowej i przy promenadzie."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższy jest port lotniczy Castellón-Costa Azahar oddalony o około 22 km. Alternatywne lotnisko w Walencji znajduje się 123 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni wodnych ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest polecany dla rodzin i oferuje miniklub, plac zabaw, pokój gier oraz liczne animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy plaża jest prywatna?",
+   "a": "Nie, plaża jest publiczna, a leżaki i parasole są bezpłatne przy basenach, natomiast na plaży płatne we własnym zakresie."
+  }
+ ],
+ "address": "Urb. Las Fuentes, Ed. El Centro s/n, 12579 Alcocéber (Alcalà de Xivert), Castellón, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 22,
+ "airportName": "Port lotniczy Castellón-Costa Azahar",
+ "amenities": [
+  "Wi-Fi",
+  "baseny odkryte",
+  "restauracja bufetowa",
+  "bary",
+  "siłownia",
+  "kort tenisowy",
+  "spa",
+  "miniklub",
+  "plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Las Fuentes",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1999,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe z możliwością pobytu do 4 osób",
+  "pokoje typu superior",
+  "pokoje rodzinne z opcją widoku na morze"
+ ],
+ "rooms": 207,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.2546435,
+  "lon": 0.2883181,
+  "src": "osm"
+ },
+ "sources": [
+  "granhotellasfuentes.com",
+  "centraldereservas.com",
+  "alcocebre.biz",
+  "comunitatvalenciana.com",
+  "alquileralcoceber.es",
+  "booking.com",
+  "granhotel-lasfuentes.es",
+  "expedia.com"
+ ],
+ "updated": "2026-12-21"
+}

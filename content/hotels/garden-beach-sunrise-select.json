@@ -1,0 +1,122 @@
+{
+ "id": "x:egipt:garden beach sunrise select",
+ "slug": "garden-beach-sunrise-select",
+ "name": "Garden Beach Sunrise Select",
+ "country": "egipt",
+ "place": [
+  "egipt",
+  "Hurghada"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/egypt/oblast-hurghada/hurghada/garden-beach-sunrise-select/807e08_1-_gb_overview-251.jpg",
+ "city": "Hurghada",
+ "intro": [
+  "Hotel Garden Beach Sunrise Select leży w Hurghadzie w Egipcie, w turystycznej dzielnicy Village Road przy Safaga Road. Obiekt usytuowany jest bezpośrednio przy prywatnej plaży nad Morzem Czerwonym i dysponuje rozległym terenem z dużym ogrodem.",
+  "Ten pięciogwiazdkowy ośrodek oferuje zabudowę w stylu egipskim i jest polecany szczególnie dla rodzin z dziećmi oraz par szukających relaksu. Na gości czeka bogata infrastruktura, w tym aquapark, restauracje oraz dedykowane strefy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 15 km od międzynarodowego lotniska w Hurghadze, co zapewnia krótki, kilkunastominutowy transfer. Odległość do centrum Hurghady wynosi około 19 km. Obiekt leży bezpośrednio przy prywatnej, piaszczystej plaży, gdzie dostępne są bezpłatne leżaki, parasole i ręczniki, a także wydzielona strefa tylko dla dorosłych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie ośrodka znajduje się około 480 pokoi mieszczących się w budynkach głównych oraz niskich budynkach mieszkalnych i bungalowach. Do wyboru są pokoje standardowe, rodzinne, typu beachfront oraz luksusowa willa królewska. Standardowe wyposażenie obejmuje klimatyzację, telewizor, minibar, zestaw do parzenia kawy i herbaty, sejf, łazienkę z suszarką oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mogą korzystać z 6 restauracji, w tym restauracji głównej bufetowej oraz restauracji à la carte serwujących m.in. dania kuchni włoskiej i orientalnej. Do dyspozycji jest również około 7-8 barów zlokalizowanych przy basenach oraz na plaży. Formuła All Inclusive zapewnia wyżywienie bufetowe, lokalne napoje oraz przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie resortu znajdują się 3 odkryte baseny, w tym basen rodzinny, basen ze zjeżdżalniami oraz basen w strefie tylko dla dorosłych, które są podgrzewane w sezonie zimowym. Hotel posiada również aquapark ze zjeżdżalniami wodnymi. Goście mogą korzystać z siłowni, kortów tenisowych, boisk sportowych oraz bogatego programu animacyjnego i sportowego."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano mini klub Kids Planet dla dzieci w wieku 3-12 lat oraz plac zabaw. Na terenie obiektu znajduje się także brodzik ze zjeżdżalniami dostosowanymi dla maluchów. Bogata infrastruktura sprawia, że obiekt jest dobrze przystosowany do potrzeb rodzin z dziećmi."
+  }
+ ],
+ "pros": [
+  "Bezpośrednie położenie przy prywatnej, piaszczystej plaży",
+  "Bogata infrastruktura dla dzieci i aquapark ze zjeżdżalniami",
+  "Smaczne i urozmaicone jedzenie w ramach All Inclusive",
+  "Piękne i zadbane ogrody na terenie całego obiektu",
+  "Bezpłatne Wi-Fi na terenie całego resortu"
+ ],
+ "cons": [
+  "Upływający czas widoczny na elementach wyposażenia niektórych pokoi",
+  "Duża popularność obiektu prowadząca do tłumów w szczycie sezonu",
+  "Spora odległość od centrum Hurghady"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Hurghadze wynosi około 15 km, co daje około 15-20 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, hotel dysponuje aquaparkiem ze zjeżdżalniami wodnymi oraz basenem ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje mini klub Kids Planet dla dzieci w wieku 3-12 lat, plac zabaw oraz brodzik ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego resortu."
+  }
+ ],
+ "address": "Safaga Road, P.O. Box 385, Hurghada, Egipt",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Międzynarodowy port lotniczy Hurghada",
+ "amenities": [
+  "prywatna plaża",
+  "aquapark",
+  "baseny podgrzewane",
+  "mini klub",
+  "centrum SPA",
+  "siłownia",
+  "Wi-Fi",
+  "korty tenisowe"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Village Road",
+ "bars": 8,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 19,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 6,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, minibarem i balkonem",
+  "Pokoje rodzinne",
+  "Pokoje typu beachfront",
+  "Luksusowa willa królewska (Royal Villa)"
+ ],
+ "rooms": 481,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.08,
+  "lon": 33.82,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-21"
+}

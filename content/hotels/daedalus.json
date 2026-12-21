@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:daedalus",
+ "slug": "daedalus",
+ "name": "Daedalus",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Thira"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/thira/daedalus/5724/c8053d56727de7b6efbeb060dcd56416_daedalus3-244.jpg",
+ "city": "Fira",
+ "intro": [
+  "Hotel Daedalus to czterogwiazdkowy obiekt położony w miejscowości Fira na Santorini. Znajduje się zaledwie kilka minut spacerem od głównego placu oraz dworca autobusowego, co czyni go dobrą bazą wypadową.",
+  "Obiekt wyróżnia się tradycyjną, niską architekturą i jest skierowany głównie do par oraz osób planujących aktywne zwiedzanie wyspy. Oferuje kameralną atmosferę oraz dogodny dostęp do lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centralnej części Firy, blisko kaldery, restauracji i sklepów. Najbliższe plaże, takie jak Monolithos czy Kamari, oddalone są o około 3 do 4 kilometrów. Plażowanie nie odbywa się bezpośrednio przy obiekcie, a plaże są publiczne z płatnymi leżakami i parasolami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typów Standard Double/Twin, Triple, Superior Double Room oraz Standard Quadruple. Wszystkie posiadają klimatyzację, telewizor LCD ze satelitą, lodówkę, sejf, czajnik oraz balkon lub taras. Wyższe standardy oferują dodatkowo ekspres do kawy oraz szlafroki i kapcie."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie serwowane są śniadania w formie świeżo przygotowywanego bufetu. Na terenie hotelu działają również bar główny oraz bar przy basenie. Hotel nie posiada formuły All Inclusive, a standardowe pobyty oferowane są ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego dużego, odkrytego basenu ze świeżą wodą. Do dyspozycji jest także jacuzzi, sauna oraz pokój zabiegów masażu. Na terenie obiektu nie ma zjeżdżalni, aquaparku, animacji ani dedykowanego mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Doskonała, centralna lokalizacja blisko komunikacji i atrakcji",
+  "Bardzo pomocny i przyjazny personel",
+  "Czystość na terenie całego obiektu",
+  "Smaczne śniadania w formie bufetu"
+ ],
+ "cons": [
+  "Część pokoi bywa kompaktowa i małych rozmiarów",
+  "Niektóre wnętrza mogą nosić ślady upływu czasu i wymagać odświeżenia",
+  "Brak plaży bezpośrednio przy hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższe plaże, takie jak Monolithos czy Kamari, oddalone są o około 3-4 km od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Lotnisko w Santorini (JTR) znajduje się w odległości około 4-5 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla najmłodszych, takich jak mini klub czy animacje, i jest polecany głównie dla par."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Fira, 847 00 Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 4.5,
+ "airportName": "Lotnisko Santorini (JTR)",
+ "amenities": [
+  "Odkryty basen",
+  "Jacuzzi",
+  "Sauna",
+  "Spa i masaże",
+  "Wi-Fi",
+  "Bar",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Fira",
+ "bars": 2,
+ "beachDistanceM": 3500,
+ "beachType": "piaszczysta lub żwirowo-kamienista",
+ "centerKm": 0.3,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Standard Double/Twin",
+  "Triple",
+  "Superior Double Room",
+  "Standard Quadruple"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4178,
+  "lon": 25.4328,
+  "src": "web"
+ },
+ "sources": [
+  "daedalushotel.gr",
+  "expedia.com",
+  "trivago.com",
+  "xo.gr",
+  "grhotels.gr",
+  "h-rez.com",
+  "google.gr",
+  "agoda.com"
+ ],
+ "updated": "2026-12-21"
+}

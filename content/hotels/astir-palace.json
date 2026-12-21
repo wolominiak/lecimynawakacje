@@ -1,0 +1,125 @@
+{
+ "id": "x:grecja:astir palace",
+ "slug": "astir-palace",
+ "name": "Astir Palace",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Laganas"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/laganas/astir-palace-pl/3486/541908503e77674c6b27e48035b58150_picture002-244.jpg",
+ "city": "Laganas",
+ "intro": [
+  "Hotel Astir Palace znajduje się w Grecji na wyspie Zakintos, w miejscowości Laganas, konkretnie w dzielnicy Pantokratoras. Obiekt leży bezpośrednio przy piaszczystej plaży w zatoce Laganas, która słynie jako miejsce lęgowe żółwi Caretta caretta.",
+  "Ten 4-gwiazdkowy obiekt oferuje 118 pokoi w jednym budynku głównym i jest otwarty w sezonie letnim od maja do października. Hotel jest polecany dla par oraz osób, które szukają bliskości plaży i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej, piaszczystej plaży w zatoce Laganas. Odległość do centrum rozrywkowej części miejscowości wynosi około 800 do 900 metrów, a międzynarodowe lotnisko na Zakintos oddalone jest o około 5 km. Plaża przy hotelu jest publiczna, a serwis plażowy w postaci leżaków i parasoli jest dodatkowo płatny."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 118 pokojami dwuosobowymi z możliwością dostawki, które pomogą zakwaterować maksymalnie do 4 osób. W każdym pokoju znajduje się klimatyzacja, balkon z widokiem na morze lub basen, telewizor, sejf, lodówka oraz czajnik elektryczny. Łazienki wyposażone są w prysznic lub wannę, suszarkę do włosów oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna oferująca potrawy kuchni lokalnej i międzynarodowej z widokiem na morze lub basen oraz bar przy basenie i snack-bar. Hotel zapewnia wyżywienie w formule All Inclusive, w ramach której posiłki serwowane są w formie bufetu, a goście mogą korzystać także z przekąsek i wybranych napojów."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się duży odkryty basen ze słodką wodą oraz wydzielona sekcja dla dzieci w formie brodzika. Wokół basenu przygotowano taras słoneczny z leżakami. W ofercie rekreacyjnej znajdują się zaplecze do tenisa, sporty oraz możliwość skorzystania z masaży, a na terenie obiektu organizowane są również okazjonalne animacje."
+  }
+ ],
+ "pros": [
+  "Doskonałe położenie bezpośrednio przy piaszczystej plaży",
+  "Bliskość rozrywkowego centrum Laganas",
+  "Pokoje z balkonami i widokiem na morze lub basen",
+  "Bezpłatne Wi-Fi w wyznaczonych miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Serwis plażowy jest dodatkowo płatny",
+  "Nieco przestarzałe wyposażenie pokoi",
+  "Powtarzalność posiłków w restauracji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy piaszczystej plaży w zatoce Laganas."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Zakintos wynosi około 5 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych miejscach ogólnodostępnych, takich jak recepcja, lobby i strefa basenowa."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje brodzik dla dzieci, jednak w ofercie brak typowego aquaparku czy klubu dziecięcego, a sam obiekt jest polecany głównie dla par i osób szukających życia nocnego."
+  }
+ ],
+ "address": "Laganas, 290 92 Zakynthos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Port lotniczy Zakintos",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "restauracja",
+  "bar",
+  "taras słoneczny",
+  "tenis",
+  "masaže",
+  "sejf"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Pantokratoras",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "osoby szukające życia nocnego",
+  "miłośnicy plażowania"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje 2-osobowe z możliwością dostawki dla maksymalnie 4 osób"
+ ],
+ "rooms": 118,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7282304,
+  "lon": 20.8718353,
+  "src": "osm"
+ },
+ "sources": [
+  "grhotels.gr",
+  "webzakynthoshotels.com",
+  "google.com",
+  "geoview.info",
+  "booking.com",
+  "adorehotels.com",
+  "astirhotels.gr",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-21"
+}

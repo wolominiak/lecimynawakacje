@@ -1,0 +1,129 @@
+{
+ "id": 6743,
+ "slug": "horizon-beach-stalida",
+ "name": "Horizon Beach (Stalida)",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Stalida"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001419703-570-428.jpg",
+ "city": "Stalida",
+ "intro": [
+  "Horizon Beach to czterogwiazdkowy hotel położony w miejscowości Stalida na Kretze. Kompleks znajduje się w malowniczej nadmorskiej okolicy, bezpośrednio przy zatoce Stalis, pomiędzy popularnymi kurortami Hersonissos i Malia.",
+  "Obiekt składa się z budynku głównego oraz dziewięciu mniejszych budynków typu bungalow. Dzięki kameralnej atmosferze, pięknym widokom oraz infrastrukturze dostosowanej do rodzin z dziećmi i par, jest to dobry wybór na spokojny wypoczynek."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w miejscowości Stalida przy ulicy Erinis 136, oferując bezpośredni dostęp do morza przez drewniany platformowy pomost kąpielowy. Najbliższa tradycyjna, piaszczysta plaża Stalis Beach z łagodnym wejściem do wody znajduje się około 150 do 350 metrów od obiektu. Plaża ta jest ogólnodostępna, a leżaki i parasole są na niej płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu standard oraz pokoje rodzinne z aneksem kuchennym, zlokalizowane w budynku głównym i mniejszych budynkach. Każdy pokój wyposażony jest w klimatyzację, balkon lub taras, łazienkę z wanną lub prysznicem oraz suszarką do włosów, a także lodówkę, telewizor satelitarny i płatny sejf."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu na śniadania, obiady i kolacje. Do dyspozycji gości są również bar w lobby oraz bar przekąskowy przy basenie. Formuła All Inclusive obejmuje posiłki bufetowe oraz lokalne napoje i przekąski serwowane w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano dwa baseny odkryte oraz dwa brodziki dla dzieci. Dla osób szukających relaksu i aktywności przygotowano centrum spa z sauną, łaźnią parową i masażami, a także siłownię. W hotelu organizowane są również okazjonalne animacje wieczorne, takie jak muzyka na żywo i pokazy taneczne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel oferuje udogodnienia dla najmłodszych gości, w tym dwa brodziki, zewnętrzny plac zabaw oraz dedykowany pokój zabaw. Obiekt przyjmuje rezerwacje rodzinne i jest przystosowany do wypoczynku z dziećmi."
+  }
+ ],
+ "pros": [
+  "Piękne widoki na morze z terenu hotelu",
+  "Smaczne jedzenie w formule All Inclusive",
+  "Miła i pomocna obsługa",
+  "Bliskość centrum Stalidy oraz dogodna baza wypadowa"
+ ],
+ "cons": [
+  "Ukształtowanie terenu na wzniesieniu ze sporą liczbą schodów",
+  "Brak bezpośredniej piaszczystej plaży przy samym obiekcie",
+  "Płatne leżaki i parasole na miejskiej plaży",
+  "Płatny sejf w pokojach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel ma bezpośredni dostęp do morza przez pomost, a tradycyjna piaszczysta plaża Stalis Beach oddalona jest o około 150-350 metrów."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Heraklionie wynosi około 30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, ale oferuje dwa odkryte baseny oraz dwa brodziki dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodziki, plac zabaw oraz pokój zabaw dla dzieci i przyjmuje rezerwacje rodzinne."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych hotelu."
+  }
+ ],
+ "address": "ul. Erinis 136, 700 07 Stalida, Kreta, Grecja",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i wellness",
+  "Siłownia",
+  "Baseny odkryte",
+  "Restauracja główna",
+  "Bary",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Stalida",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (double/twin)",
+  "Pokoje rodzinne (family rooms) z aneksem kuchennym"
+ ],
+ "rooms": 230,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3011758,
+  "lon": 25.4214674,
+  "src": "osm"
+ },
+ "sources": [
+  "expedia.com",
+  "horizonbeachstalis.com",
+  "thomascook.com",
+  "easyjet.com",
+  "fibula.rs",
+  "booking.com",
+  "lastminute.com"
+ ],
+ "updated": "2026-12-21"
+}

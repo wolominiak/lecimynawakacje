@@ -1,0 +1,123 @@
+{
+ "id": 25473,
+ "slug": "panas",
+ "name": "Panas",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kefalonia"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/panas-basen-209167-570-428.jpg",
+ "city": "Spartia",
+ "intro": [
+  "Hotel Panas to kameralny obiekt o niskiej zabudowie, położony w malowniczej miejscowości Spartia na wyspie Kefalonia w Grecji. Otoczony ogrodami budynek oferuje około 35-37 pokoi rozmieszczonych na dwóch kondygnacjach.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających spokoju i wypoczynku z dala od miejskiego zgiełku. Ze względu na swoje położenie i charakter, hotel stanowi dobrą bazę wypadową dla turystów ceniących kameralną atmosferę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Klimatsias, zaledwie kilka kroków (około 50-100 metrów) od publicznej, piaszczystej plaży Klimatsias z jasnym piaskiem. Odległość od międzynarodowego lotniska na Kefalonii wynosi około 8-9 kilometrów, natomiast do centrum miejscowości Spartia jest około 1,3-2 kilometry. Do głównego miasta wyspy, Argostoli, dzieli obiekt dystans około 12 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje pokojami jednoosobowymi oraz dwuosobowymi w wariantach twin lub double. Wszystkie pomieszczenia posiadają klimatyzację, łazienkę z prysznicem, suszarką i bezpłatnymi kosmetykami, a także telewizor, sejf, telefon i balkon lub taras, często z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu działa restauracja główna serwująca dania kuchni greckiej i śródziemnomorskiej oraz bar typu lounge. Obiekt nie pracuje w formule All Inclusive, a standardowa oferta obejmuje śniadania w formie bufetu lub kontynentalne, z opcją dokupienia wyżywienia częściowego."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen ze słodką wodą otoczony ogrodami. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Na terenie obiektu nie ma również profesjonalnego spa, siłowni czy animacji."
+  }
+ ],
+ "pros": [
+  "Piękna i spokojna okolica tuż przy piaszczystej plaży z czystą wodą",
+  "Przemiła i gościnna obsługa dbająca o czystość",
+  "Kameralna atmosfera w niskiej zabudowie otoczonej ogrodami",
+  "Darmowe Wi-Fi w pokojach i pomieszczeniach ogólnodostępnych"
+ ],
+ "cons": [
+  "Duża odległość od sklepów i centrum oraz strome podejścia",
+  "Brak komunikacji miejskiej wymuszający wynajem samochodu",
+  "Skromniejsze zaplecze rekreacyjne bez siłowni, spa i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel dzieli zaledwie kilka kroków, czyli około 50-100 metrów, od publicznej plaży Klimatsias."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko na Kefalonii oddalone jest od hotelu o około 8-9 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt posiada jeden zewnętrzny basen ze słodką wodą, ale nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w obiekcie dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pokojach oraz w pomieszczeniach ogólnodostępnych hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani animacji, dlatego jest polecany głównie dla par i osób szukających spokoju."
+  }
+ ],
+ "address": "Spartia, 280 83 Kefalonia",
+ "adultsOnly": false,
+ "airportKm": 8.5,
+ "airportName": "Międzynarodowy port lotniczy Kefalonia",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bar",
+  "Ogród",
+  "Sejf w pokoju",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Klimatsias",
+ "bars": 1,
+ "beachDistanceM": 75,
+ "beachType": "piaszczysta",
+ "centerKm": 1.6,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1990,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2000,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje jednoosobowe z klimatyzacją, łazienką i balkonem",
+  "Pokoje dwuosobowe (twin/double) z klimatyzacją, łazienką i balkonem lub tarasem"
+ ],
+ "rooms": 36,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7014694,
+  "lon": 85.3122941,
+  "src": "osm"
+ },
+ "sources": [
+  "kefaloniahotel.net",
+  "grhotels.gr",
+  "dndtravel.bg",
+  "panas-kefalonia.com",
+  "google.com",
+  "guestreservations.com",
+  "planetofhotels.com",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-21"
+}

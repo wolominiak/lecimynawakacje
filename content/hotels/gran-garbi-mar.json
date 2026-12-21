@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:gran garbi mar",
+ "slug": "gran-garbi-mar",
+ "name": "Gran Garbi Mar (Guest)",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/gran-garbi-mar-guest-pl/5536/49b_aquasplash-4565-2-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Gran Garbi Mar (Guest) to kameralny hotel o charakterze miejsko-wakacyjnym, zlokalizowany w hiszpańskim Lloret de Mar na Costa Brava. Obiekt leży w spokojniejszej okolicy, a jednocześnie blisko plaży oraz centrum kurortu.",
+  "Obiekt dysponuje około 77 pokojami i jest przyjazny rodzinom z dziećmi oraz parami. To dobry wybór dla osób szukających zakwaterowania blisko lokalnych atrakcji, z łatwym dostępem do morza i infrastruktury turystycznej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 300 metrów od publicznej plaży miejskiej w Lloret de Mar, która ma piaszczysto-żwirowy charakter. Do ścisłego centrum kurortu można dojść w kilka minut spacerem. Najbliższe lotnisko w Gironie znajduje się w odległości 30-35 km, natomiast port lotniczy w Barcelonie jest oddalony o około 90-91 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 77 pokoi wyposażonych w klimatyzację, ogrzewanie oraz łazienkę z prysznicem lub wanną i suszarką do włosów. W pokojach znajduje się również telewizor, telefon, płatny sejf, lodówka oraz balkon lub taras. Część pokoi oferuje widok na morze."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny z tarasem słonecznym, na którym dostępne są leżaki i parasole. Goście mogą korzystać także z pobliskiego mini parku wodnego Aqua-Splash oferowanego przez sieć oraz z programu animacyjnego dla dorosłych i dzieci, częściowo realizowanego w sąsiednim hotelu sieci Gran Garbí."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotel zapewnia restaurację bufetową serwującą dania kuchni lokalnej i międzynarodowej oraz bar. W zależności od wybranej oferty dostępne są śniadania, śniadania z obiadokolacjami, pełne wyżywienie lub formuła All Inclusive."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko plaży i centrum",
+  "Kameralna atmosfera",
+  "Smaczne posiłki",
+  "Basen zewnętrzny z tarasem"
+ ],
+ "cons": [
+  "Ograniczone miejsca parkingowe",
+  "Standard mogący wymagać odświeżenia",
+  "Plaża ogólnodostępna z płatnymi leżakami"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży miejskiej wynosi około 300 metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Girona oddalona o ok. 30-35 km, a lotnisko w Barcelonie znajduje się ok. 90-91 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje program animacyjny oraz dostęp do strefy wodnej."
+  },
+  {
+   "q": "Czy w pobliżu znajduje się aquapark?",
+   "a": "Goście mogą korzystać ze strefy typu Aqua-Splash, czyli mini parku wodnego oferowanego przez sieć w pobliżu hotelu."
+  }
+ ],
+ "address": "Carrer de Josep Irla, 7, 17310 Lloret de Mar, Girona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Girona (GRO)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja bufetowa",
+  "Bar",
+  "Winda",
+  "Klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Costa Brava",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój standardowy z klimatyzacją, łazienką, balkonem lub tarasem i lodówką"
+ ],
+ "rooms": 77,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6975948,
+  "lon": 2.8425013,
+  "src": "osm"
+ },
+ "sources": [
+  "easemytrip.com",
+  "hotelesgarbi.com",
+  "mapcarta.com",
+  "booking.com",
+  "onthebeach.ie",
+  "jump2spain.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-21"
+}

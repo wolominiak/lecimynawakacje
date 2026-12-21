@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:labranda playa club",
+ "slug": "labranda-playa-club",
+ "name": "Labranda Playa Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Puerto del Carmen"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/puerto-del-carmen/labranda-playa-club/73c7b2b44f19746f09fe9.jpg",
+ "city": "Puerto del Carmen",
+ "intro": [
+  "Labranda Playa Club to trzygwiazdkowy kompleks położony w miejscowości Puerto del Carmen na Lanzarote w Hiszpanii. Obiekt znajduje się w dzielnicy kurortowej Las Playas, blisko głównego deptaka oraz centrum handlowego i rozrywkowego. Składa się z niskiej, kameralnej zabudowy w stylu kanaryjskim.",
+  "Hotel oferuje 138 przestronnych apartamentów z aneksami kuchennymi. Jest polecany dla par, rodzin oraz osób szukających budżetowego wypoczynku blisko plaży i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 150 do 400 metrów od szerokiej, piaszczystej i publicznej plaży miejskiej Puerto del Carmen Beach. W pobliżu znajduje się główny deptak oraz centrum handlowe. Odległość od portu lotniczego Lanzarote wynosi około 10 do 12 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks liczy 138 apartamentów z jedną lub dwiema sypialniami oraz salonem. W każdym pokoju znajduje się balkon lub taras, aneks kuchenny z lodówką, kuchenką mikrofalową, czajnikiem i przyborami, a także telewizor z satelitą, sejf oraz wentylator."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz dania z karty, a także bar przy basenie oferujący przekąski. Goście mogą wybierać spośród różnych wariantów wyżywienia, takich jak All Inclusive, śniadania lub opcja z własnym wyżywieniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są zewnętrzne baseny dla dorosłych oraz wydzielona część dla dzieci, które mogą być podgrzewane w sezonie zimowym. Na miejscu dostępna jest sala fitness oraz siłownia. Obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Swietna, centralna lokalizacja blisko morza i centrum",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Mila obsługa",
+  "Bezpłatne WiFi w pokojach i pomieszczeniach ogólnodostępnych"
+ ],
+ "cons": [
+  "Przestarzały wystrój i skromne wyposażenie niektórych wnętrz",
+  "Brak klimatyzacji w części pokoi",
+  "W szczycie sezonu bywa problem z wolnymi leżakami przy basenie",
+  "Plaża jest publiczna, a leżaki i ręczniki są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Hotel znajduje się około 150-400 metrów od publicznej, piaszczystej plaży miejskiej."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od najbliższego lotniska Lanzarote wynosi około 10-12 km, co daje około 10-15 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje brodzik oraz skromny plac zabaw, jednak nie posiada rozbudowanego mini klubu ani międzynarodowych animacji."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne WiFi?",
+   "a": "Tak, WiFi jest bezpłatne zarówno w pomieszczeniach ogólnodostępnych, jak i w pokojach."
+  }
+ ],
+ "address": "Calle Pedro Barba 2, 35510 Puerto del Carmen (Tías)",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Port lotniczy Lanzarote",
+ "amenities": [
+  "WiFi",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie",
+  "Recepcja 24h"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Las Playas",
+ "bars": 1,
+ "beachDistanceM": 275,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "rodziny",
+  "wypoczynek budżetowy"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1986,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2023,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty z jedną sypialnią i salonem",
+  "Apartamenty z dwiema sypialniami i salonem"
+ ],
+ "rooms": 138,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.921,
+  "lon": -13.635,
+  "src": "web"
+ },
+ "sources": [
+  "travelweekly.com",
+  "momondo.co.uk",
+  "hotels.com",
+  "agoda.com",
+  "turismolanzarote.com",
+  "almosafer.com",
+  "bookinglanzarote.com",
+  "oyster.com"
+ ],
+ "updated": "2026-12-21"
+}

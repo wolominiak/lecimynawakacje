@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:arminda hotel",
+ "slug": "arminda-hotel",
+ "name": "Arminda Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Hersonissos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/hersonissos/arminda-hotel-pl/8846/d2eff804edd33d1c7d687c82e3e2250a_1-227.jpg",
+ "city": "Hersonissos",
+ "intro": [
+  "Arminda Hotel to obiekt położony w miejscowości Limenas Hersonissou na Kretcie, oddalony o około 2 kilometry od centrum Hersonissos. Kompleks składa się z kilku budynków otoczonych zadbanym terenów i oferuje około 200 pokoi. Hotel rozpoczął działalność w 2002 roku, a w 2022 roku przeszedł ostatni większy remont.",
+  "Obiekt charakteryzuje się bogatą infrastrukturą wodną z mini aquaparkiem i jest mocno profilowany rodzinnie. To dobre miejsce dla rodzin z dziećmi oraz par, które szukają aktywnego wypoczynku w pobliżu licznych atrakcji regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 27 do 28 kilometrów od międzynarodowego lotniska w Heraklionie. Odległość do najbliższej publicznej plaży wynosi około 100 do 200 metrów. Jest to plaża piaszczysto-żwirowa z łagodnym wejściem do morza. Leżaki i parasole na plaży są płatne dodatkowo, a ręczniki plażowe można wymienić za niewielką opłatą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka odkrytych basenów ze słoną wodą oraz strefa ze zjeżdżalniami wodnymi i mini aquaparkiem. W strefie SPA znajduje się kryty basen z hydromasażem oraz jacuzzi. Miłośnicy aktywności mogą korzystać z zewnętrznej i wewnętrznej siłowni, kortu do padla, mini-golfa, koszykówki, tenisa stołowego oraz rzutki."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Goście mogą korzystać z restauracji głównej serwującej posiłki w formie bufetu oraz z barów przy basenie i baru przekąskowego. Formuła All Inclusive obejmuje śniadania, obiady i kolacje w formie bufetu, lokalne napoje bezalkoholowe i alkoholowe oraz przekąski wydawane w wyznaczonych godzinach."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel dysponuje pokojami typu Superior Double z możliwością dostawki oraz pokojami Superior Family dla maksymalnie 4 osób. Okna i balkony mogą wychodzić na ląd, basen lub morze. Każdy pokój wyposażony jest w indywidualnie sterowaną klimatyzację, telewizor LCD, sejf, mini-lodówkę, zestaw do parzenia kawy i herbaty, łazienkę z wanną lub prysznicem, suszarkę, szlafroki oraz kapcie."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest mocno profilowany pod kątem rodzin z dziećmi. Na najmłodszych czeka mini klub działający w sezonie, plac zabaw oraz baseny ze zjeżdżalniami. Dodatkowo organizowane są dzienne i wieczorne animacje dla całej rodziny."
+  }
+ ],
+ "pros": [
+  "Bogata infrastruktura wodna z mini aquaparkiem",
+  "Urozmaicone posiłki w formule All Inclusive",
+  "Dobre warunki dla rodzin z dziećmi",
+  "Odnowione wnętrza po remoncie z 2022 roku"
+ ],
+ "cons": [
+  "Płatne leżaki i parasole na plaży",
+  "Tłoczno wokół głównych basenów w szczycie sezonu",
+  "Plaża jest publiczna, a nie prywatna hotelowa",
+  "Część aktywności sportowych jest dodatkowo płatna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Plaża znajduje się w odległości około 100 do 200 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to międzynarodowy port lotniczy w Heraklionie im. Nikosa Kazantzakisa, oddalony o około 27-28 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Tak, hotel posiada strefę ze zjeżdżalniami wodnymi i mini aquaparkiem."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest silnie profilowany rodzinnie i oferuje mini klub, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Limenas Hersonissou, 70014 Hersonissos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "strefa SPA",
+  "siłownia",
+  "mini aquapark",
+  "plac zabaw",
+  "mini klub",
+  "kort do padla"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Limenas Hersonissou",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2002,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2022,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior Double - pokój dwuosobowy z możliwością dostawki",
+  "Superior Family - pokój rodzinny dla maksymalnie 4 osób"
+ ],
+ "rooms": 200,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3037319,
+  "lon": 25.4198373,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "thomascook.com",
+  "youtube.com",
+  "travelyalla.com",
+  "tui.co.uk",
+  "millennium.gr",
+  "kalamaki-travel.gr",
+  "gites.fr"
+ ],
+ "updated": "2026-12-21"
+}

@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:los olivos beach resort",
+ "slug": "los-olivos-beach-resort",
+ "name": "Los Olivos Beach Resort",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Costa Adeje"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/costa-adeje/los-olivos-beach-resort-pl/1276/mageconverter-php-17-244.jpeg",
+ "city": "Costa Adeje",
+ "intro": [
+  "Los Olivos Beach Resort to trzygwiazdkowy kompleks położony na Teneryfie w kurorcie Costa Adeje, w dzielnicy Playa Fañabé. Obiekt usytuowany jest tuż przy nadmorskiej promenadzie, która oddziela go od plaży, oraz w samym centrum kurortu.",
+  "Kompleks charakteryzuje się niską, dwupiętrową zabudową w stylu kubistycznym i oferuje przestronne apartamenty. Jest on polecany głównie dla par oraz rodzin z dziećmi szukających wypoczynku blisko morza i miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w centrum kurortu Costa Adeje, blisko licznych sklepów, barów i restauracji. Odległość do publicznej, piaszczystej plaży wynosi od 100 do 550 metrów w zależności od części obiektu. Plaża nie jest prywatna, a leżaki i ręczniki plażowe dostępne są za dodatkową opłatą. Od lotniska Tenerife South dzieli obiekt dystans około 20 kilometrów."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest około 190-191 pokoi i apartamentów, w tym studia oraz apartamenty z jedną lub dwiema sypialniami. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor z satelitą, sejf, łazienkę z suszarką, balkon lub taras oraz aneks kuchenny z lodówką i przyborami. Część apartamentów posiada także prywatny taras na dachu."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działają 3 restauracje, w tym La Tosca i El Jardin, oraz bary, takie jak bar przy basenie i bary plażowe. Hotel oferuje różne warianty wyżywienia: śniadania, połowę wyżywienia oraz pakiet All Inclusive. Posiłki główne podawane są w formie bufetu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 2 odkrytych basenów, w tym basenu głównego oraz brodzika dla dzieci, które w sezonie zimowym bywają podgrzewane. W obiekcie znajduje się mała sala fitness oraz strefa wellness oferująca masaże, zabiegi pielęgnacyjne, solarium i jacuzzi. Hotel nie posiada dużego aquaparku ani rozbudowanego mini klubu."
+  }
+ ],
+ "pros": [
+  "Swietna, centralna lokalizacja tu przy plaży i promenadzie",
+  "Przestronne apartamenty z w pełni wyposażonymi aneksami kuchennymi",
+  "Bliskość sklepów, restauracji i barów",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Duża liczba schodów stanowiąca utrudnienie dla osób o ograniczonej mobilności",
+  "Hałas z ulicy lub promenady w pokojach położonych od frontu",
+  "Brak własnego parkingu",
+  "Problem z zajmowaniem leżaków przy basenie wcześnie rano"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej, piaszczystej plaży wynosi od 100 do 550 metrów w zależności od części obiektu."
+  },
+  {
+   "q": "Jak daleko jest od najbliższego lotniska?",
+   "a": "Odległość z lotniska Tenerife South do hotelu wynosi około 20 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie dysponuje dużym aquaparkiem ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany dla rodzin z dziećmi i posiada brodzik, jednak nie oferuje rozbudowanego mini klubu ani zorganizowanych animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "C. París, 1, 38660 Costa Adeje, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Tenerife South",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Basen dla dzieci",
+  "Restauracja",
+  "Bar",
+  "Siłownia",
+  "Spa",
+  "Jacuzzi",
+  "Solarium",
+  "Aneks kuchenny w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa Fañabé",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "studio z klimatyzacją, aneksem kuchennym, łazienką i balkonem",
+  "apartament z jedną sypialnią, salonem i aneksem kuchennym",
+  "apartament z dwiema sypialniami",
+  "Junior Suite",
+  "Silver/Gold 1-Bedroom Apartment"
+ ],
+ "rooms": 190,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0877,
+  "lon": -16.7358,
+  "src": "web"
+ },
+ "sources": [
+  "losolivosbeachresort.com",
+  "tenerife-costa-adeje.com",
+  "tui.co.uk",
+  "agoda.com",
+  "google.com.ng",
+  "hotels.com",
+  "expedia.com",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-21"
+}

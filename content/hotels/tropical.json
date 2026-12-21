@@ -1,0 +1,122 @@
+{
+ "id": 43575,
+ "slug": "tropical",
+ "name": "Tropical",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Puerto de la Cruz"
+ ],
+ "stars": 2,
+ "photo": "/no-index/hotel/tropical-obiekt-teren-hotelu-1409779323-570-428.jpg",
+ "city": "Puerto de la Cruz",
+ "intro": [
+  "Hotel Tropical to dwugwiazdkowy obiekt położony w miejscowości Puerto de la Cruz na Teneryfie, w hiszpańskiej dzielnicy La Ranilla. Budynek znajduje się w ścisłym centrum, tuż obok placu Plaza del Charco, nadbrzeża oraz małego portu.",
+  "Obiekt ma charakter miejski i oferuje kameralne warunki w kilkudziesięciu apartamentach oraz pokojach. Jest to odpowiednia propozycja dla par, osób podróżujących w pojedynkę oraz turystów szukających bazy wypadowej do zwiedzania północnej części wyspy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum Puerto de la Cruz, niedaleko placu Plaza del Charco oraz lokalnego portu. Najbliższa publiczna plaża miejska z czarnym, wulkanicznym piaskem i kamieniami oddalona jest o około 150 do 250 metrów. Plaża nie jest prywatna, a korzystanie z leżaków i ręczników wiąże się z dodatkową opłatą. Najbliższe lotnisko Teneryfa Północ znajduje się w odległości 25 do 30 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są standardowe pokoje jedno- i dwuosobowe oraz apartamenty typu studio. W każdym pokoju znajduje się łazienka z prysznicem i suszarką do włosów, telewizor, klimatyzacja oraz aneks kuchenny wyposażony w naczynia i płytę elektryczną w wybranych jednostkach. Korzystanie z sejfu jest płatne dodatkowo."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na miejscu działa jedna restauracja serwująca śniadania, obiady i kolacje oraz bar. Hotel nie oferuje klasycznej formuły All Inclusive, a dostępne warianty wyżywienia obejmują pobyty bez wyżywienia, ze śniadaniami lub z pełnym wyżywieniem."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu umieszczonego na dachu budynku, skąd roztacza się widok na ocean. W obiekcie nie ma basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Hotel nie posiada również strefy spa, siłowni, zaplecza animacyjnego ani mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w samym centrum blisko restauracji",
+  "Pomocny personel",
+  "Widoki z tarasu na dachu"
+ ],
+ "cons": [
+  "Mały basen",
+  "Hałas z ulicy lub sąsiedztwa",
+  "Skromny standard i brak niektórych udogodnień"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża miejska znajduje się około 150-250 metrów od obiektu i można do niej dojść w kilka minut."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Teneryfa Północ oddalone jest o około 25-30 km, a dojazd samochodem zajmuje około 33 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnego zaplecza dla najmłodszych, dlatego nie jest typowym obiektem familijnym."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Calle Puerto Viejo 1, 38400 Puerto de la Cruz, Santa Cruz de Tenerife",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Lotnisko Teneryfa Północ",
+ "amenities": [
+  "Wi-Fi",
+  "restauracja",
+  "bar",
+  "basen na dachu",
+  "aneks kuchenny w pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "La Ranilla",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące samodzielnie",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jedno- i dwuosobowe (Studio / Twin)",
+  "apartamenty typu studio z aneksem kuchennym"
+ ],
+ "rooms": 35,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.4161416,
+  "lon": -16.5511933,
+  "src": "osm"
+ },
+ "sources": [
+  "tropicaltenerife.com",
+  "expedia.com",
+  "hotelsinpuertodelacruz.com",
+  "google.com",
+  "skytravel.jp",
+  "booking.com",
+  "h-rez.com",
+  "amimagazine.global"
+ ],
+ "updated": "2026-12-21"
+}

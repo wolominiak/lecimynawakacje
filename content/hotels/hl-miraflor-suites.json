@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:hl miraflor suites",
+ "slug": "hl-miraflor-suites",
+ "name": "Hl Miraflor Suites",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/hl-miraflor-suites/9df56dae3c27ce2f847f9d81e8d604ad_pool.JPG",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Hotel Hl Miraflor Suites leży w miejscowości Playa del Inglés na Gran Canarii w Hiszpanii. Obiekt znajduje się w sercu kurortu, zaledwie kilkaset metrów od znanego Yumbo Centrum.",
+  "Ten kompleks ma charakter kameralny i jest otoczony ogrodami. Łączy w sobie strefę przyjazną rodzinom oraz wydzieloną część tylko dla dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 1,1 do 1,7 km od publicznej, piaszczystej plaży Playa del Inglés oraz wydm Maspalomas. Dla gości przygotowano bezpłatny transport busem na plażę. Na miejscu leżaki i parasole są płatne, natomiast ręczniki plażowe można odebrać w hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się łącznie około 100 pokoi, w tym studio, apartamenty, bungalowy oraz odnowione suity typu Swim Up z bezpośrednim wyjściem do basenu. Każde pomieszczenie wyposażono w klimatyzację, telewizor, łazienkę z suszarką, sejf, telefon oraz aneks kuchenny z lodówką, mikrofalówką i ekspresem do kawy lub herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu z pokazami gotowania na żywo. Na terenie obiektu działają także bar przy basenie oraz bar przekąskowy. Dostępne są różne warianty wyżywienia, w tym opcja ze śniadaniami lub All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznych basenów, które w sezonie zimowym są podgrzewane. Obiekt oferuje również strefę masażu, bilard oraz możliwość korzystania z pobliskiego klubu fitness. Na terenie całego hotelu działa bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano specjalną strefę wodną Splash Park z mini zjeżdżalniami, plac zabaw oraz mini klub. W ramach oferty prowadzone są również animacje dla dzieci."
+  }
+ ],
+ "pros": [
+  "Urokliwe ogrody z obecnością pawie",
+  "Strefa tylko dla dorosłych Adults Only",
+  "Bezpłatny bus hotelowy dowożący na plażę",
+  "Bliskość Yumbo Centrum i rozrywek",
+  "Aneks kuchenny w pokojach"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dojazdu",
+  "Ograniczona liczba miejsc parkingowych",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 1,1 do 1,7 km od obiektu. Hotel zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Lotnisko w Las Palmas jest oddalone o około 26 do 31 km, a dojazd zajmuje około 25 do 30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Na terenie obiektu znajduje się strefa wodna Splash Park z mini zjeżdżalniami dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje część rodzinną, mini klub, plac zabaw oraz Splash Park."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Calle Timple 4, 35100 Playa del Inglés",
+ "adultsOnly": false,
+ "airportKm": 28.5,
+ "airportName": "Lotnisko w Las Palmas",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen podgrzewany",
+  "Splash Park",
+  "Wi-Fi",
+  "Strefa masażu",
+  "Bilard",
+  "Parking",
+  "Restauracja"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Playa del Inglés",
+ "bars": 2,
+ "beachDistanceM": 1400,
+ "beachType": "piaszczysta",
+ "centerKm": 0.3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio z aneksem kuchennym",
+  "Bungalowy",
+  "Suity junior",
+  "Suity Swim Up z bezpośrednim wyjściem do basenu"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7592,
+  "lon": -15.5684,
+  "src": "web"
+ },
+ "sources": [
+  "hoteleslopez.com",
+  "hotelplanner.com",
+  "guestreservations.com",
+  "booking.com",
+  "expedia.com",
+  "trivago.com",
+  "thomascook.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-21"
+}

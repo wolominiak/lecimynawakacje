@@ -1,0 +1,128 @@
+{
+ "id": 10654,
+ "slug": "star-beach-village",
+ "name": "Star Beach Village",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Kreta",
+  "Hersonissos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/star-beach-village-teren-hotelu-1264666438-570-428.jpg",
+ "city": "Hersonissos",
+ "intro": [
+  "Star Beach Village to czterogwiazdkowy hotel położony w miejscowości Hersonissos na greckiej Creta, w dzielnicy Limin Hersonissou. Obiekt usytuowany jest bezpośrednio obok popularnego kompleksu wodnego Star Beach Water Park i oferuje wygodną bazę wypoczynkową dla osób szukających urozmaiconego wypoczynku.",
+  "Hotel jest szczególnie polecany rodzinom z dziećmi oraz parom szukającym rozrywki i aktywnego spędzania czasu. Dzięki bliskości morza oraz bogatej ofercie rekreacyjnej stanowi popularny wybór na urlop w tej części Krety."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 50 metrów od publicznej, piaszczystej plaży. W drodze na plażę konieczne jest przejście przez ruchliwą ulicę. Leżaki i parasole na plaży są dodatkowo płatne dla gości hotelowych. Obiekt jest oddalony o około 1,5 km od ścisłego centrum Hersonissos oraz około 22-25 km od międzynarodowego lotniska w Heraklionie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje dwuosobowe oraz pokoje rodzinne z wydzieloną sypialnią. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, sejf, lodówkę, mikrofalówkę, czajnik elektryczny oraz łazienkę z wanną lub prysznicem i suszarką do włosów. Standardem jest również prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu oraz restauracja z kuchnią kreteńską. Dostępne są także bary, w tym lobby bar oraz bary przy basenie z przekąskami. Formuła All Inclusive obejmuje posiłki bufetowe, przekąski oraz wybrane napoje."
+  },
+  {
+   "title": "Baseny i rozrywka wodna",
+   "text": "Goście mogą korzystać z zewnętrznych basenów oraz sąsiadującego parku wodnego Star Beach Water Park, który oferuje zjeżdżalnie i leniwą rzekę. Hotel nie dysponuje krytymi basenami ani podgrzewaną wodą. Dla gości przygotowano także międzynarodowe animacje oraz zaplecze sportowe."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodzik, plac zabaw oraz mini klub. Dzieci mogą również korzystać z atrakcji oferowanych w sąsiadującym parku wodnym oraz wziąć udział w animacjach."
+  }
+ ],
+ "pros": [
+  "Bogate zaplecze wodne i dostęp do parku wodnego ze zjeżdżalniami",
+  "Smaczne i zróżnicowane posiłki w formule All Inclusive",
+  "Bliskość morza i piaszczystej plaży",
+  "Urozmaicony program animacyjny dla gości"
+ ],
+ "cons": [
+  "Hałaśliwe otoczenie wynikające z bliskości parku wodnego i imprez",
+  "Konieczność przechodzenia przez ruchliwą ulicę w drodze na plažu",
+  "Leżaki i parasole na plaży są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 50 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Heraklionie wynosi około 22-25 km."
+  },
+  {
+   "q": "Czy przy hotelu jest aquapark?",
+   "a": "Tak, hotel leży tuż obok kompleksu wodnego Star Beach Water Park ze zjeżdżalniami i leniwą rzeką."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje brodzik, plac zabaw, mini klub, animacje oraz dostęp do parku wodnego."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Themistokleous 5, 700 14 Hersonissos",
+ "adultsOnly": false,
+ "airportKm": 23.5,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "SPA",
+  "Park wodny",
+  "Zjeżdżalnie",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Limin Hersonissou",
+ "bars": 3,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "szukający rozrywki"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2005,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje dwuosobowe z widokiem na ląd lub morze",
+  "Pokoje rodzinne z wydzieloną sypialnią"
+ ],
+ "rooms": 363,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.307631,
+  "lon": 25.4056272,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "travelweekly.com",
+  "reserve-online.net",
+  "mapcarta.com",
+  "starbeachvillage.gr",
+  "starbeach.gr",
+  "expedia.com",
+  "xo.gr"
+ ],
+ "updated": "2026-12-21"
+}

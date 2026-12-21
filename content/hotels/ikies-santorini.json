@@ -1,0 +1,127 @@
+{
+ "id": "x:grecja:ikies santorini",
+ "slug": "ikies-santorini",
+ "name": "Ikies Santorini",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Oia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/oia-koloumbo/ikies-santorini/20bb8cecec64502d3cbbd.JPG",
+ "city": "Oia",
+ "intro": [
+  "Ikies Santorini to luksusowy hotel butikowy położony w malowniczej miejscowości Oia na wyspie Santorini w Grecji. Obiekt usytuowany jest na klifie na początku osady, oferując spektakularne widoki na kalderę oraz tradycyjną, wykutą w skale architekturę wulkaniczną.",
+  "Kameralny teren liczy zaledwie 13 pokojów w formie jaskiń i wendlowych apartamentów rozłożonych kaskadowo. Obiekt ze względu na swój romantyczny charakter oraz architekturę opartą na stromych schodach i tarasach dedykowany jest przede wszystkim dla par oraz dorosłych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i otoczenie",
+   "text": "Hotel znajduje się w Oia, około 1 km od ścisłego centrum i głównej strefy restauracyjno-handlowej. Odległość od międzynarodowego lotniska na Santorini wynosi około 17-18 km, co zajmuje około 35-40 minut jazdy samochodem. Ze względu na położenie na klifie w pobliżu nie ma typowej plaży nadmorskiej ani hoteli z serwisem plażowym."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Obiekt dysponuje 13 pokojami i willami, takimi jak Petit House, Maisonettes, Suites oraz Villas. Wnętrza są klimatyzowane i wyposażone w telewizję satelitarną, sejf, minibar, zestaw do parzenia kawy i herbaty oraz lodówkę. Każdy pokój posiada prywatny taras z widokiem na kalderę, a wyższe kategorie oferują dodatkowo zewnętrzne jacuzzi lub hydromasaże."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W cenie pobytu zawarte są śniadania, które serwowane są w kameralnej atmosferze. Hotel nie posiada tradycyjnych restauracji bufetowych ani formuły All Inclusive. Gastronomia opiera się na obsłudze typu room service oraz posiłkach serwowanych bezpośrednio do pokoi lub na prywatne tarasy."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 odkryty basen zewnętrzny z widokiem na morze, przy którym nie ma podgrzewanej wody. Na terenie obiektu dostępna jest również strefa spa oferująca masaże oraz sauna. Hotel nie posiada klasycznej siłowni, zjeżdżalni, aquaparku ani animacji."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na kalderę i zachody słońca",
+  "Wysoki poziom prywatności i kameralna atmosfera",
+  "Prywatne tarasy przy każdym pokoju",
+  "Pomocna obsługa i pyszne śniadania"
+ ],
+ "cons": [
+  "Bardzo wysokie ceny",
+  "Duża liczba stromych schodów trudna dla osób o ograniczonej mobilności",
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak udogodnień i przystosowania dla małych dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest na klifie i w jego pobliżu nie ma plaży. Plaże na wyspie są oddalone o kilkadziesiąt minut jazdy samochodem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Santorini wynosi około 17-18 km, czyli około 35-40 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt ze względu na specyfikę i bezpieczeństwo na klifie oraz brak udogodnień nie jest przystosowany dla małych dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Oia 84702, Grecja",
+ "adultsOnly": null,
+ "airportKm": 17.5,
+ "airportName": "Lotnisko Santorini",
+ "amenities": [
+  "Basen odkryty",
+  "Spa",
+  "Sauna",
+  "Bezpłatne WiFi",
+  "Room service",
+  "Prywatne jacuzzi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kaldera",
+ "bars": null,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "podróż poślubna",
+  "dorośli szukający ciszy"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1999,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2021,
+ "restaurants": 0,
+ "roomTypes": [
+  "Petit House",
+  "Maisonettes",
+  "Suites",
+  "Villas"
+ ],
+ "rooms": 13,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4608569,
+  "lon": 25.3885944,
+  "src": "osm"
+ },
+ "sources": [
+  "reserve-online.net",
+  "ikies.com",
+  "have-clothes-will-travel.com",
+  "google.com",
+  "agoda.com",
+  "travelagewest.com",
+  "trivago.com",
+  "google.gr"
+ ],
+ "updated": "2026-12-21"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:tropic relax",
+ "slug": "tropic-relax",
+ "name": "Tropic Relax",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Blanca",
+  "Benidorm"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-blanca/benidorm/tropic-relax/eb24efe8e5a68c7c77e64.jpg",
+ "city": "Benidorm",
+ "intro": [
+  "Hotel Tropic Relax to trzygwiazdkowy obiekt położony na Costa Blanca w Hiszpanii, w spokojniejszej dzielnicy Benidormu - Cala de Finestrat. Znajduje się przy ulicy Calle Relleu 3, w odległości około 3 kilometrów od ścisłego centrum i Starego Miasta.",
+  "Obiektywnie rzecz biorąc, hotel ma kameralną atmosferę i oferuje około 98 pokoi w siedmiopiętrowym budynku. Jest on polecany przede wszystkim dla par oraz rodzin z dziećmi, które szukają spokojniejszego wypoczynku z dala od miejskiego zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 600 do 800 metrów od publicznej, piaszczystej plaży Cala de Finestrat oraz plaży Poniente. Leżaki i ręczniki plażowe są płatne i należy zapewnić je we własnym zakresie. Najbliższe lotnisko w Alicante znajduje się w odległości około 53 kilometrów, co oznacza dojazd samochodem trwający blisko 40 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się standardowe pokoje dwuosobowe wyposażone w prywatną łazienkę oraz klimatyzację i ogrzewanie. Każdy pokój dysponuje także telewizorem oraz balkonem lub tarasem. Do dyspozycji gości jest również Wi-Fi w strefach ogólnodostępnych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano zewnętrzny basen, który bywa dzielony z sąsiednim hotelem sieci Medsur Alone. Na terenie basenowym znajduje się mała zjeżdżalnia oraz jacuzzi z hydromasażem. Hotel organizuje program animacyjny przeznaczony zarówno dla dorosłych, jak i dla dzieci."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu oraz bar przy basenie. Dostępne są różne warianty wyżywienia, w tym śniadania, śniadania z obiadokolacją lub pełne wyżywienie. Goście mogą korzystać z bezpłatnego parkingu, usług masażu oraz opcji przyjazdu z małymi zwierzętami domowymi do określonej wagi."
+  }
+ ],
+ "pros": [
+  "Czystość i miła obsługa",
+  "Smaczne posiłki w formie bufetu",
+  "Kameralna atmosfera",
+  "Dostępny bezpłatny parking"
+ ],
+ "cons": [
+  "Basen zewnętrzny dzielony z sąsiednim hotelem",
+  "Odległość od plaży (ok. 600-800 m)",
+  "Oddalenie od ścisłego centrum Benidormu (ok. 3 km)"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 600-800 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższe lotnisko to Alicante (ALC), oddalone o około 53 km, co daje czas dojazdu samochodem wynoszący ok. 40 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Hotel nie ma aquaparku, ale przy basenie zewnętrznym znajduje się mała zjeżdżalnia oraz jacuzzi."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel ma profil rodzinny, oferuje program animacyjny dla dzieci i jest polecany rodzinom szukającym spokojniejszego wypoczynku."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu Wi-Fi?",
+   "a": "Tak, internet Wi-Fi jest dostępny w strefach ogólnodostępnych hotelu."
+  }
+ ],
+ "address": "Calle Relleu 3, 03502 Benidorm / Finestrat, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 53,
+ "airportName": "Alicante (ALC)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Jacuzzi",
+  "Zjeżdżalnia",
+  "Restauracja bufetowa",
+  "Bar",
+  "Wi-Fi w strefach ogólnodostępnych",
+  "Parking",
+  "Masaże",
+  "Akceptacja małych zwierząt"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Cala de Finestrat",
+ "bars": 1,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1998,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe (dwuosobowe) z łazienką, klimatyzacją, ogrzewaniem, telewizorem oraz balkonem lub tarasem"
+ ],
+ "rooms": 98,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.534,
+  "lon": -0.158,
+  "src": "web"
+ },
+ "sources": [
+  "tt-traveltime.de",
+  "admiral.travel",
+  "benidorm.co.uk",
+  "expedia.com",
+  "onthebeach.co.uk",
+  "purpletravel.co.uk",
+  "google.com.bz",
+  "medsur-hoteles.com"
+ ],
+ "updated": "2026-12-21"
+}

@@ -1,0 +1,130 @@
+{
+ "id": 12046,
+ "slug": "kronos-platamonas",
+ "name": "Kronos (Platamonas)",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Riwiera Olimpijska",
+  "Platamonas"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/kronos-platamonas-basen-obiekt-1240414808-570-428.jpg",
+ "city": "Platamonas",
+ "intro": [
+  "Hotel Kronos (Platamonas) to obiekt czterogwiazdkowy położony w Grecji, na Riwierze Olimpijskiej. Znajduje się w ścisłym centrum miejscowości Platamonas, bezpośrednio u podnóża Góry Olimp.",
+  "Obiekt o tradycyjnej zabudowie jest polecany zarówno dla par, jak i dla rodzin z dziećmi, które szukają wypoczynku blisko miejskiej infrastruktury oraz morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się w centrum miasteczka Platamonas pod Górą Olimp, co zapewnia łatwy dostęp do lokalnych atrakcji. Odległość do najbliższego lotniska w Salonikach wynosi około 66-70 km w linii prostej. Plaża oddalona jest o około 60-200 metrów od obiektu i ma charakter piaszczysto-żwirowy. Jest to plaża miejska i ogólnodostępna, a leżaki oraz ręczniki plażowe są zazwyczaj płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu Double lub Twin, pokoje rodzinne oraz przestronniejsze apartamenty. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną oraz suszarką do włosów, telewizor, lodówkę oraz balkon lub taras. Wybrane pokoje posiadają dodatkowo aneks kuchenny."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, która serwuje dania kuchni greckiej, amerykańskiej oraz pizzę. Goście mogą również korzystać z barów, w tym z baru przy basenie. Hotel oferuje głównie pakiety ze śniadaniami lub wyżywieniem częściowym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego basenu zewnętrznego z hydromasażem. W obiekcie znajduje się także strefa spa z sauną oraz siłownia. Hotel nie posiada aquaparku ani zjeżdżalni wodnych, a woda w basenie nie jest podgrzewana."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano wydzieloną sekcję w basenie zewnętrznym oraz zewnętrzny plac zabaw. Hotel nie prowadzi stałych animacji i nie oferuje klasycznego mini klubu."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja w centrum miasteczka",
+  "Bliska odległość do plaży",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Dostęp do strefy spa i siłowni"
+ ],
+ "cons": [
+  "Plaża jest miejska i ogólnodostępna z płatnymi leżakami",
+  "Mniejsze rozmiary niektórych pokoi",
+  "Ograniczona liczba miejsc parkingowych",
+  "Brak zorganizowanych animacji i mini klubu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 60-200 metrów."
+  },
+  {
+   "q": "Jaka plaża znajduje się w pobliżu hotelu?",
+   "a": "Jest to plaża piaszczysto-żwirowa, ogólnodostępna i miejska, a leżaki są płatne."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, dostępny jest jedynie tradycyjny basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt oferuje bezpłatne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Salonikach wynosi około 66-70 km w linii prostej."
+  }
+ ],
+ "address": "ul. K. Karamanli 12, 600 65 Platamonas",
+ "adultsOnly": false,
+ "airportKm": 68,
+ "airportName": "Saloniki",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie",
+  "Plac zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Riwiera Olimpijska",
+ "bars": null,
+ "beachDistanceM": 130,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Pokoje rodzinne (Family Rooms)",
+  "Apartamenty"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.9900504,
+  "lon": 22.6280477,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelkronos.gr",
+  "reserve-online.net",
+  "trivago.com",
+  "kayak.com",
+  "trip.com",
+  "google.gr",
+  "booking.com",
+  "xo.gr"
+ ],
+ "updated": "2026-12-21"
+}

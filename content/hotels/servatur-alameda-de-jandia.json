@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:servatur alameda de jandia",
+ "slug": "servatur-alameda-de-jandia",
+ "name": "Servatur Alameda De Jandia",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Jandía"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/jandia/servatur-alameda-de-jandia-spanelsko/84563ac58c4271fc8bbb52481111bf61_piscina-2-244.jpg",
+ "city": "Morro Jable",
+ "intro": [
+  "Servatur Alameda De Jandia to dwugwiazdkowy obiekt położony w miejscowości Morro Jable na Fuerteventurze, w hiszpańskiej regionie Jandía. Hotel znajduje się w dzielnicy turystycznej blisko centrów handlowych i zaledwie kilometr od ścisłego centrum kurortu.",
+  "Obiekt oferuje 261 apartamentów w 9-kondygnacyjnym budynku z windami i jest polecany przede wszystkim dla par oraz osób szukających niedrogiego wypoczynku blisko szerokiej plaży i miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 300-500 metrów od znanej, piaszczystej i szerokiej plaży Playa de Jandía. W pobliżu obiektu znajdują się liczne sklepy oraz centra handlowe. Odległość do najbliższego lotniska wynosi około 84-85 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 261 apartamentów typu 1-bedroom, które składają się z sypialni, salonu z rozkładaną sofą oraz łazienki. Pokoje posiadają aneks kuchenny z płytą grzewczą i naczyniami, telewizor z płaskim ekranem oraz umeblowany balkon lub taras. Pomieszczenia zostały odnowione, jednak warto pamiętać, że w pokojach nie ma klimatyzacji."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja bufetowa, która serwuje śniadania i obiadokolacje z daniami kuchni lokalnej oraz międzynarodowej, a także oferuje pokazy kulinarne. Goście mogą również korzystać z baru w lobby oraz baru przy basenie z napojami i przekąskami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt dysponuje jednym odkrytym basenem ze świeżą wodą oraz wydzieloną częścią dla dzieci. Przy basenie znajduje się taras słoneczny z bezpłatnymi leżakami i parasolami. Na miejscu dostępna jest podstawowa oferta rekreacyjna oraz możliwość skorzystania z masaży."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i sklepów",
+  "Przestrzenne apartamenty z aneksami kuchennymi",
+  "Bezpłatne Wi-Fi na terenie hotelu",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Hałas z pobliskich barów i klubów nocnych w nocy",
+  "Brak klimatyzacji w pokojach",
+  "Płatne korzystanie z sejfu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Playa de Jandía znajduje się około 300-500 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska na Fuerteventurze wynosi około 84-85 km."
+  },
+  {
+   "q": "Czy w hotelu jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem, oferuje jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy pokoje posiadają aneksy kuchenne?",
+   "a": "Tak, apartamenty są wyposażone w aneks kuchenny z płytą grzewczą i naczyniami."
+  }
+ ],
+ "address": "Calle Bentejuí 4, 35625 Pájara",
+ "adultsOnly": false,
+ "airportKm": 84,
+ "airportName": "Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Basen",
+  "Restauracja bufetowa",
+  "Bary",
+  "Aneks kuchenny",
+  "Masaże",
+  "Winda"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Jandía",
+ "bars": 2,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "osoby szukające niedrogiego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament typu 1-bedroom z sypialnią, salonem, aneksem kuchennym i łazienką"
+ ],
+ "rooms": 261,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0531,
+  "lon": -14.3465,
+  "src": "web"
+ },
+ "sources": [
+  "yandex.com",
+  "thomascook.com",
+  "staynow.com",
+  "mapy.com",
+  "servatur.com",
+  "booking.com",
+  "tripbtoz.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-21"
+}

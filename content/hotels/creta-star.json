@@ -1,0 +1,115 @@
+{
+ "id": "x:grecja:creta star",
+ "slug": "creta-star",
+ "name": "Creta Star",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Scaleta"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/scaleta/creta-star-pl/9423/df1729c7d4d40112bb546589b625915e_2-244.jpg",
+ "city": "Skaleta",
+ "intro": [
+  "Hotel Creta Star leży w miejscowości Skaleta w regionie Rethymno na Krecie, bezpośrednio nad Zatoką Skaleta. Obiekt mieści się w jednym 6-piętrowym budynku otoczonym ogrodem i składa się z 324 pokoi.",
+  "Hotel jest przeznaczony wyłącznie dla dorosłych, co zapewnia spokojną atmosferę do wypoczynku. Jest polecany przede wszystkim parom oraz osobom szukającym relaksu w cichszym otoczeniu z dala od zgiełku miast."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt usytuowany jest bezpośrednio przy prywatnej, piaszczystej plaży o długości około 400 metrów, na której miejscami występują domieszki żwirku. Dla gości przygotowano bezpłatne leżaki, parasole oraz ręczniki plażowe. Hotel oddalony jest o około 65 km od lotniska w Heraklionie oraz około 70 km od lotniska w Chanii. Do centrum Rethymno jest stąd około 12 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 324 pokoi w jednym głównym budynku. W ofercie znajdują się pokoje typu Standard, Superior z widokiem na góry lub morze oraz Junior Suite. Każdy pokój wyposażony jest w klimatyzację sterowaną centralnie, łazienkę z wanną lub prysznicem, suszarkę do włosów, telewizor, telefon, sejf, małą lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działają 3 restauracje, w tym główna restauracja bufetowa oraz restauracja tematyczna. Goście mogą korzystać także z 3 barów: głównego, przy basenie oraz w ogrodzie. Pakiet All Inclusive obejmuje posiłki w formie bufetu, przekąski oraz wybrane napoje alkoholowe i bezalkoholowe serwowane do godziny 24:00."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 baseny, w tym jeden główny zewnętrzny z wodą morską oraz jeden kryty podgrzewany w kwietniu i październiku z wodą słodką. W obiekcie nie ma zjeżdżalni ani aquaparku. Hotel zapewnia dzienne i wieczorne programy animacyjne, takie jak muzyka na żywo, pokazy w amfiteatrze, aerobik wodny i siatkówka plażowa."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej plaży z bezpłatnymi leżakami",
+  "Spokojna atmosfera i formuła wyłącznie dla dorosłych",
+  "Smaczne jedzenie i urozmaicona oferta All Inclusive",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Widoczne ślady upływu czasu w niektórych częściach obiektu",
+  "Położenie na uboczu wymagające dojazdów do większych miast",
+  "Brak aquaparku i zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy prywatnej, piaszczystej plaży o długości około 400 metrów."
+  },
+  {
+   "q": "Jakie są odległości od najbliższych lotnisk?",
+   "a": "Odległość od lotniska w Heraklionie wynosi około 65 km, a od lotniska w Chanii około 70 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony dla rodzin z dziećmi?",
+   "a": "Nie, hotel funkcjonuje w formule Adults Only i jest przeznaczony wyłącznie dla dorosłych."
+  }
+ ],
+ "address": "Skaleta 741 00, Grecja",
+ "adultsOnly": true,
+ "airportKm": 65,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Wi-Fi",
+  "centrum spa",
+  "siłownia",
+  "korty tenisowe",
+  "basen kryty",
+  "basen odkryty"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zatoka Skaleta",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 12,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Junior Suite"
+ ],
+ "rooms": 324,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3892451,
+  "lon": 24.6067098,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-21"
+}
