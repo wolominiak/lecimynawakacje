@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:puerta de bilbao",
+ "slug": "puerta-de-bilbao",
+ "name": "Puerta De Bilbao",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Bilbao i okolice",
+  "Barakaldo"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/bilbao/barakaldo/puerta-de-bilbao/19db54d1f87bd5ccffef55be9780d358_1.jpg",
+ "city": "Barakaldo",
+ "intro": [
+  "Puerta De Bilbao to czterogwiazdkowy hotel położony w hiszpańskim Kraju Basków, w miejscowości Barakaldo, w dzielnicy San Vicente. Obiekt znajduje się naprzeciwko centrum wystawowego Bilbao Exhibition Centre, co czyni go dogodnym miejscem dla osób podróżujących służbowo oraz zwiedzających region.",
+  "Hotel oferuje nowoczesne zaplecze z ogrodem, tarasem słonecznym oraz basenem sezonowym. Jest dobrym wyborem dla par, turystów poszukujących bazy wypadowej do zwiedzania Bilbao i okolic oraz gości biznesowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w głębi lądu, około 16 km od lotniska w Bilbao oraz 7 km od ścisłego centrum samego Bilbao. Do centrum Barakaldo jest około 1,4 km, a do stacji metra Ansio można dojść w 10 minut pieszo. Obiekt nie posiada plaży, ponieważ znajduje się z dala od morskiego wybrzeża."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W budynku znajduje się około 203 pokoi, w tym pokoje typu Deluxe, pokoje rodzinne oraz suity. Wszystkie pomieszczenia wyposażone są w klimatyzację, telewizor z płaskim ekranem, minibar, sejf, biurko oraz prywatną łazienkę z wanną lub prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja La Ribera serwująca śniadania w formie bufetu oraz dania kuchni lokalnej. Goście mogą korzystać także z barów, lounge oraz kawiarni. Hotel nie oferuje formuły All Inclusive, a pobyty opierają się zazwyczaj na śniadaniach lub wyżywieniu częściowym."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Dla gości przygotowano odkryty basen sezonowy otoczony ogrodem oraz taras słoneczny. W obiekcie nie ma pełnego zaplecza SPA, krytych basenów ani siłowni, ponieważ profil hotelu skupia się na turystyce miejskiej i biznesowej."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "W części basenowej znajduje się wydzielony brodzik dla najmłodszych gości. Hotel nie posiada jednak dedykowanego mini klubu ani szerokiego zaplecza typowego dla typowych kurortów wakacyjnych."
+  }
+ ],
+ "pros": [
+  "Wysoki komfort i przestronność pokoi",
+  "Miła i profesjonalna obsługa",
+  "Dobra baza wypadowa z łatwym dojazdem do metra",
+  "Bliskość centrum wystawowego BEC i dostępność parkingu"
+ ],
+ "cons": [
+  "Lokalizacja poza ścisłym centrum Bilbao",
+  "Brak bezpośredniego dostępu do morza i plaży",
+  "Brak typowego zaplecza wellness i siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel położony jest w głębi lądu i nie ma własnej plaży. Do najbliższych plaż w regionie Getxo jest kilkanaście kilometrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Bilbao?",
+   "a": "Odległość z hotelu do portu lotniczego w Bilbao wynosi około 16 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni. Goście mogą korzystać z odkrytego basenu sezonowego i brodzika dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel oferuje pokoje rodzinne oraz brodzik, jednak nie posiada mini klubu ani typowych atrakcji resortowych dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Río Castaños Kalea, 2, 48903 San Vicente de Barakaldo, Bizkaia",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Bilbao Airport",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Ogród",
+  "Taras słoneczny",
+  "Parking",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "San Vicente de Barakaldo",
+ "bars": 2,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1.4,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Deluxe (Twin/Queen) z klimatyzacją, TV, minibarem i sejfem",
+  "Pokoje rodzinne",
+  "Suity z pełnym wyposażeniem"
+ ],
+ "rooms": 203,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.2871541,
+  "lon": -2.9987727,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "impt.io",
+  "viamichelin.ie",
+  "booking.com",
+  "hotelpuertadebilbao.com",
+  "easemytrip.com",
+  "euskadi.eus",
+  "hotels.com"
+ ],
+ "updated": "2026-12-22"
+}

@@ -1,0 +1,122 @@
+{
+ "id": 266591,
+ "slug": "parthenon",
+ "name": "Parthenon",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Lesbos",
+  "Anaxos"
+ ],
+ "stars": 2,
+ "photo": "/no-index/hotel/parthenon-basen-1789128349-570-428.jpg",
+ "city": "Anaxos",
+ "intro": [
+  "Hotel Parthenon to kameralny obiekt o tradycyjnej architekturze w odcieniach bieli i niebieskiego, położony w miejscowości Anaxos na greckiej wyspie Lesbos. Znajduje się przy głównej drodze przelotowej, około 200 do 300 metrów od centrum miejscowości i około 250 do 300 metrów od publicznej plaży.",
+  "Obiekt oferuje spokojną atmosferę i jest dedykowany przede wszystkim parom oraz osobom poszukującym wypoczynku z opcją samodzielnego przygotowywania posiłków. Hotel nie posiada rozbudowanego zaplecza rekreacyjnego ani formuły all inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Anaxos na Lesbos, przy głównej drodze przelotowej. Od publicznej piaszczystej plaży z łagodnym piaszczysto-żwirowym wejściem do wody dzieli go dystans około 250-300 metrów. Na plaży leżaki i parasole są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 20 pokoi w formie studiów oraz apartamentów z jedną sypialnią. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z lodówką, zestaw do parzenia kawy i herbaty, prywatną łazienkę oraz umeblowany balkon z widokiem na basen lub góry."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu znajduje się restauracja połączona z barem oraz kawiarnia i bar przekąskowy. W ofertach biur podróży wyżywienie dostępne jest zazwyczaj we własnym zakresie dzięki aneksowi kuchennemu lub w formie opcjonalnych śniadań kontynentalnych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego odkrytego basenu zewnętrznego. Hotel nie posiada strefy spa, siłowni, basenów krytych, podgrzewanych, zjeżdżalni, animacji ani mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera",
+  "Miła obsługa",
+  "Bliskość plaży oraz lokalnych tawern",
+  "Aneks kuchenny w pokojach"
+ ],
+ "cons": [
+  "Skromne wyposażenie pokoi",
+  "Brak dodatkowych udogodnień i animacji",
+  "Brak formuły all inclusive",
+  "Płatne leżaki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 250-300 metrów od obiektu."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Mitylena oddalony jest o około 55-60 km, co stanowi czas dojazdu wynoszący od 1 do 1,5 godziny."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnych udogodnień dla najmłodszych, ale jest polecany osobom szukającym spokojnego wypoczynku."
+  }
+ ],
+ "address": "Anaxos, Lesbos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 57.5,
+ "airportName": "Port lotniczy Mitylena (MJT)",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Kawiarnia",
+  "Basen zewnętrzny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Anaxos",
+ "bars": 2,
+ "beachDistanceM": 275,
+ "beachType": "piaszczysta",
+ "centerKm": 0.25,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studia",
+  "apartamenty z 1 sypialnią"
+ ],
+ "rooms": 20,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.3167372,
+  "lon": 26.1496093,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelplanner.com",
+  "geoview.info",
+  "hrs.com",
+  "aventura.is",
+  "dnatatravel.com",
+  "booking.com",
+  "trivago.co.uk"
+ ],
+ "updated": "2026-12-22"
+}

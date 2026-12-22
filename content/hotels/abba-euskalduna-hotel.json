@@ -1,0 +1,121 @@
+{
+ "id": "x:hiszpania:abba euskalduna hotel",
+ "slug": "abba-euskalduna-hotel",
+ "name": "Abba Euskalduna Hotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Bilbao i okolice",
+  "Bilbao"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/bilbao/bilbao/abba-euskalduna-hotel/49f1b15e1bc6ee3c95c89.jpg",
+ "city": "Bilbao",
+ "intro": [
+  "Abba Euskalduna Hotel to czterogwiazdkowy obiekt położony w hiszpańskim Bilbao, w dzielnicy Basurto, bezpośrednio naprzeciwko stadionu San Mamés. Ten kameralny hotel mieści się w jednym budynku otwartym w 2001 roku i oferuje 79 pokoi.",
+  "Obiekt jest dobrze przystosowany dla par, turystów nastawionych na zwiedzanie miasta oraz fanów piłki nożnej. Hotel akceptuje rodziny z dziećmi oraz zwierzęta domowe, stanowiąc dogodną bazę wypadową w regionie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w Bilbao przy ulicy Camino de la Ventosa 34. Ścisłe centrum miasta oddalone jest o niespełna kilometr, co pozwala na dotarcie do niego w kilkanaście minut spacerem lub transportem publicznym. W pobliżu znajduje się metro, tramwaj oraz dworzec autobusowy."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajduje się 79 pokoi, w tym wersje jednoosobowe, dwuosobowe oraz rodzinne i superior. Wszystkie pomieszczenia posiadają klimatyzację, dźwiękoszczelne okna, telewizor z płaskim ekranem, sejf oraz minibar. W prywatnych łazienkach na gości czeka suszarka do włosów oraz zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja El Botxo, która specjalizuje się w daniach kuchni baskijskiej. Goście mogą korzystać także z hotelowego baru oraz tarasu widokowego z przeszklonym namiotem panoramicznym. W opiniach odwiedzających bardzo wysoko oceniane są serwowane tu śniadania."
+  },
+  {
+   "title": "Usługi i udogodnienia",
+   "text": "Goście mają zapewniony dostęp do darmowego Wi-Fi na terenie całego obiektu. Hotel nie posiada własnej strefy spa ani siłowni. Parking dla samochodów jest dodatkowo płatny."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko metra, tramwaju i dworca",
+  "Bardzo dobre śniadania i restauracja z kuchnią baskijską",
+  "Czyste pokoje i pomocny personel",
+  "Bliskie sąsiedztwo stadionu San Mamés"
+ ],
+ "cons": [
+  "Brak siłowni i strefy spa w hotelu",
+  "Dodatkowo płatny parking",
+  "Potencjalny hałas w dniach meczowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższego lotniska?",
+   "a": "Port lotniczy Bilbao oddalony jest o około 5,6 km, a dojazd zajmuje od 12 do 19 minut."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe internet Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia typu spa lub siłownia?",
+   "a": "Nie, obiekt nie posiada własnej siłowni ani strefy spa."
+  },
+  {
+   "q": "Czy w obiekcie można zatrzymać się ze zwierzętami?",
+   "a": "Tak, hotel akceptuje zwierzęta domowe."
+  }
+ ],
+ "address": "Camino de la Ventosa 34, 48013 Bilbao, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 5.6,
+ "airportName": "Port lotniczy Bilbao",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Taras widokowy",
+  "Dźwiękoszczelne okna"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Basurto",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.8,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "fani piłki nożnej",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 2001,
+ "pools": 0,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Single",
+  "Double/Twin",
+  "Rodzinne/Superior"
+ ],
+ "rooms": 79,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 43.2652072,
+  "lon": -2.9485584,
+  "src": "osm"
+ },
+ "sources": [
+  "guestreservations.com",
+  "agoda.com",
+  "skytravel.jp",
+  "hrs.com",
+  "euskadi.eus",
+  "hotelscombined.com",
+  "billabook.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-22"
+}

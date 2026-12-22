@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:nlh mati seafront",
+ "slug": "nlh-mati-seafront",
+ "name": "Nlh Mati Seafront",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Attyka",
+  "Nea Makri"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/attika/nea-makri/nlh-mati-seafront-pl/2686/f87b4a_mati-hotels-14-244.jpg",
+ "city": "Nea Makri",
+ "intro": [
+  "Nlh Mati Seafront to czterogwiazdkowy hotel położony w Grecji, w regionie Attyka, w miejscowości Mati koło Nea Makri. Obiekt usytuowany jest bezpośrednio przy malowniczym wybrzeżu Morza Śródziemnego, w otoczeniu czerwonych skał.",
+  "Hotel oferuje kameralną atmosferę i jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku. Stanowi także dobrą bazę wypadową do zwiedzania Attyki i Aten."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 30 km od międzynarodowego lotniska w Atenach oraz 3-4,5 km od centrum Nea Makri i około 3 km od portu w Rafinie. Obiekt leży bezpośrednio przy morzu, oferując dostęp do krystalicznych wód z wejściem do wody bezpośrednio z brzegu lub schodkami. Do dyspozycji gości są leżaki i parasole przy basenie oraz ręczniki plażowo-basenowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W odnowionym, 6-piętrowym budynku głównym znajduje się łącznie 82 pokoje. Dostępne są typy pokoi Classic, Superior, Deluxe oraz Suites, z widokiem na góry, bocznym lub bezpośrednim na morze. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon, telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty, minibar, sejf oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje 1 restauracja główna, która serwuje m.in. śniadania w formie bufetu amerykańskiego oraz kolacje. Do dyspozycji gości jest również 1 bar przy restauracji lub salonie. Hotel nie oferuje standardowej opcji All Inclusive, a rezerwacje zazwyczaj obejmują śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest 1 zewnętrzny basen ze słodką wodą, który jest sezonowy i niepodgrzewany. W obiekcie działa strefa zabiegowo-kosmetyczna z możliwością zamówienia masaży oraz siłownia. Hotel nie posiada zjeżdżalni, aquaparku, animacji ani mini klubu."
+  }
+ ],
+ "pros": [
+  "Piekny widok na morze z balkonów",
+  "Bardzo smaczne śniadania",
+  "Życzliwy personel",
+  "Bezpośrednie położenie nad morzem"
+ ],
+ "cons": [
+  "Kameralny teren hotelowy",
+  "Mniejsza przestrzeń wokół basenu",
+  "Brak opcji All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy brzegu morza, z wejściem do wody za pomocą schodków lub bezpośrednio z brzegu."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Atenach wynosi około 30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu, animacji ani brodzika dla dzieci, najmłodsi mogą korzystać z basenu wyłącznie pod opieką rodziców."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, w hotelu oferowane jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Posidonos Avenue 37, 190 05 Mati / Nea Makri",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Lotnisko w Atenach",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "siłownia",
+  "SPA",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mati",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "skalista / betonowa",
+ "centerKm": 4.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Superior",
+  "Deluxe",
+  "Suites"
+ ],
+ "rooms": 82,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.0466948,
+  "lon": 23.9981175,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "nlh.gr",
+  "reserve-online.net",
+  "grhotels.gr",
+  "booking.com",
+  "hoteles.com",
+  "trivago.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-22"
+}

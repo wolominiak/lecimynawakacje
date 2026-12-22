@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:rh don carlos",
+ "slug": "rh-don-carlos",
+ "name": "Rh Don Carlos",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Azahar",
+  "Wybrzeże"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-del-azahar/peniscola/rh-don-carlos/c5a70a6210fa8283ec64434b22d9fa65_1.jpeg",
+ "city": "Peñíscola",
+ "intro": [
+  "Hotel Rh Don Carlos położony jest w hiszpańskiej miejscowości Peñíscola, niedaleko centrum oraz obok centrum kongresowego Palacio de Congresos. Obiekt znajduje się w regionie Costa del Azahar i oferuje dogodne warunki do wypoczynku blisko zabytków.",
+  "Ten czterogwiazdkowy hotel dysponuje 92 pokojami w jednym budynku głównym. Obiekt jest polecany dla par oraz osób szukających zakwaterowania w pobliżu plaży i starego miasta."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 200 do 300 metrów od ścisłego centrum i starego miasta. Publiczna, piaszczysta plaża Playa Norte oddalona jest o 100 do 200 metrów. Plaża nie jest prywatna, a leżaki i parasole są dostępne za opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje 92 pokoje rozmieszczone na 5 do 6 kondygnacjach. W ofercie znajdują się pokoje dwuosobowe oraz suity junior z tarasami. Standardowe wyposażenie obejmuje klimatyzację, ogrzewanie, telewizor plazmowy z dostępem do kanałów satelitarnych, minibar, sejf, telefon, łazienkę z suszarką do włosów oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen na dachu z widokiem oraz kryty basen znajdujący się w strefie spa. Hotel oferuje także siłownię oraz salę fitness. W strefie spa dostępne są sauna, jacuzzi, łaźnia parowa oraz masaže i zabiegi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Zaplecze gastronomiczne składa się z restauracji bufetowej oraz baru lub kawiarni. Goście mogą wybierać spośród różnych wariantów wyżywienia, takich jak śniadania, obiadokolacje czy pełne wyżywienie."
+  }
+ ],
+ "pros": [
+  "świetna lokalizacja blisko starego miasta i plaży",
+  "rok otwarcia 2008 z późniejszymi remontami",
+  "basen na dachu z widokiem",
+  "darmowe Wi-Fi na terenie całego obiektu",
+  "miła obsługa i czystość"
+ ],
+ "cons": [
+  "ograniczenia przestrzenne wokół basenu na dachu",
+  "dodatkowe opłaty za strefę spa",
+  "płatny parking",
+  "brak prywatnej plaży oraz opłaty za leżaki i parasole"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 100 do 200 metrów od piaszczystej plaży Playa Norte."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym lotniskiem jest Castellón-Costa Azahar, oddalone o około 32 do 39 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada typowego aquaparku ani rozbudowanego mini klubu dla dzieci."
+  },
+  {
+   "q": "Czy w obiekcie jest dostępne Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany głównie dla par i dorosłych szukających wypoczynku, nie posiada rozbudowanych udogodnień dla dzieci takich jak mini klub czy aquapark."
+  }
+ ],
+ "address": "Avda. Maestro Bayarri nr 10, 12598 Peñíscola",
+ "adultsOnly": false,
+ "airportKm": 35.5,
+ "airportName": "Castellón-Costa Azahar",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "restauracja bufetowa",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Costa del Azahar",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.25,
+ "goodFor": [
+  "pary",
+  "wypoczynek blisko zabytków"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2008,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Double Rooms) z balkonem",
+  "suity junior (Junior Suites) z tarasami"
+ ],
+ "rooms": 92,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.3617813,
+  "lon": 0.4001621,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelesrh.com",
+  "travelweekly.com",
+  "impt.io",
+  "expedia.com",
+  "booking.com",
+  "tt-traveltime.de",
+  "agoda.com",
+  "hotelpeniscola.com"
+ ],
+ "updated": "2026-12-22"
+}

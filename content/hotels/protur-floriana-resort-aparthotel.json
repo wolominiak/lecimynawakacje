@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:protur floriana resort aparthotel",
+ "slug": "protur-floriana-resort-aparthotel",
+ "name": "Protur Floriana Resort Aparthotel",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Cala Millor"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/cala-millor/protur-floriana-resort-aparthotel-pl/5162/5479eb9b083ffbc98c661-244.jpg",
+ "city": "Cala Bona",
+ "intro": [
+  "Protur Floriana Resort Aparthotel to rodzinny kompleks położony w miejscowości Cala Bona na Majorce, niedaleko portu jachtowego i promenady prowadzącej do Cala Millor. Obiekty otoczone są rozległym ogrodem, co sprzyja spokojnemu wypoczynkowi.",
+  "Hotel oferuje apartamenty z aneksami kuchennymi oraz bogate zaplecze rekreacyjne dla najmłodszych. Jest to doskonały wybór dla rodzin z dziećmi oraz par szukających wypoczynku w malowniczej okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy mieszkalna Son Floriana w Cala Bona, około 400-800 m od centrum miasteczka i 1,5 km od Cala Millor. Publiczna, piaszczysta plaża oddalona jest o 550-700 metrów, co zajmuje około 7-10 minut spacerem. Leżaki, parasole oraz ręczniki plażowe są dodatkowo płatne lub wymagają kaucji."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada 315 apartamentów z jedną lub dwiema sypialniami, które rozmieszczone są w niskich budynkach bez wind. W każdym pokoju znajduje się klimatyzacja, salonik z rozkładaną sofą, aneks kuchenny z lodówką i mikrofalówką oraz balkon lub taras. Do dyspozycji gości jest również łazienka z wanną lub prysznicem, telewizor satelitarny oraz płatny sejf."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna z posiłkami w formie bufetu oraz restauracja a la carte serwująca dania włoskie, pizzę i potrawy z grilla. Dostępny jest także bar przy basenie. Formuła All Inclusive obejmuje główne posiłki, przekąski, napoje oraz lokalne alkohole w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano kilka basenów zewnętrznych oraz kryty basen czynny sezonowo. Miłośnicy aktywności fizycznej mogą skorzystać z siłowni, sauny oraz kortów tenisowych. W wyznaczonych strefach i pokojach dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel przygotował liczne udogodnienia dla najmłodszych, w tym wodny plac zabaw z pirackimi zjeżdżalniami, mini klub oraz tradycyjny plac zabaw. W ramach animacji organizowane są dzienne i wieczorne występy oraz minidisco dla dzieci."
+  }
+ ],
+ "pros": [
+  "Rozległy, zielony teren z ogrodem",
+  "Przestronne apartamenty z aneksami kuchennymi",
+  "Bogate zaplecze dla dzieci z mini aquaparkiem",
+  "Urozmaicone posiłki i opcja All Inclusive"
+ ],
+ "cons": [
+  "Odległość od plaży (550-700 metrów)",
+  "Brak wind w budynkach 3-piętrowych",
+  "Miejscami przestarzałe wyposażenie wnętrz",
+  "Niewygodne rozkładane sofy w salonikach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Plaża znajduje się w odległości około 550-700 metrów od hotelu, co stanowi 7-10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska w Palma de Mallorca?",
+   "a": "Odległość od lotniska wynosi około 65-70 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się wodny plac zabaw z pirackimi zjeżdżalniami dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel ma charakter rodzinny i oferuje mini klub, plac zabaw, baseny oraz animacje dla najmłodszych."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach ogólnodostępnych oraz w pokojach."
+  }
+ ],
+ "address": "Carrer de ses Joanetes, s/n, 07559 Cala Bona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 67.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Sauna",
+  "Korty tenisowe",
+  "Basen kryty",
+  "Baseny zewnętrzne"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Son Floriana",
+ "bars": 1,
+ "beachDistanceM": 625,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1988,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2003,
+ "restaurants": 2,
+ "roomTypes": [
+  "Apartamenty z jedną sypialnią (1 Bedroom Apartment) z salonikiem, aneksem kuchennym i łazienką",
+  "Apartamenty z dwiema sypialniami (2 Bedroom Apartments) z salonikiem, aneksem kuchennym i łazienką"
+ ],
+ "rooms": 315,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.617,
+  "lon": 3.376,
+  "src": "web"
+ },
+ "sources": [
+  "protur-hotels.com",
+  "hrs.com",
+  "google.co.uk",
+  "tui.co.uk",
+  "guestreservations.com",
+  "haystravel.co.uk",
+  "xarxahotelsostenibles.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-22"
+}

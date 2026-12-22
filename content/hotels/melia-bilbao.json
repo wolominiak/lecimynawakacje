@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:melia bilbao",
+ "slug": "melia-bilbao",
+ "name": "Melia Bilbao",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Bilbao i okolice",
+  "Bilbao"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/bilbao/bilbao/melia-bilbao/5304/a6204a9806175d73c14da-244.jpg",
+ "city": "Bilbao",
+ "intro": [
+  "Hotel Melia Bilbao to nowoczesny obiekt o standardzie pięciu gwiazdek, położony w Hiszpanii, w mieście Bilbao, w dzielnicy Abandoibarra. Obiekt usytuowany jest tuż obok estuarium Nervión, w bezpośrednim sąsiedztwie Muzeum Guggenheima oraz Pałacu Euskalduna.",
+  "Hotel mieści się w jednym nowoczesnym budynku zaprojektowanym przez Ricardo Legorretę i ma charakter biznesowo-kulturalny. Jest to miejsce polecane dla par, podróżnych biznesowych oraz osób zwiedzających miasto, które szukają komfortu blisko głównych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w dzielnicy Abandoibarra w Bilbao, pod adresem Lehendakari Leizaola 29. Od ścisłego centrum oraz Starego Miasta dzieli go odległość około 2 kilometrów. Najbliższe lotnisko w Bilbao oddalone jest o około 12 do 15 kilometrów. Do wybrzeża Zatoki Biskajskiej jest około 15 kilometrów, a obiekt nie posiada własnej plaży."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 209 pokoi zlokalizowanych w jednym nowoczesnym budynku. W ofercie znajdują się pokoje typu Meliá, Premium, The Level, Family oraz suity. Wyposażenie obejmuje klimatyzację, ogrzewanie, telewizor LCD, sejf, minibar oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja autorska serwująca kuchnię baskijską oraz bar lub lounge. W obiekcie nie ma formuły all inclusive, a rezerwacje najczęściej obejmują śniadania lub pobyt bez wyżywienia. Goście wyższych kategorii pokoi mogą korzystać z ekskluzywnego salonu The Level oferującego przekąski i napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kryty lub częściowo odkryty basen z podgrzewaną wodą. W obiekcie znajduje się również centrum wellness z siłownią oraz sauną. Hotel nie posiada zjeżdżalni, aquaparku, animacji ani dedykowanej strefy dla dzieci."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko Muzeum Guggenheima",
+  "Nowoczesny design i przestronne pokoje",
+  "Wysoka jakość obsługi i czystość",
+  "Dostęp do basenu i siłowni"
+ ],
+ "cons": [
+  "Brak plaży w pobliżu i charakteru kurortowego",
+  "Wysokie ceny usług",
+  "Brak animacji i zaplecza dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel jest oddalony o około 15 km od wybrzeża Zatoki Biskajskiej i nie posiada plaży hotelowej."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od najbliższego lotniska w Bilbao wynosi około 12 do 15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel gości rodziny, jednak nie posiada mini klubu, animacji ani dedykowanej strefy dla dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Lehendakari Leizaola 29, 48011 Bilbao",
+ "adultsOnly": false,
+ "airportKm": 13.5,
+ "airportName": "Bilbao Airport",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen kryty",
+  "Siłownia",
+  "Sauna",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Abandoibarra",
+ "bars": 1,
+ "beachDistanceM": 15000,
+ "beachType": "brak",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "podróżni biznesowi",
+  "osoby zwiedzające miasto",
+  "rodziny"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Meliá",
+  "Pokoje Premium",
+  "Pokoje The Level",
+  "Pokoje Family",
+  "Suity"
+ ],
+ "rooms": 209,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 43.2674206,
+  "lon": -2.9418615,
+  "src": "osm"
+ },
+ "sources": [
+  "melia.com",
+  "travelweekly.com",
+  "euskadi.eus",
+  "booking.com",
+  "cvent.com",
+  "google.com",
+  "pleasantholidays.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-22"
+}

@@ -1,0 +1,127 @@
+{
+ "id": 29959,
+ "slug": "hyatt-regency-phuket-resort",
+ "name": "Hyatt Regency Phuket Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hyatt-regency-phuket-resort-obiekt-399494733-570-428.jpg",
+ "city": "Kamala",
+ "intro": [
+  "Hotel Hyatt Regency Phuket Resort położony jest w miejscowości Kamala na wyspie Phuket w Tajlandii, na południowym krańcu plaży Kamala w rejonie zwanym Millionaire's Mile. Obiekt usytuowany jest na stromym zboczu wzgórza i charakteryzuje się tarasową zabudową wielopoziomową.",
+  "Kompleks oferuje 201 pokoi i suwitów oraz wspaniałe widoki na morze. Jest to obiekt odpowiedni zarówno dla par szukających spokojnego wypoczynku, jak i dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 500 metrów od publicznej, piaszczystej plaży, na której w okolicy występują formacje skalne i rafa koralowa. Dla gości często zapewniany jest bezpłatny transport busem. Do centrum miejscowości Kamala jest około 2 do 3 km, a obiekt oferuje do niego bezpłatne tuk-tuki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Deluxe, Regency Club oraz suwity z widokiem na ogród lub morze. Wyposażenie obejmuje klimatyzację, telewizor LED, zestaw do parzenia kawy i herbaty, minibar, sejf, bezpłatne Wi-Fi oraz balkon lub taras. W łazienkach znajduje się oddzielna wanna i prysznic."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają trzy restauracje: główna The Pool House Kitchen, restauracja Sunset Grill serwująca dania z grilla i owoce morza oraz restauracja japońska Mizu Teppanyaki. Do dyspozycji są także bar przy basenie oraz bar na dachu. Wyżywienie dostępne jest najczęściej ze śniadaniami lub śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z dużego, głównego basenu typu infinity z widokiem na morze oraz z całodobowej siłowni. Na miejscu działa również centrum spa Nahm Spa. Hotel nie posiada klasycznej, masowej formuły All Inclusive ani zjeżdżalni czy aquaparku."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano specjalny basen dla dzieci oraz miniklub. Obiekt jest przyjazny rodzinom, jednak nie prowadzi rozbudowanych animacji dla dorosłych. Ze względu na ukształtowanie terenu na wzgórzu, poruszanie się z wózkami może być utrudnione."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na morze z położonego na wzgórzu terenu",
+  "Świetny główny basen typu infinity",
+  "Wysoka jakość obsługi",
+  "Bezpłatny transport tuk-tukiem do centrum Kamala"
+ ],
+ "cons": [
+  "Konieczność pokonywania wielu schodów i stromych podejść",
+  "Oddalenie od plaży wynoszące około 500 metrów",
+  "Brak klasycznej formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 500 metrów od hotelu, a obiekt często zapewnia bezpłatny transport busem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Phuket wynosi około 30 do 35 km, a czas dojazdu to około 35 do 45 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, dostępny jest natomiast duży basen infinity oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje miniklub oraz basen dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "16/12 Moo 6, Tambon Kamala, Phuket 83150",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Międzynarodowe lotnisko na Phuket",
+ "amenities": [
+  "Basen infinity",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Miniklub",
+  "Restauracje",
+  "Bary",
+  "Transport do centrum"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Millionaire's Mile",
+ "bars": 2,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2013,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Deluxe",
+  "Regency Club",
+  "Suwity"
+ ],
+ "rooms": 201,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.9466672,
+  "lon": 98.271036,
+  "src": "osm"
+ },
+ "sources": [
+  "pleasantholidays.com",
+  "hyatt.com",
+  "travelweekly.com",
+  "geoview.info",
+  "classicvacations.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-22"
+}

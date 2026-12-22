@@ -1,0 +1,133 @@
+{
+ "id": "x:tunezja:regency hotel and spa",
+ "slug": "regency-hotel-spa",
+ "name": "Regency Hotel & Spa",
+ "country": "tunezja",
+ "place": [
+  "tunezja",
+  "Tunezja - wybrzeże wschodnie",
+  "Monastir/skanes"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/tunisko/tunisko/monastir-skanes/regency-hotel-a-spa-pl/2270/e160da565dc8cdc07a5e2e2a5710cad3_ps-188__copy_-247.jpg",
+ "city": "Monastir",
+ "intro": [
+  "Regency Hotel & Spa to klasyczny obiekt o tradycyjnej architekturze z elementami tunezyjskimi, zlokalizowany w Monastirze w dzielnicy Cap Marina. Hotel oferuje swoim gościom 197 pokoi oraz zaplecze rekreacyjne z centrum spa i basenami.",
+  "Obiekt jest polecany głównie parom oraz osobom szukającym spokojniejszego wypoczynku połączonego ze zwiedzaniem i bliskością miasta. Dzięki dogodnej lokalizacji goście mogą łatwo dotrzeć do najważniejszych atrakcji regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Monastirze w dzielnicy Cap Marina, bardzo blisko centrum, mariny, Ribatu i Mauzoleum Bourguiby. Odległość od najbliższego międzynarodowego lotniska w Monastirze wynosi około 9-10 km. Prywatna, piaszczysta plaża z wydzieloną częścią znajduje się w sąsiedztwie przystani i zatoki blisko obiektu. Na plaży dostępne są leżaki, parasole oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 197 pokoi w różnych wariantach, w tym pokoje jednoosobowe, dwuosobowe standardowe oraz czteroosobowe, z których część posiada widok na morze lub balkon. W każdym pokoju znajduje się klimatyzacja sterowana sezonowo, łazienka z wanną lub prysznicem, suszarka do włosów oraz telewizor satelitarny. Wyposażenie uzupełnia telefon, sejf oraz minibar."
+  },
+  {
+   "title": "Wyżywienie i All Inclusive",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu, a także restauracje a la carte oraz kilka barów, w tym bar przy basenie. Formuła All Inclusive obejmuje śniadania, obiady i kolacje w formie bufetu oraz lokalne napoje bezalkoholowe i alkoholowe w wyznaczonych godzinach. W ramach pakietu dostępne są również popołudniowe przekąski, kawa, herbata i ciastka."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z basenu zewnętrznego oraz krytego basenu, który jest podgrzewany w sezonie zimowym. Hotel nie posiada dużego aquaparku ze zjeżdżalniami, oferuje jednak korty tenisowe oraz podstawowe animacje dla dorosłych i program rozrywkowy. Na terenie obiektu funkcjonuje również siłownia oraz sala fitness."
+  },
+  {
+   "title": "Spa i wellness",
+   "text": "W obiekcie znajduje się centrum spa i wellness o nazwie Les Thermes du Jasmin. Oferuje ono szeroki wybór zabiegów takich jak balneoterapia, masaże, a także saunę i tradycyjny hammam. To dobre miejsce na relaks po dniu spędzonym na zwiedzaniu okolicy."
+  }
+ ],
+ "pros": [
+  "Świetna, centralna lokalizacja blisko zabytków i mariny",
+  "Bliskość prywatnej, piaszczystej plaży",
+  "Dobre zaplecze spa i wellness",
+  "Smaczne jedzenie i miła obsługa"
+ ],
+ "cons": [
+  "Widoczny upływ czasu w niektórych wnętrzach",
+  "Potrzeba modernizacji części pokoi i wyposażenia",
+  "Brak dużego aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się bardzo blisko obiektu, w sąsiedztwie przystani i zatoki."
+  },
+  {
+   "q": "Jaką odległość dzieli hotel od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Monastirze wynosi około 9-10 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada dużego aquaparku ze zjeżdżalniami, ale dysponuje basenem zewnętrznym i krytym."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, Regency Hotel & Spa nie jest obiektem typu adults only."
+  }
+ ],
+ "address": "Cap Marina, 5000 Monastir, Tunezja",
+ "adultsOnly": false,
+ "airportKm": 9.5,
+ "airportName": "Habib Bourguiba International Airport",
+ "amenities": [
+  "basen zewnętrzny",
+  "basen kryty",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "restauracja główna",
+  "restauracje a la carte",
+  "bary",
+  "Wi-Fi",
+  "windsurfing"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Cap Marina",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku",
+  "miłośnicy zwiedzania"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe standardowe",
+  "pokoje czteroosobowe"
+ ],
+ "rooms": 197,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": -8.6730539,
+  "lon": 115.4489036,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "discovertunisia.com",
+  "youtube.com",
+  "hoteles.com",
+  "expedia.com",
+  "flyin.com",
+  "booking.com",
+  "loveholidays.com"
+ ],
+ "updated": "2026-12-22"
+}

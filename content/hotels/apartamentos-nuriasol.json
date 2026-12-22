@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:apartamentos nuriasol",
+ "slug": "apartamentos-nuriasol",
+ "name": "Apartamentos Nuriasol",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Fuengirola"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/fuengirola/apartamentos-nuriasol/8396/e200308e2747ae3588692-244.jpg",
+ "city": "Fuengirola",
+ "intro": [
+  "Apartamentos Nuriasol to trzykgwiazdkowy aparthotel położony w Fuengiroli w regionie Costa del Sol w Hiszpanii. Obiekt mieści się w jednym wielopiętrowym budynku w dzielnicy Los Boliches.",
+  "Hotel oferuje zakwaterowanie w apartamentach z aneksami kuchennymi, co zapewnia samodzielność podczas pobytu. Obiekt jest polecany rodzinom z dziećmi oraz param szukającym bazy wypadowej do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel jest oddalony o około 400 metrów od publicznej, piaszczystej plaży Playa de los Boliches, do której można dojść w około 5 minut spacerem. Odległość od lotniska w Maladze wynosi około 25-30 km, a do centrum Fuengiroli jest około 1,5-2 km. W tym samym budynku, na parterze, znajduje się duży supermarket Mercadona."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się studia oraz apartamenty z jedną lub dwiema sypialniami. Każdy pokój dysponuje w pełni wyposażonym aneksem kuchennym zawierającym lodówkę z zamrażarką, płytę grzewczą, piekarnik, kuchenkę mikrofalową, zmywarkę oraz pralkę. Do dyspozycji gości jest także niezależna klimatyzacja w salonie i sypialni, łazienka, telewizor oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja oraz bar lub snack bar. Standardowe oferty zazwyczaj opierają się na formule bez wyżywienia z możliwością przygotowywania posiłków we własnym zakresie lub ze śniadaniami i połową wyżywienia. Klasyczny pakiet All Inclusive nie jest dostępny w standardowej sprzedaży biur podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen ze strefą dla dzieci oraz bezpłatne leżaki i parasole przy basenie. W obiekcie znajduje się również siłownia, sauna i wanna z hydromasażem. W sezonie letnim lub wybranym okresie organizowane są animacje i zajęcia dla dzieci, a także dostępny jest plac zabaw."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i stacji kolejowej",
+  "Duży supermarket Mercadona w tym samym budynku",
+  "Przestronne i dobrze wyposażone apartamenty z pralkami",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Rzadsze sprzątanie w trakcie pobytu, na przykład co trzy dni",
+  "Ograniczona liczba miejsc parkingowych w garażu",
+  "Plaża jest publiczna, a leżaki i parasole są dodatkowo płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się około 400 metrów od obiektu, co stanowi około 5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Maladze wynosi około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, w hotelu znajduje się odkryty basen ze strefą dla dzieci, ale nie ma aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi, oferuje strefę dla dzieci przy basenie, plac zabaw oraz animacje w sezonie letnim."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida Francisco Rivera \"Paquirri\" 23-25, 29640 Fuengirola (Málaga)",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Malaga",
+ "amenities": [
+  "Wi-Fi",
+  "basen",
+  "siłownia",
+  "sauna",
+  "hydromasaż",
+  "plac zabaw",
+  "supermarket w budynku"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Los Boliches",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 1.75,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "studia z aneksem kuchennym",
+  "apartamenty z jedną sypialnią i aneksem kuchennym",
+  "apartamenty z dwiema sypialniami i aneksem kuchennym"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.5422,
+  "lon": -4.6185,
+  "src": "web"
+ },
+ "sources": [
+  "hotelplanner.com",
+  "travelrepublic.co.uk",
+  "apartamentosturisticosnuriasol.com",
+  "trivago.com",
+  "booking.com",
+  "norwegianholidays.com",
+  "kayak.com",
+  "hoteles.com"
+ ],
+ "updated": "2026-12-22"
+}

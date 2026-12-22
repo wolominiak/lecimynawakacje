@@ -1,0 +1,124 @@
+{
+ "id": 22102,
+ "slug": "temple",
+ "name": "Temple",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Riwiera Turecka",
+  "Colakli"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/temple-budynek-glowny-1240324164-570-428.jpg",
+ "city": "Side",
+ "intro": [
+  "Hotel Temple to kameralny obiekt o standardzie 3 gwiazdek, położony w Turcji w regionie Riwierya Turecka, w miejscowości Side. Obiekt usytuowany jest w bliskiej odległości od starożytnego centrum oraz plaży, oferując wypoczynek w niskiej, dwupiętrowej zabudowie składającej się z budynku głównego i budynków przyległych.",
+  "Obiekt został otwarty w 2003 roku i dysponuje łącznie 44 pokojami. Ze względu na swoją kameralną atmosferę oraz skromniejsze zaplecze rekreacyjne, hotel jest polecany przede wszystkim dla par oraz osób szukających niedrogiego wypoczynku blisko morza i lokalnych zabytków."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 500-600 metrów od centrum Side oraz około 64-65 km od lotniska w Antalyi. Piaszczysta plaża oddalona jest od obiektu o około 150-200 metrów. Należy pamiętać, że leżaki i parasole na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są 44 pokoje w niskiej zabudowie sięgającej do 2 pięter. Oferowane są pokoje standardowe dla dwóch osób z opcją pojedynczego wykorzystania oraz pokoje rodzinne posiadające dwie sypialnie. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem, balkon lub taras, a także płatny sejf i minibar."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna serwująca posiłki w formie bufetu oraz bar przy basenie. Hotel oferuje formułę All Inclusive, w ramach której zapewnione są podstawowe posiłki oraz wybrane napoje. Zaplecze gastronomiczne jest kameralne i dostosowane do rozmiarów całego obiektu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z sezonowego odkrytego basenu zewnętrznego. W obiekcie dostępna jest również strefa masażu oraz usługi spa. Hotel nie posiada basenu krytego, podgrzewanego ani rozbudowanego aquaparku."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i niewielka liczba pokoi",
+  "Bliska odległość do starożytnego centrum Side",
+  "Niewielka odległość do piaszczystej plaży",
+  "Bezpłatne Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Skromne i starsze wyposażenie pokoi",
+  "Płatne leżaki i parasole na plaży",
+  "Płatny sejf oraz minibar w pokojach",
+  "Ograniczone zaplecze rekreacyjne bez aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od hotelu."
+  },
+  {
+   "q": "Czy leżaki i parasole na plaży są w cenie?",
+   "a": "Nie, leżaki i parasole na plaży są dostępne za dodatkową opłatą."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z hotelu do lotniska w Antalyi wynosi około 64-65 km."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark?",
+   "a": "Nie, hotel dysponuje jedynie sezonowym odkrytym basenem zewnętrznym i nie posiada aquaparku."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Begonya Sokak No: 6, Side / Antalya",
+ "adultsOnly": false,
+ "airportKm": 64.5,
+ "airportName": "Antalya",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "spa",
+  "strefa masazu",
+  "restauracja główna",
+  "bar przy basenie"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Selimiye / Denizbükü",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0.55,
+ "goodFor": [
+  "pary",
+  "osoby szukające niedrogiego wypoczynku"
+ ],
+ "gym": null,
+ "heatedPool": false,
+ "kidsClub": null,
+ "opened": 2003,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe lub z opcją do pojedynczego wykorzystania",
+  "pokoje rodzinne z dwoma sypialniami"
+ ],
+ "rooms": 44,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 26.4820481,
+  "lon": 76.7075462,
+  "src": "osm"
+ },
+ "sources": [
+  "fibula.rs",
+  "hotels.com",
+  "eurowings.com",
+  "almosafer.com",
+  "booking.com",
+  "guestreservations.com",
+  "expedia.com",
+  "trivago.co.uk"
+ ],
+ "updated": "2026-12-22"
+}

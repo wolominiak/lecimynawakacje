@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:gorgona villas",
+ "slug": "gorgona-villas",
+ "name": "Gorgona Villas",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Imerovigli"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/imerovigli/gorgona-villas-pl/4627/bc86012bc5976c85a43788a824f0e3c6_gorgona9-227.jpg",
+ "city": "Imerovigli",
+ "intro": [
+  "Gorgona Villas to kameralny obiekt usytuowany na malowniczym klifie kaldery w miejscowości Imerovigli na Santorini. Hotel oferuje tradycyjną architekturę wyspiarską wbudowaną w skałę oraz spektakularne widoki na morze i wulkan.",
+  "Obiekt jest kierowany przede wszystkim do par oraz osób poszukujących spokojnego wypoczynku w romantycznej scenerii. Ze względu na swoją specyfikę i położenie na wzniesieniu nie jest typowym kurortem rodzinnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w Imerovigli na klifie kaldery, około 10 km od lotniska na Santorini, co zapewnia dojazd w czasie około 20 minut. Obiekt usytuowany jest z dala od morskiego wybrzeża, a najbliższe wulkaniczne, czarne i żwirowo-kamieniste plaże znajdują się kilka kilometrów dalej. Plaża nie jest własnością hotelu."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Kameralny obiekt posiada od 7 do 13 pokoi i apartamentów, w tym warianty typu Superior Double oraz One Bedroom Suite. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, szlafroki, telewizor oraz lodówkę. Do dyspozycji gości jest również prywatny taras lub balkon ze sprzętem do opalania oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja serwująca posiłki, w tym opcję śniadań a la carte, które można spożywać między innymi na prywatnych tarasach. Hotel nie prowadzi klasycznej oferty All Inclusive."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Goście mogą korzystać z sezonowego basenu zewnętrznego oraz mini basenów typu plunge pool. W obiekcie dostępne są także usługi spa, w tym wanna z hydromasażem. Hotel nie posiada zjeżdżalni, aquaparku ani krytego basenu."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest rekomendowany głównie dla par i dorosłych szukających ciszy, spokoju oraz pięknych widoków. Na terenie hotelu nie ma animacji, mini klubu ani udogodnień dla dzieci."
+  }
+ ],
+ "pros": [
+  "Spektakularne widoki na kalderę i wulkan",
+  "Kameralna atmosfera i prywatne tarasy",
+  "Życzliwy personel i wysoka czystość",
+  "Darmowe Wi-Fi w pokojach i miejscach publicznych"
+ ],
+ "cons": [
+  "Duża liczba schodów i strome podejścia na terenie obiektu",
+  "Brak udogodnień dla osób o ograniczonej mobilności",
+  "Daleko do najbliższej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel leży na klifie z dala od wybrzeża, a najbliższe plaże oddalone są o kilka kilometrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy Santorini jest oddalony o około 10 km, a transfer trwa w przybliżeniu 20 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku, zjeżdżalni ani krytego basenu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnej strefy dla dzieci i jest kierowany przede wszystkim do dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w pokojach oraz miejscach publicznych."
+  }
+ ],
+ "address": "Imerovigli, PO Box 97, 84700 Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Port lotniczy Santorini",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Wanna z hydromasażem",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Prywatne tarasy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Caldera Cliffside, Imerovigli",
+ "bars": null,
+ "beachDistanceM": 3000,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "aktywnie zwiedzający",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior Double - klimatyzacja, łazienka, szlafroki, TV, lodówka, Wi-Fi, prywatny taras lub balkon",
+  "One Bedroom Suite - klimatyzacja, łazienka, szlafroki, TV, lodówka, Wi-Fi, prywatny taras lub balkon"
+ ],
+ "rooms": 10,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.1893164,
+  "lon": 23.7758099,
+  "src": "osm"
+ },
+ "sources": [
+  "gorgonavillas.gr",
+  "admiral.travel",
+  "google.com",
+  "reserve-online.net",
+  "agoda.com",
+  "hotels.com",
+  "booking.com",
+  "krokosvillas.com"
+ ],
+ "updated": "2026-12-22"
+}

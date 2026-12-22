@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:atzavara hotel and spa",
+ "slug": "atzavara-hotel-spa",
+ "name": "Atzavara Hotel & Spa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Santa Susanna"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/stsusanna/atzavara-hotel-a-spa-pl/7215/300f0d8319d5fd23aa923cc6295966ea_3-244.jpg",
+ "city": "Santa Susanna",
+ "intro": [
+  "Atzavara Hotel & Spa to nowoczesny, pięciogwiazdkowy kompleks położony w miejscowości Santa Susanna na Costa Brava w Hiszpanii. Obiekt o powierzchni około 45 tysięcy metrów kwadratowych wyróżnia się zabudową inspirowaną śródziemnomorską wioską.",
+  "Hotel jest polecany zarówno dla par szukających wypoczynku, jak i dla rodzin z dziećmi. Oferuje nowoczesne wnętrza, rozbudowaną strefę basenową oraz bliskość plaży i lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Santa Susanna przy ulicy Carrer del Pla de la Torre, w odległości krótkiego spaceru od centrum turystycznego oraz stacji kolejowej. Do piaszczystej, publicznej plaży Llevant można dojść w około 8 minut spacerem. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 465 pokojami w różnych wariantach, w tym pokojami dwuosobowymi, rodzinnymi, potrójnymi, czwórkowymi oraz luksusowymi suitami z prywatnym basenem. Wszystkie pomieszczenia wyposażono w klimatyzację, łazienkę z suszarką, bezpłatne Wi-Fi, telewizor, sejf, minibar oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest kilka punktów gastronomicznych, w tym główna restauracja bufetowa El Mercat oraz lokale à la carte takie jak Botanic czy Bamboo Pool Club na dachu. Dostępne formy wyżywienia to śniadania, śniadania z obiadokolacjami oraz pełne wyżywienie. Hotel nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się od 5 do 7 odkrytych basenów, obejmujących baseny rodzinne, strefy tylko dla dorosłych oraz baseny na dachu. Goście mogą korzystać z centrum wellness Aloe Wellness & Spa z krytym, podgrzewanym basenem, sauną i łaźnią parową, a także z sali fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano plac zabaw oraz mini klub. W hotelu organizowane są również animacje i różnorodne programy zajęć przeznaczone dla całej rodziny."
+  }
+ ],
+ "pros": [
+  "Nowoczesne i czyste wnętrza",
+  "Urozmaicone i smaczne jedzenie",
+  "Duża liczba basenów i ładny teren",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Miejscami słaba izolacja akustyczna między pokojami",
+  "Dodatkowe opłaty za wstęp do strefy spa",
+  "Kolejki w recepcji w godzinach szczytu"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża Llevant oddalona jest o około 400-500 metrów, co stanowi około 8 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe lotnisko to Girona-Costa Brava oddalone o ok. 37 km, a port lotniczy Barcelona-El Prat znajduje się w odległości ok. 65-70 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Hotel nie posiada aquaparku, ale oferuje od 5 do 7 basenów odkrytych oraz basen kryty."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Carrer del Pla de la Torre, 16, 08398 Santa Susanna, Barcelona",
+ "adultsOnly": false,
+ "airportKm": 37,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny odkryte",
+  "Basen kryty",
+  "Spa i wellness",
+  "Siłownia",
+  "Plac zabaw",
+  "Mini klub",
+  "Restauracje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava / Costa Barcelona",
+ "bars": null,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2022,
+ "pools": 6,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje dwuosobowe (double/twin)",
+  "Pokoje rodzinne",
+  "Pokoje potrójne",
+  "Pokoje czwórkowe",
+  "Suity z prywatnym basenem"
+ ],
+ "rooms": 465,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6353,
+  "lon": 2.7297,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-22"
+}

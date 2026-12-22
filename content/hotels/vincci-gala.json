@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:vincci gala",
+ "slug": "vincci-gala",
+ "name": "Vincci Gala",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Barcelona i okolice",
+  "Barcelona"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/barcelona/barcelona/vincci-gala/8e62364d3c38d5e6b0d53.jpg",
+ "city": "Barcelona",
+ "intro": [
+  "Hotel Vincci Gala to czterogwiazdkowy obiekt położony w Hiszpanii, w ścisłym centrum Barcelony, w dzielnicy Eixample przy ulicy Ronda de Sant Pere 32. Obiekt mieści się w historycznym budynku pałacowym z 1900 roku po gruntownej renowacji, łączącym nowoczesny design z zachowanymi elementami dziedzictwa kulturowego.",
+  "Hotel oferuje kameralną atmosferę, dysponując łącznie 78 pokojami w jednym głównym budynku. Ze względu na swoją miejską lokalizację oraz brak udogodnień takich jak animacje czy aquapark, obiekt dedykowany jest przede wszystkim parom, turystom zwiedzającym miasto oraz osobom podróżującym służbowo."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w samym centrum Barcelony, zaledwie kilka minut spacerem od Placu Catalunya oraz słynnej alei La Rambla. Odległość od międzynarodowego lotniska Barcelona-El Prat wynosi około 12 do 15 kilometrów. Obiekt położony jest w strefie miejskiej, z dala od nadmorskiej strefy plażowej, co oznacza brak bezpośredniego dostępu do plaży, leżaków czy hoteli plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 78 pokoi w jednym budynku głównym. W ofercie znajdują się standardowe pokoje Vincci Room o powierzchni około 20 m2, pokoje z tarasem Vincci Room with Terrace oraz większe pokoje Superior o powierzchni około 28 m2. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem i suszarką, telewizor z płaskim ekranem, sejf, minibar, zestaw do parzenia kawy i herbaty oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca śniadania oraz bar-lounge. Hotel nie posiada w swojej ofercie pakietu All Inclusive. Dostępne standardy wyżywienia obejmują śniadania lub sam pobyt bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z małego, ekskluzywnego basenu typu XS oraz brodzika na dachu, przy którym znajduje się strefa solarium i taras. W hotelu dostępne są również masaże i zabiegi spa, natomiast brak tu rozbudowanej siłowni dla sportowców, zjeżdżalni, aquaparku oraz animacji."
+  }
+ ],
+ "pros": [
+  "Świetna, centralna lokalizacja blisko metra i głównych atrakcji",
+  "Wysoka jakość obsługi oraz dbałość o czystość",
+  "Unikalny design łączący nowoczesność z historyczną architekturą z 1900 roku",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Sporadyczne hałasy z ulicy lub pobliskich klubów nocnych",
+  "Bardzo mały rozmiar basenu na dachu",
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak opcji wyżywienia All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży w ścisłym centrum miejskim, z dala od nadmorskiej strefy plażowej. Obiekt nie dysponuje własną plażą, leżakami ani ręcznikami plażowymi."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Barcelonie wynosi około 12 do 15 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni. Na dachu znajduje się jedynie mały basen typu XS z tarasem i solarium."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie jest to obiekt typowo rodzinny - brak tu animacji, mini klubów oraz zjeżdżalni."
+  },
+  {
+   "q": "Czy w pokojach jest dostęp do internetu?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Ronda de Sant Pere 32, 08010 Barcelona",
+ "adultsOnly": false,
+ "airportKm": 13.5,
+ "airportName": "Barcelona-El Prat",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "taras solarium",
+  "spa",
+  "restauracja",
+  "bar-lounge",
+  "winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Eixample (Dreta de l'Eixample)",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "brak plaży",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "turyści",
+  "podróże służbowe"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1900,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Vincci Room (standardowe ok. 20 m2)",
+  "Vincci Room with Terrace (z tarasem)",
+  "Superior (większe, ok. 28 m2)"
+ ],
+ "rooms": 78,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.3894585,
+  "lon": 2.1747581,
+  "src": "osm"
+ },
+ "sources": [
+  "google.ca",
+  "travelweekly.com",
+  "oyster.com",
+  "vinccihoteles.com",
+  "google.com",
+  "expedia.com",
+  "ticati.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-22"
+}

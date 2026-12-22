@@ -1,0 +1,126 @@
+{
+ "id": 43494,
+ "slug": "bellevue",
+ "name": "Bellevue",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Emilia Romagna",
+  "Rimini"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001576429-570-428.jpg",
+ "city": "Rimini",
+ "intro": [
+  "Hotel Bellevue to czterogwiazdkowy obiekt położony we Włoszech, w malowniczym regionie Emilia Romagna, w nadmorskiej dzielnicy Marina Centro w Rimini. Obiekt usytuowany jest bezpośrednio naprzeciwko piaszczystej plaży, tuż przy nadmorskiej promenadzie, co czyni go doskonałym miejscem na wypoczynek nad Adriatykiem. Hotel mieści się w jednym budynku głównym oddanym do użytku w 1970 roku, z ostatnim większym remontem przeprowadzoną w 2006 roku.",
+  "Obiekt ze względu na swoją lokalizację i charakter jest polecany głównie dla par oraz osób szukających wypoczynku blisko plaży i miejskiego życia nocnego. Hotel nie jest obiektem typu adults only, więc akceptuje rodziny z dziećmi oraz zwierzęta domowe, choć nie posiada typowych udogodnień dla najmłodszych, takich jak mini klub czy animacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Marina Centro, bezpośrednio naprzeciwko plaży, od której dzieli go jedynie przejście przez ulicę oraz nadmorska promenada. Piaszczysta plaża jest ogólnodostępna z serwisem partnerskim lub prywatnym, a leżaki i parasole są dostępne za dodatkową opłatą. Odległość do najbliższego lotniska w Rimini wynosi około 7 kilometrów, natomiast do ścisłego centrum historycznego miasta jest około 1,5 do 2 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W sześćdziesięciopięciopokojowym budynku znajdują się pokoje jednoosobowe, dwuosobowe lub twin z widokiem bocznym lub bezpośrednim na morze, a także opcje potrójne i czteroosobowe. Pokoje wyposażone są w klimatyzację, parkiet na podłodze, telewizor z płaskim ekranem, sejf oraz minilodówkę. Większość pokoi posiada balkon, a w łazienkach znajduje się prysznic i suszarka do włosów."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie hotelu działa restauracja serwująca śniadania w formie bufetu oraz bar. Obiekt nie oferuje formuły all inclusive, a standardowa oferta obejmuje śniadania lub opcję ze śniadaniami i obiadokolacjami. Do dyspozycji gości jest także darmowe Wi-Fi na terenie całego obiektu oraz sala fitness, natomiast hotel nie posiada własnego spa."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada basenu na swoim terenie, a w ofercie brakuje również zjeżdżalni, aquaparku oraz stref rekreacyjnych wodnych. Goście mogą korzystać z sali fitness, a także z bliskości miejskiej infrastruktury oraz atrakcji turystycznych Rimini."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja tuż przy plaży",
+  "Piękne widoki na morze z balkonów",
+  "Bardzo miła i pomocna obsługa",
+  "Smaczne śniadania i darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Brak basenu na terenie hotelu",
+  "Wystrój wnętrz w stylu vintage",
+  "Płatny parking oraz płatny serwis plażowy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się bezpośrednio naprzeciwko hotelu, wystarczy przejść przez ulicę i promenadę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od portu lotniczego Rimini im. Federico Felliniego wynosi około 7 km."
+  },
+  {
+   "q": "Czy w hotelu jest basen lub aquapark?",
+   "a": "Nie, hotel nie posiada basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień, takich jak animacje, mini klub czy strefy dziecięce."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Piazzale John Fitzgerald Kennedy 12, 47921 Rimini (RN)",
+ "adultsOnly": false,
+ "airportKm": 7,
+ "airportName": "Port lotniczy Rimini im. Federico Felliniego",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Klimatyzacja",
+  "Bar",
+  "Restauracja",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Marina Centro",
+ "bars": 1,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 1.7,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "osoby szukające wypoczynku blisko plaży"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1970,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2006,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe / twin",
+  "pokoje potrójne",
+  "pokoje czteroosobowe z łóżkami piętrowymi"
+ ],
+ "rooms": 65,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 44.0668475,
+  "lon": 12.5824317,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hotelbellevuerimini.it",
+  "trivago.com",
+  "guestreservations.com",
+  "meetings-conventions.com",
+  "expedia.com",
+  "travelmaniac.org",
+  "booking.com"
+ ],
+ "updated": "2026-12-22"
+}
