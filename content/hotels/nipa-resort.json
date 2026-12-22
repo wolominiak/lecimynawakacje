@@ -1,0 +1,128 @@
+{
+ "id": 261561,
+ "slug": "nipa-resort",
+ "name": "Nipa Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket",
+  "Patong"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/nipa-resort-basen-1767798366-570-428.jpg",
+ "city": "Patong",
+ "intro": [
+  "Nipa Resort to 4-gwiazdkowy obiekt położony w miejscowości Patong na wyspie Phuket w Tajlandii. Hotel znajduje się w dzielnicy Kathu, w pobliżu zatoki Patong, i oferuje kameralny wypoczynek w dwóch 4-piętrowych budynkach otoczonych zielonym terenem o powierzchni ok. 4 640 m2.",
+  "Obiektywnie rzecz biorąc, miejsce to jest polecane głównie dla par oraz osób, które szukają spokojniejszego wypoczynku, a jednocześnie chcą mieć blisko do miejskich atrakcji, sklepów i restauracji, zachowując dystans od głośnego centrum życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży ok. 600-700 metrów od centrum Patong oraz około 700 metrów od publicznej, piaszczystej plaży, do której trzeba przejść przez ulicę. Plaża nie jest prywatna, a leżaki i parasole są tam płatne dodatkowo, jednak w samym hotelu można pobrać ręczniki plażowe. Odległość od najbliższego portu lotniczego Phuket wynosi ok. 24 km."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Kompleks dysponuje 117 pokojami rozlokowanymi w dwóch budynkach z windami, które przeszły ostatni remont w 2018 roku. W ofercie znajdują się m.in. pokoje typu Deluxe, Deluxe Outdoor Jacuzzi, Family Bunk Bed oraz Nipa Grand Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, czajnik elektryczny, minibar, łazienkę z suszarką oraz balkon lub taras, przy czym wybrane opcje posiadają bezpośrednie wejście do basenu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 główny odkryty basen o powierzchni ok. 350 m2 oraz mały brodzik dla dzieci o powierzchni ok. 9 m2. Baseny te nie są podgrzewane. Na terenie obiektu działa również strefa spa, jacuzzi, sauna oraz siłownia, natomiast w obiekcie nie ma animacji, aquaparku ani zjeżdżalni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie ośrodka funkcjonuje 1 restauracja główna serwująca dania kuchni międzynarodowej i tajskiej oraz 1 bar przy basenie. Oferta wyżywienia bazuje głównie na śniadaniach lub wyżywieniu częściowym, ponieważ brak tu standardowej opcji All Inclusive."
+  }
+ ],
+ "pros": [
+  "Urokliwy zielony teren wokół basenu",
+  "Dogodna lokalizacja blisko sklepów",
+  "Miła obsługa",
+  "Pokoje z bezpośrednim wejściem do basenu"
+ ],
+ "cons": [
+  "Twardsze materace w łóżkach",
+  "Ograniczona liczba leżaków przy basenie",
+  "Hałas z ulicy w niektórych pokojach",
+  "Plaża oddalona o 700 m z płatnymi leżakami"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Plaża znajduje się w odległości około 700 metrów od hotelu i trzeba do niej przejść przez ulicę."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Phuket (HKT) oddalony jest od hotelu o około 24 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada mini klubu ani animacji dla dzieci, dostępny jest jedynie mały brodzik o powierzchni ok. 9 m2."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, w hotelu jest dostęp do internetu Wi-Fi."
+  }
+ ],
+ "address": "33 Sainamyen Rd, Pa Tong, Phuket 83150",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Port Lotniczy Phuket",
+ "amenities": [
+  "Wi-Fi",
+  "Basen",
+  "Spa",
+  "Jacuzzi",
+  "Sauna",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kathu",
+ "bars": 1,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 0.65,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojniejszego wypoczynku"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2007,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe",
+  "Deluxe Outdoor Jacuzzi",
+  "Family Bunk Bed",
+  "Nipa Grand Suite"
+ ],
+ "rooms": 117,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8956892,
+  "lon": 98.3022686,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "coral.ge",
+  "thailandee.com",
+  "amimagazine.global",
+  "niparesort.com",
+  "trivago.com",
+  "youtube.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-22"
+}

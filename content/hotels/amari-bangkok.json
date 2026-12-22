@@ -1,0 +1,126 @@
+{
+ "id": 12345,
+ "slug": "amari-bangkok",
+ "name": "Amari Bangkok",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Bangkok"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/amari-bangkok-basen-1735519251-570-428.jpg",
+ "city": "Bangkok",
+ "intro": [
+  "Hotel Amari Bangkok to pięciogwiazdkowy obiekt położony w stolicy Tajlandii, w tętniącej życiem dzielnicy Pratunam. Obiekt mieści się w 34-piętrowym wieżowcu i oferuje 564 pokoje oraz suity. To miejsce stworzone przede wszystkim dla par, klientów biznesowych oraz osób, które chcą zwiedzać miasto i robić zakupy.",
+  "Obiekt znajduje się w ścisłym centrum handlowym Bangkoku, co ułatwia dostęp do głównych atrakcji miejskich. Oferuje nowoczesne zaplecze rekreacyjne oraz gastronomiczne, stanowiąc wygodną bazę wypadową do poznawania tajskiej metropolii."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w dzielnicy Pratunam, bezpośrednio w centrum handlowym Bangkoku, w pobliżu m.in. centrum handlowego CentralWorld. Adres obiektu to 847 Phetchaburi Rd, a jego współrzędne to około 13.7502° N, 100.5422° E. Odległość od międzynarodowego lotniska Suvarnabhumi wynosi typowo około 25-30 km. Ze względu na miejską lokalizację obiekt nie posiada dostępu do morza ani plaży."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości oddano 564 pokoje i suity mieszczące się w jednym wieżowcu. W ofercie znajdują się pokoje typu Deluxe, Grand Deluxe, Premier oraz luksusowe suity, takie jak Corner Suite czy Executive Suite z dostępem do salonu Club Siraa. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty, minibar, sejf oraz łazienkę z prysznicem typu deszczownica i suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka punktów gastronomicznych i barów, w tym Amaya Food Gallery, Prego Italian Restaurant, ChomSindh, NILA, Amber & Sage, Italthai Cellar, Maitree Bar oraz Aqua Eatery & Bar. Standardowe oferty rezerwacji nie uwzględniają formuły All Inclusive, a goście mogą korzystać z opcji zawierających śniadania lub wyżywienie częściowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 1 dużego odkrytego basenu o swobodnym kształcie. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku. Dla miłośników aktywnego wypoczynku przygotowano nowoczesną siłownię FIT Centre, czynną całą dobę, oraz centrum odnowy biologicznej Breeze Spa."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja w centrum handlowym Bangkoku",
+  "Urozmaicone śniadania i szeroki wybór restauracji",
+  "Wysoka czystość i miła obsługa",
+  "Nowoczesna, całodobowa siłownia i centrum spa"
+ ],
+ "cons": [
+  "Zgiełk dużej metropolii wokół hotelu",
+  "Brak infrastruktury plażowej w mieście",
+  "Brak zjeżdżalni, aquaparku i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel mieści się w ścisłym centrum dużego miasta, więc nie ma dostępu do morza, oceanu i plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od najbliższego międzynarodowego lotniska Suvarnabhumi wynosi typowo około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje zjeżdżalniami ani aquaparkiem. Na terenie znajduje się tylko 1 duży odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest polecany głównie parom i osobom nastawionym na zwiedzanie. Nie posiada dedykowanego mini klubu ani rozbudowanej infrastruktury rekreacyjnej dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "847 Phetchaburi Rd, Khwaeng Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "Suvarnabhumi",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "siłownia",
+  "SPA",
+  "restauracje",
+  "bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Pratunam",
+ "bars": 5,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "klienci biznesowi",
+  "zwiedzanie",
+  "zakupy"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1994,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2021,
+ "restaurants": 4,
+ "roomTypes": [
+  "Deluxe",
+  "Grand Deluxe",
+  "Premier",
+  "Corner Suite",
+  "Executive Suite z dostępem do salonu Club Siraa"
+ ],
+ "rooms": 564,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 13.7515084,
+  "lon": 100.5402631,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "amari.com",
+  "amazonaws.com",
+  "amarihotel.com",
+  "kompastour.com",
+  "bangkokshotels.com",
+  "ttgmice.com"
+ ],
+ "updated": "2026-12-22"
+}

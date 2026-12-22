@@ -1,0 +1,124 @@
+{
+ "id": 8744,
+ "slug": "karona-resort-spa",
+ "name": "Karona Resort & Spa",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/karona-resort-spa-obiekt-1623222075-570-428.jpg",
+ "city": "Karon",
+ "intro": [
+  "Karona Resort & Spa to czterogwiazdkowy obiekt położony w Tajlandii na wyspie Phuket, w miejscowości Karon przy popularnej zatoce Karon Beach. Hotel otoczony jest elementami dżungli i charakteryzuje się architekturą nawiązującą do tradycyjnej sztuki ceramicznej.",
+  "Obiekt dysponuje 95 pokojami i jest polecany głównie dla par oraz osób szukających spokojnego wypoczynku blisko plaży oraz lokalnych restauracji i atrakcji. Nie jest to obiekt wyłącznie dla dorosłych, jednak ze względu na brak animacji i mini klubu lepiej odnajdują się tu dorośli."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Karon Beach, około 150-200 metrów od publicznej, piaszczystej plaży z drobnym piaskiem, do której można dojść w 2-5 minut. Międzynarodowe lotnisko Phuket oddalone jest o 45-50 km, a czas dojazdu wynosi około 50-80 minut. Do ścisłego centrum Phuket Town jest około 20-30 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 95 pokoi rozmieszczonych w budynku głównym i skrzydłach o wysokości 4 pięter. Oferowane są pokoje typu standard, superior oraz deluxe z widokiem na ogród lub ocean. Każde pomieszczenie wyposażone jest w klimatyzację, prywatny balkon, telewizor, łazienkę z prysznicem, lodówkę, minibar oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 2-poziomowy, nieregularny odkryty basen z wodospadem. Hotel oferuje również centrum spa Subpaya Place z ofertą masaży, aromaterapii i zabiegów na ciało, a także wannę z hydromasażem i saunę. Obiekt nie posiada zjeżdżalni, aquaparku, basenów krytych ani podgrzewanych, a także dużej siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mogą korzystać z restauracji głównej CHILIES, która serwuje dania kuchni lokalnej i międzynarodowej, w tym owoce morza. Na terenie obiektu działa również bar przy basenie. Hotel najczęściej oferowany jest ze śniadaniami lub z dwoma posiłkami."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko plaży Karon i lokalnych restauracji",
+  "Spokojna atmosfera sprzyjająca relaksowi",
+  "Dobre centrum spa na terenie obiektu",
+  "Bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Wystrój w niektórych partiach wymaga odświeżenia",
+  "Brak udogodnień i atrakcji dla dzieci",
+  "Plaża jest publiczna, brak prywatnego odcinka hotelowego"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się około 150-200 metrów od hotelu, co zajmuje około 2-5 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Międzynarodowe lotnisko Phuket (HKT) jest oddalone o około 45-50 km, a dojazd zajmuje od 50 do 80 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu dla dzieci ani animacji, dlatego jest polecany głównie dla par i osób szukających spokoju."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "6 Soi Karon Soi 2, Tambon Karon, Amphoe Mueang, Phuket 83100",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Międzynarodowe lotnisko Phuket",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen odkryty",
+  "Spa",
+  "Sauna",
+  "Wanna z hydromasażem",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Karon Beach",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 25,
+ "goodFor": [
+  "dla par",
+  "dla szukających spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standard",
+  "pokoje superior",
+  "pokoje deluxe"
+ ],
+ "rooms": 95,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8298351,
+  "lon": 98.2958683,
+  "src": "osm"
+ },
+ "sources": [
+  "karonaresort.com",
+  "google.com",
+  "hotels.com",
+  "booking.com",
+  "travelweekly.com",
+  "agoda.com",
+  "travelyalla.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-22"
+}
