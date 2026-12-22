@@ -1,0 +1,132 @@
+{
+ "id": 29302,
+ "slug": "friends",
+ "name": "Friends",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Błagojewgrad",
+  "Bańsko"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/friends-teren-hotelu-budynek-glowny-291036264-570-428.jpg",
+ "city": "Bańsko",
+ "intro": [
+  "Hotel Friends to kameralny, trzygwiazdkowy obiekt położony w górskiej kurortowej miejscowości Bańsko w Bułgarii. Tradycyjny budynek oferuje około 40 jednostek noclegowych i znajduje się blisko stacji narciarskiej.",
+  "Obiekt jest polecany głównie narciarzom, parom oraz osobom szukającym niedrogiego wypoczynku w górach. Hotel akceptuje rodziny z dziećmi oraz małe zwierzęta domowe."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się przy ul. Raina Knyaginya 2 w Bańsku, około 450 do 500 metrów od głównej kolei gondolowej. Do ścisłego centrum oraz starej dzielnicy z tradycyjnymi tawernami można dojść w około 10 minut spacerem. Najbliższe lotnisko w Sofii oddalone jest o około 3 godziny jazdy, a port lotniczy w Płowdiwie o około 2 godziny."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, studia oraz apartamenty. Wyposażenie obejmuje telewizor, telefon, bezpłatne Wi-Fi, szafę, biurko, minibar, ogrzewanie oraz łazienkę z prysznicem lub wanną. Część pokoi posiada balkon oraz kominek."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja serwująca dania kuchni bułgarskiej i międzynarodowej. Goście mogą korzystać także z tradycyjnej tawerny z kominkiem oraz baru w stylu irlandzkim. Formuła wyżywienia obejmuje najczęściej śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Rekreacja i relaks",
+   "text": "Strefa relaksu w hotelu obejmuje saunę, łaźnię parową oraz kryte jacuzzi. W ofercie znajduje się również kryty basen. Hotel nie organizuje animacji i nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych gościach przygotowano specjalny kącik dla dzieci. Obiekt akceptuje rodziny z dziećmi, zapewniając kameralną atmosferę podczas pobytu."
+  }
+ ],
+ "pros": [
+  "Bardzo dobra lokalizacja blisko kolei gondolowej i centrum",
+  "Miły i pomocny personel",
+  "Ciepła, domowa atmosfera i czystość",
+  "Dostęp do strefy relaksu z jacuzzi i sauną"
+ ],
+ "cons": [
+  "Brak windy w budynku",
+  "Ograniczona liczba miejsc parkingowych przy ulicy",
+  "Skromniejsze śniadania",
+  "Brak dostępu do morza i plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel Friends to obiekt górski przeznaczony dla narciarzy i turystów, w okolicy nie ma plaży ani dostępu do morza."
+  },
+  {
+   "q": "Jak daleko jest z hotelu do lotniska?",
+   "a": "Najbliższe lotnisko w Sofii dzieli od hotelu około 3 godziny jazdy, a lotnisko w Płowdiwie około 2 godziny."
+  },
+  {
+   "q": "Czy w hotelu jest dostępny aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje kącik dla dzieci."
+  },
+  {
+   "q": "Czy na terenie hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Raina Knyaginya 2, 2770 Bańsko, Bułgaria",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Lotnisko w Sofii",
+ "amenities": [
+  "Wi-Fi",
+  "sauna",
+  "łaźnia parowa",
+  "jacuzzi",
+  "restauracja",
+  "bar",
+  "tawerna",
+  "kącik dla dzieci"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bańsko",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.5,
+ "goodFor": [
+  "narciarze",
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double Rooms)",
+  "Studia (w tym pod dachem, z kominkiem)",
+  "Apartamenty"
+ ],
+ "rooms": 40,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.8286526,
+  "lon": 23.4820544,
+  "src": "osm"
+ },
+ "sources": [
+  "hotelfriends.eu",
+  "admiral.travel",
+  "agoda.com",
+  "easemytrip.com",
+  "expedia.com",
+  "kayak.com",
+  "booking.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-22"
+}

@@ -1,0 +1,133 @@
+{
+ "id": 260810,
+ "slug": "vogue",
+ "name": "Vogue",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Chon Buri",
+  "Pattaya"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/vogue-obiekt-1760462699-570-428.jpg",
+ "city": "Pattaya",
+ "intro": [
+  "Hotel Vogue to kameralny i stylowy obiekt o charakterze butikowym, położony w Tajlandii, w miejscowości Pattaya w prowincji Chon Buri. Budynek wyróżnia się architekturą w stylu art déco i oferuje 234 pokoje w miejskiej scenerii.",
+  "Obiekt jest zlokalizowany w dzielnicy Central Pattaya, blisko lokalnych atrakcji oraz życia nocnego. Jest to odpowiedni wybór dla par, osób podróżujących w pojedynkę oraz turystów szukających bazy wypadowej w rozsądnej cenie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy Trzeciej Drodze w dzielnicy Central Pattaya, około 2 km od ścisłego centrum miasta. Odległość do miejskiej, piaszczystej plaży Pattaya Beach wynosi około 1 km. Plaża ma charakter publiczny i nie należy do hotelu, co oznacza brak bezpłatnego zaplecza plażowego w ofercie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 234 pokoje mieszczące się w budynku o charakterze butikowym. W ofercie znajdują się m.in. pokoje typu Superior, pokoje bez balkonu, Junior Suite oraz Family Suite. Standardowe wyposażenie obejmuje klimatyzację, telewizor, łazienkę z prysznicem, sejf oraz w większości przypadków prywatny balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni lokalnej i międzynarodowej, a także kawiarnia i bar. Hotel nie oferuje klasycznej formuły All Inclusive, a pobyty rezerwowane są najczęściej ze śniadaniami lub bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 3 odkrytych basenów zewnętrznych na terenie obiektu. Do dyspozycji jest także siłownia oraz bezpłatne Wi-Fi. Hotel nie posiada strefy spa, basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany parom oraz osobom podróżującym solo, które planują aktywnie spędzać czas i korzystać z miejskich rozrywek. Bliskość targów oraz nocnych rynków, takich jak Tree Town czy LK Metro, sprzyja nocnemu życiu. Hotel nie prowadzi animacji ani mini klubu dla dzieci."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko rynków nocnych i życia miejskiego",
+  "Atrakcyjna cena pobytu",
+  "Trzy odkryte baseny zewnętrzne",
+  "Pomocny personel",
+  "Dostęp do siłowni i bezpłatnego Wi-Fi"
+ ],
+ "cons": [
+  "Około 1 km do publicznej plaży bez zaplecza hotelowego",
+  "Twardsze materace w łóżkach",
+  "Hałas z ulicy i okolicy w pokojach od frontu",
+  "Starsze elementy wyposażenia wymagające odświeżenia",
+  "Brak formuły All Inclusive oraz zjeżdżalni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do miejskiej, piaszczystej plaży Pattaya Beach wynosi około 1 km."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym portem lotniczym jest U-Tapao Rayong-Pattaya, oddalony o około 47-50 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami, oferuje natomiast 3 odkryte baseny zewnętrzne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada mini klubu, animacji ani specjalnych udogodnień dla najmłodszych, dlatego jest polecany głównie dorosłym i parom."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, w hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "address": "315/33 Moo 9, Pattaya 3 Road, Central Pattaya, Nongprue, Banglamung, Chonburi 20150",
+ "adultsOnly": false,
+ "airportKm": 48.5,
+ "airportName": "Port lotniczy U-Tapao Rayong-Pattaya",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Baseny odkryte",
+  "Restauracja",
+  "Bar",
+  "Sejf"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Central Pattaya, Nongprue",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące solo",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Superior (Double/Twin) z klimatyzacją, telewizorem, łazienką i w większości z balkonem",
+  "Pokoje bez balkonu z klimatyzacją, telewizorem i łazienką",
+  "Junior Suite z klimatyzacją, telewizorem, łazienką i balkonem",
+  "Family Suite z klimatyzacją, telewizorem, łazienką i balkonem"
+ ],
+ "rooms": 234,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 12.9274134,
+  "lon": 100.8857492,
+  "src": "osm"
+ },
+ "sources": [
+  "voguepattaya.com",
+  "trip.com",
+  "traveloka.com",
+  "agoda.com",
+  "booking.com",
+  "trivago.com",
+  "kayak.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-22"
+}

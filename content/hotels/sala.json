@@ -1,0 +1,123 @@
+{
+ "id": 66415,
+ "slug": "sala",
+ "name": "Sala",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/sala-basen-1734509161-570-428.jpg",
+ "city": "Mai Khao",
+ "intro": [
+  "Hotel Sala leży na północno-zachodnim wybrzeżu wyspy Phuket w Tajlandii, bezpośrednio przy cichej i długiej plaży Mai Khao w dystrykcie Thalang. Obiekt otacza zielony, kameralny teren sąsiadujący z Parkiem Narodowym Sirinat.",
+  "Obiekt o charakterze kameralnym i nowoczesnym oferuje niską zabudowę w stylu modernistycznym oraz Sino-portugalskim. Jest to miejsce preferowane głównie przez pary i nowożeńców, którzy szukają spokoju, prywatności oraz relaksu z dala od miejskiego zgiełku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się tuż przy szerokim pasie piasku dzikiej plaży Mai Khao o długości około 11 km. Dno w tym miejscu opada stosunkowo szybko, a przy brzegu nie ma rafy koralowej. Ze względów ochrony przyrody na publicznej plaży nie ustawiono hotelowych leżaków ani parasoli, jednak goście otrzymują bezpłatne ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 79 jednostek mieszkalnych, w tym 63 luksusowe wille i suite z prywatnymi basenami oraz pokoje typu Deluxe Balcony. Każdy pokój wyposażono w klimatyzację, telewizor LCD, soundbar z Bluetooth, ekspres do kawy Nespresso, minibar, sejf oraz bezpłatne Wi-Fi. W większości willi znajduje się taras słoneczny i prywatny basen oraz charakterystyczna otwarta łazienka z wanną i prysznicem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa główna restauracja SALA Restaurant serwująca dania kuchni tajskiej, międzynarodowej oraz owoce morza, a także SALA Beach Bar. Hotel nie prowadzi klasycznego programu All Inclusive, a standardowe oferty opierają się na śniadaniach lub częściowym wyżywieniu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z trzech basenów zewnętrznych usytuowanych tuż przy plaży, w tym basenu głównego z łóżkami z bąbelkami, basenu pływackiego oraz basenu dedykowanego dzieciom. W obiekcie znajduje się ekskluzywne spa z gabinetami zabiegowymi, sauną i łaźnią parową oraz centrum fitness. Hotel nie organizuje masowych animacji i nie posiada aquaparku."
+  }
+ ],
+ "pros": [
+  "kameralna atmosfera i piękny design",
+  "prywatne baseny w willach",
+  "niezwykle miła i pomocna obsługa",
+  "bezpośrednia bliskość cichej plaży"
+ ],
+ "cons": [
+  "duża odległość od życia nocnego i sklepów",
+  "wysokie ceny usług",
+  "brak leżaków i parasoli na publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy samej plaży Mai Khao."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Phuket wynosi około 20 kilometrów, co daje około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Hotel nie posiada masowych animacji ani infrastruktury typowej dla masowych kurortów rodzinnych, a ze względu na swój profil i ciszę jest wybierany głównie przez pary."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "333 Moo 3, Mai Khao Beach, Thalang, Phuket 83110",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Phuket International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny zewnętrzne",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Mai Khao",
+ "bars": 1,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "nowożeńci",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe Balcony",
+  "Wille i suite z prywatnymi basenami"
+ ],
+ "rooms": 79,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.0870744,
+  "lon": 2.7618407,
+  "src": "osm"
+ },
+ "sources": [
+  "salahospitality.com",
+  "meetings-conventions.com",
+  "geoview.info",
+  "phuket101.net",
+  "tablethotels.com",
+  "booking.com",
+  "phuket.net",
+  "expedia.com"
+ ],
+ "updated": "2026-12-22"
+}

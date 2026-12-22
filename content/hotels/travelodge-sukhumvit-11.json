@@ -1,0 +1,130 @@
+{
+ "id": 80095,
+ "slug": "travelodge-sukhumvit-11",
+ "name": "Travelodge Sukhumvit 11",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Bangkok"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001774124-570-428.jpg",
+ "city": "Bangkok",
+ "intro": [
+  "Travelodge Sukhumvit 11 to trzygwiadkowy hotel miejski położony w Tajlandii, w Bangkoku, w dzielnicy Watthana przy ulicy Sukhumvit Soi 11. Obiekt mieści się w siedmiopiętrowym budynku o zwartej strukturze i dysponuje 248 pokojami.",
+  "Hotel jest polecany przede wszystkim dla par, osób podróżujących służbowo oraz turystów nastawionych na zwiedzanie miasta i życie nocne. Ze względu na swoją lokalizację w śródmieściu stolicy, obiekt nie posiada dostępu do plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w śródmieściu Bangkoku, z dala od wybrzeża morskiego i plaż. Obiekt jest oddalony o około 3,5 do 5,6 km od ścisłego centrum oraz około 7 minut pieszo od stacji skytrainu BTS Nana. W okolicy znajduje się wiele restauracji, sklepów oraz tętniące życiem miejsce."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są 248 pokoje w typach Standard (Double/Twin), Triple, Quad oraz Family. Wyposażenie obejmuje klimatyzację, łazienkę z prysznicem i suszarką do włosów, telewizor z płaskim ekranem, sejf, biurko oraz małą lodówkę. Pokoje oferują również zestaw do przygotowywania kawy i herbaty oraz bezpłatną wodę pitną."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa jedna restauracja \"The Lodge\" serwująca śniadania, obiady i kolacje, a także bar przy basenie na dachu. Oferty biur podróży nie uwzględniają formuły All Inclusive, a standardowo dostępne są śniadania lub pobyt bez wyżywienia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu zlokalizowanego na dachu, przy którym znajduje się bar. Hotel posiada także centrum fitness oraz oferuje usługi masażu. Obiekt nie dysponuje basenami krytymi, podgrzewanymi ani strefą ze zjeżdżalniami czy aquaparkiem."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest dedykowany parom, turystom nastawionym na zwiedzanie i odkrywanie nocnego życia oraz osobom podróżującym służbowo. Hotel akceptuje rodziny z dziećmi, choć nie posiada dla nich specjalnych udogodnień, miniklubu czy animacji. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "świetna i tętniąca życiem lokalizacja blisko stacji BTS",
+  "basen na dachu z widokiem i barem",
+  "czyste pokoje i miła obsługa",
+  "bliskość licznych restauracji i sklepów"
+ ],
+ "cons": [
+  "stosunkowo niewielkie rozmiary pokoi",
+  "miejski zgiełk w okolicy",
+  "brak plaży w pobliżu",
+  "brak animacji i udogodnień dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel znajduje się w śródmieściu Bangkoku, z dala od wybrzeża morskiego i plaż, w pobliżu nie ma plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczny Bangkok-Suvarnabhumi oddalony jest o około 26-39 km, natomiast lotnisko Don Mueang o około 19-20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest dobry dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, ale nie posiada dla najmłodszych miniklubu, animacji ani dedykowanej strefy."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "30/9-10 Soi Sukhumvit 11, Khlong Toei Nuea, Watthana, 10110 Bangkok",
+ "adultsOnly": false,
+ "airportKm": 26,
+ "airportName": "Port lotniczny Bangkok-Suvarnabhumi",
+ "amenities": [
+  "Wi-Fi",
+  "basen na dachu",
+  "siłownia",
+  "restauracja",
+  "bar przy basenie",
+  "usługi masażu"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Watthana, Sukhumvit Soi 11",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 3.5,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "turyści nastawieni na zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2017,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard (Double/Twin)",
+  "Triple",
+  "Quad",
+  "Family"
+ ],
+ "rooms": 248,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 13.7449456,
+  "lon": 100.557351,
+  "src": "osm"
+ },
+ "sources": [
+  "mapcarta.com",
+  "planmytriphere.com",
+  "booking.com",
+  "thailandhotels.site",
+  "travelweekly.com",
+  "kayak.co.in",
+  "businesstravelnews.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-22"
+}
