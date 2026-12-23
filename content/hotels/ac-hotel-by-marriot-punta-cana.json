@@ -1,0 +1,128 @@
+{
+ "id": "x:dominikana:ac hotel by marriot punta cana",
+ "slug": "ac-hotel-by-marriot-punta-cana",
+ "name": "Ac Hotel By Marriot Punta Cana",
+ "country": "dominikana",
+ "place": [
+  "dominikana",
+  "Wschodnie wybrzeże",
+  "Punta Cana"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/dominikanska-republika/vychodni-pobrezi/punta-cana/ac-hotel-by-marriot-punta-cana/b6_widok_z_lotu_ptaka.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "AC Hotel by Marriott Punta Cana to nowoczesny obiekt o charakterze miejskim, otwarty w 2021 roku. Znajduje się w regionie Punta Cana na wschodnim wybrzeżu Dominikany, w okolicach Bavaro i Los Corales, blisko centrum handlowego.",
+  "Hotel oferuje 129 pokoi i jest nastawiony głównie na profil biznesowo-wypoczynkowy. Stanowi dobrą bazę wypadową dla par, osób podróżujących służbowo oraz niezależnych turystów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Obiekt jest zlokalizowany przy Avenida Barcelo, około 0,5 km od centrum Downtown Punta Cana. Najbliższa piaszczysta plaża oddalona jest o około 3 do 5 km i nie jest plażą prywatną. Międzynarodowy port lotniczny w Punta Cana znajduje się w odległości około 13-15 km od hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 129 nowoczesnych jednostek mieszkalnych, w tym pokoje typu Deluxe oraz suity. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, biurko oraz zestaw do parzenia kawy i herbaty. W łazienkach znajduje się prysznic z deszczownicą oraz bezpłatne przybory toaletowe."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna AC Kitchen oraz bar o nazwie AC Lounge. Hotel nie działa w popularnej w regionie formuście All Inclusive. Posiłki serwowane są najczęściej w opcji ze śniadaniami lub ze śniadaniami i kolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 odkryty basen zewnętrzny. Obiekt nie dysponuje basenami krytymi, podgrzewanymi ani zjeżdżalniami czy aquaparkiem. Na terenie hotelu mieści się całodobowa siłownia, natomiast strefa spa nie jest rozbudowana."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest przyjazny rodzinom oraz akceptuje zwierzęta domowe, nie jest jednak hotelem tylko dla dorosłych. Ze względu na brak mini klubu, animacji oraz bezpośredniego dostępu do plaży, polecany jest przede wszystkim parom, osobom podróżującym służbowo oraz turystom nastawionym na zwiedzanie."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoka czystość",
+  "Dogodna lokalizacja blisko centrum",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Całodobowa siłownia"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak klasycznej formuły All Inclusive",
+  "Brak basenu krytego, podgrzewanego oraz aquaparku",
+  "Brak animacji i mini klubu dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 3 do 5 km od obiektu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Międzynarodowy port lotniczny Punta Cana oddalony jest o około 13 do 15 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel jest przyjazny rodzinom, jednak nie posiada dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida Barcelo Km 9, Bavaro Boulevard Center, Punta Cana 23301, Dominikana",
+ "adultsOnly": false,
+ "airportKm": 14,
+ "airportName": "Port lotniczy Punta Cana",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Siłownia",
+  "Basen odkryty",
+  "Restauracja",
+  "Bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Bavaro / Los Corales",
+ "bars": 1,
+ "beachDistanceM": 4000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby podróżujące służbowo",
+  "niezależni turyści",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje Deluxe (np. King, z widokiem na ogród)",
+  "Suity"
+ ],
+ "rooms": 129,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 18.59,
+  "lon": -68.39,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "amimagazine.global",
+  "thomascook.com",
+  "puntacanatravelblog.com",
+  "marriott.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-23"
+}

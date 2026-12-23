@@ -1,0 +1,122 @@
+{
+ "id": "x:tajlandia:the standard",
+ "slug": "the-standard",
+ "name": "The Standard",
+ "country": "tajlandia",
+ "place": [
+  "tajlandia",
+  "Hua Hin i okolice",
+  "Hua Hin"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/thajsko/prachurap-khiri-khan/hua-hin/the-standard/e-view-16x9_vv__copy_-gif.jpg",
+ "city": "Hua Hin",
+ "intro": [
+  "Hotel The Standard położony jest w Tajlandii, w miejscowości Hua Hin w prowincji Prachuap Khiri Khan. Obiekt usytuowany jest bezpośrednio przy plaży i w odległości spacerowej od centrum miasteczka oraz nocnego rynku.",
+  "Ten 5-gwiazdkowy, nowoczesny hotel oferuje około 196 pokoi, suwitów i willi zatopionych w bujnych, tropikalnych ogrodach. Obiekt polecany jest głównie dla par, miłośników designu oraz osób szukających modnego i stylowego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy publiczno-prywatnej plaży z jasnym piaskiem i łagodnym wejściem do wody. Na plaży oraz zielonym trawniku dostępne są bezpłatne leżaki, parasole i ręczniki. Lotnisko w Hua Hin oddalone jest o około 8 km, a międzynarodowy port lotniczy w Bangkoku o około 2,5 do 3 godzin jazdy."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje około 196 pokoi, suwitów i willi zlokalizowanych w dwóch 5-piętrowych budynkach oraz w kompleksie parterowym. W ofercie znajdują się pokoje standardowe, typu Deluxe, suwity oraz wille z prywatnymi basenami. Każdy pokój wyposażony jest w klimatyzację, telewizor, minibar, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W hotelu działa kilka punktów gastronomicznych, w tym restauracja Lido serwująca dania kuchni międzynarodowej i włoskiej oraz Praça oferująca kuchnię tajską. Standardowe oferty nie zawierają opcji All Inclusive, a najpopularniejsze są śniadania lub wyżywienie dwa razy dziennie. Do dyspozycji gości jest także The Juice Cafe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 1 główny odkryty basen ze strefą wypoczynkową, który nie jest podgrzewany. Hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości jest całodobowa siłownia, zajęcia fitness, joga na plaży, wypożyczalnia rowerów oraz kompleks SPA."
+  }
+ ],
+ "pros": [
+  "Unikalny i nowoczesny design",
+  "Świetna lokalizacja blisko centrum miasteczka",
+  "Bezpośredni dostęp do plaży"
+ ],
+ "cons": [
+  "Wysokie ceny w restauracjach hotelowych",
+  "Potencjalny hałas z dziedzińca i basenu",
+  "Brak opcji All Inclusive w standardowej ofercie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Hua Hin oddalone jest o około 8 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatny dostęp do internetu Wi-Fi jest dostępny na terenie całego obiektu."
+  }
+ ],
+ "address": "59 Naresdamri Road, Hua Hin Sub-District, Hua Hin",
+ "adultsOnly": false,
+ "airportKm": 8,
+ "airportName": "Hua Hin Airport",
+ "amenities": [
+  "Wi-Fi",
+  "SPA",
+  "Siłownia",
+  "Basen odkryty",
+  "Wypożyczalnia rowerów",
+  "Zajęcia fitness"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Hua Hin",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard Room",
+  "Deluxe",
+  "Suites",
+  "Standard Pool Villa",
+  "Plush Pool Villa",
+  "Bayside Villa"
+ ],
+ "rooms": 196,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 12.5657976,
+  "lon": 99.9603287,
+  "src": "osm"
+ },
+ "sources": [
+  "michelin.com",
+  "trip.com",
+  "standardhotels.com",
+  "planetofhotels.com",
+  "google.com",
+  "hyatt.com",
+  "privata.travel",
+  "getmeevrywhre.com"
+ ],
+ "updated": "2026-12-23"
+}

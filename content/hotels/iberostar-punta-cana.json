@@ -1,0 +1,131 @@
+{
+ "id": "x:dominikana:iberostar punta cana",
+ "slug": "iberostar-punta-cana",
+ "name": "Iberostar Punta Cana",
+ "country": "dominikana",
+ "place": [
+  "dominikana",
+  "Wschodnie wybrzeże",
+  "Playa Bavaro"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/dominikanska-republika/vychodni-pobrezi/playa-bavaro/iberostar-punta-cana-pl/4548/884843a81e5462219f90c6856fff3244_1-244.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "Hotel Iberostar Punta Cana leży na wschodnim wybrzeżu Dominikany, w malowniczym regionie Playa Bavaro i dzielnicy Arena Gorda. Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży z białym piaskiem. Rozległy, zielony teren hotelu współdzielony jest z sąsiednim obiektem Iberostar Dominicana.",
+  "Ten pięciogwiazdkowy hotel w formule all inclusive polecany jest zarówno dla rodzin z dziećmi, jak i dla par szukających relaksu. Goście mają do dyspozycji bogate zaplecze sportowe, program animacyjny oraz rozbudowaną ofertę gastronomiczną w kilku restauracjach."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy piaszczystej i szerokiej plaży Arena Gorda z drobnym wejściem do wody. Plaża jest częściowo prywatna i oferuje bezpłatne leżaki, parasole oraz ręczniki. Odległość od Międzynarodowego Lotniska w Punta Cana wynosi około 25-30 minut jazdy, natomiast do centrum Punta Cana jest około 13 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W 4-piętrowym budynku głównym znajduje się 427 pokoi, dostępnych w typach Standard, Premium, rodzinnych oraz z widokiem na morze lub ogród. Standardowe wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, balkon lub taras, minibar, ekspres do kawy lub herbaty, sejf oraz żelazko. W łazienkach znajduje się prysznic, suszarka do włosów oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła all inclusive obejmuje pełne wyżywienie w formie bufetu w restauracjach głównych oraz możliwość rezerwacji kolacji w restauracjach tematycznych a la carte, które serwują m.in. dania kuchni orientalnej, meksykańskiej, japońskiej i mięsne. Na terenie obiektu działają również bary, w tym bary przy basenie i na plaży, oferujące przekąski oraz lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są odkryte baseny zewnętrzne o swobodnym kształcie przypominającym lagunę. Obiekt oferuje w pełni wyposażone centrum spa z sauną, jacuzzi i masażami, a także centrum fitness oraz korty tenisowe i siatkówkę plażową. Na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik oraz program Star Camp z zajęciami dostosowanymi do różnych przedziałów wiekowych dla dzieci i młodzieży. Całe rodziny mogą również korzystać z bogatego programu dziennych animacji i zajęć sportowych."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do pięknej, szerokiej plaży z białym piaskiem",
+  "Smaczne i urozmaicone jedzenie w formule all inclusive",
+  "Pomocna obsługa i świetny zespół animacyjny",
+  "Rozbudowany program Star Camp dla dzieci i młodzieży",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Konieczność wcześniejszej rezerwacji kolacji w restauracjach a la carte",
+  "Okresowe kolejki w restauracjach głównych",
+  "Brak dużego aquaparku na terenie samego hotelu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży Arena Gorda."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Droga z Międzynarodowego Lotniska w Punta Cana zajmuje około 25-30 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Na terenie samego hotelu nie ma dużego aquaparku, dostępne są natomiast odkryte baseny zewnętrzne."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik, program Star Camp oraz animacje dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Carretera Arena Gorda, Playa Bávaro, 23000 Punta Cana",
+ "adultsOnly": false,
+ "airportKm": 27,
+ "airportName": "Międzynarodowe Lotnisko w Punta Cana",
+ "amenities": [
+  "Baseny odkryte",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Restauracje a la carte",
+  "Bary przy basenie i plaży",
+  "Korty tenisowe"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Arena Gorda, Playa Bavaro",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 13,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Standard",
+  "Premium",
+  "Rodzinne",
+  "Z widokiem na morze lub ogród"
+ ],
+ "rooms": 427,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 18.7125364,
+  "lon": -68.4468585,
+  "src": "osm"
+ },
+ "sources": [
+  "geonames.org",
+  "geoview.info",
+  "travelweekly.com",
+  "godreamvacations.com",
+  "jetbluevacations.com",
+  "classicvacations.com",
+  "katiegoesthere.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-23"
+}

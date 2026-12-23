@@ -1,0 +1,113 @@
+{
+ "id": 44320,
+ "slug": "ac-hotel-by-marriott-punta-cana",
+ "name": "AC Hotel by Marriott Punta Cana",
+ "country": "dominikana",
+ "place": [
+  "Dominikana",
+  "Punta Cana"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ac-hotel-by-marriott-punta-cana-basen-1470528096-570-428.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "AC Hotel by Marriott Punta Cana to nowoczesny, czterokondygnacyjny obiekt o charakterze miejskim i biznesowym, który został otwarty w 2021 roku. Hotel oferuje 129 pokoi i znajduje się w dominikana Punta Cana, w dzielnicy handlowo-rozrywkowej Downtown Punta Cana.",
+  "Obiektywnie jest to dobra propozycja dla par, osób podróżujących służbowo oraz turystów, którzy preferują zwiedzanie i bliskość miejskiej infrastruktury zamiast spędzania czasu w tradycyjnych kurortach plażowych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w głębi lądu, w odległości około 2,5 km od słynnej, publicznej i piaszczystej plaży Bavaro. Obiekt nie posiada własnej plaży. W pobliżu znajduje się granica Bavaro i Los Corales oraz lokalne centra handlowe i rozrywkowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 129 nowoczesnych jednostek mieszkalnych w typach Deluxe oraz Suite. W pokojach dostępne są opcje z jednym łóżkiem King lub dwoma Queen, a także z widokiem na ogród lub basen. Wyposażenie obejmuje klimatyzację, smart TV, minilódkę, sejf oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna AC Kitchen oraz bar o nazwie AC Lounge. Hotel nie oferuje klasycznej formuły All Inclusive. Goście najczęściej korzystają z pakietów obejmujących śniadania lub śniadania i kolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie zewnętrznym znajduje się jeden całoroczny basen z wydzieloną częścią dla dzieci. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Goście mogą bezpłatnie korzystać z całodobowej siłowni czynnej 24 godziny na dobę."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoki standard czystości",
+  "Bardzo miły i pomocny personel",
+  "Bliskość sklepów, restauracji i centrów handlowych",
+  "Całodobowa siłownia oraz darmowe Wi-Fi"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Brak formuły All Inclusive",
+  "Brak animacji resortowych i tradycyjnego mini klubu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Odległość do publicznej plaży Bavaro wynosi około 2,5 km."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Międzynarodowe lotnisko w Punta Cana oddalone jest o około 15-20 minut jazdy."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel oferuje wyżywienie All Inclusive?",
+   "a": "Nie, hotel nie posiada klasycznej formuły All Inclusive, dostępne są pakiety ze śniadaniami lub śniadaniami i kolacjami."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne dla gości."
+  }
+ ],
+ "address": "Avenida Barcelo Km 9, Bavaro Boulevard Center, Punta Cana 23301",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Międzynarodowy port lotniczy Punta Cana (PUJ)",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia 24/7",
+  "basen zewnętrzny",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Downtown Punta Cana",
+ "bars": 1,
+ "beachDistanceM": 2500,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2021,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe",
+  "Suite"
+ ],
+ "rooms": 129,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 18.6405432,
+  "lon": -68.3974202,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-23"
+}
