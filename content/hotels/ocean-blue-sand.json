@@ -1,0 +1,131 @@
+{
+ "id": 10101,
+ "slug": "ocean-blue-sand",
+ "name": "Ocean Blue & Sand",
+ "country": "dominikana",
+ "place": [
+  "Dominikana",
+  "Punta Cana"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ocean-blue-sand-basen-teren-hotelu-obiekt-1860736049-570-428.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "Hotel Ocean Blue & Sand to czterogwiazdkowy obiekt położony w Dominikanie, w malowniczej miejscowości Punta Cana, dokładniej w dzielnicy Bávaro. Kompleks znajduje się bezpośrednio przy szerokiej, piaszczystej plaży Arena Gorda z białym piaskiem i palmami.",
+  "Obiekt funkcjonuje od 2005 roku i oferuje wypoczynek w formule całodobowego All Inclusive. Hotel jest chętnie wybierany zarówno przez rodziny z dziećmi, jak i przez pary szukające różnorodnych form aktywnego wypoczynku oraz relaksacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej i piaszczystej plaży Arena Gorda, w pobliżu której znajduje się rafa koralowa. Goście mają do dyspozycji częściowo wydzieloną strefę plażową z bezpłatnymi leżakami oraz ręcznikami. Odległość od międzynarodowego lotniska w Punta Cana wynosi około 20-25 kilometrów, co przekłada się na około 25-30 minut jazdy samochodem. Do centrum Higuey jest stąd około 20 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks liczy 708 pokoi rozmieszczonych w niskich budynkach otoczonych bujnymi ogrodami. W ofercie znajdują się m.in. pokoje typu Junior Suite, Privilege Suite oraz nowoczesne pokoje typu swim-up. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor LCD, sejf, bezpłatny minibar, zestaw do parzenia kawy i herbaty oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła All Inclusive obowiązuje przez całą dobę i obejmuje posiłki w dwóch restauracjach bufetowych, przekąski oraz napoje lokalne i wybrane międzynarodowe. Do dyspozycji gości pozostaje także kilka restauracji tematycznych serwujących dania kuchni włoskiej, amerykańskiej, azjatyckiej czy francuskiej. Na terenie obiektu działa również kawiarnia oraz uzupełniany regularnie minibar w pokojach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się dwa odkryte baseny oraz zewnętrzne jacuzzi, natomiast brak tu basenów krytych, podgrzewanych czy typowego aquaparku ze zjeżdżalniami. Miłośnicy aktywnego wypoczynku mogą korzystać z siłowni, kortów tenisowych, ścianki wspinaczkowej, kręgielni oraz strefy sportów wodnych. Dla poszukujących relaksu przygotowano centrum SPA z szeroką ofertą zabiegów."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje dla najmłodszych dedykowane udogodnienia. Na terenie kompleksu działa mini klub Daisy Club oraz bezpieczny plac zabaw. Dzieci mogą również brać udział w programie animacyjnym prowadzonym przez zespół animatorów."
+  }
+ ],
+ "pros": [
+  "Plaża Arena Gorda tuż przy hotelu",
+  "Formuła All Inclusive dostępna przez całą dobę",
+  "Szeroki wybór restauracji tematycznych",
+  "Bogate zaplecze sportowe i rekreacyjne"
+ ],
+ "cons": [
+  "Widoczne ślady upływu czasu w niektórych partiach infrastruktury",
+  "Tłumy w restauracjach głównych w sezonie",
+  "Brak basenów podgrzewanych oraz zjeżdżalni wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy szerokiej, piaszczystej plaży Arena Gorda."
+  },
+  {
+   "q": "Jaka jest odległość from najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Punta Cana wynosi około 20-25 km, a transfer trwa około 25-30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada typowego aquaparku ze zjeżdżalniami wodnymi, ale oferuje dwa odkryte baseny i zewnętrzne jacuzzi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje mini klub Daisy Club, plac zabaw oraz animacje dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Arena Gorda - Bavaro, Punta Cana, Dominikana",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Punta Cana",
+ "amenities": [
+  "Wi-Fi",
+  "baseny odkryte",
+  "jacuzzi",
+  "centrum SPA",
+  "siłownia",
+  "korty tenisowe",
+  "kręgielnia",
+  "sporty wodne",
+  "restauracje à la carte",
+  "minibar w pokoju"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Bávaro",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 20,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2005,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 4,
+ "roomTypes": [
+  "Junior Suite",
+  "Privilege Suite",
+  "pokoje typu swim-up"
+ ],
+ "rooms": 708,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 18.7075348,
+  "lon": -68.4468367,
+  "src": "osm"
+ },
+ "sources": [
+  "geoview.info",
+  "amimagazine.global",
+  "oceanbluesand.com",
+  "oceanhotels.com",
+  "businesstravelnews.com",
+  "travelweekly.com",
+  "paxnews.com",
+  "classicvacations.com"
+ ],
+ "updated": "2026-12-23"
+}

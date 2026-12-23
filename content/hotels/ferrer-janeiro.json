@@ -1,0 +1,125 @@
+{
+ "id": 11559,
+ "slug": "ferrer-janeiro",
+ "name": "Ferrer Janeiro",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Majorka",
+  "Can Picafort"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/ferrer-janeiro-basen-1698583210-570-428.jpg",
+ "city": "Can Picafort",
+ "intro": [
+  "Hotel Ferrer Janeiro znajduje się w miejscowości Can Picafort na Majorce, w spokojniejszej okolicy dzielnicy Son Bauló. Obiekt oferuje kameralną atmosferę i jest zlokalizowany blisko publicznej, piaszczystej plaży. To propozycja dla osób szukających wypoczynku w malowniczym regionie Hiszpanii.",
+  "Obiekt łączy cechy hotelu rodzinnego oraz bazy dla osób aktywnych, ze szczególnym uwzględnieniem kolarzy i pływaków. Oferuje szerokie zaplecze rekreacyjne oraz różnorodne opcje wyżywienia, odpowiadając na potrzeby zarówno par, jak i rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w odległości około 80 metrów od publicznej, piaszczystej plaży Son Bauló, na której leżaki i parasole są płatne. Odległość do ścisłego centrum Can Picafort wynosi około 1-1,5 km. Dojazd z lotniska w Palma de Mallorca zajmuje pokonanie dystansu około 43-45 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu Double lub Standard oraz pokoje rodzinne mieszczące się w 5-piętrowym budynku. Każdy pokój wyposażony jest w klimatyzację, łazienkę z suszarką do włosów, telewizor satelitarny, telefon, sejf, minibar lub lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna bufetowa z tarasem i pokazami gotowania na żywo oraz bar typu snack bar. Oferowane warianty wyżywienia obejmują śniadania, obiadokolacje oraz pakiety All Inclusive, w tym wersje rozszerzone z dostępem do przekąsek przez całą dobę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji dwa baseny zewnętrzne, w tym 25-metrowy półolimpijski basen sportowy podgrzewany wczesną wiosną. Zaplecze sportowe i relaksacyjne obejmuje Ferrer Vital Spa z basenem krytym i hydromasażem, siłownię oraz rozbudowane zaplecze dla kolarzy z garażem, warsztatami i wypożyczalnią."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano osobną strefę basenową, mini klub oraz plac zabaw. W sezonie organizowane są animacje i programy rozrywkowe dostosowane do potrzeb dzieci."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży Son Bauló",
+  "Profesjonalne zaplecze dla kolarzy i sportowców",
+  "Urozmaicone posiłki z opcją All Inclusive",
+  "Półolimpijski basen sportowy"
+ ],
+ "cons": [
+  "Płatne leżaki i parasole na plaży",
+  "Słabszy zasięg lub prędkość Wi-Fi w pokojach",
+  "Ograniczona przestrzeń wokół basenu",
+  "Możliwość wystąpienia okresowego hałasu w sezonie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Son Bauló znajduje się zaledwie około 80 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe lotnisko to port lotniczy w Palma de Mallorca, oddalony o około 43-45 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast dwa baseny zewnętrzne, w tym basen sportowy."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje strefę dla dzieci, mini klub, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych obszarach ogólnodostępnych."
+  }
+ ],
+ "address": "Avinguda Diagonal, 4, 07458 Can Picafort",
+ "adultsOnly": false,
+ "airportKm": 44,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Garaż na rowery",
+  "Wi-Fi",
+  "Mini klub",
+  "Restauracja bufetowa",
+  "Bar"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Son Bauló",
+ "bars": 1,
+ "beachDistanceM": 80,
+ "beachType": "piaszczysta",
+ "centerKm": 1.25,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "kolarze",
+  "miłośnicy aktywnego wypoczynku",
+  "pływacy"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1970,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Standard)",
+  "Pokoje rodzinne"
+ ],
+ "rooms": 222,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.7602778,
+  "lon": 3.16,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-23"
+}

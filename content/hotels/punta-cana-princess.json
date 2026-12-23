@@ -1,0 +1,127 @@
+{
+ "id": 10554,
+ "slug": "punta-cana-princess",
+ "name": "Punta Cana Princess",
+ "country": "dominikana",
+ "place": [
+  "Dominikana",
+  "Punta Cana",
+  "Bavaro"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/punta-cana-princess-obiekt-plaza-1464756910-570-428.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "Punta Cana Princess to kameralny hotel zlokalizowany w rejonie Bavaro na Dominikanie. Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży Bavaro, oferując gościom spokojną atmosferę.",
+  "Hotel przeznaczony jest wyłącznie dla dorosłych, co czyni go idealnym wyborem dla par oraz nowożeńców szukających relaksu z dala od hałaśliwych kurortów. Niska zabudowa i mniejsza liczba pokoi wyróżniają go na tle sąsiednich obiektów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w prowincji La Altagracia, w turystycznej dzielnicy Bavaro, bezpośrednio przy słynnej plaży z białym piaskiem. Dojazd z międzynarodowego lotniska w Punta Cana zajmuje około 25 minut. Goście mają do dyspozycji prywatną strefę plażową z leżakami, ręcznikami oraz serwisem kelnerskim."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie obiektu znajduje się około 256-270 pokoi typu suite, rozlokowanych w budynkach o niskiej zabudowie. W ofercie dostępne są pokoje Deluxe Suite oraz Honeymoon Suite wyposażone w klimatyzację, telewizor Smart TV, balkon lub taras, sejf oraz codziennie uzupełniany minibar. Każdy pokój posiada łazienkę z wanną z hydromasażem i podwójnym prysznicem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła All Inclusive obejmuje wyżywienie w restauracji głównej bufetowej oraz w czterech restauracjach tematycznych, takich jak włoska, śródziemnomorska, steakhouse i szwajcarska. Do dyspozycji gości jest również bar przekąskowy oraz trzy bary, w tym bar przy basenie i na plaży. Pakiet zapewnia także dostęp do udogodnień w sąsiednich hotelach Caribe Deluxe Princess i Tropical Deluxe Princess."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ośrodka znajduje się odkryty basen główny z barem swim-up. Goście mogą korzystać z siłowni, kortów tenisowych, sportów wodnych takich jak kajaki czy snorkeling oraz dziennych i wieczornych animacji. Centrum spa oferuje zabiegi, saunę i jacuzzi za dodatkową opłatą."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i niska zabudowa",
+  "Bezpośrednia bliskość pięknej plaży",
+  "Możliwość korzystania z sąsiednich hoteli sieci",
+  "Smaczne jedzenie w restauracjach tematycznych",
+  "Hotel tylko dla dorosłych"
+ ],
+ "cons": [
+  "Starsze budownictwo wymagające odświeżenia",
+  "Brak zjeżdżalni i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy samej plaży Bavaro, zaledwie kilka kroków od morza."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Punta Cana wynosi około 20-25 kilometrów, a transfer trwa około 25 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla osób dorosłych (Adults Only, 18+)."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne głównie w lobby oraz w pokojach."
+  }
+ ],
+ "address": "Playas de Bavaro, Higüey, Dominikana",
+ "adultsOnly": true,
+ "airportKm": 22.5,
+ "airportName": "Międzynarodowy port lotniczy Punta Cana",
+ "amenities": [
+  "basen odkryty",
+  "bar swim-up",
+  "restauracje a la carte",
+  "centrum spa",
+  "siłownia",
+  "korty tenisowe",
+  "sporty wodne",
+  "serwis plażowy",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Bavaro",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "nowożeńcy",
+  "dorosłych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 5,
+ "roomTypes": [
+  "Deluxe Suite z klimatyzacją, telewizorem, balkonem lub tarasem, minibarem i jacuzzi",
+  "Honeymoon Suite z pełnym wyposażeniem dla nowożeńców"
+ ],
+ "rooms": 263,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 18.7051702,
+  "lon": -68.4434516,
+  "src": "osm"
+ },
+ "sources": [
+  "mapy.com",
+  "princess-hotels.com",
+  "geonames.org",
+  "mapcarta.com",
+  "booking.com",
+  "travelweekly.com",
+  "puntacanaprincess.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-23"
+}

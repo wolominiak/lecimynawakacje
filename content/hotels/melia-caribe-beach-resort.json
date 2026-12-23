@@ -1,0 +1,130 @@
+{
+ "id": 11509,
+ "slug": "melia-caribe-beach-resort",
+ "name": "Melia Caribe Beach Resort",
+ "country": "dominikana",
+ "place": [
+  "Dominikana",
+  "Punta Cana"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/melia-caribe-beach-resort-teren-hotelu-basen-1065034776-570-428.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "Melia Caribe Beach Resort to pięciogwiazdkowy hotel położony w Punta Cana na Dominikanie, w regionie Playas de Bávaro. Obiekt usytuowany jest bezpośrednio przy słynnej, piaszczystej plaży Bávaro, otoczony rozległymi tropikalnymi ogrodami.",
+  "Resort skierowany jest przede wszystkim do rodzin z dziećmi oraz par poszukujących wypoczynku w egzotycznej scenerii. Oferuje bogate zaplecze rekreacyjne, liczne restauracje oraz udogodnienia dla najmłodszych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w Punta Cana w dzielnicy Playas de Bávaro, bezpośrednio przy prywatnej, szerokiej plaży z białym piaskiem. Odległość od międzynarodowego lotniska w Punta Cana wynosi około 16-17 km, a czas dojazdu to około 30 minut. Goście mają na plaży zapewnione bezpłatne leżaki, parasole oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje m.in. pokoje typu Deluxe Room, suity rodzinne oraz opcje z pakietem The Level, rozmieszczone w niskiej zabudowie w formie bungalowów i pawilonów. Każdy pokój wyposażony jest w klimatyzację, łóżko typu king-size lub dwa łóżka podwójne, balkon lub taras oraz łazienkę z prysznicem i suszarką. Do dyspozycji gości jest także telewizor, bezpłatny minibar, zestaw do parzenia kawy i herbaty oraz żelazko z deską do prasowania."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie resortu działa kilkanaście restauracji serwujących dania kuchni międzynarodowej, śródziemnomorskiej i dominikańskiej. Goście mogą korzystać także z licznych barów, w tym barów przy basenach. Formuła All Inclusive obejmuje posiłki w formie bufetu, restauracje tematyczne à la carte, przekąski oraz wybrane napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest od 4 do 6 odkrytych basenów oraz park wodny ze zjeżdżalniami dla dzieci i dorosłych. Zaplecze rekreacyjne obejmuje strefę SPA z masażami i aromaterapią, w pełni wyposażoną siłownię, korty tenisowe oraz sporty wodne na plaży. Na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany dla rodzin z dziećmi i oferuje dedykowaną strefę dziecięcą oraz mini klub. Najmłodsi mogą korzystać z parku wodnego ze zjeżdżalniami. W obiekcie organizowany jest również specjalny program animacyjny."
+  }
+ ],
+ "pros": [
+  "Piaszczysta i szeroka plaża bezpośrednio przy hotelu",
+  "Duży, zadbany teren zielony z tropikalnymi ogrodami",
+  "Urozmaicona oferta gastronomiczna w kilkunastu restauracjach",
+  "Licznne atrakcje dla dzieci, w tym park wodny i mini klub"
+ ],
+ "cons": [
+  "Konieczność poruszania się na duże odległości po rozległym terenie",
+  "Potrzeba odnowienia niektórych starszych elementów infrastruktury"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy prywatnej, piaszczystej plaży Bávaro."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Punta Cana wynosi około 16-17 km, a transfer zajmuje w granicach 30 minut."
+  },
+  {
+   "q": "Czy w hotelu jest park wodny?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny ze zjeżdżalniami wodnymi dla dzieci i dorosłych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, resort jest polecany rodzinom z dziećmi i oferuje mini klub, strefę dziecięcą oraz animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Av. Alemania S/N, Punta Cana 23301, Dominikana",
+ "adultsOnly": false,
+ "airportKm": 16.5,
+ "airportName": "Port lotniczy Punta Cana",
+ "amenities": [
+  "baseny odkryte",
+  "park wodny",
+  "restauracje à la carte",
+  "bary",
+  "strefa SPA",
+  "siłownia",
+  "korty tenisowe",
+  "sporty wodne",
+  "mini klub",
+  "bezpłatne Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Playas de Bávaro",
+ "bars": 5,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 5,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 12,
+ "roomTypes": [
+  "Deluxe Room",
+  "Suity rodzinne",
+  "Opcje z pakietem The Level"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 18.6731734,
+  "lon": -68.4145065,
+  "src": "osm"
+ },
+ "sources": [
+  "firstview.us",
+  "melia.com",
+  "maptons.com",
+  "vacationexpress.com",
+  "kayak.com",
+  "travelweekly.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-23"
+}

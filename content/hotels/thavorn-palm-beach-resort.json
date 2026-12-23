@@ -1,0 +1,127 @@
+{
+ "id": 28565,
+ "slug": "thavorn-palm-beach-resort",
+ "name": "Thavorn Palm Beach Resort",
+ "country": "tajlandia",
+ "place": [
+  "Tajlandia",
+  "Phuket"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/thavorn-palm-beach-resort-teren-hotelu-basen-183867884-570-428.jpg",
+ "city": "Karon",
+ "intro": [
+  "Thavorn Palm Beach Resort to pięciogwiazdkowy obiekt zlokalizowany w miejscowości Karon na wyspie Phuket w Tajlandii. Hotel otwarty w latach 80. XX wieku rozciąga się na dużym, tropikalnym terenie o powierzchni 25 akrów i składa się z niskich budynków w otoczeniu ogrodu.",
+  "Obiekt jest chętnie wybierany przez rodziny z dziećmi oraz pary szukające wypoczynku w pobliżu piaszczystej plaży i centrum miejscowości. Hotel oferuje bogatą infrastrukturę rekreacyjną, w tym liczne baseny ze zjeżdżalniami oraz minizoo."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum miejscowości Karon, blisko lokalnych sklepów i restauracji. Piaszczysta plaża Karon Beach znajduje się zaledwie 2-3 minuty spacerem przez teren ogrodu i po przejściu lokalnej drogi Patak Road. Plaże w tym rejonie są publiczne, a goście mogą korzystać z bezpłatnych ręczników wydawanych przy basenie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks obejmuje około 200 pokoi rozmieszczonych w niskich budynkach. W ofercie znajdują się pokoje typu Superior, Deluxe, rodzinne z łóżkami piętrowymi, pokoje typu Pool Access z bezpośrednim wyjściem do basenu oraz apartamenty. Standardowe wyposażenie zawiera klimatyzację, balkon lub taras, telewizor, sejf oraz zestaw do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów zewnętrznych, w tym basen główny, basen lagunowy oraz brodzik dla dzieci. Główną atrakcją jest 14-metrowa wieża ze zjeżdżalniami wodnymi. Na terenie obiektu znajduje się także podstawowa sala fitness oraz oferowane są masaże i zabiegi kosmetyczne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest bardzo dobrze przystosowany dla rodzin z najmłodszymi gośćmi. Na terenie hotelu działa mini klub, plac zabaw oraz strefa ze zwierzętami znana jako Animal Village. Dzieci mogą również korzystać z brodzika oraz zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Rozległy, piękny i zielony teren tropikalny",
+  "Bogata infrastruktura i atrakcje dla dzieci",
+  "Bliskość piaszczystej plaży i centrum Karon",
+  "Zróżnicowane typy pokoi, w tym z wyjściem do basenu"
+ ],
+ "cons": [
+  "Część pokoi i infrastruktury nosi ślady upływu czasu",
+  "Twarde materace w łóżkach",
+  "Skromniejsze zaplecze profesjonalnej siłowni i SPA",
+  "Brak klasycznej formuły All Inclusive w standardowej ofercie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Karon Beach znajduje się 2-3 minuty spacerem od hotelu przez teren ogrodu i po przejściu lokalnej drogi Patak Road."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska na Phuket wynosi około 45-50 km, a transfer zajmuje 45-60 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Hotel nie posiada klasycznego aquaparku, ale oferuje kompleks basenów zewnętrznych oraz 14-metrową wieżę ze zjeżdżalniami wodnymi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany rodzinom z dziećmi ze względu na mini klub, plac zabaw, brodzik, zjeżdżalnie oraz strefę ze zwierzętami."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "311 Patak Road, Karon, Mueang Phuket District, Phuket 83100",
+ "adultsOnly": false,
+ "airportKm": 50,
+ "airportName": "Międzynarodowe lotnisko na Phuket",
+ "amenities": [
+  "Baseny zewnętrzne",
+  "Zjeżdżalnie wodne",
+  "Mini klub",
+  "Plac zabaw",
+  "Strefa ze zwierzętami",
+  "Siłownia",
+  "Masaże",
+  "Wi-Fi",
+  "Restauracje i bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Karon",
+ "bars": 3,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1980,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Superior",
+  "Deluxe",
+  "Pokoje rodzinne z łóżkami piętrowymi",
+  "Pool Access z bezpośrednim wyjściem do basenu",
+  "Apartamenty z 2 lub 3 sypialniami"
+ ],
+ "rooms": 200,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 7.8363165,
+  "lon": 98.2964045,
+  "src": "osm"
+ },
+ "sources": [
+  "thavornpalmbeach.com",
+  "google.com",
+  "phuket101.net",
+  "oyster.com",
+  "booking.com",
+  "traveloka.com"
+ ],
+ "updated": "2026-12-23"
+}

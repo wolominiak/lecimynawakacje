@@ -1,0 +1,127 @@
+{
+ "id": 31520,
+ "slug": "riu-republica",
+ "name": "RIU Republica",
+ "country": "dominikana",
+ "place": [
+  "Dominikana",
+  "Punta Cana"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/riu-republica-teren-hotelu-plaza-735432308-570-428.jpg",
+ "city": "Punta Cana",
+ "intro": [
+  "Hotel RIU Republica zlokalizowany jest w regionie Punta Cana na Dominikanie, w dzielnicy El Macao i Arena Gorda. Obiekt leży bezpośrednio przy szerokiej, piaszczystej plaży i oferuje zakwaterowanie w ponad 1380 pokojach.",
+  "Kompleks przeznaczony jest wyłącznie dla osób dorosłych i charakteryzuje się bogatą ofertą rozrywkową. Polecany jest przede wszystkim dla par, grup znajomych oraz osób poszukujących aktywnego wypoczynku i życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy piaszczystej plaży Arena Gorda z jasnym piaskem. Na miejscu dostępna jest wyznaczona strefa hotelowa z bezpłatnymi leżakami i ręcznikami. Odległość od międzynarodowego lotniska w Punta Cana wynosi około 28 km."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka odkrytych basenów, w tym baseny z barami swim-up oraz strefa imprezowa. Na terenie obiektu działa park wodny Splash Water World ze zjeżdżalniami. Hotel zapewnia codzienne animacje oraz cykliczne imprezy tematyczne RIU Party."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Oferta obejmuje restauracje główne serwujące dania w formie bufetu oraz restauracje tematyczne, w tym włoską, azjatycką, indyjską, hiszpańską oraz grill. Goście mogą korzystać z kilkunastu barów, w tym baru czynnego całą dobę. Formuła All Inclusive obowiązuje 24 godziny na dobę."
+  },
+  {
+   "title": "Sport, relaks i wyposażenie",
+   "text": "W obiekcie znajduje się centrum Renova Spa oferujące zabiegi i masaże, siłownia, strefa fitness oraz korty do siatkówki plażowej. Na plaży dostępne są sporty wodne takie jak kajaki, windsurfing czy katamarany. Na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do szerokiej, piaszczystej plaży",
+  "Bogata oferta restauracji tematycznych i barów",
+  "Park wodny Splash Water World oraz liczne baseny",
+  "Intensywny program rozrywkowy i imprezy RIU Party",
+  "Formuła All Inclusive przez całą dobę"
+ ],
+ "cons": [
+  "Bardzo głośna atmosfera i brak spokojnych stref",
+  "Tłok przy barach i restauracjach w szczycie sezonu",
+  "Widoczne ślady zużycia w niektórych częściach infrastruktury",
+  "Przeciętna jakość niektórych serwowanych drinków"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy piaszczystej plaży Arena Gorda."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Punta Cana wynosi około 28 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu znajduje się park wodny Splash Water World ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel przeznaczony jest wyłącznie dla osób dorosłych (Adults Only, 18+), nie posiada strefy dla dzieci ani mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carretera El Macao - Arena Gorda, 23000 Punta Cana",
+ "adultsOnly": true,
+ "airportKm": 28,
+ "airportName": "Międzynarodowy port lotniczy w Punta Cana",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Park wodny",
+  "Baseny",
+  "Bary",
+  "Restauracje"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "El Macao / Arena Gorda",
+ "bars": 12,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "grupy znajomych",
+  "aktywny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2016,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2017,
+ "restaurants": 5,
+ "roomTypes": [
+  "Junior Suite z klimatyzacją, minibarem, dozownikiem na alkohol, sejfem, TV, zestawem do kawy i herbaty oraz balkonem lub tarasem",
+  "Pokój standardowy z klimatyzacją, minibarem, dozownikiem na alkohol, sejfem, TV, zestawem do kawy i herbaty oraz balkonem lub tarasem"
+ ],
+ "rooms": 1380,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 18.4649931,
+  "lon": -68.4024943,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "mapcarta.com",
+  "riu.com",
+  "kompastour.com",
+  "all-inclusive-guide.com",
+  "hotels.com",
+  "riurepublicapuntacana.com",
+  "classicvacations.com"
+ ],
+ "updated": "2026-12-23"
+}
