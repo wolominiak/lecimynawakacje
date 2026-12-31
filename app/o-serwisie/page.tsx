@@ -19,6 +19,7 @@ export default function About() {
         <p>Oferty biur podróży, ceny i terminy pobieramy automatycznie od partnerów i odświeżamy codziennie. Ostateczną cenę i dostępność zawsze potwierdza strona biura podróży.</p>
         <h2>Kontakt i współpraca</h2>
         <p>Wydawca: Gjafaland ehf., Aðalstræti 24, 400 Ísafjörður, Islandia.</p>
+        <p>E-mail: <a href="mailto:kontakt@lecimynawakacje.pl">kontakt@lecimynawakacje.pl</a></p>
       </section>
     </div>
   );
