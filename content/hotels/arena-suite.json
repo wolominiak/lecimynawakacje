@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:arena suite",
+ "slug": "arena-suite",
+ "name": "Arena Suite",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Coralejo"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/corralejo/arena-suite-pl/3757/438bb12abc03523e3c584b0fc76f0ce3_zmiana_32-244.jpg",
+ "city": "Corralejo",
+ "intro": [
+  "Arena Suite to kameralny hotel o czterogwiazdkowym standardzie, położony w miejscowości Corralejo we wschodniej części Fuerteventury. Obiekt wyróżnia się niską, tradycyjną zabudową otoczoną ogrodem oraz bliskością parku narodowego wydm i centrum handlowego El Campanario.",
+  "Obiekt działa w formule tylko dla dorosłych (Adults Only), dzięki czemu zapewnia spokojną atmosferę idealną dla par i osób szukających relaksu. Goście mają do dyspozycji baseny, zaplecze rekreacyjne oraz restaurację serwującą urozmaicone posiłki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Corralejo, około 400-500 metrów od publicznych, piaszczystych plaż takich jak Playa Real, Playa Vista Lobos czy Flag Beach. Dojście na plażę zajmuje pieszo około 5 do 9 minut. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano pokoje typu Double Room oraz przestronniejsze Junior Suites. Każdy pokój wyposażony jest w klimatyzację, telewizor, prywatną łazienkę z suszarką do włosów, sejf, czajnik elektryczny oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna, która serwuje posiłki w formie bufetu, w tym śniadania, obiady i kolacje. Dostępna jest opcja All Inclusive oraz mniejsze pakiety, takie jak śniadania i obiadokolacje. Napoje i przekąski można zamówić w barze przy basenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie ośrodka znajdują się dwa odkryte baseny zewnętrzne, przy których przygotowano bezpłatne leżaki i parasole słoneczne. Hotel oferuje także dzienne oraz wieczorne animacje, muzykę na żywo i wieczory tematyczne. Dla aktywnych przygotowano siłownię, saunę, zaplecze do squasha, stół do ping-ponga oraz rzutki."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera i formuła tylko dla dorosłych",
+  "Smaczne i urozmaicone posiłki",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Bliskość parku narodowego wydm i centrum handlowego"
+ ],
+ "cons": [
+  "Plaża jest publiczna i leżaki na niej są płatne",
+  "Nieco prostszy wybór przekąsek w barze przy basenie",
+  "Odległość do plaży wymagająca kilkuminutowego spaceru"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Droga na najbliższą piaszczystą plażę zajmuje pieszo około 5-9 minut (ok. 400-500 metrów)."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel znajduje się około 38-42 km od lotniska na Fuerteventurze, a transfer samochodem trwa około 34-40 minut."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel ma status Adults Only i jest przeznaczony wyłącznie dla dorosłych."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w ogólnodostępnych strefach, jak i w pokojach."
+  },
+  {
+   "q": "Czy w hotelu znajduje się basen?",
+   "a": "Tak, na terenie obiektu są dwa odkryte baseny zewnętrzne z darmowymi leżakami i parasolami."
+  }
+ ],
+ "address": "Calle El Moro 2, 35660 Corralejo, Las Palmas, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 40,
+ "airportName": "Lotnisko Fuerteventura (FUE)",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Sauna",
+  "Squash",
+  "Baseny zewnętrzne",
+  "Animacje",
+  "Sejf w pokoju"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Corralejo",
+ "bars": 1,
+ "beachDistanceM": 450,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Room - pokój dwuosobowy z klimatyzacją, łazienką i balkonem lub tarasem",
+  "Junior Suites - przestronniejszy pokój z dodatkowym wyposażeniem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.7259388,
+  "lon": -13.8592859,
+  "src": "osm"
+ },
+ "sources": [
+  "youtube.com",
+  "expedia.com",
+  "google.es",
+  "fuerteventurahotelsmix.com",
+  "guestreservations.com",
+  "booking.com",
+  "trip.com",
+  "google.com"
+ ],
+ "updated": "2026-12-31"
+}

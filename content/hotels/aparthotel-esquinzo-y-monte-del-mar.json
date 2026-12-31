@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:aparthotel esquinzo y monte del mar",
+ "slug": "aparthotel-esquinzo-y-monte-del-mar",
+ "name": "Aparthotel Esquinzo Y Monte Del Mar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Playa Del Esquinzo"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/playa-del-esquinzo/aparthotel-esquinzo-y-monte-del-mar-pl/8ca2a08581891d3d2b6d6.jpg",
+ "city": "Esquinzo",
+ "intro": [
+  "Aparthotel Esquinzo Y Monte Del Mar to trzygwiazdkowy kompleks położony na południowym wybrzeżu Fuerteventury, w miejscowości Esquinzo, niedaleko Jandii. Obiekt składa się z budynków o niskiej zabudowie, otoczonych wewnętrznymi ogrodami i tarasami, co zapewnia kameralną i spokojną atmosferę.",
+  "Hotel oferuje łącznie 140 miejsc noclegowych w formie apartamentów i studiów z aneksem kuchennym. Jest to propozycja odpowiednia dla par oraz osób szukających budżetowego i spokojnego wypoczynku blisko oceanu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Esquinzo na Fuerteventurze, pod adresem Calle Escanfraga 2. Odległość do publicznej, piaszczystej plaży Playa de Esquinzo wynosi około 200-300 metrów, co pozwala na dojście w kilka minut spacerem. Plaża nie jest prywatna, a leżaki i parasole są na niej płatne. Do centrum miejscowości Jandia jest około 6-7 km."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości są studia oraz apartamenty, w tym wersje z 1 sypialnią lub typu duplex. Pokoje standardowo posiadają aneks kuchenny z kuchenką i mikrofalówką, łazienkę z wanną lub prysznicem oraz suszarką, telewizję satelitarną, sejf oraz balkon lub taras. Pokoje wyższych kategorii, takie jak superior, deluxe czy junior suite, wyposażone są dodatkowo w klimatyzację, minibarek i czajnik."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja bufetowa El Marinero, która serwuje dania kuchni lokalnej oraz międzynarodowej. Goście mogą również korzystać z oferty baru Safari. Oferta gastronomiczna pozwala na wygodne korzystanie z posiłków na miejscu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Dla gości przygotowano jeden odkryty basen zewnętrzny. Obiekt nie posiada zjeżdżalni ani aquaparku. Teren hotelu obejmuje wewnętrzne ogrody i tarasy, które sprzyjają relaksowi w spokojnej okolicy."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży",
+  "Spokojna okolica sprzyjająca relaksowi",
+  "Aneks kuchenny w pokojach",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Skromne wyposażenie pokoi",
+  "Budynki miejscami wymagają odświeżenia",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży wynosi około 200-300 metrów, co zajmuje 3-10 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od najbliższego portu lotniczego Fuerteventura wynosi około 80 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni, do dyspozycji gości jest jeden odkryty basen."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie hotelu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi, choć ze względu na swój charakter i brak animacji czy aquaparku jest polecany głównie osobom szukającym spokojnego wypoczynku."
+  }
+ ],
+ "address": "Calle Escanfraga 2, 35626 Esquinzo, Las Palmas, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 80,
+ "airportName": "Port lotniczy Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Basen zewnętrzny",
+  "Ogród"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Marabu / Jandia",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 6.5,
+ "goodFor": [
+  "pary",
+  "spokojny wypoczynek",
+  "budżetowy wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Studio",
+  "Apartament z 1 sypialnią",
+  "Apartament duplex",
+  "Pokój superior",
+  "Pokój deluxe",
+  "Junior suite"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0782127,
+  "lon": -14.2995178,
+  "src": "osm"
+ },
+ "sources": [
+  "vrbo.com",
+  "esquinzomontedelmar.com",
+  "guestreservations.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-31"
+}

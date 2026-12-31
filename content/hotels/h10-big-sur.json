@@ -1,0 +1,127 @@
+{
+ "id": 14419,
+ "slug": "h10-big-sur",
+ "name": "H10 Big Sur",
+ "country": "hiszpania",
+ "place": [
+  "Hiszpania",
+  "Teneryfa",
+  "Los Cristianos"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/h10-big-sur-basen-1252612178-570-428.jpg",
+ "city": "Los Cristianos",
+ "intro": [
+  "Hotel H10 Big Sur znajduje się w turystycznej dzielnicy Los Cristianos w południowej części Teneryfy w Hiszpanii. Obiekt leży tuż obok portu rybnego i pasażu nadmorskiego, w odległości krótkiego spaceru od ścisłego centrum.",
+  "Jest to kameralny, butikowy hotel przeznaczony wyłącznie dla dorosłych, polecany przede wszystkim dla par oraz osób poszukujących spokojnego wypoczynku w pobliżu miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel położony jest blisko wybrzeża i zaledwie kilkanaście kilometrów od międzynarodowego lotniska Tenerife Sur. Do popularnej, szerokiej i piaszczystej plaży Playa de las Vistas jest około dwóch kilometrów. Plaża jest publiczna, a leżaki oraz ręczniki są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje 167 pokoi zlokalizowanych w ośmiopiętrowym budynku głównym. Do wyboru są pokoje typu Standard Double/Twin, Double Superior, Double Sea View oraz Suites i Deluxe Suites. W każdym pokoju znajduje się klimatyzacja, łazienka z suszarką, telewizor, minibar, zestaw do parzenia kawy lub herbaty, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa główna restauracja bufetowa Blue Bay z pokazami gotowania na żywo oraz restauracja á la carte i snack bar Naturalia zlokalizowany na tarasie przy ogrodzie. Do dyspozycji gości jest również bar przy basenie Cactus Bar. Dostępne opcje wyżywienia obejmują śniadania oraz śniadania z obiadokolacją."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zewnętrzny podgrzewany zimą oraz zewnętrzne jacuzzi. Hotel nie posiada zjeżdżalni ani aquaparku. Na terenie obiektu znajduje się centrum wellness Despacio Beauty Centre z sauną i łaźnią turecką, siłownia, płatny minigolf oraz tarasy widokowe."
+  }
+ ],
+ "pros": [
+  "Kameralna, butikowa atmosfera",
+  "Miła i sprawna obsługa",
+  "Smaczne jedzenie",
+  "Dobra lokalizacja blisko morza i portu"
+ ],
+ "cons": [
+  "Mniejszy metraż standardowych pokoi",
+  "Powtarzalność dań bufetowych przy dłuższych pobytach",
+  "Plaża oddalona o około 2 kilometry",
+  "Dodatkowo płatne leżaki i ręczniki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Do popularnej piaszczystej plaży Playa de las Vistas jest około 2 km."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od najbliższego międzynarodowego lotniska Tenerife Sur wynosi około 16 do 17 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest obiektem typu Adults Only i jest przeznaczony wyłącznie dla osób powyżej 18 roku życia."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida Juan Carlos I, 28, 38650 Los Cristianos, Santa Cruz de Tenerife",
+ "adultsOnly": true,
+ "airportKm": 16.5,
+ "airportName": "Tenerife Sur",
+ "amenities": [
+  "basen zewnętrzny",
+  "jacuzzi",
+  "centrum wellness",
+  "siłownia",
+  "Wi-Fi",
+  "taras widokowy",
+  "minigolf"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Los Cristianos",
+ "bars": 1,
+ "beachDistanceM": 2000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1968,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2013,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard Double/Twin",
+  "Double Superior",
+  "Double Sea View",
+  "Suites/Deluxe Suites"
+ ],
+ "rooms": 167,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.0491912,
+  "lon": -16.7128464,
+  "src": "osm"
+ },
+ "sources": [
+  "h10hotels.com",
+  "mapcarta.com",
+  "google.com",
+  "hotel.info",
+  "holidaygems.co.uk",
+  "onthebeach.co.uk",
+  "businesstravelnews.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-31"
+}

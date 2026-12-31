@@ -1,0 +1,117 @@
+{
+ "id": "x:hiszpania:pontiana hotel thalasso",
+ "slug": "pontiana-hotel-thalasso",
+ "name": "Pontiana Hotel Thalasso",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Azahar"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-del-azahar/oropesa-del-mar/pontiana-hotel-thalasso/78527c644de4540469895.jpg",
+ "city": "Oropesa del Mar",
+ "intro": [
+  "Pontiana Hotel Thalasso to pięciogwiazdkowy obiekt położony w miejscowości Oropesa del Mar we Wspólnocie Autonomicznej Walencji, na słonecznym wybrzeżu Costa del Azahar. Hotel usytuowany jest w kompleksie turystycznym Marina d'Or, bezpośrednio przy plaży Les Amplaries, co zapewnia łatwy dostęp do nadmorskich atrakcji.",
+  "Obiektywnie rzecz biorąc, hotel charakteryzuje się rozbudowaną strefą odnowy biologicznej i thalassoterapii, stanowiąc odpowiedni wybór dla par oraz osób poszukujących relaksu i wellness. Ze względu na położenie w dużym kompleksie turystycznym, obiekt oferuje również udogodnienia dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy adresie Carrer l'Antina 3 w Oropesa del Mar, w dzielnicy Marina d'Or. Odległość do publicznej, piaszczystej plaży Les Amplaries wynosi około 100-200 metrów, co pozwala na dotarcie do morza w kilka minut spacerem. Leżaki i ręczniki na plaży są dostępne za dodatkową opłatą lub w zależności od konkretnej oferty biura podróży. Odległość do ścisłego centrum Oropesa del Mar wynosi kilka kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje łącznie 187 pokoi rozmieszczonymi w budynku będącym częścią większego kompleksu turystycznego. Do wyboru gości są pokoje dwuosobowe oraz przestronne suity z prywatnym tarasem i widokiem na morze. Każdy pokój wyposażony jest w klimatyzację, ogrzewanie, telewizor, minibar, biurko oraz prywatną łazienkę z suszarką do włosów i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Zaplecze gastronomiczne obiektu obejmuje restaurację serwującą posiłki oparte na zdrowym odżywianiu i kuchni śródziemnomorskiej oraz lokalne bary. Goście mogą korzystać z różnych wariantów wyżywienia, takich jak śniadania, obiadokolacje w formule HB oraz opcje all inclusive, w zależności od wybranej i opłaconej rezerwacji."
+  },
+  {
+   "title": "Baseny i strefa wellness",
+   "text": "Do dyspozycji gości oddano zewnętrzną strefę basenową i thalasso o nazwie Pontiana Mar oraz kryte centrum thalassoterapii Pontiana Club z bazą wód morskich i zabiegami. Na terenie obiektu działa również siłownia oferująca zajęcia jogi. Goście mają ponadto bliski dostęp do lokalnych atrakcji wodnych całego kompleksu, takich jak pobliski park wodny Parque Acuatico Polinesia."
+  }
+ ],
+ "pros": [
+  "Nowoczesne centrum thalassoterapii i bogata oferta spa",
+  "Bliska odległość do piaszczystej plaży Les Amplaries",
+  "Pokoje z prywatnymi tarasami i widokiem na morze",
+  "Szeroki wybór zabiegów wodnych i opcji wellness"
+ ],
+ "cons": [
+  "Zatłoczenie okolicy w szczycie sezonu turystycznego",
+  "Dodatkowe opłaty za wybrane usługi, takie jak parking czy wybrane strefy",
+  "Leżaki i ręczniki na plaży płatne dodatkowo w standardowych opcjach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża Les Amplaries znajduje się około 100-200 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i czas dojazdu?",
+   "a": "Najbliższym portem lotniczym jest port Castellón-Costa Azahar (CDT), oddalony o około 33 minuty jazdy samochodem."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Hotel posiada własne baseny i strefy thalasso, a w pobliżu znajduje się park wodny Parque Acuatico Polinesia należący do kompleksu."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci i rodzin?",
+   "a": "Tak, hotel jest polecany rodzinom z dziećmi ze względu na udogodnienia całego kompleksu turystycznego oraz bliskość atrakcji wodnych."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, na terenie obiektu zapewniono dostęp do sieci Wi-Fi."
+  }
+ ],
+ "address": "Carrer l'Antina 3, 12594 Oropesa del Mar, Castellón, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Port lotniczy Castellón-Costa Azahar (CDT)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa i thalassoterapia",
+  "Siłownia",
+  "Zewnętrzna strefa basenowa",
+  "Klub nocny",
+  "Restauracja"
+ ],
+ "animations": null,
+ "aquapark": true,
+ "area": "Marina d'Or",
+ "bars": null,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "osoby szukające relaksu i wellness",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "suity z prywatnym tarasem i widokiem na morze"
+ ],
+ "rooms": 187,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "pontiana.com",
+  "expedia.co.uk",
+  "hotels.com",
+  "costaazaharhoteles.com",
+  "magicworldresort.com",
+  "easyjet.com"
+ ],
+ "updated": "2026-12-31"
+}

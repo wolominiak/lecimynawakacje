@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:lomo blanco",
+ "slug": "lomo-blanco",
+ "name": "Lomo Blanco",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Lanzarote",
+  "Puerto del Carmen"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/lanzarote/puerto-del-carmen/lomo-blanco-pl/7e44090fa8a56b32f8912.jpg",
+ "city": "Puerto del Carmen",
+ "intro": [
+  "Hotel Lomo Blanco leży w miejscowości Puerto del Carmen na Lanzarote w Hiszpanii, w centralnej dzielnicy w pobliżu Starego Miasta. Obiekt ma charakter niskiego kompleksu apartamentowego w stylu kanaryjskim, który składa się z kilku budynków otaczających dziedziniec z basenami.",
+  "Obiekt jest polecany dla par oraz budżetowych rodzin z dziećmi, które szukają spokojnego wypoczynku w formule z własnym wyżywieniem. Hotel przyjmuje rodziny z dziećmi i nie jest obiektem typu adults only."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 700 metrów od portu i Starego Miasta, blisko głównej strefy handlowo-usługowej. Odległość od publicznej, piaszczystej plaży wynosi około 200-300 metrów, a dojście zajmuje 5-10 minut i prowadzi przez teren ze wzniesieniem. Na plaży leżaki i parasole są dostępne za dodatkową opłatą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są apartamenty z jedną lub dwiema sypialniami. Każdy pokój posiada sypialnię, salon z rozkładaną sofą, łazienkę oraz aneks kuchenny wyposażony w lodówkę, kuchenkę mikrofalową, czajnik i przybory. Standardowe wyposażenie obejmuje także telewizor satelitarny oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 lub 3 odkryte baseny zewnętrzne, które zazwyczaj nie są podgrzewane. Hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji gości jest sala fitness, pokój gier z bilardem i tenisem stołowym oraz możliwość skorzystania z masażu."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie kompleksu działa restauracja bufetowa oraz bar przy basenie i kawiarnia. Goście mogą korzystać z opcji bez wyżywienia, ze śniadaniami, obiadokolacjami lub wybranymi pakietami. Wi-Fi jest dostępne w pomieszczeniach ogólnodostępnych i pokojach, często za dodatkową opłatą."
+  }
+ ],
+ "pros": [
+  "Centralna lokalizacja blisko plaży i Starego Miasta",
+  "Przestronne i czyste apartamenty z aneksem kuchennym",
+  "Przyjemne otoczenie ogrodowe i niska zabudowa",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu oznaczające strome podejście z plaży",
+  "Brak bezpłatnego Wi-Fi w pokojach we wszystkich ofertach",
+  "Brak klimatyzacji w części starszych apartamentów",
+  "Zajmowanie leżaków przy basenie wczesnym rankiem"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Odległość od plaży wynosi około 200-300 metrów, czyli około 5-10 minut spacerem po terenie ze wzniesieniem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Lanzarote w Arrecife jest oddalony o około 10-13 km, a dojazd zajmuje około 15-20 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku, oferuje natomiast odkryte baseny zewnętrzne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla najmłodszych brodzik oraz mały plac zabaw."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Wi-Fi jest dostępne w pomieszczeniach ogólnodostępnych oraz w pokojach, jednak często wiąże się to z dodatkową opłatą."
+  }
+ ],
+ "address": "Calle Guadarfia 1, 35510 Puerto del Carmen, Lanzarote",
+ "adultsOnly": false,
+ "airportKm": 11.5,
+ "airportName": "Port lotniczy Lanzarote (Arrecife)",
+ "amenities": [
+  "Baseny odkryte",
+  "Restauracja",
+  "Bar przy basenie",
+  "Sala fitness",
+  "Pokój gier",
+  "Masaż",
+  "Plac zabaw dla dzieci",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto / dzielnica centralna",
+ "bars": 1,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 0.7,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "turystów budżetowych"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1986,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartamenty z jedną sypialnią (1 Bedroom Apartments) z sypialnią, salonem z sofą, łazienką i aneksem kuchennym",
+  "Apartamenty z dwiema sypialniami (2 Bedroom Apartments) z sypialniami, salonem, łazienką i aneksem kuchennym"
+ ],
+ "rooms": 132,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.9236267,
+  "lon": -13.6645911,
+  "src": "osm"
+ },
+ "sources": [
+  "hghoteles.com",
+  "tui.co.uk",
+  "trip.com",
+  "oyster.com",
+  "lanzarote-resorts.com",
+  "priceline.com",
+  "onthebeach.co.uk",
+  "guestreservations.com"
+ ],
+ "updated": "2026-12-31"
+}

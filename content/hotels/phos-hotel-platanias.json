@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:phos hotel platanias",
+ "slug": "phos-hotel-platanias",
+ "name": "Phos Hotel Platanias",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Agia Marina"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/agia-marina/phos-hotel-platanias/71643_imageconverter1.jpg",
+ "city": "Agia Marina / Platanias",
+ "intro": [
+  "Phos Hotel Platanias to kameralny obiekt o charakterze boutique, położony w miejscowości Agia Marina w regionie Chania na Kretie. Hotel znajduje się przy dawnej drodze krajowej, oferując elegancki design oraz spokojną atmosferę dla swoich gości.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych (Adults Only). To idealne miejsce na wypoczynek dla par oraz wszystkich, którzy szukają relaksu z dala od głośnych kurortów, ceniąc sobie nowoczesne warunki i kameralne otoczenie."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w regionie Chania, około 9-10 km od samego miasta Chania. Najbliższe lotnisko znajduje się w Chanii w odległości około 24-25 km. Obiekt oddalony jest o około 150-200 metrów od publicznej, piaszczystej plaży Agia Marina Beach, do której można dojść w 1-2 minuty. Plaża nie jest prywatna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się m.in. suity typu Junior Suite, Junior Suite Swim-Up, Deluxe Junior Suite Swim-Up oraz dwupoziomowe suity typu Maisonette. Wszystkie pokoje wyposażone są w klimatyzację, telewizor z płaskim ekranem, zestaw do parzenia kawy i herbaty oraz nowoczesne lub marmurowe łazienki. Pokoje posiadają także balkony lub werandy, a wybrane opcje oferują bezpośrednie wyjście do wspólnego basenu."
+  },
+  {
+   "title": "Baseny i relaks",
+   "text": "Do dyspozycji gości jest sezonowy odkryty basen główny oraz baseny typu shared pool i swim-up przypisane do wybranych suiti. W standardowej ofercie brak jest basenów krytych czy podgrzewanych. Na terenie obiektu działa również strefa relaksu i wellness."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt oferuje pobyty zazwyczaj ze śniadaniami. Na miejscu do dyspozycji gości jest restauracja oraz bar serwujące napoje i posiłki."
+  }
+ ],
+ "pros": [
+  "Kameralna atmosfera boutique",
+  "Hotel tylko dla dorosłych (Adults Only)",
+  "Nowoczesny i elegancki design",
+  "Bliskość piaszczystej plaży",
+  "Pokoje typu swim-up z bezpośrednim dostępem do basenu"
+ ],
+ "cons": [
+  "Bliskość ruchliwej drogi głównej przy wejściu",
+  "Plaża jest publiczna i leżaki są płatne",
+  "Brak basenów podgrzewanych",
+  "Ograniczona oferta wyżywienia zazwyczaj tylko do śniadań"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się około 150-200 metrów od hotelu, co zajmuje około 1-2 minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższy port lotniczy w Chanii jest oddalony o około 24-25 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, Phos Hotel Platanias to obiekt typu Adults Only, przeznaczony wyłącznie dla dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne dla gości."
+  },
+  {
+   "q": "Czy plaża przy hotelu jest prywatna?",
+   "a": "Nie, plaża jest publiczna, a serwis plażowy w postaci leżaków i parasoli jest płatny."
+  }
+ ],
+ "address": "PEO Kissamou Chanion, Agia Marina, 73014",
+ "adultsOnly": true,
+ "airportKm": 24.5,
+ "airportName": "Lotnisko w Chanii",
+ "amenities": [
+  "Wi-Fi",
+  "Strefa wellness",
+  "Parking",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Agia Marina / Platanias",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "spokojny wypoczynek"
+ ],
+ "gym": null,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite",
+  "Junior Suite Swim-Up",
+  "Deluxe Junior Suite Swim-Up",
+  "Maisonette"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "agoda.com",
+  "phoshotelplatanias.com",
+  "booking.com",
+  "trivago.com",
+  "tripmasters.com",
+  "hotels.com",
+  "expedia.ca",
+  "expedia-aarp.com"
+ ],
+ "updated": "2026-12-31"
+}

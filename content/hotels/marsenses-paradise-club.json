@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:marsenses paradise club",
+ "slug": "marsenses-paradise-club",
+ "name": "Marsenses Paradise Club",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Minorka"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/menorca/cala-n-bosch/marsenses-paradise-club/3709/b0569341481c45adfcde2e2af05c3315_1-244.jpg",
+ "city": "Cala'n Bosch",
+ "intro": [
+  "Marsenses Paradise Club to obiekt typu aparthotel zlokalizowany w miejscowości Cala'n Bosch na Minorce, w hiszpańskim regionie Balearów. Kompleks składa się z niskich budynków otoczonych ogrodami i znajduje się w bliskiej odległości od mariny oraz plaży.",
+  "Hotel ma profil rodzinny i jest polecany przede wszystkim dla rodzin z dziećmi oraz par poszukujących spokojnego wypoczynku w pobliżu lokalnej infrastruktury kurortu i portu jachtowego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 300-400 metrów od publicznej, piaszczystej plaży z łagodnym wejściem do wody. Odległość do najbliższego lotniska na Minorcie wynosi około 55 km, natomiast centrum miejscowości z pasażem handlowym i portem jachtowym znajduje się zaledwie 100 metrów od obiektu. Do historycznego miasteczka Ciutadella jest stąd około 11 km. Leżaki i parasole na plaży są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe, apartamenty z jedną sypialnią oraz suity. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem i suszarką, telewizor, telefon, sejf oraz balkon lub taras. Apartamenty posiadają dodatkowo aneks kuchenny lub część wypoczynkową z lodówką oraz zestawem do parzenia kawy i herbaty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 odkryte baseny ze strefą solarium oraz brodziki dla dzieci. Dla najmłodszych przygotowano wodny plac zabaw i mini aquapark ze zjeżdżalniami. Aktywni goście mogą skorzystać z siłowni, kortu tenisowego, tenisa stołowego oraz bilarda, a na terenie całego hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przystosowany do wypoczynku z dziećmi, oferując dla nich brodziki oraz wodny plac zabaw typu splash zone ze zjeżdżalniami. W ofercie znajduje się również mini klub oraz bogaty program animacyjny dedykowany najmłodszym gościom."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja blisko plaży i mariny",
+  "Bogate zaplecze wodne i animacyjne dla dzieci",
+  "Bezpłatne Wi-Fi na terenie hotelu"
+ ],
+ "cons": [
+  "Wystrój niektórych części bywa starszego typu i wymaga odświeżenia",
+  "Leżaki i parasole na plaży są płatne",
+  "Zgłaszane uwagi do dokładności serwisu sprzątającego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się w odległości około 300-400 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Minorcie wynosi około 55 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Hotel dysponuje wodnym placem zabaw typu splash zone ze zjeżdżalniami i atrakcjami dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel ma profil rodzinny, oferuje brodziki, wodny plac zabaw, mini klub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Carrer Circumval·lació 313, 07769 Cala'n Bosc, Baleary, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 55,
+ "airportName": "Lotnisko Minorca",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "kort tenisowy",
+  "tenis stołowy",
+  "bilard",
+  "solarium"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Cala en Bosc",
+ "bars": null,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysta",
+ "centerKm": 0.1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe",
+  "apartamenty z jedną sypialnią",
+  "suity"
+ ],
+ "rooms": null,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 39.930612,
+  "lon": 3.833189,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "marsenses.com",
+  "thomascook.com",
+  "booking.com",
+  "tripvoya.com",
+  "guestreservations.com",
+  "youtube.com",
+  "britishairways.com"
+ ],
+ "updated": "2026-12-31"
+}

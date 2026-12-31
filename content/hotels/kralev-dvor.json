@@ -1,0 +1,125 @@
+{
+ "id": 22755,
+ "slug": "kralev-dvor",
+ "name": "Kralev Dvor",
+ "country": "bulgaria",
+ "place": [
+  "Bułgaria",
+  "Błagojewgrad",
+  "Bańsko"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/kralev-dvor-obiekt-162304-570-428.jpg",
+ "city": "Bańsko",
+ "intro": [
+  "Hotel Kralev Dvor to kameralny, tradycyjny obiekt rodzinny położony w Bułgarii, w miejscowości Bańsko w obwódzie błagojewgradzkim. Znajduje się u stóp gór Piryn pod adresem ul. Terzi Nikola 3, co czyni go dobrą bazą wypadową w te rejony.",
+  "Obiekt jest nastawiony głównie na turystykę narciarską i górską. Jest polecany dla par, narciarzy oraz miłośników górskich wędrówek, a także przyjmuje rodziny z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w odległości około 600 metrów od ścisłego centrum Bańska oraz około 850 metrów od stacji wyciągu gondolowego. Najbliższe międzynarodowe lotnisko w Sofii oddalone jest o około 3 godziny jazdy samochodem. Jako obiekt górski, hotel nie posiada dostępu do plaży."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Obiekt dysponuje 15 pokojami, w tym pokojami dwuosobowymi oraz dwupoziomowymi apartamentami typu maisonette. Standardowe wyposażenie obejmuje telewizor z kanałami kablowymi, sejf, bezpłatne Wi-Fi, łazienkę z prysznicem, biurko, płatny minibar oraz balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i bułgarskiej oraz bar w lobby. Dostępne opcje wyżywienia to zazwyczaj śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "W obiekcie dostępna jest sauna oraz oferta masaży. Hotel nie posiada basenów, aquaparku, siłowni, animacji ani mini klubu. W sezonie zimowym dla gości przygotowany jest narciarski schowek na sprzęt."
+  }
+ ],
+ "pros": [
+  "Bardzo miła i gościnna obsługa prowadzona przez rodzinę",
+  "Czystość na terenie całego obiektu",
+  "Dobra domowa kuchnia w restauracji",
+  "Dogodna, cicha lokalizacja blisko centrum i wyciągu"
+ ],
+ "cons": [
+  "Skromne, podstawowe wyposażenie pokoi",
+  "Ograniczona infrastruktura rekreacyjna bez basenów i siłowni",
+  "Brak dostępu do plaży jako obiekt górski"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel Kralev Dvor to obiekt górski położony u stóp gór Piryn i nie ma dostępu do plaży."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko znajduje się w Sofii i jest oddalone o około 3 godziny jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub baseny?",
+   "a": "Nie, hotel nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, choć nie posiada dedykowanego mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "ul. Terzi Nikola 3, 2770 Bańsko",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Lotnisko Sofia",
+ "amenities": [
+  "Wi-Fi",
+  "Sauna",
+  "Masaże",
+  "Narciarski schowek na sprzęt",
+  "Restauracja",
+  "Bar w lobby"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Góry Piryn",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pary",
+  "miłośnicy górskich wędrówek",
+  "narciarze",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2006,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double) z telewizorem, sejfem, Wi-Fi, łazienką, biurkiem, minibarem i balkonem",
+  "Apartamenty dwupoziomowe (Maisonette) z pełnym standardowym wyposażeniem"
+ ],
+ "rooms": 15,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.8249197,
+  "lon": 23.4784733,
+  "src": "osm"
+ },
+ "sources": [
+  "admiral.travel",
+  "bookingaround.com",
+  "hotel-kralevdvor.com",
+  "visit.guide",
+  "expedia.co.uk",
+  "skiandsnowholidays.com",
+  "agoda.com",
+  "pelago.com"
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,129 @@
+{
+ "id": 17245,
+ "slug": "romance-marmaris",
+ "name": "Romance (Marmaris)",
+ "country": "turcja",
+ "place": [
+  "Turcja",
+  "Wybrzeże Egejskie",
+  "Marmaris"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/romance-marmaris-budynek-glowny-obiekt-1616410751-570-428.jpg",
+ "city": "Marmaris",
+ "intro": [
+  "Hotel Romance położony jest w miejscowości Marmaris na Wybrzeżu Egejskim w Turcji, bezpośrednio przy nadmorskiej promenadzie i plaży w dzielnicy Siteler. Ten kameralny, miejski obiekt oferuje około 63 pokoje w budynku głównym i stanowi dobrą bazę wypadową do zwiedzania okolicy.",
+  "Obiekt jest polecany głównie dla par oraz osób, które szukają wypoczynku blisko miejskiej infrastruktury, sklepów i restauracji. Hotel nie jest przeznaczony wyłącznie dla dorosłych i zapewnia podstawowe udogodnienia potrzebne do urlopu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy piaszczysto-żwirowej, wydzielonej części prywatnej plaży miejskiej. Goście mają do dyspozycji bezpłatne leżaki i parasole. Obiekt leży około 2 km od ścisłego centrum Marmaris oraz 95-98 km od lotniska w Dalamanie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Standard oraz Deluxe, z których część oferuje widok na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD, łazienkę z prysznicem i suszarką do włosów, sejf, minibar oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna oraz restauracje à la carte, takie jak Bianco Restaurant. Do dyspozycji gości są również bary, w tym bar przy basenie oraz bar na plaży. Dostępne są różne opcje wyżywienia, w tym All Inclusive lub śniadania i kolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny oraz brodzik dla dzieci. Na terenie obiektu nie ma dużego aquaparku, ale w pobliżu znajdują się zewnętrzne parki wodne Atlantis i Aqua Dream. Hotel oferuje także skromny program rekreacyjny."
+  },
+  {
+   "title": "Spa i sport",
+   "text": "Miłośnicy aktywnego wypoczynku mogą skorzystać z siłowni i sali fitness. Dla poszukujących relaksu przygotowano strefę spa, która obejmuje saunę, łaźnię turecką oraz gabinet masażu."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy plaży i promenadzie",
+  "Bliskość sklepów, restauracji i centrum Marmaris",
+  "Ładne widoki na morze z wybranych pokoi",
+  "Bezpłatne Wi-Fi oraz serwis plażowy"
+ ],
+ "cons": [
+  "Starszy standard i widoczne zużycie materiałów",
+  "Hotel wymaga remontu",
+  "Możliwy hałas z okolicy",
+  "Ograniczone udogodnienia na terenie obiektu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Dalaman wynosi około 95-98 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Na terenie hotelu nie ma aquaparku, ale w pobliżu działają zewnętrzne parki wodne Atlantis i Aqua Dream."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu adults only i przyjmuje rodzin z dziećmi, posiadając dla nich m.in. brodzik."
+  }
+ ],
+ "address": "Siteler, 209. Sk. No:16 (Uzunyali 242 Sokak), 48700 Marmaris/Muğla, Turcja",
+ "adultsOnly": false,
+ "airportKm": 96.5,
+ "airportName": "Dalaman",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Strefa spa",
+  "Siłownia",
+  "Restauracja à la carte",
+  "Bar przy basenie",
+  "Plaża prywatna"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Siteler",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Deluxe"
+ ],
+ "rooms": 63,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.004276,
+  "lon": 28.9799045,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "hrs.com",
+  "kayak.com",
+  "mapcarta.com",
+  "travelyalla.com",
+  "expedia.com",
+  "trivago.com",
+  "google.com.gh"
+ ],
+ "updated": "2026-12-31"
+}

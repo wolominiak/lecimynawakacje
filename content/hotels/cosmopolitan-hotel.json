@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:cosmopolitan hotel",
+ "slug": "cosmopolitan-hotel",
+ "name": "Cosmopolitan Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Paralia Katerinis"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/paralia-katerinis/cosmopolitan-hotel/8ac99f58e1f97d6de6454.jpg",
+ "city": "Paralia Katerinis",
+ "intro": [
+  "Cosmopolitan Hotel to nowoczesny obiekt zlokalizowany w regionie Pieria w Grecji, w okolicy Kallithea Beach na Riwierze Olimpijskiej. Hotel wyróżnia się eleganckim designem i oferuje spokojną atmosferę sprzyjającą wypoczynkowi.",
+  "Obiekt jest polecany przede wszystkim dla par oraz osób, które chcą połączyć plażowanie ze zwiedzaniem okolicy, takiej jak Góra Olimp czy starożytne Dion. Hotel nie jest przeznaczony wyłącznie dla dorosłych, jednak nie posiada rozbudowanej infrastruktury dla dzieci."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 150-200 metrów od szerokiej, piaszczystej plaży publicznej. Plaża nie jest własnością hotelu, a leżaki oraz parasole są płatne dodatkowo, zazwyczaj u zewnętrznych operatorów barowych. Odległość do centrum Paralia Katerinis wynosi około 1 kilometra."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje typu Double, Twin oraz Superior. Każdy z nich wyposażony jest w klimatyzację, telewizor LCD z kanałami satelitarnymi, minilodówkę, sejf, bezpłatne Wi-Fi oraz balkon. Łazienki posiadają prysznic z hydromasażem lub wannę."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna i gourmet, która serwuje dania kuchni lokalnej oraz międzynarodowej ze szczególnym uwzględnieniem specjalności rybnych. Do dyspozycji gości jest również bar przy basenie. W ofercie dominuje wyżywienie w formule ze śniadaniami lub śniadaniami i obiadokolacjami, bez klasycznej opcji All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu oraz krytego basenu znajdującego się w strefie spa. Hotel nie posiada zjeżdżalni ani aquaparku. Do dyspozycji jest także siłownia oraz strefa spa oferująca saunę, masaże i zabiegi kosmetyczne."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design i wysoka czystość",
+  "Bliskość piaszczystej plaży",
+  "Smaczne posiłki i miła obsługa",
+  "Bezpłatne Wi-Fi na terenie całego obiektu",
+  "Dostęp do strefy spa i siłowni"
+ ],
+ "cons": [
+  "Brak prywatnej plaży hotelowej",
+  "Płatne leżaki i parasole nad morzem",
+  "Brak klasycznej formuły All Inclusive",
+  "Ograniczona infrastruktura dla małych dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe lotnisko to port lotniczy w Salonikach (SKG), oddalony o około 42 km w linii prostej (około 94 km drogą lądową)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani animacji dla dzieci, dlatego jest polecany głównie dla par i dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu, w tym w pokojach."
+  }
+ ],
+ "address": "Akti Kallitheas, Paralia Katerinis, 601 00 Pieria",
+ "adultsOnly": false,
+ "airportKm": 94,
+ "airportName": "Międzynarodowy port lotniczy w Salonikach (SKG)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Strefa spa",
+  "Siłownia",
+  "Restauracja",
+  "Bar przy basenie",
+  "Bezpłatne Wi-Fi",
+  "Sejf w pokoju",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Akti Kallitheas",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double - pokój dwuosobowy z klimatyzacją, TV, minilodówką, sejfem, Wi-Fi, łazienką i balkonem",
+  "Twin - pokój z dwoma łóżkami, klimatyzacją, TV, minilodówką, sejfem, Wi-Fi, łazienką i balkonem",
+  "Superior - ulepszony pokój z klimatyzacją, TV, minilodówką, sejfem, Wi-Fi, łazienką i balkonem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.9124248,
+  "lon": 27.2779746,
+  "src": "osm"
+ },
+ "sources": [
+  "booking.com",
+  "reserve-online.net",
+  "grhotels.gr",
+  "mapcarta.com",
+  "kayak.com",
+  "trip.com",
+  "trivago.com",
+  "hotelbrain.com"
+ ],
+ "updated": "2026-12-31"
+}

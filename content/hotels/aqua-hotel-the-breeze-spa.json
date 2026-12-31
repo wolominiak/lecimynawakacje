@@ -1,0 +1,115 @@
+{
+ "id": "x:hiszpania:aqua hotel the breeze and spa",
+ "slug": "aqua-hotel-the-breeze-spa",
+ "name": "Aqua Hotel The Breeze & Spa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Santa Susanna"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/stsusanna/aqua-hotel-the-breeze-a-spa/b2_aesbcb5hjw_1639830.jpg",
+ "city": "Santa Susanna",
+ "intro": [
+  "Aqua Hotel The Breeze & Spa to nowoczesny obiekt typu all-suite położony w miejscowości Santa Susanna na hiszpańskim wybrzeżu Costa Brava. Hotel wyróżnia się spokojną atmosferą i eleganckim charakterem, stanowiąc doskonały wybór na urlop we dwoje.",
+  "Obiekt został zaprojektowany z myślą o osobach szukających wypoczynku bez dzieci. Oferuje wysoki standard obsługi, komfortowe zaplecze rekreacyjne oraz dogodną lokalizację niedaleko piaszczystej plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Santa Susanna na Costa Brava, około 150 metrów od publicznej piaszczystej plaży, do której można dojść w 5 do 10 minut spacerem. Leżaki na plaży są dostępne za dodatkową opłatą. Odległość od lotniska w Gironie wynosi około 35-40 km, natomiast od portu lotniczego w Barcelonie dzieli obiekt około 75-80 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji nowoczesne apartamenty i suity, takie jak Junior Suite Premium z widokiem na basen lub okolicę. Każdy pokój wyposażony jest w klimatyzację, prywatny balkon, łazienkę z prysznicem, telewizor satelitarny, sejf, minibar, czajnik elektryczny oraz bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa główna restauracja bufetowa „El Mercat”, serwująca dania kuchni międzynarodowej i śródziemnomorskiej z pokazami kulinarnymi live cooking. Dostępny jest także bar przy basenie „Tiki Bar”. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane napoje bezalkoholowe i alkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest odkryty basen zewnętrzny otoczony strefą relaksu z leżakami. W obiekcie funkcjonuje również strefa Moon Wellness & Spa oferująca masaże, zabiegi i jacuzzi za dodatkową opłatą, a także strefa fitness. Hotel zapewnia dzienne i wieczorne animacje oraz muzykę na żywo."
+  }
+ ],
+ "pros": [
+  "Nowoczesne i przestronne pokoje",
+  "Spokojna atmosfera bez dzieci",
+  "Bliskość piaszczystej plaży",
+  "Smaczne posiłki i dobra obsługa"
+ ],
+ "cons": [
+  "Ograniczona różnorodność potraw przy dłuższych pobytach",
+  "Płatne leżaki na plaży",
+  "Dodatkowe opłaty za strefę spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150 metrów od hotelu, co zajmuje około 5 do 10 minut spacerem."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe to lotnisko Girona-Costa Brava oddalone o ok. 35-40 km, a lotnisko Barcelona-El Prat znajduje się w odległości ok. 75-80 km."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony dla dzieci?",
+   "a": "Nie, Aqua Hotel The Breeze & Spa to obiekt stricte dla dorosłych (Adults Only, 18+), bez udogodnień i animacji dla dzieci."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu oraz w pokojach."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, do dyspozycji gości jest odkryty basen zewnętrzny."
+  }
+ ],
+ "address": "Torrentó de Can Gelat, s/n, 08398 Santa Susanna, Barcelona, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 38,
+ "airportName": "Girona-Costa Brava",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa",
+  "Siłownia",
+  "Restauracja",
+  "Bar",
+  "Wypożyczalnia rowerów"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava / Costa Barcelona-Maresme",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "dla par",
+  "dorosłych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Junior Suite Premium z widokiem na basen lub okolicę",
+  "Nowoczesne apartamenty i suity"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.6385,
+  "lon": 2.723,
+  "src": "web"
+ },
+ "sources": [],
+ "updated": "2026-12-31"
+}

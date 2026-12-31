@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:astoria park",
+ "slug": "astoria-park",
+ "name": "Astoria Park",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Lloret de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/lloret-de-mar/astoria-park/1814/ab91f1f9ee976d36be1027693df344ca_p1000144-244.jpg",
+ "city": "Lloret de Mar",
+ "intro": [
+  "Astoria Park to czterogwiazdkowy hotel położony w centralnej części Lloret de Mar na wybrzeżu Costa Brava w Hiszpanii. Obiekt mieści się w nowoczesnym budynku i charakteryzuje się dogodną lokalizacją blisko miejskich atrakcji, sklepów oraz plaży.",
+  "Hotel ze względu na swój profil i kameralne udogodnienia jest polecany przede wszystkim dla par, grup znajomych oraz osób dorosłych szukających bliskości nocnego życia i rozrywki, a także dobrej bazy wypadowej do zwiedzania regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum Lloret de Mar przy ulicy Carrer d'Hipòlit Làzaro, niedaleko placu Plaça Pere Torrent. Odległość do publicznej, piaszczystej plaży miejskiej wynosi około 200 do 400 metrów, co pozwala na dotarcie do niej w ciągu 2 do 5 minut spacerem. Leżaki i parasole na plaży są płatne, a ręczniki plażowe trzeba zabrać ze sobą."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jednoosobowe, dwuosobowe, trzyosobowe oraz czteroosobowe i suity, z których część posiada hydromasaż lub dostęp do spa. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem lub wanną, suszarkę do włosów, telewizor satelitarny, telefon, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden odkryty basen zlokalizowany na dachu budynku, który bywa podgrzewany w zależności od pogody. Na dachu znajduje się również strefa wellness z sauną, łaźnią turecką oraz jacuzzi, gdzie można skorzystać z płatnych masaży. Obiekt nie posiada krytego basenu ani aquaparku."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Gastronomia opiera się na restauracji głównej serwującej posiłki w formie bufetu oraz na barze w lobby. W ofercie dostępne są śniadania, śniadania z obiadokolacją oraz pełne wyżywienie, przy czym hotel nie oferuje klasycznego, rozbudowanego pakietu All Inclusive znanego z dużych resortów."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja w centrum miasta",
+  "Bliska odległość od piaszczystej plaży",
+  "Basen i strefa spa z jacuzzi na dachu",
+  "Smaczne posiłki w formie bufetu"
+ ],
+ "cons": [
+  "Hałas z ulicy w centralnej lokalizacji",
+  "Brak rozbudowanych udogodnień dla dzieci",
+  "Brak tradycyjnej formuły All Inclusive",
+  "Brak dużego terenu zielonego wokół budynku"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200 do 400 metrów od hotelu, co zajmuje około 2 do 5 minut spacerem."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe jest lotnisko w Gironie oddalone o około 30 do 35 km, natomiast port lotniczy w Barcelonie znajduje się około 90 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Na gości czeka jeden basen na dachu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel jest nastawiony głównie na dorosłych i pary, a udogodnienia oraz animacje dla dzieci są mocno ograniczone."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "Carrer d'Hipòlit Làzaro, 18, 17310 Lloret de Mar, Girona",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Girona (GRO)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen na dachu",
+  "Jacuzzi",
+  "Sauna",
+  "Łaźnia turecka",
+  "Windy",
+  "Sejf w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "centrum",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "dorośli"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe (Twin/Double)",
+  "pokoje trzyosobowe",
+  "pokoje czteroosobowe i suity"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7004724,
+  "lon": 2.8438795,
+  "src": "osm"
+ },
+ "sources": [
+  "catalunya.com",
+  "waze.com",
+  "planetofhotels.com",
+  "hotels.com",
+  "oyster.com",
+  "thomascook.com",
+  "agoda.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-31"
+}

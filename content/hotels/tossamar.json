@@ -1,0 +1,122 @@
+{
+ "id": "x:hiszpania:tossamar",
+ "slug": "tossamar",
+ "name": "Tossamar",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Brava",
+  "Tossa de Mar"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-brava/tossa-de-mar/tossamar/fd6d6190674cc6c787230314ce019c1f_102783628.jpg",
+ "city": "Tossa de Mar",
+ "intro": [
+  "Hotel Tossamar to obiekt o charakterze miejskim, zlokalizowany w miejscowości Tossa de Mar na hiszpańskiej Costa Brava. Znajduje się blisko centrum oraz w pobliżu piaszczystej plaży.",
+  "Obiekt jest polecany głównie dla par oraz osób, które szukają dogodnej bazy wypadowej do zwiedzania regionu. Hotel oferuje podstawowe zaplecze rekreacyjne oraz opcję wyżywienia All Inclusive."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 150-200 metrów od publicznej, piaszczystej plaży miejskiej Platja Gran, na której leżaki i parasole są płatne. Najbliższe lotnisko w Gironie oddalone jest o około 40 km, natomiast port lotniczy w Barcelonie znajduje się w odległości około 100 km. Obiekt położony jest kilka minut spacerem od centrum miejscowości."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe wyposażone w balkon lub taras, łazienkę, telewizor, klimatyzację oraz sejf. Należy pamiętać, że korzystanie z sejfu oraz internetu Wi-Fi w pokoju może wiązać się z dodatkową opłatą. Cały obiekt posiada około 51 pokoi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna oraz bar. W ofercie znajduje się opcja All Inclusive, która obejmuje posiłki serwowane w formie bufetu oraz wybrane lokalne napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznych basenów. Hotel nie posiada aquaparku, a oferta animacyjna i rekreacyjna ma podstawowy charakter i zależy od sezonu. W przestrzeniach ogólnodostępnych dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest dedykowany głównie dla par oraz osób szukających bazy wypadowej do zwiedzania Costa Brava. Hotel nie jest obiektem tylko dla dorosłych, jednak nie posiada specjalnych rozbudowanych udogodnień dla rodzin z dziećmi."
+  }
+ ],
+ "pros": [
+  "Dobra lokalizacja blisko plaży i centrum",
+  "Miła obsługa",
+  "Odświeżone przestrzenie ogólnodostępne po renowacji"
+ ],
+ "cons": [
+  "Skromniejszy wybór dań w bufecie",
+  "Mniejsze rozmiary basenów",
+  "Dodatkowe opłaty za sejf i Wi-Fi w pokoju"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 150-200 metrów od plaży miejskiej Platja Gran."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko w Gironie oddalone jest o około 40 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, oferuje natomiast baseny zewnętrzne."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  },
+  {
+   "q": "Dla kogo polecany jest ten hotel?",
+   "a": "Hotel polecany jest głównie dla par oraz osób szukających bazy wypadowej do zwiedzania."
+  }
+ ],
+ "address": "Carrer Enric Granados (Avinguda de sa Palma) 21, 26-28, 17320 Tossa de Mar, Girona",
+ "adultsOnly": false,
+ "airportKm": 40,
+ "airportName": "Girona-Costa Brava (GRO)",
+ "amenities": [
+  "Wi-Fi w miejscach publicznych",
+  "Restauracja",
+  "Bar",
+  "Basen zewnętrzny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Costa Brava",
+ "bars": 1,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z balkonem lub tarasem, łazienką, telewizorem, klimatyzacją oraz sejfem"
+ ],
+ "rooms": 51,
+ "spa": null,
+ "wifi": true,
+ "geo": {
+  "lat": 41.7224936,
+  "lon": 2.9318833,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapcarta.com",
+  "booking.com",
+  "hotels-in-catalonia.com",
+  "expedia.com",
+  "skyscanner.gg",
+  "reserving.com"
+ ],
+ "updated": "2026-12-31"
+}

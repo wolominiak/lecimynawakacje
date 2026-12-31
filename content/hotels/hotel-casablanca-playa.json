@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:hotel casablanca playa",
+ "slug": "hotel-casablanca-playa",
+ "name": "Hotel Casablanca Playa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Dorada",
+  "Salou"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-dorada/salou/hotel-casablanca-playa/f5097b10867985cde7843b59ed34a066_17.jpg",
+ "city": "Salou",
+ "intro": [
+  "Hotel Casablanca Playa to kameralny obiekt położony w hiszpańskim Salou na Costa Dorada, tuż przy promenadzie i piaszczystej plaży Ponent. Hotel oferuje około 83-84 pokoje rozmieszczone w dwóch połączonych budynkach i odznacza się spokojną, miejską atmosferą blisko licznych sklepów oraz restauracji.",
+  "Obiektywnie jest to dobra propozycja dla par oraz osób poszukujących zakwaterowania bezpośrednio przy morzu i w zasięgu miejskiej infrastruktury. Hotel nie posiada rozbudowanego zaplecza dla dzieci ani typowej oferty all inclusive, skupiając się na wygodnym noclegu ze śniadaniami lub obiadokolacjami."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel mieści się pod adresem Passeig de Miramar, 12 w Salou, bezpośrednio przy szerokiej i piaszczystej plaży Ponent, od której dzieli go jedynie przejście przez ulicę oraz promenadę. Obiekt oddalony jest o około 500 metrów od ścisłego centrum miasta oraz o około 5 km od lotniska w Reus i 84 km od lotniska w Barcelonie. Na samej plaży leżaki oraz ręczniki są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje standardowe, jednoosobowe, trójosobowe oraz przestronniejsze suity z widokiem na morze i salonem. Każdy pokój został wyposażony w klimatyzację, ogrzewanie, telewizor z płaskim ekranem, lodówkę lub minibar, sejf, telefon, łazienkę z wanną lub prysznicem oraz balkon, z którego roztaczają się przyjemne widoki."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna serwująca dania kuchni śródziemnomorskiej w formie bufetu, posiadająca taras widokowy na morze, a także bar lub kawiarnia. Dostępne opcje wyżywienia obejmują najczęściej warianty ze śniadaniami lub posiłkami serwowanymi, bez rozbudowanej formuły all inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano 1 odkryty basen zewnętrzny o kameralnym charakterze, wokół którego nie ma zjeżdżalni ani aquaparku. Hotel nie dysponuje centrum spa, siłownią ani rozbudowanymi animacjami, zapewnia jednak bezpłatne Wi-Fi na całym swoim terenie."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano zewnętrzny plac zabaw. Należy pamiętać, że hotel nie posiada dedykowanego mini klubu ani programu animacyjnego dla dzieci."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja bezpośrednio przy piaszczystej plaży",
+  "Piękne widoki na morze z balkonów i tarasu restauracyjnego",
+  "Czystość oraz pomocny personel",
+  "Bliskość miejskiej infrastruktury, sklepów i restauracji"
+ ],
+ "cons": [
+  "Skromne zaplecze rekreacyjne z małym basenem zewnętrznym",
+  "Brak opcji typowego all inclusive",
+  "Brak rozrywek, animacji i mini klubu dla dzieci",
+  "Brak siłowni i centrum spa"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel leży bezpośrednio przy publicznej, piaszczystej plaży Ponent, od której dzieli go jedynie przejście przez ulicę i promenadę."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jaka jest odległość?",
+   "a": "Najbliższe lotnisko znajduje się w Reus (REU) w odległości około 5 km, natomiast port lotniczny w Barcelonie (BCN) oddalony jest o około 84 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden odkryty basen zewnętrzny, ale nie ma na jego terenie aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel akceptuje rodziny z dziećmi i oferuje dla nich zewnętrzny plac zabaw, jednak nie ma tu mini klubu ani animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Passeig de Miramar, 12, 43840 Salou, Tarragona",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Reus (REU)",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Bezpłatne Wi-Fi",
+  "Restauracja z widokiem na morze",
+  "Bar",
+  "Plac zabaw dla dzieci",
+  "Sejf",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Clot / centrum",
+ "bars": 1,
+ "beachDistanceM": 20,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby ceniące bliskość plaży",
+  "rodziny z dziećmi",
+  "właściciele zwierząt"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1966,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje jednoosobowe",
+  "pokoje trójosobowe",
+  "suity z widokiem na morze i salonem"
+ ],
+ "rooms": 83,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 41.0756182,
+  "lon": 1.1291688,
+  "src": "osm"
+ },
+ "sources": [
+  "4rhotels.com",
+  "catalunya.com",
+  "jet2holidays.com",
+  "booking.com",
+  "google.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-31"
+}

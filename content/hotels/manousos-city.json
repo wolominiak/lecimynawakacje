@@ -1,0 +1,120 @@
+{
+ "id": 281,
+ "slug": "manousos-city",
+ "name": "Manousos City",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Rodos"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/manousos-city-basen-825694240-570-428.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Hotel Manousos City znajduje się w Grecji na wyspie Rodos, bezpośrednio w mieście Rodos. Obiekt położony jest w dzielnicy miejskiej i ma typowo miejski charakter, stanowiąc zwarty budynek z windami.",
+  "Obiekt jest polecany głównie dla par oraz osób, które szukają wygodnej bazy wypadowej do zwiedzania miasta Rodos i okolicznych atrakcji turystycznych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w samym centrum miasta Rodos, zaledwie kilka minut spacerem od głównych atrakcji oraz około 1-1,5 km od portu. Publiczna plaża piaszczysto-żwirowa lub kamienista znajduje się w odległości około 100 metrów od obiektu, do której można dojść krótkim spacerem. Leżaki i parasole na plaży są płatne dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, jednoosobowe, dwuosobowe typu Twin oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizję satelitarną, bezpłatne Wi-Fi, łazienkę z prysznicem lub wanną oraz suszarką do włosów, lodówkę lub mini lodówkę, zestaw do parzenia kawy i herbaty oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie hotelu działa restauracja główna, w której serwowane są śniadania w formie bufetu, a także lunche i kolacje. Goście mogą korzystać z barów, w tym z baru przy basenie i koktajl baru. Dostępne są różne formy wyżywienia, takie jak śniadania, częściowe wyżywienie lub All Inclusive, zależnie od wybranej oferty."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na zewnątrz budynku znajduje się jeden basen słodkowodny. W obiekcie nie ma aquaparku ani zjeżdżalni, a także nie prowadzi się animacji. Dla gości przygotowano pokój gier oraz bilard, a na zamówienie dostępne są masaże i usługi spa."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel sprawdzi się u osób aktywnych i par poszukujących budżetowej lub miejskiej bazy do odkrywania uroków wyspy. Obiekt nie posiada dedykowanego mini klubu dla dzieci, a jego infrastruktura pod najmłodszych jest skromniejsza. Wi-Fi jest bezpłatne w całym obiekcie, a odległość od międzynarodowego lotniska na Rodos wynosi około 14-15 km."
+  }
+ ],
+ "pros": [
+  "Świetna centralna lokalizacja w mieście Rodos",
+  "Bliskość plaży oddalonej o około 100 metrów",
+  "Darmowe Wi-Fi w całym obiekcie",
+  "Miła obsługa i wysoka czystość"
+ ],
+ "cons": [
+  "Miejski charakter bez rozległego terenu zielonego",
+  "Płatny serwis plażowy",
+  "Skromniejsza infrastruktura dla dzieci",
+  "Brak w pełni wyposażonej siłowni i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100 metrów od hotelu."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 14-15 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel ma skromniejszą infrastrukturę dla dzieci i brak dedykowanego mini klubu, ale posiada pokoje rodzinne."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w całym obiekcie."
+  }
+ ],
+ "address": "ul. G. Leontos 25, 851 00 Rodos",
+ "adultsOnly": false,
+ "airportKm": 14.5,
+ "airportName": "Port lotniczy Rodos im. Diagorasa",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Restauracja",
+  "Bary",
+  "Pokój gier",
+  "Masaże i spa"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "miejska",
+ "bars": 2,
+ "beachDistanceM": 100,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1969,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2004,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe Twin",
+  "pokoje rodzinne"
+ ],
+ "rooms": 127,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4518205,
+  "lon": 28.2176373,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2026-12-31"
+}

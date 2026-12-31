@@ -1,0 +1,124 @@
+{
+ "id": "x:grecja:louros beach",
+ "slug": "louros-beach",
+ "name": "Louros Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Kalamaki"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/kalamaki/louros-beach-pl/4616/0880818fd9a56b0cef042cc0059ef220_breakfastarea-244.jpg",
+ "city": "Kalamaki",
+ "intro": [
+  "Louros Beach to kameralny, trzygwiazdkowy hotel położony w miejscowości Kalamaki na greckiej wyspie Zakynthos. Obiekt składa się z budynku głównego oraz budynków bocznych otoczonych wypielęgnowanymi ogrodami, co zapewnia spokojną atmosferę do wypoczynku.",
+  "Hotel jest skierowany głównie do par oraz osób szukających relaksu w otoczeniu zieleni. Ze względu na ograniczone udogodnienia dla dzieci i specyfikę oferty, obiekt polecany jest przede wszystkim dorosłym oraz starszej młodzieży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 250-350 metrów od szerokiej, piaszczystej plaży z łagodnym wejściem do wody. Plaża jest publiczna, a leżaki i parasole są na niej płatne dodatkowo. Warto pamiętać, że teren ten jest miejscem lęgowym żółwi Caretta-caretta."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje dwuosobowe typu Twin oraz suity. Każdy pokój wyposażony jest w indywidualnie sterowaną klimatyzację, telewizor z płaskim ekranem, łazienkę z prysznicem, suszarkę do włosów, minilodówkę, telefon, balkon lub taras oraz płatny sejf."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna, w której serwowane są śniadania w formie bufetu. Do dyspozycji gości jest także bar przy basenie oferujący napoje oraz przekąski. Hotel występuje w ofertach najczęściej z wyżywieniem typu Bed and Breakfast lub w opcji ze śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego odkrytego basenu ze słodką wodą oraz zintegrowanym jacuzzi i hydromasażem. W wybranym okresie sezonu dostępny jest lekki program animacyjny dla dorosłych. Na terenie obiektu znajduje się również strefa spa oferująca saunę, łaźnię parową, jacuzzi i masaże za dodatkową opłatą."
+  }
+ ],
+ "pros": [
+  "Zadbane i wypielęgnowane ogrody",
+  "Bliskość pięknej, piaszczystej plaży",
+  "Spokojna atmosfera sprzyjająca relaksowi",
+  "Miła i pomocna obsługa"
+ ],
+ "cons": [
+  "Bliskość lotniska wiąże się ze słyszalnością przelatujących samolotów",
+  "Leżaki i parasole na plaży są płatne dodatkowo",
+  "Ograniczone udogodnienia i brak atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel oddalony jest od piaszczystej plaży o około 250 do 350 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od Międzynarodowego Lotniska na Zakynthosie wynosi około 3 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel posiada ograniczone udogodnienia dla najmłodszych, brak tu mini klubu i rozbudowanej strefy dziecięcej. Skierowany jest głównie do dorosłych i par."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Kalamaki, 291 00 Zakynthos",
+ "adultsOnly": false,
+ "airportKm": 3,
+ "airportName": "Międzynarodowe Lotnisko na Zakynthosie im. Dionizjosa Solomosa",
+ "amenities": [
+  "Wi-Fi",
+  "basen odkryty",
+  "jacuzzi",
+  "spa",
+  "restauracja",
+  "bar przy basenie",
+  "ogród"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Kalamaki",
+ "bars": 1,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0.6,
+ "goodFor": [
+  "pory",
+  "osoby szukające spokoju"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Twin)",
+  "suity"
+ ],
+ "rooms": 56,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7372619,
+  "lon": 20.8912732,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "grhotels.gr",
+  "onthebeach.ie",
+  "magictrips.ie",
+  "firstchoice.co.uk",
+  "tui.co.uk",
+  "thomascook.com",
+  "jet2holidays.com"
+ ],
+ "updated": "2026-12-31"
+}

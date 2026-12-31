@@ -1,0 +1,123 @@
+{
+ "id": "x:hiszpania:hipotels flamenco",
+ "slug": "hipotels-flamenco",
+ "name": "Hipotels Flamenco",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Cala Millor"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/cala-millor/hipotels-flamenco-pl/2704/amencogeneralview2944-244.jpg",
+ "city": "Cala Millor",
+ "intro": [
+  "Hipotels Flamenco to czterogwiazdkowy hotel położony w miejscowości Cala Millor na Majorce. Obiekt usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży oraz nadmorskiej promenadzie, zaledwie kilkaset metrów od ścisłego centrum kurortu.",
+  "Hotel oferuje około 220 pokoi w wielopiętrowym budynku, który przeszedł gruntowny remont w 2024 roku. Obiekt jest chętnie wybierany przez pary oraz osoby dorosłe szukające wypoczynku blisko morza."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w pierwszej linii brzegowej, tuż przy szerokiej plaży z jasnym piaskem i łagodnym wejściem do wody. Plaża jest publiczna, a leżaki oraz parasole są płatne. W odległości krótkiego spaceru znajduje się strefa handlowo-usługowa i centrum miasteczka Cala Millor."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "W ofercie znajduje się około 220 pokoi, w tym warianty z bocznym lub bezpośrednim widokiem na morze. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor, sejf, minilodówkę oraz umeblowany balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu z kuchnią lokalną i międzynarodową. Na terenie obiektu działają także bary, w tym bar przy basenie oraz bar w lobby. Dostępne opcje wyżywienia to śniadania, dwa posiłki oraz All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu oraz krytego, podgrzewanego basenu. Hotel zapewnia strefę spa z sauną i jacuzzi, siłownię, kort tenisowy oraz regularne animacje i muzykę na żywo. Obiekt nie posiada aquaparku ani zjeżdżalni."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja bezpośrednio przy plaży i blisko centrum",
+  "Nowoczesny design po gruntownym remoncie w 2024 roku",
+  "Smaczne i urozmaicone posiłki w formie bufetu",
+  "Wysoki poziom czystości i miła obsługa"
+ ],
+ "cons": [
+  "Płatne leżaki i parasole na miejskiej plaży",
+  "Brak darmowej wody do kolacji w niektórych pakietach",
+  "Ograniczona przestrzeń w pokojach standardowych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży, w pierwszej linii brzegowej."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska w Palmie?",
+   "a": "Odległość wynosi około 70 km, a transfer trwa zazwyczaj 50-60 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje gości w różnym wieku i oferuje m.in. baseny oraz sezonowy mini klub, choć najczęściej polecany jest dla par i dorosłych."
+  }
+ ],
+ "address": "Avda. Sa Coma 13, 07560 Cala Millor (Sant Llorenç des Cardassar), Majorka, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 70,
+ "airportName": "Port lotniczy Palma de Mallorca",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Kort tenisowy",
+  "Klimatyzacja"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Cala Millor",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "miłośnicy plażowania"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 1975,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double Room",
+  "Side Sea View Double",
+  "Front Sea View Double",
+  "Select Double"
+ ],
+ "rooms": 220,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5923842,
+  "lon": 3.3836398,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "meetings-conventions.com",
+  "wikimedia.org",
+  "yes-mallorca-property.com"
+ ],
+ "updated": "2026-12-31"
+}

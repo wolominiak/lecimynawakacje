@@ -1,0 +1,128 @@
+{
+ "id": "x:hiszpania:las dunas hotel health and spa",
+ "slug": "las-dunas-hotel-health-spa",
+ "name": "Las Dunas Hotel Health & Spa",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Sol",
+  "Estepona"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/andalusie/estepona/las-dunas-hotel-health-a-spa/2ba671e67ac0ce6c73b3e428499e262b_1.jpg",
+ "city": "Estepona",
+ "intro": [
+  "Las Dunas Hotel Health & Spa to luksusowy hotel pięciogwiazdkowy położony w hiszpanii na Costa del Sol, w miejscowości Estepona, w dzielnicy Boladilla Baja. Obiekt wyróżnia się kameralną, niską zabudową z 1996 roku, która przeszła remont w 2014 roku i oferuje swoim gościom 55 przestronnych apartamentów.",
+  "Hotel ma charakter relaksacyjny i prozdrowotny, skupiając się na odnowie biologicznej oraz zabiegach wellness i spa. Jest to obiekt polecany przede wszystkim dla par oraz osób dorosłych, które poszukują spokoju, ciszy i wysokiego standardu z dala od masowej turystyki."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy piaszczysto-żwirowej plaży Playa Guadalmansa na Nowej Złotej Mili. Odległość od międzynarodowego lotniska w Maladze wynosi około 70-75 km, co zajmuje około 45-50 minut jazdy samochodem. Do centrum Estepony oraz słynnego portu Puerto Banús w Marbelli można dotrzeć w około 10-15 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 55 luksusowych suit i większych apartamentów w niskim, trzypiętrowym budynku głównym. Każdy pokój wyposażony jest w klimatyzację, telewizor satelitarny, sejf, minibar oraz prywatny balkon lub taras. W łazienkach na gości czekają suszarka do włosów, szlafroki oraz kapcie."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja serwująca dania kuchni śródziemnomorskiej oraz zdrowe posiłki dietetyczne. Dostępne są również bary. Hotel nie stosuje masowej formuły all inclusive, a oferty opierają się głównie na śniadaniach lub wyżywieniu częściowym, co wpisuje się w jego prozdrowotny profil."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z odkrytego basenu zewnętrznego oraz luksusowego centrum spa o powierzchni około 300 m2. W strefie wellness znajduje się basen kryty, jacuzzi, sauny, łaźnia parowa oraz siłownia wyposażona w sprzęt marki Technogym. Hotel nie posiada zjeżdżalni, aquaparku ani animacji."
+  }
+ ],
+ "pros": [
+  "Bezpośrednie położenie przy plaży",
+  "Kameralna atmosfera i tylko 55 apartamentów",
+  "Wysokiej jakości centrum spa i wellness",
+  "Doskonała kuchnia śródziemnomorska i dietetyczna"
+ ],
+ "cons": [
+  "Wysokie ceny usług",
+  "Okresowe przerwy techniczne w strefie spa",
+  "Brak formuły All Inclusive",
+  "Brak atrakcji i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży Playa Guadalmansa."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Maladze wynosi około 70-75 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada typowych zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień, animacji ani klubów dla dzieci i jest preferowany głównie dla osób dorosłych."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Urbanización Boladilla Baja, Crta. Marbella-Estepona, km 163,5, 29689 Estepona, Málaga, Hiszpania",
+ "adultsOnly": true,
+ "airportKm": 72.5,
+ "airportName": "Malaga",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Jacuzzi",
+  "Sauna",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Nowa Złota Mila, Boladilla Baja",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 10,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "aktywnie wypoczywający",
+  "osoby szukające spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1996,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 1,
+ "roomTypes": [
+  "standardowe suity",
+  "większe apartamenty"
+ ],
+ "rooms": 55,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.42823,
+  "lon": -5.14405,
+  "src": "web"
+ },
+ "sources": [
+  "andalucia.org",
+  "google.com",
+  "hoteltreats.com",
+  "hotels-andalucia.com",
+  "mapcarta.com",
+  "booking.com",
+  "travelweekly.com",
+  "agoda.com"
+ ],
+ "updated": "2026-12-31"
+}

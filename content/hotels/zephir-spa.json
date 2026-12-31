@@ -1,0 +1,126 @@
+{
+ "id": 15699,
+ "slug": "zephir-spa",
+ "name": "Zephir & Spa",
+ "country": "tunezja",
+ "place": [
+  "Tunezja",
+  "Zarzis"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/zephir-spa-basen-teren-hotelu-obiekt-213086-570-428.jpg",
+ "city": "Zarzis",
+ "intro": [
+  "Zephir & Spa to czterogwiazdkowy hotel położony w tunezyjskiej miejscowości Zarzis, w strefie turystycznej Zone Touristique Souihel. Obiekt znajduje się bezpośrednio przy piaszczystej plaży i oferuje wypoczynek w spokojnej okolicy, około 4 kilometry od centrum miasta. Hotel jest otwarty na rodziny z dziećmi oraz pary szukające budżetowego miejsca na wakacje.",
+  "Kompleks dysponuje tradycyjną infrastrukturą hotelową obejmującą pokoje z balkonami lub tarasami, baseny oraz zaplecze rekreacyjne. Goście mogą korzystać z formuły All Inclusive, centrum SPA oraz programu animacyjnego organizowanego przez zespół animatorów. Hotel otoczony jest ogrodem i zapewnia bezpośredni dostęp do prywatnej strefy na plaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w regionie Souihel, bezpośrednio przy piaszczystej plaży z prywatną strefą hotelową wyposażoną w leżaki. Odległość do centrum Zarzis wynosi około 4 kilometry. Dojazd z międzynarodowego lotniska Dżerba-Zarzis zajmuje pokonanie dystansu około 62 do 65 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje pokoje standardowe oraz rodzinne z widokiem na morze lub ogród. Każde pomieszczenie wyposażone jest w klimatyzację, telewizor satelitarny, lodówkę oraz łazienkę z prysznicem lub wanną. Standardem w pokojach jest także prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu. Do dyspozycji gości są również restauracje a la carte oraz bary, w tym snack bar i bar przy basenie. Dostępna formuła All Inclusive obejmuje posiłki bufetowe i napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen, kryty basen oraz brodzik dla najmłodszych. Aktywni podróżni mogą korzystać z sali fitness, siłowni, tenisa stołowego oraz centrum SPA z sauną i hammamem. W ciągu dnia zespół animatorów prowadzi zajęcia i program rozrywkowy."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do piaszczystej plaży",
+  "Basen odkryty, kryty oraz brodzik dla dzieci",
+  "Formuła All Inclusive z restauracją i barami",
+  "Zaplecze SPA z sauną i hammamem",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Starsza infrastruktura wymagająca miejscami odnowienia",
+  "Ograniczone lub płatne Wi-Fi dostępne głównie w recepcji",
+  "Duża odległość od lotniska"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy piaszczystej plaży i posiada prywatną strefę z leżakami."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość z międzynarodowego lotniska Dżerba-Zarzis wynosi około 62 do 65 kilometrów."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "W faktach nie wspomniano o aquaparku, hotel oferuje natomiast basen odkryty, kryty oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel akceptuje rodziny z dziećmi i oferuje dla nich brodzik oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, ale Wi-Fi jest dostępne głównie w obszarze ogólnodostępnym i na recepcji."
+  }
+ ],
+ "address": "Route Touristique, C117, 4173 Zarzis, Tunezja",
+ "adultsOnly": false,
+ "airportKm": 63.5,
+ "airportName": "Dżerba-Zarzis",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "Brodzik",
+  "SPA",
+  "Sauna",
+  "Hammam",
+  "Siłownia",
+  "Wi-Fi w recepcji",
+  "Restauracja główna",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zone Touristique Souihel",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "budżetowy wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": 1972,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, balkonem lub tarasem",
+  "Pokoje rodzinne z widokiem na morze lub ogród"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 33.5340151,
+  "lon": 11.1125281,
+  "src": "osm"
+ },
+ "sources": [
+  "trip.com",
+  "wego.com",
+  "nolimitstravels.tn",
+  "booking.com",
+  "expedia.fr",
+  "skyscanner.gg"
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "x:grecja:tropicana inn",
+ "slug": "tropicana-inn",
+ "name": "Tropicana Inn",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Lefkada"
+ ],
+ "stars": 2,
+ "photo": "https://img.exim.pl/hotels/720/recko/lefkada/perigiali/tropicana-inn/3102a7314f423de07fd1d.jpg",
+ "city": "Perigiali",
+ "intro": [
+  "Tropicana Inn to kameralny, rodzinny hotel o standardzie 2 gwiazdek, położony w miejscowości Perigiali na greckiej wyspie Lefkada, niedaleko kurortu Nydri. Obiekt usytuowany jest na zielonym zboczu i oferuje widoki na Morze Jońskie oraz okoliczne góry.",
+  "Obiekt jest dedykowany parom, osobom szukającym spokojnego wypoczynku o charakterze budżetowym oraz turystom nastawionym na zwiedzanie wyspy. Hotel przyjmuje rodziny z dziećmi, jednak nie posiada rozbudowanej infrastruktury animacyjnej ani sportowej."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel zlokalizowany jest przy głównej drodze Epar.Od. Lefkas - Vasilikis w Perigiali. Odległość do publicznej, wąskiej i żwirowo-kamienistej plaży wynosi około 40 do 70 metrów. Najbliższe lotnisko Aktion oddalone jest o około 35 do 37 kilometrów, natomiast do centrum Nydri jest około 1,5 do 2 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu double, twin, triple oraz quadruple, z których roztacza się widok na morze, góry lub basen. Każdy pokój wyposażony jest w klimatyzację, telewizor z płaskim ekranem, lodówkę, czajnik elektryczny, telefon oraz prywatną łazienkę z prysznicem i kosmetykami. Standardem jest także prywatny balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu znajduje się restauracja oraz bar przy basenie pełniący funkcję snack baru. Hotel nie funkcjonuje w formule All Inclusive, a rezerwacje zazwyczaj obejmują pobyt bez wyżywienia lub ze śniadaniami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu dostępny jest 1 odkryty basen sezonowy z tarasem słonecznym oraz widokiem na morze. Hotel nie posiada basenu krytego, podgrzewanej wody, zjeżdżalni ani aquaparku. Brakuje tu również strefy spa, siłowni, obiektów sportowych oraz animacji."
+  }
+ ],
+ "pros": [
+  "Mila i rodzinna atmosfera",
+  "Pomocna obsługa",
+  "Ładne widoki na morze z balkonów",
+  "Bliskość plaży",
+  "Bezpłatne WiFi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Skromny standard obiektów dwugwiazdkowych",
+  "Brak windy w budynku",
+  "Położenie przy ruchliwej drodze wymagające przejścia na plażę",
+  "Ograniczona infrastruktura rekreacyjna na miejscu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość od publicznej plaży wynosi około 40 do 70 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko Aktion znajduje się w odległości około 35 do 37 kilometrów od hotelu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie dysponuje aquaparkiem ani zjeżdżalniami, dostępny jest jedynie jeden odkryty basen sezonowy."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada specjalnego mini klubu ani animacji dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Perigiali Lefkadas, 31100, Grecja",
+ "adultsOnly": false,
+ "airportKm": 36,
+ "airportName": "Port lotniczy Aktion",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Basen odkryty",
+  "Bar przy basenie",
+  "Restauracja",
+  "Taras słoneczny"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Perigiali",
+ "bars": 1,
+ "beachDistanceM": 55,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokojnego wypoczynku budżetowego",
+  "podróżni nastawieni na zwiedzanie wyspy",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1992,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokój double",
+  "Pokój twin",
+  "Pokój triple",
+  "Pokój quadruple"
+ ],
+ "rooms": 4,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 12.0465923,
+  "lon": -61.7458767,
+  "src": "osm"
+ },
+ "sources": [
+  "tropicanainn.gr",
+  "expedia.com",
+  "directbooking.ro",
+  "ving.se",
+  "planetofhotels.com",
+  "booking.com",
+  "adorehotels.com"
+ ],
+ "updated": "2026-12-31"
+}

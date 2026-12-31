@@ -1,0 +1,125 @@
+{
+ "id": "x:hiszpania:marina bayview adults only",
+ "slug": "marina-bayview-adults-only",
+ "name": "Marina Bayview - Adults Only",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Portoryko"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/puerto-rico/marina-bayview-adults-only/39_marinabayviewpool2.jpg",
+ "city": "Puerto Rico",
+ "intro": [
+  "Hotel Marina Bayview - Adults Only to obiekt o standardzie 4 gwiazdek, zlokalizowany na Gran Canarii w miejscowości Puerto Rico. Usytuowany jest na wzniesieniu górującym nad portem jachtowym, co zapewnia mu spokojną atmosferę oraz malownicze otoczenie. Cały obiekt został zaprojektowany z myślą o osobach dorosłych, poszukujących wypoczynku z dala od zgiełku.",
+  "Obiekt składa się z jednego 4-piętrowego budynku mieszczącego 114 apartamentów. Ze względu na swój charakter i brak infrastruktury dla najmłodszych, hotel dedykowany jest przede wszystkim parom oraz osobom planującym spokojny urlop we dwoje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy na wzniesieniu nad mariną, około 48-50 km od lotniska na Gran Canarii. Dojście do najbliższej publicznej, piaszczystej plaży zajmuje około 5 do 8 minut. Trasa na plażę prowadzi przez schody i strome podejścia ze względu na tarasowe położenie obiektu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano odkryty basen typu infinity z widokiem na ocean, który jest podgrzewany w sezonie zimowym. Wokół basenu znajduje się taras słoneczny wyposażony w łóżka balijskie. W obiekcie działa także całodobowa siłownia oraz strefa wellness z panoramiczną sauną i prysznicami wrażeń."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu funkcjonuje restauracja oferująca dania kuchni lokalnej i międzynarodowej oraz bar przy basenie. Oferta żywieniowa obejmuje głównie śniadania lub śniadania z obiadokolacją, a hotel nie posiada klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Hotel oferuje 114 apartamentów w wersjach standardowych oraz z tarasem, balkonem lub prywatnym jacuzzi. Każdy pokój wyposażony jest w klimatyzację, aneks kuchenny z podstawowym sprzętem, telewizor oraz łazienkę. Część apartamentów oferuje widok na ocean lub port."
+  }
+ ],
+ "pros": [
+  "Przepiękne widoki na ocean i marinę",
+  "Spokojna atmosfera i formuła tylko dla dorosłych",
+  "Podgrzewany w zimie basen typu infinity",
+  "Nowoczesne zaplecze z sauną i siłownią"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu z licznymi schodami",
+  "Brak formuły All Inclusive",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość wynosi około 500-800 metrów, co zajmuje około 5 minut spacerem. Należy jednak pamiętać o schodach na trasie."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Port lotniczy Gran Canaria oddalony jest o około 48-50 km, a transfer trwa zazwyczaj 45-50 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub udogodnienia dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla dorosłych i nie posiada aquaparku, zjeżdżalni ani animacji."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne darmowe Wi-Fi?",
+   "a": "Tak, na terenie całego obiektu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Czy w hotelu dostępna jest formuła All Inclusive?",
+   "a": "Nie, dostępne są głównie warianty ze śniadaniami lub śniadaniami i obiadokolacjami."
+  }
+ ],
+ "address": "Avenida de Guayadeque 3, 35130 Puerto Rico",
+ "adultsOnly": true,
+ "airportKm": 49,
+ "airportName": "Lotnisko Gran Canaria",
+ "amenities": [
+  "Basen infinity",
+  "Sauna",
+  "Siłownia",
+  "Bar przy basenie",
+  "Bezpłatne Wi-Fi",
+  "Łóżka balijskie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Puerto Rico Marina",
+ "bars": 1,
+ "beachDistanceM": 650,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Apartament standardowy",
+  "Apartament z tarasem lub balkonem",
+  "Apartament z prywatnym jacuzzi"
+ ],
+ "rooms": 114,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 27.783889,
+  "lon": -15.71,
+  "src": "web"
+ },
+ "sources": [
+  "marinagrancanaria.com",
+  "expedia.com",
+  "wikimapia.org",
+  "britishairways.com",
+  "admiral.travel",
+  "hotels.com",
+  "booking.com",
+  "google.com.np"
+ ],
+ "updated": "2026-12-31"
+}

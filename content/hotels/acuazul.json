@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:acuazul",
+ "slug": "acuazul",
+ "name": "Acuazul",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa del Azahar",
+  "Wybrzeże"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-del-azahar/peniscola/acuazul-spanelsko/2db0a26d829d4b9e6f6f6.jpg",
+ "city": "Peñíscola",
+ "intro": [
+  "Hotel Acuazul to czterogwiazdkowy obiekt położony w Hiszpanii, w regionie Costa del Azahar, w miejscowości Peñíscola przy alei Avinguda del Papa Luna. Obiekt znajduje się tuż przy nadmorskiej promenadzie oraz piaszczystej plaży Platja Nord, co zapewnia wygodny dostęp do morza.",
+  "Kompleks funkcjonuje również jako aparthotel i posiada około 78 pokoi oraz apartamentów. Ze względu na bogaty program animacyjny, mini klub oraz bezpłatny dostęp do pobliskiego parku wodnego Acualandia, miejsce to jest polecane przede wszystkim dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Norte Beach, w odległości zaledwie około 50 metrów od szerokiej, piaszczystej plaży Platja Nord, od której dzieli go jedynie ulica oraz promenada. Do historycznego centrum Peñíscola i słynnego zamku jest stąd około 2,3 do 4 kilometrów, co umożliwia spacer lub łatwy dojazd. Najbliższe lotnisko Castellón oddalone jest o około 35-50 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano około 78 nowoczesnych pokoi standardowych oraz apartamentów z balkonami. W każdym z nich znajduje się klimatyzacja, telewizja satelitarna, łazienka oraz lodówka, a wybrane opcje wyposażone są również w aneksy kuchenne."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa restauracja bufetowa, która serwuje posiłki w ramach różnych wariantów, takich jak śniadania, obiadokolacje czy pełne wyżywienie. Do dyspozycji gości są także bary oferujące napoje i przekąski w ciągu dnia."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na miejscu dostępne są baseny zewnętrzne przeznaczone zarówno dla dorosłych, jak i dla dzieci. Dodatkowo goście mogą korzystać z bezpłatnego wstępu do pobliskiego parku wodnego Acualandia z licznymi zjeżdżalniami, który funkcjonuje w sezonie letnim od czerwca do września. Dla szukających relaksu przygotowano strefę spa z sauną i gabinetem masażu oraz salę fitness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest bardzo dobrze przystosowany do potrzeb najmłodszych wczasowiczów. Oferuje on dedykowane baseny, mini klub oraz bogaty, codzienny program animacyjny prowadzony przez zespół animatorów."
+  }
+ ],
+ "pros": [
+  "Bardzo blisko piaszczystej plaży",
+  "Bezpłatny wstęp do parku wodnego Acualandia w sezonie",
+  "Smaczne i urozmaicone posiłki w formie bufetu",
+  "Świetne animacje oraz udogodnienia dla dzieci"
+ ],
+ "cons": [
+  "Parking jest dodatkowo płatny",
+  "W szczycie sezonu przy basenach bywa tłoczno",
+  "Leżaki i parasole na plaży są płatne dodatkowo"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest około 50 metrów od piaszczystej plaży Platja Nord, po drugiej stronie ulicy i promenady."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość do niego?",
+   "a": "Najbliższym portem lotniczym jest lotnisko Castellón - Costa Azahar, oddalone o około 35-50 km w linii prostej."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Tak, goście mają zapewniony bezpłatny dostęp do pobliskiego kompleksu Acualandia ze zjeżdżalniami, czynnego od czerwca do września."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel ma profil rodzinny i oferuje mini klub, animacje oraz baseny dedykowane dzieciom."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach na terenie hotelu."
+  }
+ ],
+ "address": "Avinguda del Papa Luna 47, 12598 Peñíscola, Castellón",
+ "adultsOnly": false,
+ "airportKm": 42.5,
+ "airportName": "Castellón-Costa Azahar",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Park wodny Acualandia",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Mini klub",
+  "Animacje",
+  "Restauracja bufetowa",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Norte Beach",
+ "bars": null,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 3.1,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pari"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe z klimatyzacją, TV, lodówką i łazienką",
+  "Apartamenty z balkonami i wybranymi aneksami kuchennymi"
+ ],
+ "rooms": 78,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.3759463,
+  "lon": 0.4059157,
+  "src": "osm"
+ },
+ "sources": [
+  "costaazaharhoteles.com",
+  "tripmasters.com",
+  "expedia.com",
+  "google.com",
+  "impt.io",
+  "booking.com",
+  "google.com.ng",
+  "trip.com"
+ ],
+ "updated": "2026-12-31"
+}

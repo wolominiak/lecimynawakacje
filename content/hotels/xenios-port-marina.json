@@ -1,0 +1,123 @@
+{
+ "id": 3254,
+ "slug": "xenios-port-marina",
+ "name": "Xenios Port Marina",
+ "country": "grecja",
+ "place": [
+  "Grecja",
+  "Chalkidiki",
+  "Paliouri"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/xenios-port-marina-basen-1264377460-570-428.jpg",
+ "city": "Paliouri",
+ "intro": [
+  "Hotel Xenios Port Marina położony jest w Grecji na półwyspie Kassandra w regionie Chalkidiki, w pobliżu miejscowości Paliouri i Pefkohori. Kompleks otoczony jest zielenią i składa się z budynku głównego oraz budynków bocznych, oferując spokojny wypoczynek w kameralnej atmosferze.",
+  "Obiekt jest przeznaczony głównie dla par oraz rodzin z dziećmi, które szukają budżetowego noclegu w malowniczej okolicy. Hotel zapewnia podstawowe udogodnienia oraz formułę All Inclusive, będąc dobrą bazą wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 800 do 900 metrów od piaszczystej plaży w rejonie laguny Glarokavos. Dla gości organizowane są bezpłatne transfery busem w wyznaczonych godzinach. Odległość do najbliższego lotniska w Salonikach wynosi około 95 do 100 kilometrów, natomiast do centrum Pefkohori są 3 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje około 90 pokojami zlokalizowanymi w budynku głównym oraz aneksach. W ofercie znajdują się pokoje dwuosobowe z widokiem na ogród lub morze, pokoje typu Superior oraz pokoje rodzinne. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z prysznicem, telewizor, lodówkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu, bar przy basenie oraz bar główny. Formuła All Inclusive obejmuje śniadania, obiady, kolacje oraz wybrane lokalne napoje. W ofercie gastronomicznej znajdują się także przekąski, kawa, herbata oraz lody."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden duży basen zewnętrzny o wymiarach olimpijskich oraz wydzielony brodzik dla dzieci. Hotel oferuje siłownię oraz sporadyczne animacje, takie jak wieczory tematyczne organizowane raz w tygodniu. Obiekt nie posiada centrum SPA ani zjeżdżalni wodnych."
+  }
+ ],
+ "pros": [
+  "Miła i pomocna obsługa",
+  "Duży basen zewnętrzny",
+  "Smaczne posiłki w formie bufetu",
+  "Darmowe transfery busem na plażę"
+ ],
+ "cons": [
+  "Duża odległość od plaży wymagająca dojazdów",
+  "Skromne i starsze wyposażenie pokoi",
+  "Ubogie i niestabilne Wi-Fi",
+  "Oddalenie od centrum miasta"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 800-900 metrów od hotelu. Na plażę można dojechać bezpłatnym busem hotelowym kursującym w wyznaczonych godzinach."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Port lotniczy w Salonikach jest oddalony o około 95-100 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, w hotelu nie ma aquaparku ani zjeżdżalni wodnych. Dostępny jest jeden duży basen zewnętrzny oraz brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przystosowany dla rodzin z dziećmi i posiada dla nich wydzielony brodzik."
+  },
+  {
+   "q": "Czy na terenie hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach publicznych, jednak bywa ubogie i niestabilne."
+  }
+ ],
+ "address": "Glarokavos, Paliouri, 63085 Pefkohori, Grecja",
+ "adultsOnly": false,
+ "airportKm": 97.5,
+ "airportName": "Port lotniczy Saloniki (SKG)",
+ "amenities": [
+  "Wi-Fi",
+  "parking",
+  "siłownia",
+  "bus na plażę"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Glarokavos, Kassandra",
+ "bars": 2,
+ "beachDistanceM": 850,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "mniej wymagający klienci"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje dwuosobowe (Double/Twin) z widokiem na ogród lub morze",
+  "pokoje typu Superior",
+  "pokoje rodzinne (Family Rooms)"
+ ],
+ "rooms": 90,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 39.955,
+  "lon": 23.619,
+  "src": "web"
+ },
+ "sources": [
+  "reserve-online.net",
+  "port-marina-hotel.com",
+  "thomascook.com",
+  "kayak.com",
+  "expedia.com",
+  "trivago.com",
+  "planetofhotels.com"
+ ],
+ "updated": "2026-12-31"
+}

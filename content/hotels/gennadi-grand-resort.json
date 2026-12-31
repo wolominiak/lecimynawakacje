@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:gennadi grand resort",
+ "slug": "gennadi-grand-resort",
+ "name": "Gennadi Grand Resort",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Gennadi"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/gennadi/gennadi-grand-resort-pl/5396/dba_agrrho992u_848782-227.jpg",
+ "city": "Gennadi",
+ "intro": [
+  "Gennadi Grand Resort to nowoczesny, pięciogwiazdkowy hotel położony na południowo-wschodnim wybrzeżu Rodos, bezpośrednio przy plaży w miejscowości Gennadi. Obiekt wyróżnia się nowoczesnym designem oraz naciskiem na ekologię, oferując wypoczynek w spokojnej okolicy.",
+  "Kompleks skierowany jest głównie do par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku o wysokim standardzie. Goście mają do dyspozycji bogatą ofertę gastronomiczną, centrum spa oraz liczne udogodnienia sportowe i rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży Gennadi, która jest piaszczysto-żwirowa z okrągłymi, gładkimi kamykami i została wyróżniona Błękitną Flagą. Dla gości przygotowano wydzieloną część hotelową z bezpłatnymi leżakami, parasolami i ręcznikami plażowymi. Odległość od centrum Gennadi wynosi około 1 km, natomiast od międzynarodowego lotniska na Rodos jest to od 67 do 90 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt oferuje kilkaset pokoi w budynku głównym oraz w budynkach z pokojami typu bungalow i suitami. Dostępne są pokoje dwuosobowe z widokiem na ogród lub morze, suity junior oraz suity z prywatnymi basenami. Standardowe wyposażenie obejmuje klimatyzację, telewizor z satelitą, ekspres Nespresso, łazienkę z prysznicem oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie kompleksu znajduje się restauracja główna bufetowa oraz kilka restauracji a'la carte serwujących m.in. kuchnię grecką, śródziemnomorską, włoską, dania z grilla oraz kuchnię Nikkei. Do dyspozycji gości jest także kilka barów, w tym bary przy basenach. Formuła Premium All Inclusive obejmuje posiłki w formie bufetu, wybrane dania a'la carte w ramach programu Dine Around, przekąski, wybrane napoje i alkohole oraz codzienne uzupełnianie minibaru."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest kilka basenów odkrytych oraz jeden basen kryty mieszczący się w strefie spa. Centrum spa Kozeen Spa oferuje saunę, łaźnię turecką i gabinety zabiegowe. Goście mogą korzystać także z nowoczesnej siłowni, kortów tenisowych, zajęć fitness, jogi oraz sportów wodnych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano oddzielny brodzik, plac zabaw oraz mini klub Olea Kids Club. W ciągu dnia oraz wieczorami organizowane są lekkie animacje, muzyka na żywo oraz wieczory tematyczne."
+  }
+ ],
+ "pros": [
+  "Bezpośrednio przy plaży wyróżnionej Błękitną Flagą",
+  "Nowoczesny design i wysoki standard",
+  "Bogata oferta gastronomiczna w formule Premium All Inclusive",
+  "Pokoje z prywatnymi basenami"
+ ],
+ "cons": [
+  "Duża odległość od lotniska (ok. 67-90 km)",
+  "Wyższa cena pobytu",
+  "Spokojna okolica może nie odpowiadać szukającym miejskich rozrywki"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy plaży Gennadi, która posiada wydzieloną część hotelową z bezpłatnymi leżakami i parasolami."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość od międzynarodowego lotniska na Rodos wynosi około 67-90 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "W faktach nie wspomniano o aquaparku, ale hotel dysponuje kilkoma basenami odkrytymi, basenem krytym oraz brodzikiem dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany rodzinom z dziećmi i oferuje dla nich brodzik, plac zabaw, mini klub Olea Kids Club oraz lekkie animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Gennadi 85109, Rodos, Grecja",
+ "adultsOnly": false,
+ "airportKm": 78.5,
+ "airportName": "Międzynarodowy port lotniczy Rodos",
+ "amenities": [
+  "Baseny odkryte",
+  "Basen kryty",
+  "Spa",
+  "Siłownia",
+  "Korty tenisowe",
+  "Sporty wodne",
+  "Mini klub",
+  "Plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "południowo-wschodnie wybrzeże",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 1,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2018,
+ "pools": 6,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 5,
+ "roomTypes": [
+  "Pokoje dwuosobowe Garden View",
+  "Pokoje dwuosobowe Sea View",
+  "Suity junior",
+  "Suity z prywatnymi basenami"
+ ],
+ "rooms": 288,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0124904,
+  "lon": 27.9209249,
+  "src": "osm"
+ },
+ "sources": [
+  "gennadigrandresort.com",
+  "thomascook.com",
+  "travelmyth.co.uk",
+  "google.com",
+  "hotels.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "x:bulgaria:saint george ski and holiday",
+ "slug": "saint-george-ski-and-holiday",
+ "name": "Saint George Ski And Holiday",
+ "country": "bulgaria",
+ "place": [
+  "bulgaria",
+  "Bansko"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/bulharsko/vnitrozemi/bansko/saint-george-ski-and-holiday/_bansko_holiday_ext01.jpg",
+ "city": "Bansko",
+ "intro": [
+  "Saint George Ski And Holiday to czterogwiazdkowy hotel położony w bułgarskim kurorcie górskim Bansko, w regionie górskim Pirin przy ulicy Asanitsa 12. Obiekt funkcjonuje w otoczeniu gór i jest skierowany przede wszystkim do miłośników narciarstwa, turystyki górskiej oraz rodzin z dziećmi.",
+  "Obiekt oferuje zaplecze rekreacyjne z krytym basenem oraz strefą spa, a także zapewnia dogodne warunki do wypoczynku po dniu spędzonym na stoku. Hotel nie jest obiektem typu tylko dla dorosłych i przyjmuje gości w różnym wieku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i otoczenie",
+   "text": "Hotel znajduje się w Bansko w Bułgarii przy ulicy Asanitsa 12, w regionie górskim Pirin. Odległość od centrum miejscowości wynosi około 1,3 do 1,5 km. Najbliższe lotnisko w Sofii oddalone jest o około 160 do 180 km. Do wyciągu gondolowego jest około 400 do 500 metrów, a goście mogą skorzystać z kursującego busa hotelowego."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe, studia oraz przestronniejsze apartamenty. Wszystkie pomieszczenia są przystosowane do potrzeb par, rodzin oraz grup znajomych odwiedzających ten górski region. W całym obiekcie można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna oraz bar typu lounge. Oferta gastronomiczna obejmuje pakiety wyżywienia takie jak śniadania i obiadokolacje lub opcje typu all inclusive. Posiłki serwowane są bezpośrednio na miejscu w hotelu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z krytego, podgrzewanego basenu oraz centrum spa oferującego saunę, łaźnię parową, masaże i zabiegi na twarz oraz ciało. Dla aktywnych przygotowano siłownię oraz centrum fitness. Z myślą o narciarzach przygotowano wypożyczalnię sprzętu narciarskiego oraz przechowalnię nart, czyli ski depot."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest polecany dla miłośników narciarstwa, entuzjastów turystyki górskiej oraz rodzin z dziećmi. Bliskość wyciągu gondolowego oraz bezpłatny bus ułatwiają dotieranie na stoki. Hotel zapewnia udogodnienia zarówno dla osób szukających aktywności, jak i relaksu w strefie spa."
+  }
+ ],
+ "pros": [
+  "Bliskość wyciągu gondolowego z dostępnym busem hotelowym",
+  "Strefa spa z basenem krytym, sauną i łaźnią parową",
+  "Wypożyczalnia i przechowalnia sprzętu narciarskiego na miejscu",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "W szczycie sezonu okolice wyciągu bywają zatłoczone",
+  "Odległość od centrum wynosi ponad kilometr"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od najbliższego lotniska?",
+   "a": "Najbliższe lotnisko znajduje się w Sofii i jest oddalone od hotelu o około 160 do 180 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci i rodzin?",
+   "a": "Tak, hotel jest polecany dla rodzin z dziećmi oraz miłośników turystyki górskiej i narciarstwa."
+  },
+  {
+   "q": "Czy w hotelu jest basen?",
+   "a": "Tak, na terenie obiektu znajduje się kryty i podgrzewany basen."
+  },
+  {
+   "q": "Czy dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, w hotelu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "q": "Czy obiekt jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel nie jest obiektem typu tylko dla dorosłych."
+  }
+ ],
+ "address": "ul. Asanitsa 12, Bansko, Bułgaria",
+ "adultsOnly": false,
+ "airportKm": 170,
+ "airportName": "Lotnisko Sofia",
+ "amenities": [
+  "kryty basen",
+  "centrum spa",
+  "siłownia",
+  "przechowalnia nart",
+  "wypożyczalnia sprzętu narciarskiego",
+  "bus do wyciągu",
+  "Wi-Fi"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Pirin",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 1.4,
+ "goodFor": [
+  "narciarze",
+  "rodziny z dziećmi",
+  "miłośnicy turystyki górskiej"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe",
+  "studia",
+  "apartamenty"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.82912,
+  "lon": 23.47071,
+  "src": "web"
+ },
+ "sources": [
+  "mapcarta.com",
+  "kittbg.com",
+  "stgeorgebansko.com",
+  "google.com",
+  "hrs.com",
+  "almosafer.com",
+  "expedia.com",
+  "travelfinder.bg"
+ ],
+ "updated": "2026-12-31"
+}

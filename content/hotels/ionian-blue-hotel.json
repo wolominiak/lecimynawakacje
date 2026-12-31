@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:ionian blue hotel",
+ "slug": "ionian-blue-hotel",
+ "name": "Ionian Blue Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Lefkada"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/lefkada/nikiana/ionian-blue-hotel/4be_ionian_blue_hotel.jpg",
+ "city": "Nikiana",
+ "intro": [
+  "Ionian Blue Hotel położony jest na wschodnim wybrzeżu wyspy Lefkada w Grecji, bezpośrednio nad Morzem Jońskim, na naturalnym pochyłym zboczu. Obiekt znajduje się w pobliżu miejscowości Nikiana, około 3 km od jej centrum oraz 5 km od kurortu Nidri.",
+  "Ten pięciogwiazdkowy kompleks o charakterze resortowym oferuje kameralną atmosferę i spektakularne widoki na morze. Hotel polecany jest głównie dla par oraz osób szukających spokoju i malowniczych pejzaży."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio przy brzegu morza, około 21 do 24 km od lotniska Aktion w Prewezie. Obiekt nie posiada tradycyjnej piaszczystej plaży, a wejście do wody i strefa wypoczynkowa zorganizowane są na specjalnie zaprojektowanych pomostach. Do dyspozycji gości na pomostach są bezpłatne leżaki, parasole, prysznice oraz drabinki ułatwiające wejście do wody."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje łącznie 116 pokoi i sufitów w budynku głównym oraz bungalowach schodzących tarasowo w dół zbocza. Wśród typów zakwaterowania znajdują się pokoje typu superior, suity junior, suity oraz wille. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizor satelitarny, sejf, minilodówkę oraz umeblowany balkon lub taras z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracja główna bufetowa, restauracja a'la carte Yakomo Koizumi, restauracja przy basenie Almyra oraz dwa bary: główny lounge Scorpios oraz bar przy basenie. Dostępne formy wyżywienia w ofertach biur podróży to najczęściej śniadania, śniadania i obiadokolacje lub opcja All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z głównego basenu odkrytego typu infinity o powierzchni około 600 m2 oraz krytego basenu w strefie spa. Wybrane suity i wille posiadają również własne prywatne baseny. Do dyspozycji jest także centrum SPA z zabiegami, sauną i łaźnią parową, siłownia oraz baza sportów wodnych na plaży."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości na terenie obiektu przygotowano dedykowany brodzik oraz plac zabaw. W restauracjach dostępne są również wysokie krzesełka dla dzieci."
+  }
+ ],
+ "pros": [
+  "Spektakularne widoki na morze i gorski brzeg",
+  "Kameralna atmosfera i ładny basen główny",
+  "Pokoje z widokiem na morze",
+  "Szeroki wybór restauracji i barów"
+ ],
+ "cons": [
+  "Duża liczba schodów i pochyły teren utrudniające poruszanie się",
+  "Brak tradycyjnej piaszczystej plaży",
+  "Standard niektórych części obiektu wymaga odświeżenia"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od najbliższej plaży?",
+   "a": "Hotel leży bezpośrednio przy brzegu morza, jednak zamiast piaszczystej plaży kąpiel i wypoczynek odbywają się na specjalnych pomostach wyposażonych w drabinki i leżaki."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to port lotniczy Aktion w Prewezie, oddalony od hotelu o około 21 do 24 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, ale oferuje duży basen główny typu infinity, kryty basen w SPA oraz prywatne baseny przy wybranych suitach i willach."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, dla dzieci przygotowano brodzik, plac zabaw oraz wysokie krzesełka w restauracjach."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, goście mogą korzystać z bezpłatnego internetu Wi-Fi."
+  }
+ ],
+ "address": "Nikiana, Lefkada 311 00, Grecja",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Port lotniczy Aktion (PVK)",
+ "amenities": [
+  "Wi-Fi",
+  "Basen infinity",
+  "Basen kryty",
+  "Centrum SPA",
+  "Siłownia",
+  "Sporty wodne",
+  "Parking"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Nikiana",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "pomost",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "aktywiści",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 16,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje superior",
+  "Suity junior",
+  "Suity",
+  "Wille"
+ ],
+ "rooms": 116,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7400764,
+  "lon": 20.7308968,
+  "src": "osm"
+ },
+ "sources": [
+  "lefkada.co.il",
+  "ionianblue.gr",
+  "google.com",
+  "expedia.com",
+  "travelmaniac.org",
+  "youtube.com",
+  "travelweekly.com",
+  "olympicholidays.com"
+ ],
+ "updated": "2026-12-31"
+}

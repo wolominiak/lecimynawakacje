@@ -1,0 +1,127 @@
+{
+ "id": "x:hiszpania:hm tropical",
+ "slug": "hm-tropical",
+ "name": "Hm Tropical",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Playa de Palma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/playa-de-palma/hm-tropical-pl/7866/da5cd6b3478e6fca01b97b354f3d7e4f_img_4151-244.jpg",
+ "city": "Palma de Mallorca",
+ "intro": [
+  "Hotel Hm Tropical to 4-gwiazdkowy obiekt położony w hiszpańskiej miejscowości Palma de Mallorca, w dzielnicy Playa de Palma. Znajduje się bezpośrednio przy promenadzie i zaledwie kilkadziesiąt metrów od szerokiej, piaszczystej plaży.",
+  "Obiekt oferuje nowoczesny wystrój oraz kameralną atmosferę w jednym głównym budynku. Jest chętnie wybierany przez pary, grupy znajomych oraz osoby szukające wypoczynku w pobliżu morza i lokalnego życia nocnego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy promenadzie w dzielnicy Playa de Palma, naprzeciwko publicznej, piaszczystej plaży z łagodnym wejściem do morza, oddalonej o około 30 do 50 metrów. W pobliżu obiektu znajduje się lokalne centrum ze sklepami i barami. Odległość od lotniska wynosi zaledwie 3 do 6 kilometrów, co zapewnia bardzo krótki transfer."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest około 165 pokoi zlokalizowanych w jednym budynku głównym. W ofercie znajdują się pokoje dwuosobowe z widokiem na morze lub boczny widok, a także warianty typu Swim-Up z bezpośrednim wyjściem do basenu. Każdy pokój wyposażony jest w klimatyzację, łazienkę z prysznicem, telewizor, sejf, minilodówkę, bezpłatne Wi-Fi oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajdują się łącznie 3 baseny, w tym basen zewnętrzny na parterze oraz basen na dachu w strefie Sky Bar, z którego roztacza się widok na morze. Obiekt nie posiada krytego basenu ani aquaparku ze zjeżdżalniami. Goście mogą korzystać z dostępnej siłowni, natomiast hotel nie dysponuje tradycyjnym, pełnym zapleczem SPA."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Hotelowa restauracja główna serwuje posiłki w formie bufetu z pokazami gotowania na żywo oraz wieczorami tematycznymi, takimi jak meksykańskie, włoskie, japońskie czy hiszpańskie. Na terenie obiektu działa także bar przy basenie oraz Sky Bar na dachu. Dostępna jest opcja wyżywienia All Inclusive, która uwzględnia lokalne ograniczenia prawne dotyczące liczby serwowanych napojów alkoholowych."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży i promenadzie",
+  "Basen i Sky Bar na dachu z widokiem na morze",
+  "Smaczne posiłki z pokazami gotowania i wieczorami tematycznymi",
+  "Bardzo krótka odległość od lotniska"
+ ],
+ "cons": [
+  "Stosunkowo mała powierzchnia niektórych pokoi",
+  "Brak przestronnych szaf w pokojach",
+  "Potencjalny hałas z okolicy lub korytarzy",
+  "Plaża jest publiczna i leżaki są płatne"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel znajduje się naprzeciwko plaży, w odległości zaledwie 30-50 metrów."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Port lotniczy Palma de Mallorca oddalony jest o około 3-6 km, a dojazd zajmuje w przybliżeniu 10 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  },
+  {
+   "q": "Czy hotel jest przeznaczony tylko dla dorosłych?",
+   "a": "Nie, hotel przyjmuje również rodziny z dziećmi i nie jest obiektem typu adults-only."
+  }
+ ],
+ "address": "Carrer de Marbella, 16, 07610 Palma, Illes Balears",
+ "adultsOnly": false,
+ "airportKm": 4.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen na dachu",
+  "Restauracja główna",
+  "Bar przy basenie",
+  "Sky Bar",
+  "Siłownia",
+  "Wi-Fi"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Playa de Palma",
+ "bars": 2,
+ "beachDistanceM": 40,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "grupy znajomych",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe Twin/Double z balkonem, klimatyzacją, TV, sejfem i minilodówką",
+  "Pokoje z widokiem na morze lub bocznym widokiem na morze",
+  "Pokoje typu Swim-Up z bezpośrednim wyjściem do basenu"
+ ],
+ "rooms": 165,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 38.9827563,
+  "lon": 1.3021979,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "travelweekly.com",
+  "guestreservations.com",
+  "destination2.co.uk",
+  "hrs.com",
+  "youtube.com",
+  "hmhotels.com",
+  "travelmaniac.org"
+ ],
+ "updated": "2026-12-31"
+}

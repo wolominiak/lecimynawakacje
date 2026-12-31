@@ -1,0 +1,131 @@
+{
+ "id": "x:hiszpania:playamarina",
+ "slug": "playamarina",
+ "name": "Playamarina",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa de la luz"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-de-la-luz/isla-del-moral/playamarina/d110c282b12f7a688c1c68357f8f35d3_piscina.jpg",
+ "city": "Ayamonte",
+ "intro": [
+  "Hotel Playamarina znajduje się w miejscowości Ayamonte na wybrzeżu Costa de la Luz w Hiszpanii, w dzielnicy Punta del Moral nad wyspą Isla Canela. Obiekt oferuje nowoczesną infrastrukturę i jest usytuowany około 200 metrów od szerokiej, piaszczystej plaży oraz nadmorskiej promenady.",
+  "Ten czterogwiazdkowy obiekt jest polecany przede wszystkim dla rodzin z dziećmi oraz par, które szukają spokojnego wypoczynku nad oceanem. Goście mogą korzystać z bogatego zaplecza rekreacyjnego, w tym basenów, strefy SPA oraz animacji organizowanych głównie w sezonie letnim."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy plaży i nadmorskiej promenadzie, około 200 metrów od piaszczystej plaży Isla Canela. Plaża jest publiczna, a leżaki oraz ręczniki plażowe są dostępne za dodatkową opłatą lub z kaucją. Odległość do centrum Ayamonte wynosi około 7 km, a najbliższe międzynarodowe lotnisko w Faro jest oddalone o około 60-75 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje pokojami oraz apartamentami z balkonem lub tarasem. Standardowe wyposażenie obejmuje klimatyzację, wentylator sufitowy, telewizor satelitarny, łazienkę z wanną i prysznicem oraz suszarkę do włosów. W części apartamentowej znajdują się również aneksy kuchenne z lodówką, płytą grzewczą i piekarnikiem."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna serwująca posiłki w formie bufetu z pokazami gotowania na żywo. Na terenie obiektu działają także restauracje à la carte oferujące dania kuchni włoskiej i śródziemnomorskiej. Napoje i przekąski można zamówić w kilku barach, w tym w barze przy basenie."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel oferuje odkryte baseny ze zjeżdżalniami oraz jacuzzi dla dorosłych i dzieci. Na terenie obiektu znajduje się centrum wellness i SPA o nazwie Senzia Spa & Wellness oraz siłownia. W sezonie letnim organizowane są animacje dla gości."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i zapewnia dla najmłodszych osobną strefę basenową, mini klub oraz program animacyjny. Pokoje i przestrzeń wokół hotelu są dobrze przystosowane do pobytu z rodziną."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży i promenady",
+  "Smaczne posiłki w formie bufetu z show-cooking",
+  "Baseny ze zjeżdżalniami i strefa SPA",
+  "Przestronne pokoje z balkonami lub tarasami"
+ ],
+ "cons": [
+  "Dodatkowe opłaty za ręczniki plażowe, sejf i lepszy internet",
+  "Plaża jest publiczna, a leżaki są płatne",
+  "Duża odległość od lotniska w Faro"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel znajduje się około 200 metrów od publicznej, piaszczystej plaży Isla Canela."
+  },
+  {
+   "q": "Jakie lotnisko jest najbliżej?",
+   "a": "Najbliższym portem lotniczym jest międzynarodowe lotnisko w Faro w Portugalii, oddalone o około 60-75 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "W obiekcie znajdują się odkryte baseny wyposażone w zjeżdżalniami wodne."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi i oferuje mini klub, strefę dla dzieci oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne w ogólnodostępnych miejscach, natomiast opcja premium jest dodatkowo płatna."
+  }
+ ],
+ "address": "Avenida de la Mojarra, s/n, 21400 Ayamonte, Huelva, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 67.5,
+ "airportName": "Faro",
+ "amenities": [
+  "Baseny odkryte",
+  "Zjeżdżalnie",
+  "Jacuzzi",
+  "SPA",
+  "Siłownia",
+  "Wi-Fi",
+  "Mini klub",
+  "Animacje",
+  "Restauracja główna",
+  "Restauracje a la carte",
+  "Bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Punta del Moral / Isla Canela",
+ "bars": null,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2008,
+ "pools": null,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje z balkonem lub tarasem",
+  "apartamenty z aneksem kuchennym"
+ ],
+ "rooms": 187,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.183299,
+  "lon": -7.3438648,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "mapy.com",
+  "playasenator.com",
+  "pelago.com",
+  "senatorhr.com",
+  "travelweekly.com",
+  "billabook.com",
+  "meetings-conventions.com"
+ ],
+ "updated": "2026-12-31"
+}

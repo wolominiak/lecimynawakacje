@@ -1,0 +1,129 @@
+{
+ "id": 6773,
+ "slug": "riviera-ex-dessole-riviera-resort",
+ "name": "Riviera (ex Dessole Riviera Resort)",
+ "country": "tunezja",
+ "place": [
+  "Tunezja",
+  "Sousse",
+  "Port el Kantaoui"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/riviera-ex-dessole-riviera-resort-aquapark-basen-1777364638-570-428.jpg",
+ "city": "Sousse",
+ "intro": [
+  "Hotel Riviera, znany także jako Dessole Riviera Resort, położony jest w Tunezji w rejonie Port el Kantaoui i Hammam Sousse. Obiekt funkcjonuje od 1993 roku i wyróżnia się charakterystyczną architekturą w stylu arabsko-maurowym. Na gości czeka 295 pokoi rozmieszczonych na 4 piętrach lub w budynkach o tradycyjnym wzornictwie.",
+  "Obiekt ma charakter rodzinny i jest pozycjonowany głównie z myślą o rodzinach z dziećmi oraz osobach szukających wypoczynku w pobliżu morza. Bliskość mariny, pola golfowego oraz piaszczystej plaży sprawia, że jest to dobra baza wypadowa do poznawania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1 do 2 km od centrum Port el Kantaoui, w pobliżu mariny i pola golfowego. Do piaszczystej plaży jest około 250 metrów, co oznacza kilkuminutowy spacer. Na miejscu dostępna jest wydzielona część plaży dla gości hotelowych oraz leżaki i ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajdują się pokoje jedno-, dwu-, trzyosobowe oraz rodzinne i typu suite. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem lub wanną, telewizor, balkon lub taras, lodówkę oraz płatny sejf."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Formuła All Inclusive obejmuje główne posiłki w formie bufetu oraz wybrane napoje. Restauracje serwują dania kuchni lokalnej oraz międzynarodowej, a na terenie obiektu działają także bary."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano baseny odkryte oraz basen kryty. Dla aktywnych przygotowano siłownię, klub zdrowia, korty i zaplecze sportowe. Na terenie obiektu działa również centrum spa oferujące zabiegi, masaże i hammam."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Hotel jest przystosowany do potrzeb najmłodszych gości. W ofercie znajduje się strefa dla dzieci, mini klub oraz dedykowany program animacyjny."
+  }
+ ],
+ "pros": [
+  "Bliskość plaży i mariny",
+  "Tradycyjny styl architektoniczny",
+  "Bogate zaplecze dla rodzin z dziećmi",
+  "Dostęp do basenu krytego i spa"
+ ],
+ "cons": [
+  "Widoczne ślady upływu czasu i starsze wyposażenie",
+  "Monotonne menu w restauracji głównej",
+  "Sejf w pokoju jest dodatkowo płatny"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 250 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Hotel oddalony jest o około 23-25 km od międzynarodowego lotniska w Monastirze oraz podobną odległość (ok. 22-25 km) ma do lotniska Enfidha."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt ma charakter rodzinny i oferuje strefę dla dzieci, mini klub oraz program animacyjny."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie hotelu."
+  },
+  {
+   "q": "Czy na plaży są dostępne leżaki dla gości?",
+   "a": "Tak, na wydzielonej dla gości części plaży dostępne są leżaki i ręczniki."
+  }
+ ],
+ "address": "BP 55, Port El Kantaoui, 4089 Hammam Sousse",
+ "adultsOnly": false,
+ "airportKm": 24,
+ "airportName": "Monastir / Enfidha",
+ "amenities": [
+  "Wi-Fi",
+  "Basen kryty",
+  "Baseny odkryte",
+  "Spa",
+  "Siłownia",
+  "Hammam",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Port el Kantaoui",
+ "bars": null,
+ "beachDistanceM": 250,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1993,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe",
+  "pokoje trzyosobowe",
+  "pokoje rodzinne/suite"
+ ],
+ "rooms": 295,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7851342,
+  "lon": -122.4126828,
+  "src": "osm"
+ },
+ "sources": [
+  "travelweekly.com",
+  "rivierahoteltunisie.com",
+  "geonames.org",
+  "mapcarta.com",
+  "hrs.com",
+  "booking.com",
+  "hotels.com",
+  "youtube.com"
+ ],
+ "updated": "2026-12-31"
+}

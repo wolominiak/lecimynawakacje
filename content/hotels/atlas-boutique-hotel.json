@@ -1,0 +1,120 @@
+{
+ "id": "x:grecja:atlas boutique hotel",
+ "slug": "atlas-boutique-hotel",
+ "name": "Atlas Boutique Hotel",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Santorini",
+  "Kamari"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/santorini/kamari/atlas-boutique-hotel/00044ec6bea18faea6ad252c7a4ba3c7_chr_7160-244.jpg",
+ "city": "Kamari",
+ "intro": [
+  "Atlas Boutique Hotel to kameralny obiekt o tradycyjnej, cykladzkiej architekturze z niską zabudową, położony w samym sercu miejscowości Kamari na greckiej wyspie Santorini. Obiekt oferuje zaledwie 14 pokoi, co zapewnia gościom spokojną i przytulną atmosferę podczas pobytu.",
+  "Hotel jest polecany przede wszystkim dla par oraz osób szukających kameralnego wypoczynku w butikowej formule w rozsądnej cenie. Dzięki świetnej lokalizacji w centrum i niedaleko plaży stanowi dobrą bazę wypadową do odkrywania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym sercu miejscowości Kamari, około 6,4 km od Portu Lotniczego Santorini (JTR). Do słynnej czarnej plaży z ciemnym piaskiem i otoczeniem żwirowym jest zaledwie około 100-200 metrów, czyli kilka minut spacerem. Plaża jest ogólnodostępna z możliwością wynajęcia leżaków."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W ofercie znajduje się 14 pokoi mieszczących się w kameralnym budynku o niskiej zabudowie. Goście mogą wybierać spośród pokoi standardowych dwuosobowych, pokoi superior z zewnętrzną wanną z hydromasażem oraz przestronnych suit. Wszystkie pokoje wyposażone są w klimatyzację, balkon, telewizję satelitarną, sejf, bezpłatne kosmetyki oraz łazienkę z prysznicem."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Obiekt nie oferuje formuły All Inclusive i w zależności od wybranej oferty zapewnia pobyty bez wyżywienia lub ze śniadaniami. Na terenie hotelu do dyspozycji gości jest bar przy basenie oraz bar przekąskowy (snack bar)."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości na terenie obiektu jest jeden zewnętrzny basen. Hotel nie posiada dedykowanego spa, siłowni, zjeżdżalni, aquaparku ani animacji. W pokojach oraz przestrzeniach ogólnodostępnych można korzystać z bezpłatnego WiFi."
+  }
+ ],
+ "pros": [
+  "Swietna, centralna lokalizacja w Kamari",
+  "Bliskość czarnej plaży w odległości spaceru",
+  "Kameralna atmosfera i tylko 14 pokoi",
+  "Miła i pomocna obsługa oraz dobra czystość"
+ ],
+ "cons": [
+  "Skromne wyposażenie niektórych łazienek",
+  "Ograniczona infrastruktura terenowa z uwagi na mały rozmiar",
+  "Brak opcji All Inclusive",
+  "Brak basenu krytego, spa i siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 100-200 metrów od hotelu, co zajmuje kilka minut spacerem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port Lotniczy Santorini (JTR) oddalony jest o około 6,4 km od obiektu."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni, dostępny jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy obiekt oferuje bezpłatne WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne zarówno w pokojach, jak i w ogólnodostępnych przestrzeniach hotelu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada strefy dla dzieci, mini klubu, placu zabaw ani animacji, a minimalny wiek do samodzielnego zameldowania to 16 lat."
+  }
+ ],
+ "address": "Kamari 84700, Santorini, Grecja",
+ "adultsOnly": false,
+ "airportKm": 6.4,
+ "airportName": "Port Lotniczy Santorini",
+ "amenities": [
+  "Bezpłatne WiFi",
+  "Basen zewnętrzny",
+  "Bar przy basenie",
+  "Snack bar",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kamari",
+ "bars": 2,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorosłych",
+  "osoby szukające kameralnego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokoje standardowe dwuosobowe z klimatyzacją, balkonem i łazienką",
+  "Pokoje superior z zewnętrzną wanną z hydromasażem",
+  "Przestronne suity"
+ ],
+ "rooms": 14,
+ "spa": false,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "hotelsofsantorini.com",
+  "kamaritours.gr",
+  "trip.com",
+  "hotels.com",
+  "vacationrenter.com",
+  "expedia.com",
+  "atlasboutiquehotel.com"
+ ],
+ "updated": "2026-12-31"
+}

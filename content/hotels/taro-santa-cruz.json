@@ -1,0 +1,126 @@
+{
+ "id": "x:hiszpania:taro santa cruz",
+ "slug": "taro-santa-cruz",
+ "name": "Taro Santa Cruz",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Teneryfa",
+  "Santa Cruz de Tenerife"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/tenerife/santa-cruz-de-tenerife/taro-santa-cruz/d9aea5bb323af23d7cb15.JPG",
+ "city": "Santa Cruz de Tenerife",
+ "intro": [
+  "Taro Santa Cruz to kameralny hotel miejski zlokalizowany w ścisłym centrum Santa Cruz de Tenerife na Teneryfie. Obiekt oferuje 33 pokoje i zapewnia spokojną, nowoczesną atmosferę w hiszpańskim stylu.",
+  "Hotel jest polecany głównie parami oraz osobom, które szukają miejskiego wypoczynku, bazy wypadowej do zwiedzania stolicy wyspy oraz bliskości miejskich atrakcji, a nie typowo plażowego kurortu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w samym centrum miejscowości Santa Cruz de Tenerife przy ulicy Calle Pérez Galdós. Do najbliższej plaży Caleta de Negros jest około 2,2 km, a do słynnej piaszczystej plaży Las Teresitas około 13,6 km. Plaża ma charakter miejski i ogólnodostępny, a w obiekcie nie ma dedykowanej strefy plażowej z darmowymi leżakami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje 33 pokojami, w tym pokojami rodzinnymi oraz wyższymi kategoriami, takimi jak Anaga Rooms z tarasem i prywatnym małym basenem. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z prysznicem, telewizor, bezpłatne Wi-Fi, biurko, czajnik elektryczny oraz suszarkę do włosów."
+  },
+  {
+   "title": "Wyżywienie i gastronomia",
+   "text": "Na terenie hotelu działa restauracja oraz bar. W ofertach dostępne są między innymi śniadania kontynentalne, które mogą być płatne dodatkowo. W obiekcie nie obowiązuje formuła All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z ogólnodostępnego basenu na terenie obiektu, a wybrane pokoje posiadają dodatkowo prywatne małe baseny typu plunge pool. Hotel nie posiada zaawansowanej strefy rekreacyjnej, zjeżdżalni, aquaparku, siłowni czy rozbudowanego SPA."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel jest przeznaczony dla par oraz turystów nastawionych na zwiedzanie i miejski wypoczynek. Obiekt nie jest oznaczony jako tylko dla dorosłych, dlatego przyjmuje również rodziny z dziećmi, choć nie posiada dedykowanych animacji ani mini klubu."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum miasta",
+  "Nowoczesny i czysty design",
+  "Kameralna atmosfera i miły personel",
+  "Dostęp do darmowego Wi-Fi"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Skromniejsze udogodnienia rekreacyjne",
+  "Możliwość wystąpienia niezgodności przydzielonego pokoju z rezerwacją"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Do ogólnodostępnej plaży Caleta de Negros jest około 2,2 km, a do znanej plaży Las Teresitas około 13,6 km."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i odległość od niego?",
+   "a": "Najbliższe to port lotniczy Teneryfa Północ (TFN) oddalony o około 13,7 km, natomiast lotnisko Teneryfa Południe znajduje się około 63,5 km od hotelu."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień dla najmłodszych, takich jak mini klub czy animacje."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Calle Pérez Galdós 1, 38002 Santa Cruz de Tenerife, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 13.7,
+ "airportName": "Port lotniczy Teneryfa Północ (TFN)",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Basen",
+  "Prywatny basen w wybranych pokojach"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro-Ifara",
+ "bars": 1,
+ "beachDistanceM": 2200,
+ "beachType": "miejska",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje rodzinne",
+  "pokoje wyższej kategorii Anaga Rooms z tarasem i prywatnym małym basenem"
+ ],
+ "rooms": 33,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 28.468,
+  "lon": -16.252,
+  "src": "web"
+ },
+ "sources": [
+  "skyscanner.net",
+  "agoda.com",
+  "expedia.com",
+  "pricetravel.com",
+  "tarosantacruz.com",
+  "booking.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-31"
+}

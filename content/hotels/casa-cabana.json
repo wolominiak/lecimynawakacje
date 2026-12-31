@@ -1,0 +1,123 @@
+{
+ "id": "x:grecja:casa cabana",
+ "slug": "casa-cabana",
+ "name": "Casa Cabana",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Faliraki"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/faliraki/casa-cabana-pl/9981/324cee761c3ea2b95d306-244.jpg",
+ "city": "Faliraki",
+ "intro": [
+  "Casa Cabana to czterogwiazdkowy, butikowy hotel o profilu tylko dla dorosłych, położony w miejscowości Faliraki na wyspie Rodos w Grecji. Obiekt znajduje się bezpośrednio w centrum kurortu przy ulicy Agiou Nektariou 18.",
+  "Hotel jest polecany głównie dla par oraz osób poszukujących spokojnego wypoczynku bez dzieci. Oferuje nowoczesny design, czystość oraz pakiety pokoi z prywatnymi basenami lub jacuzzi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio w centrum miejscowości Faliraki, w odległości około 15 do 18 km od międzynarodowego lotniska na Rodos. Publiczna, piaszczysto-żwirowa plaża znajduje się około 300-400 metrów od obiektu. Plaża nie jest prywatna, a leżaki i parasole są na niej dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są m.in. pokoje dwuosobowe typu Classic i Premium oraz suity, takie jak Junior Suite z jacuzzi czy Luxury Loft z prywatnym basenem. Wszystkie pokoje wyposażone są w klimatyzację, łazienkę z prysznicem, telewizor, lodówkę, zestaw do parzenia kawy i herbaty, bezpłatny sejf, Wi-Fi oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna serwująca dania kuchni lokalnej i międzynarodowej. Do dyspozycji gości jest również bar przy basenie o nazwie Esan Cuisine & Cocktails. W ofercie gości znajdują się m.in. smaczne śniadania."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "W hotelu znajduje się odkryty basen główny, który otoczony jest strefą wypoczynkową wyposażoną w leżaki i kabiny. Obiekt nie posiada zjeżdżalni, aquaparku ani animacji z uwagi na swój profil tylko dla dorosłych. Goście mogą również skorzystać z centrum wellness i spa o nazwie Imalia Spa, które oferuje masaże oraz zabiegi pielęgnacyjne."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design",
+  "Wysoka czystość",
+  "Opcje pokoi z prywatnym basenem lub jacuzzi",
+  "Bezpłatne Wi-Fi",
+  "Miła obsługa"
+ ],
+ "cons": [
+  "Brak własnej plaży",
+  "Położenie w ruchliwym centrum turystycznym",
+  "Płatne leżaki i parasole na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej, piaszczysto-żwirowej plaży wynosi około 300 do 400 metrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Międzynarodowe lotnisko na Rodos oddalone jest o około 15 do 18 km, co stanowi około 20 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Nie, hotel ma profil Adults Only i jest przeznaczony wyłącznie dla osób dorosłych."
+  },
+  {
+   "q": "Czy w hotelu jest dostęp do internetu?",
+   "a": "Tak, na terenie całego obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  }
+ ],
+ "address": "Agiou Nektariou 18, Faliraki 851 00, Grecja",
+ "adultsOnly": true,
+ "airportKm": 18,
+ "airportName": "Lotnisko Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "Basen odkryty",
+  "Spa",
+  "Restauracja",
+  "Bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Faliraki",
+ "bars": 1,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "dorosłych"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic",
+  "Premium",
+  "Junior Suite z jacuzzi",
+  "Luxury Loft z prywatnym basenem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 23.1414913,
+  "lon": -82.3543617,
+  "src": "osm"
+ },
+ "sources": [
+  "thomascook.com",
+  "reserve-online.net",
+  "hotels.com",
+  "booking.com",
+  "google.com",
+  "casacabanahotel.com"
+ ],
+ "updated": "2026-12-31"
+}

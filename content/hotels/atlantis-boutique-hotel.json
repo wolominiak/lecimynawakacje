@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:atlantis boutique hotel",
+ "slug": "atlantis-boutique-hotel",
+ "name": "Atlantis Boutique Hotel (Ex City Hotel)",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Miasto Rodos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/rhodos/atlantis-boutique-hotel-ex-city-hotel-pl/8845/accb9fb927d483292513a6e1a1e3162c_304108891-244.jpg",
+ "city": "Rodos",
+ "intro": [
+  "Atlantis Boutique Hotel, znany również jako City Hotel, to czterogwiazdkowy obiekt o charakterze butikowym, położony w ścisłym centrum miasta Rodos na greckiej wyspie Rodos. Hotel znajduje się w pieszej odległości od historycznego Starego Miasta, co czyni go doskonałą bazą wypadową do zwiedzania i korzystania z miejskich atrakcji.",
+  "Obiekt skierowany jest przede wszystkim do par, osób aktywnych oraz podróżników, którzy planują spędzać czas na odkrywaniu okolicy. Ze względu na miejski charakter oraz brak infrastruktury rekreacyjnej i basenów, hotel nie jest dedykowany rodzinom z dziećmi szukającym wypoczynku typowo kurortowego."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w ścisłym centrum miejscowości Rodos, około 14 do 15 km od międzynarodowego lotniska. Najbliższa piaszczysto-żwirowa plaża miejska, taka jak Akti Miaouli lub Akti Kanari, znajduje się w odległości około 200 do 250 metrów od budynku. Plaża nie jest własnością hotelu, a serwis plażowy w postaci leżaków i parasoli jest płatny dodatkowo."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano kilkadziesiąt pokoi ulokowanych w budynku głównym oraz aneksie, który przeszedł gruntowny remont zimą 2009 roku. W ofercie znajdują się pokoje standardowe dwuosobowe, superior, rodzinne oraz suity, z których wybrane posiadają zewnętrzne jacuzzi. Standardowe wyposażenie obejmuje klimatyzację, telewizor, minilodówkę, sejf, łazienkę z suszarką do włosów oraz balkon."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu funkcjonuje restauracja główna oraz bar lub snack bar. Hotel nie oferuje formuły All Inclusive, a dostępne pakiety zazwyczaj obejmują śniadania lub śniadania i obiadokolacje. Centralne położenie ułatwia również korzystanie z licznych restauracji i tawern w okolicy."
+  },
+  {
+   "title": "Sport, relaks i udogodnienia",
+   "text": "Obiekt nie posiada basenu, zjeżdżalni, aquaparku ani zaplecza animacyjnego dla gości. Miłośnicy relaksu mogą skorzystać ze strefy spa i zabiegów odnowy biologicznej, jednak hotel nie dysponuje dużą siłownią sportową. Na terenie całego obiektu można korzystać z bezpłatnego dostępu do sieci Wi-Fi."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja w scislym centrum Rodos blisko zabytkow i Starego Miasta",
+  "Bliskosc plazy miejskiej oddalonej o niespelna 250 metrow",
+  "Dostep do strefy spa i zabiegow odnowy biologicznej",
+  "Bezplatne Wi-Fi na terenie calego hotelu",
+  "Mila obsluga i dbajacosc o czystosc"
+ ],
+ "cons": [
+  "Brak basenu na terenie obiektu",
+  "Brak formuly All Inclusive",
+  "Płatne leżaki i parasole na miejskiej plaży",
+  "Miejscowy zgiełk związany z miejskim charakterem hotelu",
+  "Brak udogodnień, animacji oraz strefy dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plazy?",
+   "a": "Plaża miejska znajduje się w odległości około 200-250 metrów od obiektu."
+  },
+  {
+   "q": "Jaka jest odleglosc z lotniska do hotelu?",
+   "a": "Hotel oddalony jest od międzynarodowego lotniska na Rodos o około 14-15 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje sie basen lub aquapark?",
+   "a": "Nie, na terenie hotelu nie ma basenu ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada infrastruktury dla dzieci, mini klubu, animacji ani strefy dziecięcej, dlatego nie jest typowym obiektem familijnym."
+  },
+  {
+   "q": "Czy w hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ionos Dragoumi 29, 851 00 Rodos",
+ "adultsOnly": false,
+ "airportKm": 14.5,
+ "airportName": "Lotnisko Rodos",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Restauracja",
+  "Bar",
+  "Sejf",
+  "Windy"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto / Centrum",
+ "bars": 1,
+ "beachDistanceM": 225,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "aktywnie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2009,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe dwuosobowe",
+  "pokoje superior",
+  "pokoje rodzinne",
+  "suity z zewnętrznym jacuzzi"
+ ],
+ "rooms": 50,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.4511868,
+  "lon": 28.2178238,
+  "src": "osm"
+ },
+ "sources": [
+  "atlantiscityhotel.com",
+  "reserve-online.net",
+  "mapcarta.com",
+  "booking.com",
+  "agoda.com",
+  "easyjet.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-31"
+}

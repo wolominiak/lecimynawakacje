@@ -1,0 +1,129 @@
+{
+ "id": "x:hiszpania:servatur playa bonita",
+ "slug": "servatur-playa-bonita",
+ "name": "Servatur Playa Bonita",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Gran Canaria",
+  "Playa del Inglés"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/gran-canaria/playa-del-ingles/servatur-playa-bonita/16979_entrada03_final-244.jpg",
+ "city": "Playa del Inglés",
+ "intro": [
+  "Servatur Playa Bonita to czterogwiazdkowy kompleks położony na Gran Canarii w Hiszpanii, w samym sercu popularnego kurortu Playa del Inglés. Obiekt składa się z kilku budynków usytuowanych wokół centralnego basenu, oferując gościom bliskość lokalnych atrakcji i rozrywek.",
+  "Hotel jest dobrze oceniany przez pary, grupy przyjaciół oraz rodziny z dziećmi szukające wakacji w zasięgu spaceru od piaszczystej plaży i centrum turystycznego. Łączy on swobodną atmosferę z wygodną formułą All Inclusive oraz urozmaiconym programem animacyjnym."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w turystycznej dzielnicy Playa del Inglés, około 30 km od lotniska na Gran Canarii. Do szerokiej, piaszczystej i publicznej plaży jest stąd zaledwie około 300 metrów. Na miejscu można korzystać z leżaków i ręczników plażowych za dodatkową opłatą."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu, dania kuchni międzynarodowej, wieczory tematyczne oraz pokazy gotowania na żywo. Do dyspozycji gości są również bar przy basenie oraz bar typu chill-out. Formuła All Inclusive obejmuje posiłki bufetowe oraz wybrane napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano zewnętrzny basen ze słodką wodą, który w sezonie zimowym jest częściowo podgrzewany. Wokół wody znajduje się strefa opalania z leżakami oraz bar. Hotel nie posiada tradycyjnego, pełnego spa ani profesjonalnej siłowni."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano oddzielny brodzik oraz plac zabaw. W ramach oferty dostępne są również zajęcia w ramach miniklubu oraz program animacyjny dostosowany do potrzeb dzieci."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 257-260 pokoi w typach Deluxe i Standard, z których część posiada widok na basen lub częściowy widok na morze. Każdy pokój wyposażony jest w klimatyzację, telewizor LCD z satelitą, minibar, zestaw do parzenia kawy i herbaty, balkon lub taras oraz łazienkę z prysznicem i suszarką."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja blisko plaży i centrum",
+  "Smaczne i urozmaicone posiłki bufetowe",
+  "Miły personel oraz czyste pokoje",
+  "Udogodnienia dla rodzin z dziećmi"
+ ],
+ "cons": [
+  "Zatłoczony basen w sezonie",
+  "Ograniczona przestrzeń wokół leżaków",
+  "Starsze elementy w niektórych częściach wspólnych",
+  "Głośniejsza praca personelu sprzątającego rano"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 300 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość z lotniska Gran Canaria wynosi około 30-35 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom i oferuje brodzik, plac zabaw, miniklub oraz animacje."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne na terenie hotelu."
+  },
+  {
+   "q": "Czy na miejscu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku, do dyspozycji gości jest basen zewnętrzny i brodzik."
+  }
+ ],
+ "address": "Avenida Tenerife 2, 35100 Playa del Inglés",
+ "adultsOnly": false,
+ "airportKm": 32.5,
+ "airportName": "Lotnisko Gran Canaria",
+ "amenities": [
+  "Wi-Fi",
+  "basen zewnętrzny",
+  "bar przy basenie",
+  "bar chill-out",
+  "restauracja bufetowa",
+  "plac zabaw"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Playa del Inglés",
+ "bars": 2,
+ "beachDistanceM": 300,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "grupy przyjaciół"
+ ],
+ "gym": false,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Deluxe"
+ ],
+ "rooms": 258,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 27.7641396,
+  "lon": -15.5641998,
+  "src": "osm"
+ },
+ "sources": [
+  "britishairways.com",
+  "google.es",
+  "servatur.com",
+  "google.com",
+  "loveholidays.com",
+  "haystravel.co.uk",
+  "booking.com",
+  "reserving.com"
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,114 @@
+{
+ "id": "x:grecja:elinotel polis",
+ "slug": "elinotel-polis",
+ "name": "Elinotel Polis",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska",
+  "Hanioti"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/hanioti/elinotel-polis/9137/dbda7a79da78efe3629a85367c66f875_pool_2-244.JPG",
+ "city": "Hanioti",
+ "intro": [
+  "Elinotel Polis to kameralny hotel położony w miejscowości Hanioti na półwyspie Kassandra w regionie Chalkidiki. Obiekt znajduje się w bliskim sąsiedztwie centrum i w niedalekiej odległości od morza, oferując zakwaterowanie w spokojnej, ale dogodnej lokalizacji.",
+  "Hotel dysponuje 52 pokojami i ma skromniejszy charakter, dzięki czemu dobrze sprawdza się jako budżetowa baza wypadowa. Jest polecany głównie dla par oraz osób, które chcą połączyć wypoczynek blisko plaży z korzystaniem z miejskich atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości krótkiego spaceru od ścisłego centrum Hanioti, gdzie dostępne są sklepy i lokale gastronomiczne. Publiczna, piaszczysta plaża wyróżniona Błękitną Flagą oddalona jest o około 200 metrów od obiektu. Na plaży znajduje się bar oferujący leżaki, jednak nie jest to plaża prywatna należąca do hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 52 pokoi, w tym m.in. pokoje typu Standard/Twin oraz pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, balkon lub taras, telewizor satelitarny oraz łazienkę z wanną lub prysznicem, bidetem, suszarką, szlafrokami i zestawem kosmetyków."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna z posiłkami w formie bufetu oraz bar przy basenie i w lobby. Formuła All Inclusive obejmuje śniadania, obiady, kolacje, wybrane napoje, lokalne alkohole w określonych godzinach oraz lody serwowane podczas kolacji."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mają do dyspozycji 1 zewnętrzny basen ze słodką wodą oraz wydzieloną sekcję dla dzieci. W hotelu nie ma krytych basenów, zjeżdżalni, aquaparku ani podgrzewanej wody. Obiekt nie posiada także centrum SPA, siłowni czy zaplecza sportowego."
+  }
+ ],
+ "pros": [
+  "Doskonała lokalizacja blisko centrum Hanioti",
+  "Krótki spacer do piaszczystej plaży",
+  "Kameralna atmosfera i miła obsługa",
+  "Dostęp do pakietu All Inclusive"
+ ],
+ "cons": [
+  "Skromny standard i starszy stan niektórych pomieszczeń",
+  "Brak profesjonalnej siłowni oraz centrum SPA",
+  "Plaża jest ogólnodostępna, a nie prywatna"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 200 metrów od obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest międzynarodowy port lotniczy w Salonikach (SKG)."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni, dostępny jest jeden basen zewnętrzny ze słodką wodą."
+  },
+  {
+   "q": "Czy w obiekcie działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w miejscach ogólnodostępnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel posiada wydzieloną sekcję w basenie dla najmłodszych, jednak brak tu dedykowanego mini klubu, animacji czy placu zabaw."
+  }
+ ],
+ "address": "Hanioti, 63085, Grecja",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "międzynarodowy port lotniczy w Salonikach (SKG)",
+ "amenities": [
+  "Wi-Fi w miejscach ogólnodostępnych",
+  "restauracja",
+  "bar"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kassandra, Chalkidiki",
+ "bars": 1,
+ "beachDistanceM": 200,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "budżetowy wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard/Twin",
+  "Family Rooms"
+ ],
+ "rooms": 52,
+ "spa": false,
+ "wifi": true,
+ "geo": null,
+ "sources": [
+  "booking.com",
+  "elinotel.com",
+  "expedia.com",
+  "kayak.com",
+  "adorehotels.com",
+  "trivago.com"
+ ],
+ "updated": "2026-12-31"
+}

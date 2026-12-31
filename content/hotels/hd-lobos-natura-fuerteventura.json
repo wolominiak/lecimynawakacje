@@ -1,0 +1,130 @@
+{
+ "id": "x:hiszpania:hd lobos natura fuerteventura",
+ "slug": "hd-lobos-natura-fuerteventura",
+ "name": "Hd Lobos Natura Fuerteventura",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Fuerteventura",
+  "Coralejo"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/fuerteventura/corralejo/hd-lobos-natura-fuerteventura/7dd161e3149b3791e9a13.jpg",
+ "city": "Corralejo",
+ "intro": [
+  "Hd Lobos Natura Fuerteventura to czterogwiazdkowy hotel położony w miejscowości Corralejo w północnej części Fuerteventury. Obiekt otwarto lub gruntownie wyremontowano w 2025 roku, a jego teren zajmuje powierzchnię około 33 668 m2.",
+  "Kompleks składa się z niskich budynków i bungalowów podzielonych na strefy: rodzinną, dla dorosłych oraz EMBLEM. Dzięki temu hotel jest dobrym wyborem zarówno dla rodzin z dziećmi, jak i dla par szukających spokojniejszego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 2 km od centrum Corralejo oraz około 39-40 km od portu lotniczego Fuerteventura. Do publicznej, piaszczysto-kamienistej plaży jest około 700 metrów, co oznacza spacer trwający 7-10 minut. Na plaży leżaki i ręczniki są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Goście mają do dyspozycji pokoje typu Classic, Junior Suite, Premier Suite oraz pokoje w strefie EMBLEM. Każde pomieszczenie wyposażono w klimatyzację, telewizor, sejf, łazienkę z suszarką oraz balkon lub taras. Wystrój opiera się na naturalnym drewnie i jasnej kolorystyce."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają 4 restauracje, w tym restauracja główna z bufetem oraz restauracje a la carte, takie jak restauracja włoska. Do dyspozycji gości są również 2 bary. Formuła All Inclusive obejmuje posiłki w formie bufetu oraz wybrane napoje i przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano kilka zewnętrznych basenów w stylu laguny, które są częściowo podgrzewane. Obiekt oferuje także nowo otwartą strefę spa, siłownię, salę fitness oraz korty tenisowe. Na terenie całego hotelu można korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano dedykowany basen z małym parkiem wodnym i dwiema pirackimi zjeżdżalniami. W ofercie hotelu znajduje się także mini klub oraz animacje dla dzieci, które pomagają w organizacji czasu najmłodszym gościom."
+  }
+ ],
+ "pros": [
+  "Świeżo po gruntownym remoncie z 2025 roku",
+  "Podział na strefy, w tym strefy tylko dla dorosłych",
+  "Bogata oferta basenowa ze zjeżdżalniami dla dzieci",
+  "Urozmaicone jedzenie w ramach All Inclusive"
+ ],
+ "cons": [
+  "Brak bezpośredniego dostępu do plaży",
+  "Konieczność 7-10 minutowego spaceru nad morze",
+  "Płatne leżaki i ręczniki na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej plaży wynosi około 700 metrów, co zajmuje pieszo około 7-10 minut."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Port lotniczy Fuerteventura (FUE) oddalony jest o około 39-40 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Hotel posiada basen dla dzieci z małym parkiem wodnym i dwiema zjeżdżalniami o charakterze pirackim."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt oferuje strefę rodzinną, mini klub, animacje oraz basen ze zjeżdżalniami."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Av. Fuerteventura, 3, 35660 Corralejo, Las Palmas, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 39.5,
+ "airportName": "Port lotniczy Fuerteventura",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Korty tenisowe",
+  "Baseny",
+  "Zjeżdżalniami",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Corralejo",
+ "bars": 2,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 2,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": 2025,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2025,
+ "restaurants": 4,
+ "roomTypes": [
+  "Classic",
+  "Junior Suite",
+  "Premier Suite",
+  "Pokoje w strefie EMBLEM"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 28.7283003,
+  "lon": -13.8663314,
+  "src": "osm"
+ },
+ "sources": [
+  "wanderlog.com",
+  "hdhotels.com",
+  "britishairways.com",
+  "coral.ge",
+  "grupohd.com",
+  "google.com",
+  "fuerteventurahotelsmix.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-31"
+}
