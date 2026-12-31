@@ -1,0 +1,133 @@
+{
+ "id": 12980,
+ "slug": "my-story-vila-nova",
+ "name": "My Story Vila Nova",
+ "country": "portugalia",
+ "place": [
+  "Portugalia",
+  "Azory",
+  "Ponta Delgada"
+ ],
+ "stars": 3,
+ "photo": "/no-index/zdjecie/id/20001639816-570-428.jpg",
+ "city": "Ponta Delgada",
+ "intro": [
+  "Hotel My Story Vila Nova to trzygwiazdkowy obiekt o charakterze miejskim, zlokalizowany w historycznym centrum Ponta Delgada na Azorach w Portugalii. Budynek oferuje 102 pokoje i stanowi dobrą bazę wypadową do zwiedzania wyspy São Miguel.",
+  "Obiekt jest odpowiedni dla par, osób podróżujących służbowo oraz turystów poszukujących noclegu blisko głównych atrakcji miasta. Hotel nie posiada udogodnień typowo kurortowych, takich jak aquapark czy animacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w ścisłym centrum historycznym Ponta Delgada, w pobliżu Campo de São Francisco oraz Twierdzy São Brás. Do głównych bram miejskich Portas da Cidade można dojść w kilka minut spacerem. Odległość od portu lotniczego im. Jana Pawła II wynosi około 4 kilometry."
+  },
+  {
+   "title": "Plaża",
+   "text": "Obiekt jest położony w mieście, z dala od wybrzeża plażowego i nie dysponuje prywatną plażą. Najbliższa popularna, publiczna i piaszczysta plaża oceaniczna Praia das Milícias znajduje się w odległości około 5 kilometrów od hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Single, Twin, King, Triple, Junior Suites oraz Deluxe Suite. Każdy pokój wyposażony jest w klimatyzację, telewizję kablową, sejf, biurko, telefon, łazienkę z wanną lub prysznicem oraz suszarkę do włosów. Część pomieszczeń posiada balkon z widokiem na ocean lub miasto."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna Atlantis Restaurant, która serwuje śniadania w formie bufetu oraz kolacje składające się z dań kuchni lokalnej i międzynarodowej. Do dyspozycji gości jest także bar Vila Nova Bar oferujący koktajle i przekąski. Obiekt nie oferuje standardowego systemu All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z jednego zewnętrznego basenu z tarasem słonecznym, na którym dostępne są leżaki i parasole. Na terenie obiektu znajduje się również sala gier z bilardem. Hotel nie posiada krytego basenu, strefy spa, siłowni ani animacji."
+  }
+ ],
+ "pros": [
+  "Dogodna lokalizacja w historycznym centrum miasta",
+  "Bliskość lotniska i głównych atrakcji",
+  "Pomocny personel",
+  "Bezpłatne Wi-Fi na terenie całego obiektu"
+ ],
+ "cons": [
+  "Brak plaży w bezpośrednim sąsiedztwie",
+  "Przestarzały wystrój niektórych wnętrz",
+  "Ograniczona liczba miejsc parkingowych",
+  "Brak strefy spa, siłowni i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Najbliższa publiczna plaża piaszczysta Praia das Milícias oddalona jest o około 5 kilometrów."
+  },
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Odległość od Portu Lotniczego im. Jana Pawła II w Ponta Delgada wynosi około 4 kilometry."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Do dyspozycji jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień dla najmłodszych, takich jak mini klub czy plac zabaw."
+  },
+  {
+   "q": "Czy w hotelu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua João Francisco Cabral 1-3, 9500-208 Ponta Delgada, Azory, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 4,
+ "airportName": "Port Lotniczy im. Jana Pawła II w Ponta Delgada",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Zewnętrzny basen",
+  "Taras słoneczny",
+  "Sala gier",
+  "Restauracja",
+  "Bar",
+  "Winda"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "dzielnica historyczna",
+ "bars": 1,
+ "beachDistanceM": 5000,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "podróże służbowe",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2002,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Single",
+  "Twin",
+  "King",
+  "Triple",
+  "Junior Suites",
+  "Deluxe Suite"
+ ],
+ "rooms": 102,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 37.7402,
+  "lon": -25.6664,
+  "src": "web"
+ },
+ "sources": [
+  "visitazores.com",
+  "travelweekly.com",
+  "booking.com",
+  "agoda.com",
+  "hrs.com",
+  "expedia.com",
+  "mystoryhotels.com"
+ ],
+ "updated": "2026-12-31"
+}

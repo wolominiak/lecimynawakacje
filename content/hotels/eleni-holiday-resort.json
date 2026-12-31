@@ -1,0 +1,121 @@
+{
+ "id": "x:cypr:eleni holiday resort",
+ "slug": "eleni-holiday-resort",
+ "name": "Eleni Holiday Resort",
+ "country": "cypr",
+ "place": [
+  "cypr",
+  "Region Pafos",
+  "Pafos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/kypr/zapadni-kypr/pafos/eleni-holiday-resort/488af9ae48bd19afd0b4a81304255c7c_1.jpg",
+ "city": "Pafos",
+ "intro": [
+  "Eleni Holiday Resort to czterogwiazdkowy obiekt położony w miejscowości Chlorakas w Regionie Pafos na Cyprze. Hotel znajduje się w spokojnej okolicy, około 5 kilometrów od centrum Pafos i 20-25 kilometrów od najbliższego lotniska.",
+  "Obiekt ma charakter uniwersalny i po gruntownym remoncie w 2024 roku oferuje nowoczesne warunki pobytu. Jest polecany przede wszystkim dla rodzin z dziećmi oraz par szukających wypoczynku w komfortowym otoczeniu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w miejscowości Chlorakas, około 5 km od centrum Pafos, z dobrym dojazdem lokalnym autobusem lub taksówką. Bezpośrednie otoczenie obiektu to wybrzeże skaliste. Do pobliskiej, publicznej plaży St George Beach jest około 390 metrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Twin oraz przestronne pokoje rodzinne. Każdy pokój wyposażony jest w klimatyzację, telewizor, łazienkę, lodówkę, zestaw do parzenia kawy i herbaty oraz umeblowany balkon z widokiem na ląd, ogród, basen lub morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca dania kuchni lokalnej i międzynarodowej, a w sezonie dostępna jest także restauracja na świeżym powietrzu. Goście mogą również korzystać z baru głównego oraz baru przy basenie z przekąskami i napojami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Obiekt oferuje duży basen odkryty z tarasem słonecznym oraz kryty basen podgrzewany zimą. Do dyspozycji gości są strefa spa z sauną i masażami, siłownia, kort tenisowy oraz program zajęć sportowych, takich jak aqua aerobik czy siatkówka."
+  }
+ ],
+ "pros": [
+  "Smaczne jedzenie",
+  "Miła obsługa",
+  "Czyste i przestronne pokoje po remoncie w 2024 roku",
+  "Spokojna okolica"
+ ],
+ "cons": [
+  "Skaliste bezpośrednie otoczenie wybrzeża",
+  "Wymagany dojazd do piaszczystych plaż",
+  "Szybkie zajmowanie leżaków przy basenie rano"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Do najbliższej publicznej plaży St George Beach jest około 390 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od lotniska w Pafos wynosi około 20-25 km."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest szczególnie polecany dla rodzin z dziećmi i oferuje m.in. pokoje rodzinne."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "q": "Czy w hotelu jest basen kryty?",
+   "a": "Tak, obiekt dysponuje krytym basenem, który jest podgrzewany w miesiącach zimowych."
+  }
+ ],
+ "address": "5 Saint George Street, 8220 Chlorakas, Pafos",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Lotnisko Pafos",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Spa",
+  "Basen odkryty",
+  "Basen kryty",
+  "Kort tenisowy",
+  "Klimatyzacja"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Chlorakas",
+ "bars": 2,
+ "beachDistanceM": 390,
+ "beachType": "skalista / publiczna",
+ "centerKm": 5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": 2024,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje typu Twin (jedno- lub dwuosobowe z dostawką)",
+  "Pokoje rodzinne (Family Room)"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 34.7959,
+  "lon": 32.4042,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "trivago.co.uk",
+  "trip.com",
+  "guestreservations.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-31"
+}

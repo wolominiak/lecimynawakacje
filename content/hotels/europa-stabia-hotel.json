@@ -1,0 +1,121 @@
+{
+ "id": "x:wlochy:europa stabia hotel",
+ "slug": "europa-stabia-hotel",
+ "name": "Europa Stabia Hotel",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/castellammare-di-stabia/europa-stabia-hotel/ce5cd5941b199920ab115.jpg",
+ "city": "Castellammare di Stabia",
+ "intro": [
+  "Europa Stabia Hotel to kameralny obiekt o czterogwiazdkowym standardzie, położony we Włoszech w regionie Kampania. Hotel usytuowany jest w zielonej dzielnicy mieszkaniowej na wzgórzu, nieco powyżej ścisłego centrum Castellammare di Stabia.",
+  "Obiekt dysponuje zaledwie 40 pokojami i zajmuje zaciszny teren z ogrodem. Ze względu na swoje położenie oraz charakter, jest to miejsce polecane przede wszystkim parami oraz turystom traktującym go jako bazę wypadową do zwiedzania Kampanii."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel leży w zielonej dzielnicy mieszkaniowej na wzgórzu w miejscowości Castellammare di Stabia. Od najbliższej plaży, na przykład w rejonie Pozzano, dzieli go odległość około 1 kilometra, co zajmuje pieszo około 7-10 minut. Plaża w okolicy ma charakter publiczno-prywatny, jest piaszczysto-żwirowa i nie stanowi wyłącznej własności hotelu. Najbliższym portem lotniczym jest lotnisko w Neapolu, oddalone o około 30-40 minut jazdy samochodem."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W kameralnym budynku znajduje się łącznie 40 pokoi dla gości. Każdy z nich został wyposażony w klimatyzację, telewizję satelitarną, minibar oraz umeblowany balkon. Prywatne łazienki posiadają wannę lub prysznic, bidet oraz bezpłatny zestaw kosmetyków."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na miejscu działa restauracja Ristorante Le Sorgenti, która serwuje tradycyjne dania kuchni neapolitańskiej. Do dyspozycji gości jest również bar. W standardowych ofertach nie ma formuły all inclusive, a wyżywienie najczęściej dostępne jest w opcji ze śniadaniami lub ze śniadaniami i obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen, który jest czynny sezonowo zazwyczaj od maja do września, a korzystanie z niego wiąże się z dodatkową opłatą zgodnie z polityką obiektu. Miłośnicy aktywnego wypoczynku mogą skorzystać z zewnętrznego kortu tenisowego. Hotel nie posiada krytego basenu, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt nie jest przeznaczony wyłącznie dla dorosłych, jednak nie posiada również dedykowanego mini klubu ani udogodnień dla dzieci. Hotel polecany jest głównie parom oraz osobom poszukującym bazy wypadowej do zwiedzania takich miejsc jak Pompeje, Neapol, Sorrento czy Wybrzeże Amalfitańskie."
+  }
+ ],
+ "pros": [
+  "Bardzo miła i rodzinna obsługa",
+  "Wysoki poziom czystości",
+  "Świetna baza wypadowa do zwiedzania Kampanii",
+  "Bezpłatne Wi-Fi na terenie obiektu"
+ ],
+ "cons": [
+  "Dodatkowa opłata za korzystanie z basenu",
+  "Widok na zaniedbane budynki w sąsiedztwie",
+  "Odległość od plaży wynosi około 1 km",
+  "Brak formuły all inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od najbliższej plaży?",
+   "a": "Odległość do najbliższej plaży w rejonie Pozzano wynosi około 1 km, czyli około 7-10 minut drogi."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to port lotniczy Neapol Capodichino, oddalony o około 30-40 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy na terenie hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, na terenie znajduje się jeden basen zewnętrzny czynny sezonowo."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest bezpłatne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest wyłączony dla dorosłych, ale nie posiada dedykowanego mini klubu ani specjalnych udogodnień dla najmłodszych."
+  }
+ ],
+ "address": "Via Pasquale Moscogiuri 7, 80053 Castellammare di Stabia (NA)",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "port lotniczy Neapol",
+ "amenities": [
+  "basen zewnętrzny",
+  "kort tenisowy",
+  "restauracja",
+  "bar",
+  "ogród",
+  "Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "zielona dzielnica mieszkaniowa na wzgórzu",
+ "bars": 1,
+ "beachDistanceM": 1000,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": null,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje standardowe z klimatyzacją, telewizją satelitarną, minibarem, łazienką i balkonem"
+ ],
+ "rooms": 40,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.692695,
+  "lon": 14.490074,
+  "src": "web"
+ },
+ "sources": [
+  "europahotel.biz",
+  "google.com.gh",
+  "trivago.com"
+ ],
+ "updated": "2026-12-31"
+}

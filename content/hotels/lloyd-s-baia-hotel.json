@@ -1,0 +1,126 @@
+{
+ "id": "x:wlochy:lloyd s baia hotel",
+ "slug": "lloyd-s-baia-hotel",
+ "name": "Lloyd's Baia Hotel",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/salerno/lloyds-baia-hotel/2c5b1965c4b01162fa03c.jpg",
+ "city": "Vietri sul Mare",
+ "intro": [
+  "Lloyd's Baia Hotel to czterogwiazdkowy obiekt położony w regionie Kampania we Włoszech, na południowym krańcu Wybrzeża Amalfi. Hotel usytuowany jest bezpośrednio nad Zatoką Salerno, przy drodze łączącej Vietri sul Mare z Salerno.",
+  "Obiekt ma unikalny charakter, będąc wykutym w skałach klifowych o tarasowej budowie. Ze względu na swoje położenie i widoki, polecany jest głównie dla par oraz osób szukających bazy do zwiedzania Wybrzeża Amalfi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej plaży piaszczysto-żwirowej, która znajduje się u podnóża klifu. Na plażę zjeżdża się za pomocą panoramicznych wind szklanych. Centrum miejscowości Vietri sul Mare oddalone jest o około 500 metrów, a do Salerno są 3 kilometry."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 132 pokoi mieszczących się w głównym budynku tarasowym. W ofercie znajdują się pokoje standardowe, typu twin/double oraz suity, w tym Junior Suite z jacuzzi. Wyposażenie obejmuje klimatyzację, łazienkę, telewizor LCD, minibar, sejf, telefon oraz bezpłatne Wi-Fi, a większość pokoi posiada balkon lub taras z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają 3 restauracje, w tym znane lokale Re Maurì oraz Rocce Rosse. Goście mogą korzystać także z barów, w tym baru na plaży i baru wewnątrz budynku. Hotel nie oferuje standardowej formy All Inclusive, a dostępne wyżywienie zależy od oferty i najczęściej obejmuje śniadania lub opcje HB i FB."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada klasycznego zewnętrznego dużego basenu rekreacyjnego, stawiając na bezpośredni dostęp do morza. Na terenie obiektu dostępna jest strefa fitness oraz siłownia, a także masaże i usługi spa. Wybrane suity posiadają prywatną saunę lub jacuzzi albo łaźnię turecką."
+  }
+ ],
+ "pros": [
+  "Przepiękne panoramiczne widoki na Zatokę Salerno",
+  "Bezpośredni dostęp do prywatnej plaży przeszkloną windą",
+  "Wysoka jakość kuchni w restauracjach",
+  "Dobre położenie do zwiedzania Wybrzeża Amalfi"
+ ],
+ "cons": [
+  "Skomplikowany układ pionowy budynku wymagający korzystania z wind",
+  "Brak tradycyjnego, dużego basenu zewnętrznego",
+  "Dodatkowe opłaty za serwis plażowy w sezonie letnim",
+  "Możliwy hałas z pobliskiej drogi lub portu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel leży bezpośrednio przy prywatnej plaży u podnóża klifu, na którą zjeżdża się panoramicznymi windami."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy w Neapolu oddalony jest o około 45-50 km, co stanowi około 53 minuty jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje rodziny z dziećmi i nie jest obiektem tylko dla dorosłych, jednak nie posiada specjalnej strefy dziecięcej, animacji ani mini klubu."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Via Benedetto Croce, snc, 84019 Vietri sul Mare (SA), Włochy",
+ "adultsOnly": false,
+ "airportKm": 47.5,
+ "airportName": "Port lotniczy Neapol (NAP)",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "spa",
+  "prywatna plaża",
+  "pokoje z widokiem na morze",
+  "restauracje"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Wybrzeże Amalfi / Zatoką Salerno",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające zwiedzania",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1955,
+ "pools": 0,
+ "privateBeach": true,
+ "renovated": 1980,
+ "restaurants": 3,
+ "roomTypes": [
+  "pokoje standardowe",
+  "pokoje typu twin/double",
+  "suity",
+  "Junior Suite z jacuzzi"
+ ],
+ "rooms": 132,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6756,
+  "lon": 14.7744,
+  "src": "web"
+ },
+ "sources": [
+  "lloydsbaiahotel.it",
+  "google.com.ng",
+  "booking.com",
+  "trivago.com",
+  "google.com",
+  "travelocity.com",
+  "hotels.com",
+  "travelweekly.com"
+ ],
+ "updated": "2026-12-31"
+}

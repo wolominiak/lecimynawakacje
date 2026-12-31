@@ -1,0 +1,129 @@
+{
+ "id": "x:wlochy:art hotel gran paradiso",
+ "slug": "art-hotel-gran-paradiso",
+ "name": "Art Hotel Gran Paradiso",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania",
+  "Sorrento"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/sorrento/art-hotel-gran-paradiso/1fcc9832fbb2f56e2f574.jpg",
+ "city": "Sorrento",
+ "intro": [
+  "Art Hotel Gran Paradiso to czterogwiazdkowy obiekt położony we Włoszech, w regionie Kampania, w malowniczej miejscowości Sorrento. Hotel usytuowany jest na stromym wzgórzu, z którego roztaczają się przepiękne panoramiczne widoki na Zatokę Neapolitańską oraz Wezuwiusz.",
+  "Obiekt ma spokojny, kameralny charakter i dysponuje 100 pokojami rozmieszczonymi w jednym budynku głównym. Ze względu na swój profil, brak animacji oraz udogodnień dla dzieci, jest to miejsce polecane głównie dla par, osób szukających spokoju oraz na romantyczne wyjazdy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy na wzgórzu, około 1,5 do 2 km od centrum Sorrento oraz około 30 km od lotniska w Neapolu. Odległość do publicznej, piaszczysto-kamienistej plaży wynosi około 2,5 do 4 km. Ze względu na położenie na wzgórzu, goście mogą korzystać z hotelowego busa do centrum lub z taksówek."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 100 pokoi w budynkach o 4-5 kondygnacjach, oferowanych w typach Standard, Superior, Double/Twin oraz Suite. Wnętrza posiadają ściany zdobione motywami dzieł sztuki, a wyposażenie obejmuje klimatyzację, łazienkę z wanną lub prysznicem, suszarkę, szlafroki i kapcie. Pokoje dysponują także telewizją satelitarną, sejfem, lodówką lub minibarem, telefonem oraz balkonem lub tarasem, przy czym część z nich oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie obiektu działa 1 restauracja główna serwująca dania kuchni lokalnej i międzynarodowej, posiadająca taras widokowy. Do dyspozycji gości są również dwa bary, w tym bar przy basenie. Dostępne formy wyżywienia to zazwyczaj śniadania lub śniadania z obiadokolacjami, a hotel nie oferuje klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 1 odkrytego basenu zewnętrznego z tarasem słonecznym, który nie jest podgrzewany. W obiekcie znajduje się również centrum spa oferujące masaże, zabiegi na twarz i ciało oraz saunę, a także siłownia. Na terenie całego hotelu dostępne jest bezpłatne WiFi."
+  }
+ ],
+ "pros": [
+  "Przepiękne panoramiczne widoki na Zatokę Neapolitańską i Wezuwiusz",
+  "Miła i pomocna obsługa",
+  "Dostępne centrum spa oraz siłownia",
+  "Bezpłatne WiFi na terenie całego hotelu"
+ ],
+ "cons": [
+  "Położenie na stromym wzgórzu wymagające korzystania z transportu",
+  "Ograniczone godziny kursowania hotelowego busa do centrum",
+  "Nieco przestarzały wystrój niektórych wnętrz",
+  "Dalsza odległość od publicznej plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do publicznej, piaszczysto-kamienistej plaży wynosi około 2,5 do 4 km."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Lotnisko w Neapolu oddalone jest od hotelu o około 30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla dzieci, strefy dziecięcej, miniklubu ani animacji, dlatego jest preferowany głównie przez dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Via Catigliano 9, 80067 Sorrento, Włochy",
+ "adultsOnly": false,
+ "airportKm": 30,
+ "airportName": "Naples International Airport",
+ "amenities": [
+  "Wi-Fi",
+  "Basen zewnętrzny",
+  "Spa",
+  "Sauna",
+  "Siłownia",
+  "Bus do centrum",
+  "Restauracja",
+  "Bary"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Zatoka Neapolitańska",
+ "bars": 2,
+ "beachDistanceM": 3250,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 1.75,
+ "goodFor": [
+  "pary",
+  "osoby szukające spokoju",
+  "romantyczne wyjazdy"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1971,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2007,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard",
+  "Superior",
+  "Double/Twin",
+  "Suite"
+ ],
+ "rooms": 100,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6271389,
+  "lon": 14.3604167,
+  "src": "web"
+ },
+ "sources": [
+  "booking.com",
+  "travelweekly.com",
+  "google.com",
+  "tripmasters.com",
+  "h-rez.com",
+  "google.com.ng",
+  "planetofhotels.com",
+  "travelocity.com"
+ ],
+ "updated": "2026-12-31"
+}

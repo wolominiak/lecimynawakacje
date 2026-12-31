@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:pure salt garonda",
+ "slug": "pure-salt-garonda",
+ "name": "Pure Salt Garonda",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Majorka",
+  "Playa de Palma"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/mallorca/playa-de-palma/pure-salt-garonda-pl/3436/6c7ea735bfd03e2b97e6994cb09d85a7_z_zewnatrz-244.jpg",
+ "city": "Playa de Palma",
+ "intro": [
+  "Hotel Pure Salt Garonda leży w miejscowości Playa de Palma na Majorce, tuż przy szerokiej piaszczystej plaży i nadmorskiej promenadzie. Ten czterogwiazdkowy obiekt o kameralnym charakterze dysponuje 149 pokojami mieszczącymi się w pięciopiętrowym budynku głównym, który przechodził gruntowne remonty w 2012 i 2015 roku.",
+  "Obiekt jest przeznaczony wyłącznie dla osób dorosłych (Adults Only, 18+), dzięki czemu zapewnia spokojną i relaksującą atmosferę. To doskonały wybór dla par, osób szukających wypoczynku bez dzieci, a także dla aktywnych turystów, w tym miłośników kolarstwa i golfa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy promenadzie i około 30 metrów od publicznej, piaszczystej plaży Playa de Palma. Odległość od lotniska w Palma de Mallorca wynosi około 5 do 6 kilometrów, natomiast do centrum Palmy jest około 8 do 12 kilometrów. Do najbliższego centrum kurortu można dojść po pokonaniu dystansu wynoszącego około 2,5 kilometra."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości oddano 149 jednostek mieszkalnych, w tym pokoje typu Twin z widokiem na ogród lub morze, pokoje typu Premium oraz suity z opcją prywatnego jacuzzi lub tarasu. Standardowe wyposażenie obejmuje klimatyzację, ogrzewanie, telewizor satelitarny, minibar, sejf, czajnik oraz zestaw do parzenia kawy i herbaty. Każdy pokój posiada także łazienkę z suszarką, szlafrokami i kapciami oraz balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają dwie restauracje, w tym restauracja główna z daniami kuchni śródziemnomorskiej i międzynarodowej oraz lokal à la carte serwujący pizzerię i tapas. Goście mogą korzystać także z barów, takich jak bar przy basenie oraz Garonda Sky Bar na dachu. W ofercie wyżywienia nie ma formuły All Inclusive, a dostępne pakiety obejmują zazwyczaj śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny basen umieszczony na pierwszym piętrze z widokiem na morze oraz taras widokowy na dachu. Centrum O Spa oferuje kryty basen, saunę, łaźnię turecką oraz salę fitness. Hotel przygotował również specjalne udogodnienia dla rowerzystów i graczy w golfa, a na całym terenie działa bezpłatne Wi-Fi."
+  }
+ ],
+ "pros": [
+  "doskonała lokalizacja tuż przy plaży i promenadzie",
+  "wspaniałe widoki z tarasu na dachu ze Sky Barem",
+  "bardzo dobre śniadania i wysoki poziom czystości",
+  "centrum spa i udogodnienia dla rowerzystów"
+ ],
+ "cons": [
+  "wyższe ceny usług",
+  "brak formuły wyżywienia All Inclusive",
+  "możliwy hałas z otoczenia w sezonie turystycznym"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy promenadzie, około 30 metrów od szerokiej, piaszczystej plaży."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Odległość od portu lotniczego w Palma de Mallorca wynosi około 5-6 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, obiekt jest przeznaczony wyłącznie dla osób dorosłych (Adults Only, 18+) i nie posiada udogodnień dla najmłodszych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Carrer de la Mar Negra 2, 07610 Palma (Platja de Palma)",
+ "adultsOnly": true,
+ "airportKm": 5.5,
+ "airportName": "Palma de Mallorca",
+ "amenities": [
+  "basen zewnętrzny",
+  "kryty basen",
+  "spa",
+  "sauna",
+  "łaźnia turecka",
+  "sala fitness",
+  "Wi-Fi",
+  "restauracje",
+  "bary",
+  "taras widokowy",
+  "udogodnienia dla rowerzystów"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Playa de Palma",
+ "bars": 2,
+ "beachDistanceM": 30,
+ "beachType": "piaszczysta",
+ "centerKm": 10,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "rowerzyści",
+  "fani golfa",
+  "szukający spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1964,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 2,
+ "roomTypes": [
+  "pokoje typu Twin z widokiem na ogród lub morze",
+  "pokoje typu Premium",
+  "suity z prywatnym jacuzzi lub tarasem"
+ ],
+ "rooms": 149,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 39.5208479,
+  "lon": 2.741787,
+  "src": "web"
+ },
+ "sources": [
+  "mapy.com",
+  "puresaltluxuryhotels.com",
+  "google.com",
+  "mirai.com",
+  "travelweekly.com",
+  "hotels.com",
+  "kayak.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-31"
+}

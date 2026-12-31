@@ -1,0 +1,128 @@
+{
+ "id": "x:portugalia:buganvilia studio hotel",
+ "slug": "buganvilia-studio-hotel",
+ "name": "Buganvilia Studio Hotel",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Madera",
+  "Funchal"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/madeira/funchal/buganvilia-studio-hotel/8ceef8d27a02969f7310b9199be7f876_1.jpg",
+ "city": "Funchal",
+ "intro": [
+  "Buganvilia Studio Hotel leży w Funchal na Maderze, w turystycznej dzielnicy Sao Martinho. Obiekt znajduje się blisko promenady nadmorskiej oraz kompleksu kąpielowego Lido, co czyni go dobrą bazą wypadową.",
+  "Hotel oferuje zakwaterowanie w pokojach typu studio z aneksami kuchennymi. Jest to propozycja dla par oraz osób planujących zwiedzanie wyspy na własną rękę."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Sao Martinho, około 2 km od ścisłego centrum Funchal oraz 20-25 km od lotniska na Madersie. Do wybrzeża Atlantyku i publicznego kompleksu kąpielowego Lido z zejściem do oceanu jest około 500-700 metrów. W okolicy nie ma tradycyjnych plaż piaszczystych, dominują platformy kąpielowe, a leżaki i ręczniki są płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 103 pokoje typu studio, w wersjach Standard oraz Superior, z których roztacza się widok na ocean lub widok częściowy. Każdy pokój posiada aneks kuchenny wyposażony w lodówkę, mikrofalówkę, płytę grzewczą oraz przybory. Do dyspozycji gości jest także prywatna łazienka z suszarką, telewizor, telefon, sejf oraz balkon."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 odkryte baseny zewnętrzne oraz kryty basen w centrum wellness. Hotel oferuje również siłownię, saunę, jacuzzi, kort tenisowy oraz centrum spa z masażami i zabiegami. W obiekcie organizowane są okazjonalne animacje wieczorne, muzyka na żywo lub występy folklorystyczne."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom i nie jest przeznaczony wyłącznie dla dorosłych. Dla najmłodszych przygotowano brodzik oraz pokój gier lub świetlicę. Dzieci mogą korzystać z infrastruktury w ramach kompleksu hotelowego sieci Dorisol."
+  }
+ ],
+ "pros": [
+  "Świetna baza wypadowa z bliskością przystanków i restauracji",
+  "Aneks kuchenny w każdym pokoju ułatwiający samodzielne gotowanie",
+  "Ładne widoki na ocean z balkonów",
+  "Pomocna obsługa hotelowa"
+ ],
+ "cons": [
+  "Ograniczone i płatne miejsca parkingowe",
+  "Starszy standard budynku wymagający miejscami odświeżenia",
+  "Brak tradycyjnej plaży piaszczystej w bezpośredniej okolicy",
+  "Płatne niektóre usługi dodatkowe"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Do wybrzeża Atlantyku i publicznego kompleksu kąpielowego Lido jest około 500-700 metrów."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od Międzynarodowego Lotniska na Madersie wynosi około 20-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom, oferuje brodzik oraz pokój gier."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie hotelu."
+  }
+ ],
+ "address": "Rua da Casa Branca 98, 9004-535 Funchal, Madera, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Międzynarodowe Lotnisko na Madersie",
+ "amenities": [
+  "Wi-Fi",
+  "basen kryty",
+  "baseny odkryte",
+  "spa",
+  "sauna",
+  "jacuzzi",
+  "siłownia",
+  "kort tenisowy",
+  "aneks kuchenny"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "São Martinho",
+ "bars": 2,
+ "beachDistanceM": 600,
+ "beachType": "platformy kąpielowe i betonowe zejścia",
+ "centerKm": 2,
+ "goodFor": [
+  "pary",
+  "aktywnie zwiedzający",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": 2021,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Studio - aneks kuchenny, łazienka, balkon, TV, sejf",
+  "Superior Studio - widok na ocean lub częściowy, aneks kuchenny, łazienka, balkon"
+ ],
+ "rooms": 103,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 32.64749,
+  "lon": -16.89906,
+  "src": "web"
+ },
+ "sources": [
+  "thomascook.com",
+  "trip.com",
+  "hotel-madeira.net",
+  "toursxplorer.com",
+  "expedia.co.uk",
+  "azoresgetaways.com",
+  "hotels.com",
+  "travelocity.com"
+ ],
+ "updated": "2026-12-31"
+}

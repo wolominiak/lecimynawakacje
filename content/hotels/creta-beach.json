@@ -1,0 +1,128 @@
+{
+ "id": "x:grecja:creta beach",
+ "slug": "creta-beach",
+ "name": "Creta Beach",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Kreta",
+  "Amoudara"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/kreta/amoudara/creta-beach/186d9612181769d488187c8bb130e692_1.jpg",
+ "city": "Amoudara",
+ "intro": [
+  "Hotel Creta Beach położony jest w miejscowości Amoudara na greckiej Krecie, bezpośrednio przy szerokiej piaszczystej plaży. Obiekt otoczony jest rozległym ogrodem z ponad dwustoma palmami i składa się z budynku głównego oraz kameralnych domków typu bungalow.",
+  "Kompleks skierowany jest przede wszystkim do par oraz rodzin z dziećmi, które szukają spokojnego wypoczynku w pobliżu morza. Dogodna lokalizacja blisko stolicy wyspy sprawia, że hotel stanowi również dobrą bazę wypadową do zwiedzania okolicy."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy szerokiej, piaszczystej zatoce i plaży Heraklionu. Odległość od morza wynosi od kilku do kilkudziesięciu metrów w zależności od lokalizacji pokoju. Goście mogą korzystać z bezpłatnych leżaków i parasoli oraz ręczników plażowych. Obiekt oddalony jest o około 10-11 kilometrów od lotniska w Heraklionie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest od 150 do 174 pokoi zlokalizowanych w budynku głównym oraz w bungalowach wśród ogrodów. W ofercie znajdują się pokoje z widokiem na ogród lub bocznym widokiem na morze. Każde pomieszczenie wyposażone jest w klimatyzację, łazienkę z prysznicem lub wanną, minilódówkę, telewizor oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja główna z widokiem na morze, serwująca posiłki w formie bufetu, oraz restauracja a la carte oferująca dania kuchni greckiej i międzynarodowej. Do dyspozycji gości są także bar główny oraz bar przekąskowy przy basenie. Formuła all inclusive obejmuje posiłki bufetowe, wybrane napoje oraz przekąski w wyznaczonych godzinach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się duży basen zewnętrzny ze słoną wodą oraz oddzielny brodzik dla najmłodszych. Hotel nie posiada zjeżdżalni ani aquaparku. Goście mogą korzystać z kortu tenisowego, siatkówki plażowej, minigolfa oraz strefy spa i wellness."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest przyjazny rodzinom z dziećmi i oferuje dla nich dedykowaną infrastrukturę. Na najmłodszych czeka zewnętrzny plac zabaw oraz mini-klub. W ciągu dnia i wieczorami organizowany jest program animacyjny oraz wieczory rozrywkowe."
+  }
+ ],
+ "pros": [
+  "Bezpośrednie położenie przy szerokiej i piaszczystej plaży",
+  "Zadbane, zielone otoczenie z ponad dwustoma palmami",
+  "Miła i pomocna obsługa",
+  "Dobra baza wypadowa do zwiedzania Krety"
+ ],
+ "cons": [
+  "Niektóre elementy infrastruktury i pokoi noszą ślady upływu czasu",
+  "Słabszy zasięg Wi-Fi w wybranych pokojach",
+  "Brak aquaparku i zjeżdżalni wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy piaszczystej plaży, a odległość od pokoi wynosi od kilku do kilkudziesięciu metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Heraklionie wynosi około 10-11 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, jest natomiast duży basen ze słoną wodą i brodzik dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje brodzik, plac zabaw, mini-klub oraz program animacyjny."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi, choć w niektórych pokojach sygnał może być słabszy."
+  }
+ ],
+ "address": "Andrea Papandreou 74, 714 14 Amoudara, Grecja",
+ "adultsOnly": false,
+ "airportKm": 11,
+ "airportName": "Heraklion",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Strefa spa",
+  "Kort tenisowy",
+  "Siadkówka plażowa",
+  "Minigolf",
+  "Bezpłatne leżaki na plaży"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Amoudara",
+ "bars": 2,
+ "beachDistanceM": 20,
+ "beachType": "piaszczysta",
+ "centerKm": 1.8,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe w budynku głównym z klimatyzacją, łazienką i balkonem",
+  "Bungalowy w ogrodzie z widokiem na ogród lub bocznym widokiem na morze"
+ ],
+ "rooms": 162,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 35.3366889,
+  "lon": 25.0804308,
+  "src": "osm"
+ },
+ "sources": [
+  "oyster.com",
+  "gtp.gr",
+  "google.gr",
+  "calameo.com",
+  "booking.com",
+  "cretabeach.com",
+  "reserve-online.net",
+  "reserving.com"
+ ],
+ "updated": "2026-12-31"
+}

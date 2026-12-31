@@ -1,0 +1,124 @@
+{
+ "id": "x:czarnogora:astoria budva",
+ "slug": "astoria-budva-budva",
+ "name": "Astoria Budva",
+ "country": "czarnogora",
+ "place": [
+  "czarnogora",
+  "Wybrzeże",
+  "Budva"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/cerna-hora/pobrezi/budva/astoria-budva/87f1a43659c4fbd90b8d2.jpg",
+ "city": "Budva",
+ "intro": [
+  "Astoria Budva to kameralny, czterogwiazdkowy hotel butikowy położony w Czarnogórze, w ścisłym centrum Starego Miasta w Budvie. Obiekt mieści się w historycznym budynku dawnego szlacheckiego domostwa tuż przy murach obronnych i plaży.",
+  "Hotel oferuje zaledwie 12 pokoi, co zapewnia prywatną atmosferę i spokój. Obiekt jest polecany głównie dla par oraz osób ceniących luksus, kameralność i historyczną lokalizację."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Stare Miasto w Budvie, bezpośrednio przy piaszczysto-kamienistej lub żwirowej plaży Ričardova Glava. Odległość od brzegu wynosi zaledwie 20-35 metrów. Goście mają do dyspozycji prywatną strefę plażową z bezpłatnymi leżakami, parasolami i ręcznikami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 12 pokoi w typach dwuosobowych oraz jako apartamenty Standard Suite i Superior Suite. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z wanną z hydromasażem lub jacuzzi, telewizor, sejf oraz minibar. Goście mogą korzystać także z bezpłatnego Wi-Fi, szlafroków, kapci i zestawu do prasowania."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna Astoria serwująca dania kuchni międzynarodowej z widokiem na morze. Do dyspozycji gości jest również bar na plaży i bar koktajlowy. Hotel nie oferuje formuły All Inclusive, a standardowe pakiety obejmują śniadania lub śniadania z obiadokolacjami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Hotel nie posiada basenów zewnętrznych, krytych, zjeżdżalni ani aquaparku. W ofercie relaksacyjnej znajduje się usługa masażu oraz jacuzzi dostępne w pokojach. Obiekt nie dysponuje standardową siłownią, animacjami ani mini klubem dla dzieci."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja w sercu Starego Miasta tuż przy plaży",
+  "Kameralny charakter - tylko 12 pokoi w historycznym budynku",
+  "Bardzo miły i pomocny personel",
+  "Pyszne śniadania i restauracja z widokiem na morze"
+ ],
+ "cons": [
+  "Brak własnego parkingu bezpośrednio przy hotelu z powodu ograniczeń wjazdowych do Starego Miasta",
+  "Wysokie ceny",
+  "Brak typowego zaplecza rekreacyjnego takiego jak basen czy siłownia"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się bezpośrednio przy plaży Ričardova Glava, w odległości około 20-35 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe lotnisko to Tivat oddalone o około 18-22 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub baseny?",
+   "a": "Nie, hotel nie posiada basenów ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, w hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel przyjmuje dzieci i oferuje opiekę nad nimi za opłatą, jednak nie posiada typowych udogodnień dla najmłodszych, takich jak mini klub czy animacje."
+  }
+ ],
+ "address": "Njegoševa 4, 85310 Budva, Czarnogóra",
+ "adultsOnly": false,
+ "airportKm": 20,
+ "airportName": "Tivat",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Prywatna strefa plażowa",
+  "Jacuzzi w pokojach",
+  "Masaże",
+  "Opieka nad dziećmi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Stare Miasto",
+ "bars": 2,
+ "beachDistanceM": 30,
+ "beachType": "piaszczysto-kamienista",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "ludzie ceniący luksus i kameralność",
+  "miłośnicy historii"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 2007,
+ "pools": 0,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Standard Double/Twin",
+  "Standard Suite",
+  "Superior Suite"
+ ],
+ "rooms": 12,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 42.2764,
+  "lon": 18.8394,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "easemytrip.com",
+  "flyin.com",
+  "booking.com",
+  "yandex.com",
+  "globtourmontenegro.com",
+  "trip.com",
+  "planplus.rs"
+ ],
+ "updated": "2026-12-31"
+}

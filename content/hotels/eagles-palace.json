@@ -1,0 +1,130 @@
+{
+ "id": "x:grecja:eagles palace",
+ "slug": "eagles-palace",
+ "name": "Eagles Palace",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Chalkidiki i Riwiera Olimpijska"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/recko/chalkidiki-a-olympska-riviera/athos-ouranoupolis/eagles-palace-pl/2778/89634e90cde4882ec9a9659d994df3d2_eagles17-1976-227.jpg",
+ "city": "Ouranoupolis",
+ "intro": [
+  "Hotel Eagles Palace położony jest w Grecji, na półwyspie Chalkidiki (Athos), bezpośrednio nad Zatoką Athos. Obiekt otoczony jest ogrodami i lasem piniowym, oferując kameralną atmosferę i spokojny wypoczynek o wysokim standardzie.",
+  "Kompleks skierowany jest zarówno do par szukających luksusu, jak i do rodzin z dziećmi. Goście mają do dyspozycji prywatną plażę, bogate zaplecze gastronomiczne oraz strefę spa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy prywatnej, piaszczystej plaży odznaczonej Błękitną Flagą. Goście mogą bezpłatnie korzystać z leżaków, parasoli i ręczników plażowych. Dodatkowo oferowany jest dostęp do prywatnej plaży na bezludnej wyspie Drenia za sprawą rejsów łodzią. Odległość od centrum Ouranoupolis wynosi około 4 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W skład kompleksu wchodzi budynek główny oraz rozproszone wśród zieleni bungalovy i suity, oferujące łącznie 164 pokoje. Dostępne są pokoje dwuosobowe Deluxe, suity oraz bungalovy, a wybrane opcje posiadają prywatny basen lub jacuzzi. Standardowe wyposażenie obejmuje klimatyzację, telewizor, sejf, minibar, zestaw do parzenia kawy i herbaty, marmurową łazienkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu funkcjonuje kilka restauracji, w tym bufetowa oraz à la carte, serwujące dania kuchni śródziemnomorskiej, greckiej, włoskiej oraz owoce morza. Do dyspozycji gości są również bary, w tym bar przy basenie i na plaży. Najpopularniejsze formy wyżywienia to śniadania (BB) oraz śniadania i obiadokolacje (HB)."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są baseny zewnętrzne, w tym podgrzewane ze słoną wodą i barem swim-up, oraz basen kryty w strefie spa. Hotel nie posiada typowych zjeżdżalni wodnych ani aquaparku. W obiekcie działa luksusowe centrum spa z zabiegami, sauna, jacuzzi i masażami, a także siłownia, korty tenisowe i sporty wodne na plaży."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano miniklub, plac zabaw oraz różnorodne zajęcia plenerowe. Hotel zapewnia rodzinne warunki pobytu i akceptuje rezerwacje z dziećmi, oferując im odpowiednie udogodnienia."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do pięknej, prywatnej plaży z Błękitną Flagą",
+  "Znakomita obsługa i kameralna atmosfera w otoczeniu zieleni",
+  "Bogate zaplecze gastronomiczne i luksusowe centrum spa",
+  "Możliwość rejsów na prywatną plażę na bezludnej wyspie Drenia"
+ ],
+ "cons": [
+  "Spora odległość od lotniska w Salonikach (ok. 110-120 km)",
+  "Wysokie ceny dodatkowych usług i posiłków na miejscu",
+  "Brak typowego aquaparku i zjeżdżalni wodnych"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Międzynarodowy port lotniczony w Salonikach (SKG) jest oddalony o około 110-120 km, a transfer trwa około 1 godziny i 50 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada typowych zjeżdżalni wodnych ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, dla dzieci przygotowano miniklub, plac zabaw oraz zajęcia plenerowe."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Ouranoupolis, 63075",
+ "adultsOnly": false,
+ "airportKm": 115,
+ "airportName": "Saloniki (SKG)",
+ "amenities": [
+  "Prywatna plaża",
+  "Baseny zewnętrzne",
+  "Basen kryty",
+  "Spa i jacuzzi",
+  "Siłownia",
+  "Korty tenisowe",
+  "Sporty wodne",
+  "Miniklub",
+  "Plac zabaw"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Athos",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 4,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Pokoje dwuosobowe Deluxe",
+  "Suity",
+  "Bungalowy (wybrane z prywatnym basenem lub jacuzzi)"
+ ],
+ "rooms": 164,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.3541155,
+  "lon": 23.9508351,
+  "src": "osm"
+ },
+ "sources": [
+  "hilton.com",
+  "britishairways.com",
+  "eaglesresort.gr",
+  "oyster.com",
+  "slh.com",
+  "trip.com",
+  "gtp.gr",
+  "expedia.com"
+ ],
+ "updated": "2026-12-31"
+}

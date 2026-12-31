@@ -1,0 +1,126 @@
+{
+ "id": "x:wlochy:colonna palace hotel",
+ "slug": "colonna-palace-hotel",
+ "name": "Colonna Palace Hotel",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Rzym i okolice",
+  "Rzym"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/rim/rim/colonna-palace-hotel/7195b9e364c726d1c6d2b7c0ca294c2a_wejscie_cp.jpg",
+ "city": "Rzym",
+ "intro": [
+  "Colonna Palace Hotel to czterogwiazdkowy obiekt zlokalizowany w ścisłym centrum turystycznym Rzymu, niedaleko via del Corso oraz zaledwie około 150 metrów od Panteonu i Fontanny di Trevi. Hotel mieści się w historycznym budynku z XVI wieku, oferując gościom wewnętrzny ogród oraz taras na dachu.",
+  "Obiekt jest polecany głównie dla par oraz osób podróżujących w celach turystycznych lub biznesowych, które cenią sobie bliskość najważniejszych zabytków Wiecznego Miasta i doskonałą bazę wypadową do zwiedzania."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i otoczenie",
+   "text": "Hotel znajduje się w samym sercu Rzymu przy Piazza di Monte Citorio. Najbliższy port lotniczy Rzym-Fiumicino oddalony jest o około 30 do 45 minut jazdy samochodem, co daje dystans w granicach 30 kilometrów. Centralna lokalizacja zapewnia natychmiastowy dostęp do najsłynniejszych miejsc stolicy Włoch."
+  },
+  {
+   "title": "Pokoje i zakwaterowanie",
+   "text": "Do dyspozycji gości oddano łącznie 102 pokoje i suity mieszczące się w zabytkowych murach. W ofercie znajdują się pokoje jednoosobowe, dwuosobowe w wersjach Classic, Superior i Deluxe oraz bardziej przestronne suity. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar, telefon oraz łazienkę z wanną lub prysznicem."
+  },
+  {
+   "title": "Wyżywienie i usługi",
+   "text": "Na terenie obiektu serwowane są śniadania w formie bufetu, które można spożywać między innymi na panoramicznym tarasie dachowym. Do dyspozycji gości pozostaje także bar na dachu oraz kawiarnia i snack bar. Udogodnienia obejmują bezpłatne Wi-Fi, zaplecze biznesowe oraz opcjonalne usługi masażu i spa."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Obiekt jest dedykowany parom oraz osobom podróżującym turystycznie lub służbowo ze względu na swoją unikalną lokalizację blisko centrum. Historyczny charakter budynku oraz taras z widokiem na miasto sprzyjają romantycznym wyjazdom. Bliskość zabytków ułatwia organizację czasu wolnego."
+  }
+ ],
+ "pros": [
+  "Znakomite położenie w ścisłym centrum Rzymu",
+  "Piękne widoki z tarasu śniadaniowego i dachowego",
+  "Bezpłatne Wi-Fi na terenie obiektu",
+  "Historyczny budynek z XVI wieku z wewnętrznym ogrodem"
+ ],
+ "cons": [
+  "Mniejszy metraż niektórych standardowych pokoi miejskich",
+  "Brak plaży w okolicy",
+  "Brak typowego zaplecza rekreacyjnego z basenem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z lotniska do hotelu?",
+   "a": "Port lotniczy Rzym-Fiumicino jest oddalony o około 30 km, a dojazd zajmuje około 30-45 minut."
+  },
+  {
+   "q": "Czy w hotelu jest darmowe Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest darmowe Wi-Fi."
+  },
+  {
+   "q": "Czy hotel posiada basen lub aquapark?",
+   "a": "Nie, fakty nie wspominają o basenie ani aquaparku na terenie obiektu."
+  },
+  {
+   "q": "Jakie posiłki są oferowane w hotelu?",
+   "a": "Hotel oferuje śniadania w formie bufetu, które można spożywać m.in. na tarasie dachowym, a także posiada bar na dachu oraz kawiarnię i snack bar."
+  },
+  {
+   "q": "Jakie są główne zalety lokalizacji hotelu?",
+   "a": "Hotel leży w centrum niedaleko via del Corso, około 150 m od Panteonu i Fontanny di Trevi."
+  }
+ ],
+ "address": "Piazza di Monte Citorio, 12, 00186 Rzym, Włochy",
+ "adultsOnly": null,
+ "airportKm": 30,
+ "airportName": "Port lotniczy Rzym-Fiumicino (FCO)",
+ "amenities": [
+  "Darmowe Wi-Fi",
+  "Taras widokowy na dachu",
+  "Usługi spa i masażu",
+  "Zaplecze biznesowe",
+  "Wewnętrzny ogród"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Centrum",
+ "bars": 1,
+ "beachDistanceM": null,
+ "beachType": "",
+ "centerKm": 0,
+ "goodFor": [
+  "Pary",
+  "Turyści",
+  "Podróże biznesowe"
+ ],
+ "gym": null,
+ "heatedPool": null,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 0,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 0,
+ "roomTypes": [
+  "Pokoje jednoosobowe",
+  "Pokoje dwuosobowe Classic",
+  "Pokoje dwuosobowe Superior",
+  "Pokoje dwuosobowe Deluxe",
+  "Suity"
+ ],
+ "rooms": 102,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.900611,
+  "lon": 12.479111,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "reserve-online.net",
+  "romehotelsdirect.com",
+  "trip.com",
+  "agoda.com",
+  "hotels.com",
+  "expedia.com",
+  "hotelcolonnapalace.com"
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "x:wlochy:hotel raito",
+ "slug": "hotel-raito",
+ "name": "Hotel Raito",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/salerno/hotel-raito/c0ae8742ba35f1c3cf072.jpg",
+ "city": "Vietri sul Mare",
+ "intro": [
+  "Hotel Raito to pięciogwiazdkowy obiekt położony w miejscowości Vietri sul Mare, w dzielnicy Raito, nad malowniczą Zatoką Salerno na Wybrzeżu Amalfijskim. Hotel mieści się na tarasowym zboczu górskim, oferując kameralną atmosferę i przepiękne widoki.",
+  "Obiekt jest polecany głównie dla par oraz osób szukających romantycznego wypoczynku i bazy do zwiedzania regionu z dala od miejskiego zgiełku. Hotel nie posiada udogodnień typowo rodzinnych, takich jak animacje czy mini klub."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się około 1,3-1,5 km od publicznej plaży Marina di Vietri. Na plażę można dojść w około 16 minut pieszo lub skorzystać z bezpłatnego busa hotelowego. Plaża ma charakter piaszczysto-żwirowy i nie jest prywatną własnością hotelu."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 77 pokoi i suit rozłożonych na 5 piętrach budynku. W ofercie znajdują się pokoje standardowe, superior oraz suity wyposażone m.in. w klimatyzację, telewizor, sejf, minibar, łazienkę oraz balkon lub taras z widokiem na morze."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działają 2 restauracje, w tym restauracja główna Il Golfo z tarasem widokowym. Goście mogą również korzystać z 2 barów, w tym baru przy basenie. Oferty żywieniowe opierają się głównie na śniadaniach lub śniadaniach i obiadokolacjach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 2 baseny odkryte oraz 1 basen kryty znajdujący się w strefie wellness. Obiekt nie dysponuje aquaparkiem ani zjeżdżalniami wodnymi. Hotel oferuje również pełnosprawne centrum SPA oraz siłownię."
+  }
+ ],
+ "pros": [
+  "Przepiękne panoramiczne widoki na Zatokę Salerno",
+  "Wysoki standard obsługi i czystość",
+  "Centrum SPA i kryty basen",
+  "Bezpłatny bus hotelowy dowożący na plażę"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca dojazdu lub dłuższego spaceru",
+  "Położenie na wzniesieniu z tarasową strukturą terenu",
+  "Brak udogodnień i animacji dla dzieci",
+  "Spokojna okolica bez życia nocnego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża oddalona jest o około 1,3-1,5 km (pieszo około 16 minut). Hotel zapewnia dla gości bezpłatny bus."
+  },
+  {
+   "q": "Jakie są najbliższe lotniska?",
+   "a": "Najbliższe lotnisko to Salerno-Costa d'Amalfi oddalone o ok. 18-20 km, oraz port lotniczy Neapol oddalony o ok. 52 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Do dyspozycji są 2 baseny odkryte i 1 kryty."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani animacji i jest nastawiony głównie na spokojny wypoczynek par."
+  },
+  {
+   "q": "Czy w hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Via Nuova Raito 9, 84019 Vietri sul Mare (SA), Włochy",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Salerno-Costa d'Amalfi",
+ "amenities": [
+  "Basen odkryty",
+  "Basen kryty",
+  "SPA",
+  "Siłownia",
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Bus na plażę",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Raito, Wybrzeże Amalfijskie",
+ "bars": 2,
+ "beachDistanceM": 1400,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "zwiedzanie",
+  "odpoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje superior",
+  "Suity (np. Seiren Suite z prywatnym jacuzzi)"
+ ],
+ "rooms": 77,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6795,
+  "lon": 14.7214,
+  "src": "web"
+ },
+ "sources": [
+  "hotels.com",
+  "booking.com",
+  "hrs.com",
+  "hotelraito.it",
+  "wareontheglobe.com",
+  "hotelplanner.com",
+  "travelocity.com",
+  "rhcgroup.it"
+ ],
+ "updated": "2026-12-31"
+}

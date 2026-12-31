@@ -1,0 +1,128 @@
+{
+ "id": "x:wlochy:unahotels naxos beach",
+ "slug": "unahotels-naxos-beach",
+ "name": "Unahotels Naxos Beach",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Giardini Naxos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/giardini-naxos/unahotels-naxos-beach/6961/509f65dbd16e06039b33e028a48db210_8-244.jpg",
+ "city": "Giardini Naxos",
+ "intro": [
+  "Unahotels Naxos Beach leży w miejscowości Giardini Naxos na Sycylii, bezpośrednio przy wybrzeżu Morza Jońskiego i zatoce Naxos. Rozległy kompleks otoczony jest parkiem cytrusowym i ogrodowym, oferując wypoczynek w formule resortowej.",
+  "Obiektywnie nastawiony na rodziny z dziećmi oraz pary, hotel łączy tradycyjną architekturę z bogatą infrastrukturą rekreacyjną. Bliskość plaży i duży wybór udogodnień czynią go popularnym miejscem na wakacje."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Recanati, bezpośrednio przy prywatnej plaży piaszczysto-żwirowej. Goście mogą korzystać z bezpłatnych leżaków i parasoli w wyznaczonych strefach. Do lotniska w Katanii jest około 50 km, a do centrum Giardini Naxos około 2-3 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje łącznie około 636-637 pokojami zlokalizowanymi w budynku głównym oraz w dwupoziomowych domkach. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z suszarką, telewizor, sejf oraz minilodówkę. Pokoje w domkach posiadają patio, natomiast te w budynku głównym oferują balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa 5 restauracji oraz 4 bary. W ofertach dostępne są różne warianty wyżywienia, od śniadań, przez HB, aż po opcję All Inclusive. Bogata oferta gastronomiczna pozwala na spróbowanie lokalnych dań bez opuszczania resortu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 4 odkryte baseny, w tym duży basen olimpijski. Hotel oferuje korty tenisowe, boiska sportowe oraz bogaty program animacyjny. Na terenie obiektu znajduje się również siłwnia i centrum SPA."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest mocno nastawiony na rodziny z dziećmi, oferując dedykowaną strefę oraz mini klub. Liczne animacje dla najmłodszych zapewniają rozrywkę przez cały pobyt. Zielony teren sprzyja bezpiecznym spacerom z wózkiem."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do prywatnej plaży",
+  "Piękne, zielone otoczenie w parku cytrusowym",
+  "Duży wybór basenów i restauracji",
+  "Bogaty program animacyjny dla dzieci i dorosłych"
+ ],
+ "cons": [
+  "Duży rozmiar obiektu przypominający moloch",
+  "Pokoje w części bungalowów mogą wymagać odświeżenia",
+  "Znaczna odległość spacerem do ścisłego centrum miasta",
+  "W szczycie sezonu bywa głośno"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża znajduje się bezpośrednio przy hotelu, na jego prywatnym terenie."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość do lotniska w Katanii wynosi około 50 km."
+  },
+  {
+   "q": "Czy hotel posiada aquapark?",
+   "a": "Hotel nie ma klasycznego aquaparku, ale oferuje 4 baseny odkryte, w tym duży basen olimpijski."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest silnie nastawiony na rodziny z dziećmi, oferując mini klub, animacje oraz bezpieczną przestrzeń."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie obiektu dostępne jest bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Via Recanati 26, 98035 Giardini Naxos (ME), Włochy",
+ "adultsOnly": false,
+ "airportKm": 50,
+ "airportName": "Catania-Fontanarossa",
+ "amenities": [
+  "Wi-Fi",
+  "Baseny odkryte",
+  "SPA",
+  "Siłwnia",
+  "Korty tenisowe",
+  "Szkółka nurkowa"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Recanati",
+ "bars": 4,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 2.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1978,
+ "pools": 4,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 5,
+ "roomTypes": [
+  "Classic/Superior w domkach z patio lub tarasem",
+  "Premium w budynku głównym z balkonem lub tarasem"
+ ],
+ "rooms": 636,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.8185,
+  "lon": 15.2655,
+  "src": "web"
+ },
+ "sources": [
+  "expedia.com",
+  "hotelscombined.com",
+  "kayak.com",
+  "smallandeleganthotels.com",
+  "unaitalianhospitality.com",
+  "ticati.com",
+  "travelweekly.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-31"
+}

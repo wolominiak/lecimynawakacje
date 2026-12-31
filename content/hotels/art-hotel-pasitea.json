@@ -1,0 +1,128 @@
+{
+ "id": "x:wlochy:art hotel pasitea",
+ "slug": "art-hotel-pasitea",
+ "name": "Art Hotel Pasitea",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania",
+  "Sorrento"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/sorrento/art-hotel-pasitea/71e19920e79b24c18e9ff.jpg",
+ "city": "Positano",
+ "intro": [
+  "Art Hotel Pasitea to czterogwiazdkowy obiekt usytuowany w malowniczym Positano na Wybrzeżu Amalfitańskim, niedaleko Sorrento. Hotel mieści się w kaskadowym budynku wykutym w skałach klifu, oferując bezpośredni widok na Morze Tyrreńskie i unikalny, artystyczny charakter.",
+  "Obiektywnie rzecz biorąc, miejsce to sprawdzi się przede wszystkim dla par oraz osób poszukujących romantycznego wypoczynku i spokojnej atmosfery. Ze względu na swoją architekturę i brak udogodnień dla najmłodszych, hotel nie jest dedykowany rodzinom z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się przy Viale Pasitea 207, zaledwie kilka kroków od centrum Positano. Odległość do najbliższego portu lotniczego w Neapolu wynosi około 60 km, a do Sorrento jest około 19 km. Obiekt usytuowany jest na stromym klifie, co wiąże się z występowaniem licznych schodów na terenie i w okolicy."
+  },
+  {
+   "title": "Plaża",
+   "text": "Plaża, taka jak Fornillo Beach, oddalona jest od hotelu o około 640 metrów. Droga w dół zajmuje pieszo około 11-15 minut, jednak powrót pod górę wymaga wysiłku i trwa dłużej ze względu na ukształtowanie terenu. Jest to plaża publiczna i żwirowo-piaszczysta, bez prywatnej strefy hotelowej."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 29 pokoi w typach Deluxe, Executive, Executive z jacuzzi oraz Junior Suite. Każdy pokój wyposażony jest w prywatny balkon lub taras z widokiem na morze, klimatyzację, Smart TV, sejf, minibar oraz zestaw do parzenia kawy i herbaty. W łazienkach znajdują się suszarki, prostownice do włosów i kosmetyki."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja w formie bistro oraz lounge bar, które serwują dania kuchni kampanii i koktajle. W obiekcie dostępne jest wyżywienie typu śniadania, a oferta All Inclusive nie występuje."
+  },
+  {
+   "title": "Rekreacja i usługi",
+   "text": "Hotel nie posiada basenów, aquaparku, siłowni ani zaplecza animacyjnego. Goście mogą jednak skorzystać z usług masażu w strefie relaksacyjnej oraz bezpłatnego Wi-Fi na terenie całego obiektu."
+  }
+ ],
+ "pros": [
+  "przepiękne widoki na morze z balkonów",
+  "stylowy wystrój nawiązujący do galerii sztuki",
+  "pomocny i życzliwy personel",
+  "bliskość centrum Positano"
+ ],
+ "cons": [
+  "duża liczba schodów i położenie na stromym klifie",
+  "długie i męczące podejście z plaży",
+  "brak basenu na terenie obiektu",
+  "brak udogodnień i animacji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do plaży wynosi około 640 metrów. Droga pieszo w dół trwa 11-15 minut, a powrót pod górę jest bardziej wymagający."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym portem lotniczym jest port w Neapolu-Capodichino, oddalony o około 60 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub basen?",
+   "a": "Nie, na terenie obiektu nie ma basenów, zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada udogodnień dla najmłodszych, takich jak miniklub czy plac zabaw, i jest rekomendowany głównie dla par."
+  },
+  {
+   "q": "Czy na terenie obiektu działa darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Viale Pasitea 207, 84017 Positano SA, Włochy",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Port lotniczy Neapol-Capodichino",
+ "amenities": [
+  "Wi-Fi",
+  "Restauracja",
+  "Bar",
+  "Masaże",
+  "Akceptacja zwierząt"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Wybrzeże Amalfitańskie",
+ "bars": 1,
+ "beachDistanceM": 640,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "osoby szukające romantycznego wypoczynku"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 1969,
+ "pools": 0,
+ "privateBeach": false,
+ "renovated": 2001,
+ "restaurants": 1,
+ "roomTypes": [
+  "Deluxe",
+  "Executive",
+  "Executive z jacuzzi",
+  "Junior Suite"
+ ],
+ "rooms": 29,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6295,
+  "lon": 14.4855,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "hrs.com",
+  "hotelpasitea.it",
+  "travelweekly.com",
+  "booking.com",
+  "hotels.com",
+  "trip.com"
+ ],
+ "updated": "2026-12-31"
+}

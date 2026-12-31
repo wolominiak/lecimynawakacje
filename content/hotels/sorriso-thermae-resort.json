@@ -1,0 +1,126 @@
+{
+ "id": 80645,
+ "slug": "sorriso-thermae-resort",
+ "name": "Sorriso Thermae Resort",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Kampania",
+  "Forio"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001457943-570-428.jpg",
+ "city": "Forio",
+ "intro": [
+  "Sorriso Thermae Resort to kompleks hotelowy położony w miejscowości Forio w regionie Kampania na włoskiej wyspie Ischia. Obiekt usytuowany jest w dzielnicy Panza na wzniesieniu, skąd roztacza się widok na Zatokę Citara oraz pobliskie Ogrody Posejdona.",
+  "Hotel otoczony jest ogrodem i składa się z budynku głównego oraz budynków aneksowych. Obiekt skierowany jest do par oraz osób poszukujących relaksu, a także przyjmuje rodziny z dziećmi, oferując baseny termalne i zaplecze spa."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w dzielnicy Panza, około 2 do 3 km od centrum Forio. Do piaszczystej plaży Citara jest około kilkuset metrów. Plaża jest publiczna i posiada wydzielone odcinki prywatne z płatnym serwisem plażowym, bez wyłącznej strefy wyłącznie dla gości hotelowych."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się kilka basenów termalnych, zarówno zewnętrznych, jak i krytych, z wodą o różnej temperaturze. Goście mogą korzystać ze strefy wellness i spa oferującej zabiegi termalne oraz masaże. Do dyspozycji jest również siłownia."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Pokoje typu Classic, Comfort oraz Standard zlokalizowane są w budynku głównym lub budynkach aneksowych. Każdy pokój wyposażony jest w klimatyzację, łazienkę, telewizor, minibar oraz balkon lub taras, a część z nich oferuje widok na morze."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie resortu działają restauracje i bary serwujące dania kuchni lokalnej oraz śródziemnomorskiej. W ofertach dostępne są zazwyczaj opcje ze śniadaniami lub posiłkami częściowymi w formule HB."
+  }
+ ],
+ "pros": [
+  "Wspaniałe widoki na Zatokę Citara",
+  "Bogata oferta basenów termalnych",
+  "Smaczne jedzenie",
+  "Dobre zaplecze spa i wellness"
+ ],
+ "cons": [
+  "Odległość od ścisłego centrum Forio",
+  "Plaża oddalona o kilkuset metrów z płatnym serwisem",
+  "Koszty dodatkowe usług gastronomicznych poza pakietem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do piaszczystej plaży Citara jest około kilkuset metrów."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Neapol (NAP), oddalony o około 40-53 km w linii prostej, do którego należy dodać przeprawę promową na wyspę Ischia."
+  },
+  {
+   "q": "Czy w hotelu są baseny termalne?",
+   "a": "Tak, do dyspozycji gości jest kilka basenów termalnych zewnętrznych i krytych z wodą o różnej temperaturze."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i nie jest obiektem typu adults only."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w wyznaczonych strefach hotelu."
+  }
+ ],
+ "address": "Via Provinciale Panza 311, 80075 Forio d'Ischia (NA)",
+ "adultsOnly": false,
+ "airportKm": 46.5,
+ "airportName": "Neapol",
+ "amenities": [
+  "baseny termalne",
+  "spa i wellness",
+  "siłownia",
+  "Wi-Fi w wyznaczonych strefach",
+  "restauracje",
+  "bary",
+  "ogród"
+ ],
+ "animations": null,
+ "aquapark": null,
+ "area": "Panza",
+ "bars": null,
+ "beachDistanceM": 500,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające relaksu",
+  "rodziny z dziećmi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": null,
+ "opened": null,
+ "pools": 3,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Classic - pokój z klimatyzacją, łazienką, telewizorem, minibarem oraz balkonem lub tarasem",
+  "Comfort - pokój z klimatyzacją, łazienką, telewizorem, minibarem oraz balkonem lub tarasem",
+  "Standard - pokój z klimatyzacją, łazienką, telewizorem, minibarem oraz balkonem lub tarasem"
+ ],
+ "rooms": null,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.706,
+  "lon": 13.856,
+  "src": "web"
+ },
+ "sources": [
+  "sorrisoresort.it",
+  "mapy.com",
+  "goibibo.com",
+  "expedia.com",
+  "booking.com",
+  "trip.com",
+  "prolocopanzaischia.it",
+  "youtube.com"
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "x:wlochy:club hotel marina beach",
+ "slug": "club-hotel-marina-beach",
+ "name": "Club Hotel Marina Beach",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sardynia"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sardinie/orosei/club-hotel-marina-beach/03d5733b5c95e919bcc0d.jpg",
+ "city": "Orosei",
+ "intro": [
+  "Club Hotel Marina Beach leży we Włoszech na Sardynii, w miejscowości Orosei w dzielnicy Marina di Orosei, niedaleko szerokiej plaży z drobnym piaskem otoczonej lasem piniowym. Obiekt zajmuje rozległy, zielony teren o powierzchni około 23 hektarów, a jego zabudowania wyróżniają się charakterystycznym stylem mauretańskim.",
+  "Hotel oferuje ponad 400 pokoi urządzonych w stylu sardyńskim i działa w klubowej, wakacyjnej atmosferze. Jest to obiekt mocno rodzinny, polecany przede wszystkim dla rodzin z dziećmi oraz osób szukających urozmaiconych animacji i wypoczynku blisko natury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w Zatoce Orosei, około 150-200 metrów od piaszczystej plaży z łagodnym wejściem do wody. Plaża jest szeroka, otoczona pasmem lasu piniowego i ma wydzieloną część hotelową z dostępnymi leżakami oraz parasolami. Odległość do historycznego centrum Orosei wynosi około 2-3 km, natomiast najbliższe lotnisko w Olbii oddalone jest o ok. 86 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 426 pokojami urządzonymi w tradycyjnym stylu sardyńskim, dostępnymi w wariantach standardowych, rodzinnych oraz trzyosobowych z opcją dostawek. W każdym pokoju znajduje się klimatyzacja, telewizor z płaskim ekranem, sejf, minibar lub lodówka, łazienka z prysznicem i suszarką do włosów oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości są 2 restauracje serwujące posiłki w formie bufetu z daniami kuchni lokalnej i międzynarodowej. Na terenie obiektu działają także bary, w tym bar przy basenie. Dostępna formuła All Inclusive obejmuje posiłki bufetowe wraz z napojami."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się duży odkryty basen w kształcie laguny ze strefą hydromasażu oraz osobny basen dla dzieci. Goście mogą korzystać z kortów tenisowych, siłowni, kącika wellness oraz sportów wodnych takich jak nurkowanie i snorkeling. Hotel oferuje bogaty program animacyjny, nie posiada natomiast zjeżdżalni wodnych ani basenów krytych."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekt jest dobrze przystosowany dla najmłodszych gości, oferując dedykowany basen dla dzieci, plac zabaw oraz miniklub. Przez cały pobyt organizowany jest bogaty program animacyjny prowadzony przez zespół animatorów."
+  }
+ ],
+ "pros": [
+  "Rozległy, zadbany teren pełen zieleni",
+  "Bliskość ładnej piaszczystej plaży",
+  "Duże baseny oraz urozmaicone animacje",
+  "Prężny zespół animatorów i dobra oferta dla rodzin"
+ ],
+ "cons": [
+  "Powtarzalność posiłków w restauracji głównej",
+  "Dodatkowe opłaty za niektóre usługi lub Wi-Fi",
+  "Spory ruch w szczycie sezonu z uwagi na dużą liczbę gości"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Plaża znajduje się w odległości około 150-200 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko się znajduje?",
+   "a": "Najbliższym lotniskiem jest port lotniczy Olbia Costa Smeralda, oddalony o około 86 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni wodnych w stylu aquaparku ani krytych basenów."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest mocno rodzinny, oferuje miniklub, plac zabaw, basen dla dzieci oraz bogaty program animacyjny."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest Wi-Fi?",
+   "a": "Wi-Fi jest dostępne w wyznaczonych strefach, przy czym w niektórych ofertach może być dodatkowo płatne."
+  }
+ ],
+ "address": "Via del Mare s.n.c., 08028 Orosei (NU), Włochy",
+ "adultsOnly": false,
+ "airportKm": 86,
+ "airportName": "Olbia Costa Smeralda Airport",
+ "amenities": [
+  "Bezpłatny parking",
+  "Wi-Fi w wyznaczonych strefach",
+  "Korty tenisowe",
+  "Siłownia",
+  "Kącik wellness/spa"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Marina di Orosei",
+ "bars": 2,
+ "beachDistanceM": 175,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "osoby szukające wypoczynku w klubowej atmosferze"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe dwuosobowe",
+  "Pokoje rodzinne i triple z możliwością dostawek"
+ ],
+ "rooms": 426,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 40.37145,
+  "lon": 9.7207,
+  "src": "web"
+ },
+ "sources": [
+  "marinabeach.it",
+  "google.it",
+  "viamichelin.com",
+  "mapcarta.com",
+  "thomascook.com",
+  "trip.com",
+  "oyster.com",
+  "hotelscombined.com"
+ ],
+ "updated": "2026-12-31"
+}

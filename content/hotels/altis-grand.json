@@ -1,0 +1,130 @@
+{
+ "id": "x:portugalia:altis grand",
+ "slug": "altis-grand",
+ "name": "Altis Grand",
+ "country": "portugalia",
+ "place": [
+  "portugalia",
+  "Wybrzeże Lizbońskie",
+  "Lizbona"
+ ],
+ "stars": 5,
+ "photo": "https://img.exim.pl/hotels/720/portugalsko/lisabon/lisabon/altis-grand/b162a9251ea8eea68e37d.jpg",
+ "city": "Lizbona",
+ "intro": [
+  "Altis Grand to elegancki hotel miejski położony w ścisłym centrum Lizbony, w dzielnicy Santo António, przy cichej ulicy niedaleko alei Avenida da Liberdade. Obiekt charakteryzuje się zwartą, kilkunastokondygnacyjną zabudową i doskonale wpisuje się w tkankę miejską, nie posiadając bezpośredniego dostępu do plaży.",
+  "Hotel jest polecany przede wszystkim parom, turystom nastawionym na zwiedzanie miasta oraz klientom biznesowym. Ze względu na swój miejski charakter i brak obiektów wakacyjnych, takich jak zjeżdżalnie czy mini klub, nie jest to typowy obiekt rodzinny."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i okolica",
+   "text": "Hotel znajduje się w ścisłym centrum Lizbony przy ulicy Rua Castilho, niedaleko reprezentacyjnej alei Avenida da Liberdade. Obiekt oddalony jest o około 6 do 7 kilometrów od portu lotniczego im. Humberta Delgado. Jako obiekt miejski nie posiada własnej plaży, a najbliższe oceaniczne i rzeczniste plaże regionu znajdują się kilkanaście lub kilkadziesiąt kilometrów od hotelu."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Do dyspozycji gości jest blisko 300 pokoi i suit rozlokowanych w 12-13 kondygnacyjnym budynku, w tym pokoje typu Single, Double, Twin, Triple oraz nowo urządzone pokoje Deluxe. Każdy pokój wyposażony jest w klimatyzację, łazienkę z wanną lub prysznicem, telewizor LCD z kanałami kablowymi, minibar, sejf na laptopa oraz biurko. Na terenie całego obiektu goście mogą korzystać z bezpłatnego Wi-Fi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W obiekcie funkcjonują 2 restauracje, w tym ceniona restauracja Grill D. Fernando zlokalizowana na ostatnim piętrze, która oferuje widok na miasto, oraz bistro i kawiarnia w lobby. Do dyspozycji gości są także 3 bary, w tym Garden Roof Bar. Hotel nie posiada formuły all inclusive, a w ofertach standardowo dostępne są śniadania lub wyżywienie częściowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Strefa rekreacyjna hotelu obejmuje jeden kryty i podgrzewany basen znajdujący się w strefie spa. Goście mogą bezpłatnie korzystać z pełnowymiarowej strefy GSpa wyposażonej w saunę, jacuzzi oraz gabinet zabiegowe, a także z siłowni i klubu fitness. W obiekcie nie ma basenu zewnętrznego, animacji ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Znakomita lokalizacja w centrum blisko stacji metra i atrakcji",
+  "Pomocny i miły personel",
+  "Wysoki standard czystości",
+  "Przestronne pokoje i dobra restauracja na ostatnim piętrze"
+ ],
+ "cons": [
+  "Brak basenu zewnętrznego i terenu zielonego wokół hotelu",
+  "Brak bezpośredniego dostępu do plaży",
+  "Dodatkowe opłaty za parking",
+  "Brak udogodnień i atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel jest obiektem miejskim i nie posiada własnej plaży. Najbliższe plaże oceaniczne i rzeczne w regionie Lizbony są oddalone o kilkanaście do kilkudziesięciu kilometrów."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Hotel oddalony jest o około 6-7 km od portu lotniczego w Lizbonie (Lotnisko im. Humberta Delgado)."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni. Na terenie obiektu znajduje się jeden kryty i podgrzewany basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Hotel nie jest typowym obiektem familijnym. Brak tu dedykowanego mini klubu, animacji, placu zabaw oraz zjeżdżalni."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Rua Castilho 11, 1269-072 Lizbona, Portugalia",
+ "adultsOnly": false,
+ "airportKm": 6.5,
+ "airportName": "Lotnisko im. Humberta Delgado w Lizbonie",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Basen kryty",
+  "Restauracje",
+  "Bary",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Santo António",
+ "bars": 3,
+ "beachDistanceM": 15000,
+ "beachType": "brak plaży na miejscu",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający miasto",
+  "klienci biznesowi"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": false,
+ "opened": 1973,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2015,
+ "restaurants": 2,
+ "roomTypes": [
+  "Single",
+  "Double",
+  "Twin",
+  "Triple",
+  "Suity",
+  "Pokoje Deluxe"
+ ],
+ "rooms": 298,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 38.7214,
+  "lon": -9.1485,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "altishotels.com",
+  "visitlisboa.com",
+  "easemytrip.com",
+  "britishairways.com",
+  "hotelplanner.com",
+  "travelweekly.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-31"
+}

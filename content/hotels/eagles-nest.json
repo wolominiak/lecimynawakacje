@@ -1,0 +1,131 @@
+{
+ "id": "x:grecja:eagles nest",
+ "slug": "eagles-nest",
+ "name": "Eagles Nest",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Rodos",
+  "Pefki"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/recko/rhodos/pefki/eagles-nest-pl/8180/f9b30b0472569c15aa18defb07db97ac_501556140-244.jpg",
+ "city": "Pefki",
+ "intro": [
+  "Hotel Eagles Nest położony jest w miejscowości Pefki na wyspie Rodos w Grecji. Obiekt usytuowany jest na stromym wzgórzu pośród sosnowego lasu, na obrzeżach miejscowości, oferując kameralny charakter.",
+  "Obiekt jest polecany głównie dla par oraz osób dorosłych poszukujących spokojnego wypoczynku z pięknymi widokami. Hotel nie jest przeznaczony wyłącznie dla dorosłych, ale jego kameralna atmosfera sprzyja relaksowi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się na wzgórzu, około 53 km od Międzynarodowego Lotniska na Rodos. Do centrum miejscowości Pefki jest kilkaset metrów, co zapewnia pieszy dostęp do lokalnych sklepów i tawern. Publiczna piaszczysta plaża oddalona jest od obiektu o około 700 do 800 metrów, a leżaki i parasole na niej są dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada łącznie 46 do 47 pokoi, w tym pokoje typu deluxe, suity oraz suity flagowe. Pokoje wyposażone są w balkon lub taras z widokiem, klimatyzację, telewizor, lodówkę, sejf oraz łazienkę z prysznicem. Wybrane opcje posiadają dodatkowo prywatne jacuzzi lub mały basen."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Do dyspozycji gości jest restauracja główna oraz bar przy basenie. Oferty pobytu najczęściej obejmują śniadania lub warianty wyżywienia uzależnione od aktualnej oferty biur podróży."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się basen zewnętrzny z tarasem słonecznym. Hotel oferuje podstawową strefę wellness z masażami oraz małą siłownię. W ogólnodostępnych miejscach dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Infrastruktura dla najmłodszych jest skromna. W hotelu nie ma rozbudowanego mini klubu ani całodniowych animacji, ponieważ obiekt nastawiony jest na spokojny wypoczynek."
+  }
+ ],
+ "pros": [
+  "Piekny widok ze wzgórza",
+  "Przemila i pomocna obsluga",
+  "Smaczne sniadania",
+  "Wysoki poziom czystosci"
+ ],
+ "cons": [
+  "Polozenie na stromym wzgorzu",
+  "Uciazliwe podejscia dla osób o ograniczonej mobilnosci",
+  "Dojscie do plazy zajmuje kilkanascie minut pieszo w pelnym sloncu",
+  "Platne lezaki i parasole na plazy"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odleglosc hotelu od plazy?",
+   "a": "Plaża znajduje się w odległości około 700 do 800 metrów od hotelu."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Odległość od Międzynarodowego Lotniska na Rodos wynosi około 53 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjezdzalnie?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie ma rozbudowanej infrastruktury dziecięcej, mini klubu ani animacji, ponieważ jest nastawiony na spokojny wypoczynek."
+  },
+  {
+   "q": "Czy na terenie hotelu dostepne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w ogólnodostępnych miejscach hotelu."
+  }
+ ],
+ "address": "Pefki 851 07, Grecja",
+ "adultsOnly": false,
+ "airportKm": 53,
+ "airportName": "Miedzynarodowe Lotnisko na Rodos",
+ "amenities": [
+  "Basen zewnetrzny",
+  "Restauracja",
+  "Bar",
+  "Strefa wellness",
+  "Masaze",
+  "Mala silownia",
+  "Bezpłatne Wi-Fi"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Pefkos",
+ "bars": 2,
+ "beachDistanceM": 750,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "pary",
+  "osoby dorosle",
+  "poszukiwacze spokoju"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje typu deluxe (Luxury Deluxe)",
+  "suity (Premium Suites)",
+  "suity flagowe (Eagles Nest Suite)"
+ ],
+ "rooms": 47,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 36.0677854,
+  "lon": 28.0597886,
+  "src": "osm"
+ },
+ "sources": [
+  "mypefkos.com",
+  "lastminute.com",
+  "thomascook.com",
+  "hotels-rhodes.net",
+  "easyjet.com",
+  "trivago.com",
+  "booking.com",
+  "kayak.co.uk"
+ ],
+ "updated": "2026-12-31"
+}

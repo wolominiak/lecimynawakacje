@@ -1,0 +1,124 @@
+{
+ "id": "x:wlochy:sant alphio garden",
+ "slug": "sant-alphio-garden",
+ "name": "Sant’Alphio Garden",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Sycylia",
+  "Giardini Naxos"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/italie/sicilie/giardini-naxos/sant-alphio-garden/31cb2a669b7c41b1fd45de242c41b5d2_5q0z26052.jpg",
+ "city": "Giardini Naxos",
+ "intro": [
+  "Sant’Alphio Garden to czterogwiazdkowy hotel położony we Włoszech, na Sycylii, w miejscowości Giardini Naxos, dokładnie w dzielnicy Recanati. Obiekt znajduje się w spokojnej okolicy blisko plaży nad Zatoką Naxos i otoczony jest zielonym ogrodem.",
+  "Hotel jest polecany dla par oraz osób szukających dobrej bazy wypadowej do zwiedzania Taorminy i Etny. Na miejscu goście znajdą główny budynek hotelowy ze 163 pokojami, basen zewnętrzny oraz strefę SPA."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Recanati, około 4-5 minut spacerem (150-550 metrów) od piaszczysto-żwirowej plaży publicznej z wydzielonymi odcinkami prywatnymi. Leżaki i parasole na plaży są płatne dodatkowo. Odległość od najbliższego lotniska w Katanii wynosi około 50 km, a do centrum Giardini Naxos jest kilka kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 163 pokoi mieszczących się w głównym budynku hotelowym. Obiekt oferuje pokoje standardowe, w tym z widokiem na morze, a także suity i junior suity. Standardowe wyposażenie obejmuje klimatyzację, łazienkę z suszarką, telewizor satelitarny, minibar, sejf oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główny, w której serwowane są śniadania w formie bufetu oraz kolacje. Do dyspozycji gości są również bary, w tym bar przy basenie zintegrowany z funkcją swim-up."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z zewnętrznego basenu otoczonego ogrodem. Na terenie hotelu znajduje się także strefa SPA & Wellness oraz siłownia i sala fitness. Wstęp do strefy SPA oraz oferowane w niej zabiegi są dodatkowo płatne."
+  }
+ ],
+ "pros": [
+  "Miła obsługa",
+  "Czystość na terenie obiektu",
+  "Ładne otoczenie ogrodu i basenu",
+  "Dobra baza wypadowa do zwiedzania Taorminy i Etny"
+ ],
+ "cons": [
+  "Dodatkowe opłaty za korzystanie ze strefy SPA",
+  "Płatne leżaki i parasole na plaży",
+  "Hotel położony kilka kilometrów od ścisłego centrum Giardini Naxos"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Plaża Recanati znajduje się około 4-5 minut spacerem (150-550 metrów) od hotelu."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Najbliższy port lotniczy Katania-Fontanarossa oddalony jest o około 50 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla dzieci?",
+   "a": "W hotelu brak jest dedykowanego mini klubu dla dzieci, a obiekt jest polecany głównie dla par i dorosłych podróżnych."
+  },
+  {
+   "q": "Czy w hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, na terenie hotelu działa bezpłatne Wi-Fi."
+  }
+ ],
+ "address": "Viale Apollo Archegeta, 98035 Giardini-Naxos ME, Włochy",
+ "adultsOnly": false,
+ "airportKm": 50,
+ "airportName": "Port lotniczy Katania-Fontanarossa",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Basen zewnętrzny",
+  "Siłownia",
+  "Strefa SPA",
+  "Ogród"
+ ],
+ "animations": null,
+ "aquapark": false,
+ "area": "Recanati",
+ "bars": 2,
+ "beachDistanceM": 350,
+ "beachType": "piaszczysto-żwirowa",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "zwiedzanie"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje standardowe z widokiem na morze",
+  "Suity",
+  "Junior suity"
+ ],
+ "rooms": 163,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 37.815707,
+  "lon": 15.261034,
+  "src": "web"
+ },
+ "sources": [
+  "google.com",
+  "mapy.com",
+  "hotel.info",
+  "santalphiohotel.com",
+  "hotelsonsicily.com",
+  "hotels.com",
+  "meetings-conventions.com",
+  "gate1travel.com"
+ ],
+ "updated": "2026-12-31"
+}

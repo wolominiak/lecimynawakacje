@@ -1,0 +1,112 @@
+{
+ "id": "x:grecja:anagenessis village",
+ "slug": "anagenessis-village",
+ "name": "Anagenessis Village",
+ "country": "grecja",
+ "place": [
+  "grecja",
+  "Zakynthos",
+  "Kalamaki"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/recko/zakynthos/kalamaki/anagenessis-village-pl/8936/y_30_48_anagenessis11-244.jpg",
+ "city": "Kalamaki",
+ "intro": [
+  "Anagenessis Village to kameralny hotel o niskiej zabudowie w stylu wioski turystycznej, położony w miejscowości Kalamaki na południowym wybrzeżu Zakynthos. Obiekt znajduje się w obszarze chronionego Morskiego Parku Narodowego, około 5 km od międzynarodowego lotniska.",
+  "Ten urokliwy ośrodek oferuje kilkanaście pokoi i apartamentów otoczonych zielenią. Ze względu na spokojną atmosferę i brak masowej turystyki, jest on chętnie wybierany przez pary oraz osoby szukające ciszy, relaksu i bliskiej natury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w spokojnej części Kalamaki, około 1,5 km od centrum miejscowości ze sklepami i tawernami oraz 3,5 km od miasta Zakynthos i portu. Do szerokiej, piaszczystej i ekologicznej plaży w Kalamaki, będącej miejscem lęgowym żółwi Caretta-caretta, jest około 1470 metrów. Plaża jest ogólnodostępna, a leżaki i ręczniki nie są zapewniane przez obiekt."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje kilkunastoma pokojami dwuosobowymi, apartamentami oraz suitami mieszczącymi do kilku osób. Każda jednostka wyposażona jest w klimatyzację, telewizor, bezpłatne Wi-Fi, łazienkę oraz balkon lub taras. Wybrane pokoje posiadają dodatkowo aneksy kuchenne z lodówką."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Goście mają do dyspozycji restaurację główną, kawiarnię oraz bar przy basenie. Standardowa oferta obejmuje smaczne śniadania w formie bufetu lub opcje z wyżywieniem częściowym. Hotel nie prowadzi klasycznej formuły All Inclusive."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się sezonowy basen zewnętrzny z łóżkami balińskimi i strefą relaksu. Hotel oferuje także strefę spa z bogatym wachlarzem masaży, zabiegów holistycznych i aromaterapii. W obiekcie nie ma basenów krytych, podgrzewanych, zjeżdżalni, aquaparku ani profesjonalnej siłowni."
+  }
+ ],
+ "pros": [
+  "Bardzo smaczne i obfite śniadania",
+  "Kameralna, zielona i relaksująca atmosfera",
+  "Niezwykle miły i pomocny personel",
+  "Darmowe Wi-Fi w pokojach i miejscach ogólnodostępnych"
+ ],
+ "cons": [
+  "Duża odległość od plaży (ok. 1,5 km)",
+  "Niektóre elementy wyposażenia są przestarzałe i wymagają odświeżenia",
+  "Brak klasycznej formuły All Inclusive oraz zjeżdżalni",
+  "Wskazane wypożyczenie samochodu do zwiedzania wyspy"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Odległość do piaszczystej plaży w Kalamaki wynosi około 1470 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko na Zakynthos oddalone jest od hotelu o około 5 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku, dostępny jest tylko jeden sezonowy basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanego mini klubu ani zorganizowanych animacji, ze względu na swoją spokojną atmosferę jest polecany głównie parom i dorosłym szukającym ciszy."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, darmowe Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Kalamaki, Zakynthos, 291 00",
+ "adultsOnly": false,
+ "airportKm": 5,
+ "airportName": "Międzynarodowe lotnisko na Zakynthos",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Basen zewnętrzny",
+  "Bar przy basenie",
+  "Restauracja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Kalamaki / Morski Park Narodowy",
+ "bars": 2,
+ "beachDistanceM": 1470,
+ "beachType": "piaszczysta",
+ "centerKm": 1.5,
+ "goodFor": [
+  "pary",
+  "osoby szukające ciszy",
+  "miłośników natury"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin)",
+  "Apartamenty",
+  "Suity"
+ ],
+ "rooms": 15,
+ "spa": true,
+ "wifi": true,
+ "geo": null,
+ "sources": [],
+ "updated": "2026-12-31"
+}

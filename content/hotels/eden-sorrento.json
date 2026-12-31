@@ -1,0 +1,131 @@
+{
+ "id": "x:wlochy:eden",
+ "slug": "eden-sorrento",
+ "name": "Eden",
+ "country": "wlochy",
+ "place": [
+  "wlochy",
+  "Kampania",
+  "Sorrento"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/italie/kampanie/sorrento/eden-pl/7663/e35aa7a3794a9a097d1a963858b5d680_eden-244.jpg",
+ "city": "Sorrento",
+ "intro": [
+  "Hotel Eden to trzygwiazdkowy obiekt położony w samym centrum Sorrento, w regionie Kampania we Włoszech. Znajduje się w cichej okolicy otoczonej ogrodem, zaledwie kilkaset metrów od tętniącego życia Piazza Tasso.",
+  "Obiektywnie jest to dobra baza wypadowa dla par i osób dorosłych nastawionych na zwiedzanie Wybrzeża Amalfitańskiego. Ze względu na brak zaplecza animacyjnego i aquaparku nie jest to typowy hotel resortowy dla rodzin z dziećmi."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży w centrum Sorrento przy ulicy Via Correale, około 200 metrów od Piazza Tasso i stacji kolejowej. Do portu oraz miejskich plaż w Zatoce Neapolitańskiej można dojść pieszo w około 10 do 15 minut. Najbliższe lotnisko w Neapolu oddalone jest o 40 do 50 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest około 60 pokoi jedno-, dwuosobowych oraz rodzinnych w budynku głównym. W ofercie znajdują się pokoje standardowe oraz typu superior z widokiem na morze i balkonem typu francuskiego. Wyposażenie obejmuje klimatyzację, telewizor satelitarny, minibar, sejf, telefon oraz łazienkę z suszarką do włosów."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "Na terenie hotelu działa restauracja serwująca dania kuchni lokalnej i śródziemnomorskiej, w której dostępne są również opcje bezglutenowe. Do dyspozycji gości jest także bar. Obiekt nie oferuje formy All Inclusive, a standardowe pakiety obejmują śniadania lub śniadania i obiadokolacje."
+  },
+  {
+   "title": "Baseny i ogród",
+   "text": "Na terenie obiektu znajduje się jeden zewnętrzny basen umieszczony w otoczeniu ogrodu, przy którym przygotowano strefę z leżakami. Hotel nie posiada basenów krytych, podgrzewanych, zjeżdżalni ani aquaparku."
+  },
+  {
+   "title": "Dla kogo ten hotel",
+   "text": "Hotel polecany jest głównie parom oraz turystom poszukującym noclegu w centralnej części miasta z dobrym dostępem do komunikacji. Brak tu udogodnień i animacji dla najmłodszych, a także siłowni czy pełnego zaplecza spa."
+  }
+ ],
+ "pros": [
+  "Znakomita, centralna lokalizacja tuż obok Piazza Tasso",
+  "Urokliwy ogród z basenem",
+  "Pomocny personel",
+  "Piękne widoki z wyższych pięter"
+ ],
+ "cons": [
+  "Odległość od plaży wymagająca kilkunastominutowego spaceru",
+  "Starszy wystrój w niektórych partiach budynku",
+  "Pokoje standardowe bywają ciemniejsze z oknami na tył bez balkonu",
+  "Brak formuły All Inclusive"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Do plaż w Zatoce Neapolitańskiej i portu jest około 10-15 minut pieszo."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Port lotniczy Neapol-Capodichino oddalony jest o około 40-50 km, co stanowi czas dojazdu wynoszący w przybliżeniu 50 minut."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel posiada jeden zewnętrzny basen w ogrodzie, natomiast nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Obiekt nie posiada specjalnej strefy dla dzieci, mini klubu, animacji ani udogodnień typowo rodzinnych, dlatego jest rekomendowany głównie dorosłym."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest WiFi?",
+   "a": "Tak, darmowe WiFi działa w ogólnodostępnych miejscach oraz w pokojach."
+  }
+ ],
+ "address": "Via Correale 25, 80067 Sorrento (NA)",
+ "adultsOnly": false,
+ "airportKm": 45,
+ "airportName": "Neapol-Capodichino",
+ "amenities": [
+  "WiFi",
+  "basen zewnętrzny",
+  "ogród",
+  "restauracja",
+  "bar",
+  "klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Sorrento City Centre",
+ "bars": 1,
+ "beachDistanceM": 1200,
+ "beachType": "miejska",
+ "centerKm": 0.2,
+ "goodFor": [
+  "pary",
+  "dorośli",
+  "zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 1,
+ "roomTypes": [
+  "pokoje jednoosobowe",
+  "pokoje dwuosobowe standard",
+  "pokoje superior z widokiem na morze i balkonem typu French balcony",
+  "pokoje rodzinne"
+ ],
+ "rooms": 60,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 40.6277,
+  "lon": 14.3768,
+  "src": "web"
+ },
+ "sources": [
+  "hrs.com",
+  "expedia.com",
+  "booking.com",
+  "travelweekly.com",
+  "trip.com",
+  "loveholidays.com",
+  "google.com",
+  "hoteledensorrento.com"
+ ],
+ "updated": "2026-12-31"
+}

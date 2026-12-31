@@ -1,0 +1,132 @@
+{
+ "id": "x:hiszpania:ohtels villa dorada",
+ "slug": "ohtels-villa-dorada",
+ "name": "Ohtels Villa Dorada",
+ "country": "hiszpania",
+ "place": [
+  "hiszpania",
+  "Costa Dorada",
+  "Salou"
+ ],
+ "stars": 3,
+ "photo": "https://img.exim.pl/hotels/720/spanelsko/costa-dorada/salou/ohtels-villa-dorada/6954a334276c253bd68e69759fb49e0d_hotel.jpg",
+ "city": "Salou",
+ "intro": [
+  "Ohtels Villa Dorada to trzygwiazdkowy hotel położony w hiszpańskim Salou, w dzielnicy Capellans, blisko piaszczystej plaży. Obiekt składa się z budynku głównego mieszczącego 260 pokoi o różnym standardzie.",
+  "Hotel ma charakter rodzinny i oferuje bogaty program animacyjny oraz udogodnienia dla najmłodszych. Jest to dobra baza wypadowa dla rodzin z dziećmi oraz par, które chcą spędzić urlop w pobliżu morza i miejskiej infrastruktury."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w odległości około 150-250 metrów od publicznej, piaszczystej plaży Playa de Capellans. Do centrum Salou można dojść w około 5 minut spacerem. Obiekt oddalony jest o około 10-15 km od lotniska w Reus oraz o około 100 km od lotniska w Barcelonie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "W obiekcie znajduje się 260 pokoi, w tym wersje typu Double, Twin, Triple oraz Quadruple przeznaczone dla rodzin. Każdy pokój wyposażony jest w klimatyzację, prywatną łazienkę z prysznicem, telewizor satelitarny, umeblowany balkon oraz bezpłatne Wi-Fi. Za korzystanie z sejfu pobierana jest dodatkowa opłata."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa restauracja główna serwująca posiłki w formie bufetu z kuchnią międzynarodową, pokazami gotowania na żywo oraz opcjami bezglutenowymi. Do dyspozycji gości jest również bar i kawiarnia. Formuła All Inclusive obejmuje posiłki bufetowe oraz wybrane napoje i przekąski zgodnie z ofertą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest basen zewnętrzny oraz kryty basen podgrzewany sezonowo. Dla miłośników aktywnego wypoczynku przygotowano siłownię, saunę oraz jacuzzi. W ogólnodostępnych miejscach można korzystać z darmowego Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano brodzik, wodny plac zabaw ze zjeżdżalniami oraz mini klub. W ramach programu rozrywkowego organizowane są animacje, w tym minidisco oraz pokazy na żywo."
+  }
+ ],
+ "pros": [
+  "Bliskość piaszczystej plaży Capellans",
+  "Krótki spacer do centrum Salou",
+  "Bogaty program animacyjny i atrakcje dla dzieci",
+  "Smaczne posiłki w formie bufetu z opcjami bezglutenowymi"
+ ],
+ "cons": [
+  "Położenie na wzniesieniu ze stromymi podejściami",
+  "Dodatkowe opłaty za korzystanie z sejfu",
+  "Okresowe kolejki w recepcji",
+  "Plaża jest ogólnodostępna z płatnymi leżakami i parasolami"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel znajduje się około 150-250 metrów od publicznej, piaszczystej plaży Playa de Capellans."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od lotniska w Reus wynosi około 10-15 km, a od lotniska w Barcelonie około 100 km."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Tak, dla dzieci przygotowano brodzik, wodny plac zabaw ze zjeżdżalniami, mini klub oraz animacje obejmujące m.in. minidisco."
+  },
+  {
+   "q": "Czy w hotelu dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne w pokojach oraz w ogólnodostępnych miejscach w hotelu."
+  },
+  {
+   "q": "Czy obiekt posiada basen kryty?",
+   "a": "Tak, w hotelu znajduje się kryty basen, który jest podgrzewany sezonowo zgodnie z regulaminem."
+  }
+ ],
+ "address": "Carrer del Vendrell, 11, 43840 Salou, Tarragona, Hiszpania",
+ "adultsOnly": false,
+ "airportKm": 10,
+ "airportName": "Reus",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Basen kryty",
+  "Zjeżdżalnie dla dzieci",
+  "Siłownia",
+  "Sauna",
+  "Jacuzzi",
+  "Wi-Fi",
+  "Mini klub"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Capellans",
+ "bars": 1,
+ "beachDistanceM": 150,
+ "beachType": "piaszczysta",
+ "centerKm": 0.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary"
+ ],
+ "gym": true,
+ "heatedPool": true,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Double - pokój dwuosobowy",
+  "Twin",
+  "Triple - pokój trzyosobowy",
+  "Quadruple - pokój rodzinny"
+ ],
+ "rooms": 260,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 41.06798,
+  "lon": 1.15209,
+  "src": "web"
+ },
+ "sources": [
+  "agoda.com",
+  "hotels.com",
+  "google.com",
+  "mapcarta.com",
+  "trivago.com",
+  "thomascook.com",
+  "trip.com",
+  "h-rez.com"
+ ],
+ "updated": "2026-12-31"
+}
