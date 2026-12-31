@@ -1,0 +1,125 @@
+{
+ "id": 9573,
+ "slug": "riu-cancun",
+ "name": "Riu Cancun",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Jukatan",
+  "Cancun"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/riu-cancun-plaza-basen-1746722149-570-428.jpg",
+ "city": "Cancun",
+ "intro": [
+  "Hotel Riu Cancun położony jest w Meksyku, w regionie Quintana Roo, w turystycznej dzielnicy Zona Hotelera w Cancún. Obiekt znajduje się w samym centrum życia turystycznego, tuż obok lokalnego centrum handlowego.",
+  "Jest to 4-gwiazdkowy kompleks przeznaczony wyłącznie dla dorosłych (Adults Only). Hotel oferuje formułę All Inclusive 24h i jest polecany przede wszystkim dla par oraz osób szukających rozrywki, życia nocnego i imprezowej atmosfery."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży bezpośrednio przy rozległej, piaszczystej plaży z jasnym piaskiem i czystą wodą na Karaibach. Plaża jest publiczna, jednak obiekt zapewnia na niej bezpłatne leżaki dla swoich gości. Odległość od międzynarodowego lotniska w Cancún wynosi około 20 kilometrów."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada 569 pokoi zlokalizowanych w 14-piętrowym budynku głównym oraz 5-piętrowym budynku aneksowym. Do dyspozycji gości są pokoje typu Standard (Double), Junior Suites oraz Suites. Wyposażenie obejmuje klimatyzację, telewizor, minibar, sejf, bezpłatne Wi-Fi oraz balkon lub taras w wybranych pokojach."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa restauracja główna serwująca posiłki w formie bufetu z pokazami kulinarnymi oraz restauracje tematyczne, w tym włoska i japońska. Goście mogą korzystać z kilku barów, w tym barów przy basenie oraz baru na tarasie z widokiem na morze. Formuła All Inclusive obowiązuje całą dobę."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są 3 baseny zewnętrzne, basen typu infinity z barem wodnym oraz zewnętrzna wanna z hydromasażem. Hotel oferuje bogaty program animacyjny, w tym zajęcia fitness RIU Fit oraz imprezy muzyczne RIU Party. Na terenie obiektu znajduje się również siłownia."
+  }
+ ],
+ "pros": [
+  "Wspaniała i czysta plaża bezpośrednio przy hotelu",
+  "Doskonała lokalizacja w centrum życia turystycznego",
+  "Smaczne jedzenie i całodobowa formuła All Inclusive",
+  "Ładne widoki na ocean i zadbane baseny"
+ ],
+ "cons": [
+  "Głośna i imprezowa atmosfera, która może przeszkadzać w odpoczynku",
+  "Brak aquaparku i udogodnień dla dzieci",
+  "Plaża przy hotelu ma charakter publiczny"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Hotel leży bezpośrednio przy rozległej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość from lotniska?",
+   "a": "Odległość from międzynarodowego lotniska w Cancún wynosi około 20 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, hotel nie posiada aquaparku ani strefy dedykowanej dzieciom."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel funkcjonuje w formule przeznaczonej wyłącznie dla dorosłych (Adults Only)."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Blvd. Kukulcan, Km 9, Manzana 50, Lote 5, 77500 Cancún",
+ "adultsOnly": true,
+ "airportKm": 20,
+ "airportName": "Międzynarodowy port lotniczy w Cancún",
+ "amenities": [
+  "Wi-Fi",
+  "Siłownia",
+  "Baseny",
+  "Spa i hydromasaż",
+  "Restauracje tematyczne",
+  "Bary",
+  "Leżaki plażowe"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zona Hotelera",
+ "bars": 3,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 10,
+ "goodFor": [
+  "dorośli",
+  "pary",
+  "znajomi",
+  "imprezowicze"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": 2003,
+ "pools": 4,
+ "privateBeach": false,
+ "renovated": 2014,
+ "restaurants": 3,
+ "roomTypes": [
+  "Standard (Double)",
+  "Junior Suites",
+  "Suites"
+ ],
+ "rooms": 569,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 21.2930589,
+  "lon": -86.8170169,
+  "src": "osm"
+ },
+ "sources": [
+  "google.com",
+  "kompastour.com",
+  "riu.com",
+  "businesstravelnews.com",
+  "paxnews.com",
+  "hotels.com"
+ ],
+ "updated": "2026-12-31"
+}

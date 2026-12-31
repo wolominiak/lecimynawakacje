@@ -1,0 +1,130 @@
+{
+ "id": 260209,
+ "slug": "emporio-cancun",
+ "name": "Emporio Cancun",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Jukatan",
+  "Cancun"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001622001-570-428.jpg",
+ "city": "Cancun",
+ "intro": [
+  "Hotel Emporio Cancun leży w Meksyku na półwyspie Jukatan, w słynnej dzielnicy Zona Hotelera w Cancún, zajmując teren o powierzchni około 25 000 m2 położony bezpośrednio między Morzem Karaibskim a laguną Nichupté.",
+  "Kompleks oferuje około 400 pokoi i charakteryzuje się współczesną meksykańską architekturą. Obiekt jest przyjazny rodzinom z dziećmi oraz parom szukającym spokojnego wypoczynku w dobrej lokalizacji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Zona Hotelera, około 16 km od międzynarodowego lotniska w Cancún oraz 15-20 km od centrum miasta. Obiekt leży bezpośrednio przy szerokiej, piaszczystej plaży z drobnym, białym piaskiem i łagodnym wejściem do morza. Goście mają do dyspozycji wydzieloną strefę plażową z bezpłatnymi leżakami oraz ręcznikami."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie kompleksu znajduje się około 399-400 pokoi zlokalizowanych w głównym budynku z windami. W ofercie dostępne są pokoje standardowe, rodzinne oraz różnorodne suity, w tym wybrane z bezpośrednim dostępem do basenu. Wszystkie wyposażono w klimatyzację, telewizor LED, sejf, zestaw do parzenia kawy i herbaty, żelazko oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działają restauracje serwujące dania kuchni międzynarodowej i lokalnej, a także bary, w tym bar przy basenie oraz punkt typu deli. Dostępna formuła All Inclusive obejmuje posiłki w formie bufetu, przekąski oraz wybrane napoje bezalkoholowe i lokalne alkohole."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 3 odkrytych basenów, w tym basenu głównego, zjeżdżalni wodnej oraz basenu typu infinity przeznaczonego wyłącznie dla dorosłych. Do dyspozycji jest także strefa spa, całodobowa siłownia oraz dzienne i wieczorne animacje, takie jak aerobik wodny czy siatkówka plażowa."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano brodziki, plac zabaw oraz miniklub Club Piruetas. W klubie organizowane są dedykowane animacje i zajęcia dla dzieci, co sprawia, że obiekt jest chętnie wybierany przez rodziny."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do szerokiej, piaszczystej plaży",
+  "Bogate zaplecze basenowe ze zjeżdżalnią i basenem infinity",
+  "Udogodnienia i animacje dla rodzin z dziećmi",
+  "Formuła All Inclusive z restauracjami i barami"
+ ],
+ "cons": [
+  "Zatłoczone lub mniej nowoczesne lobby w godzinach szczytu",
+  "Ograniczona liczba udogodnień poza terenem hotelu w bezpośrednim sąsiedztwie"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel jest położony bezpośrednio przy plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość z międzynarodowego lotniska w Cancún wynosi około 16 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Na terenie obiektu znajduje się zjeżdżalnia wodna oraz 3 odkryte baseny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel oferuje brodziki, plac zabaw, miniklub Club Piruetas oraz animacje dla dzieci."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, goście mają zapewniony bezpłatny dostęp do Wi-Fi na terenie całego obiektu."
+  }
+ ],
+ "address": "Blvd. Kukulcán Km 17, Retorno Gucumatz Lote 49, Zona Hotelera, 77500 Cancún, Q.R., Meksyk",
+ "adultsOnly": false,
+ "airportKm": 16,
+ "airportName": "Międzynarodowe lotnisko w Cancún",
+ "amenities": [
+  "Wi-Fi",
+  "Strefa spa",
+  "Siłownia",
+  "Baseny",
+  "Zjeżdżalnia",
+  "Miniklub",
+  "Animacje",
+  "Restauracje i bary"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Zona Hotelera",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 17.5,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 2009,
+ "pools": 3,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Pokoje rodzinne (Family Suites)",
+  "Suity (Master Suite, Swim-Up z dostępem do basenu)"
+ ],
+ "rooms": 400,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 21.0732025,
+  "lon": -86.7764466,
+  "src": "osm"
+ },
+ "sources": [
+  "super.com",
+  "coral.ge",
+  "geonames.org",
+  "mapcarta.com",
+  "emporiocancun.com",
+  "grupodiestra.com",
+  "amimagazine.global",
+  "afvclub.com"
+ ],
+ "updated": "2026-12-31"
+}

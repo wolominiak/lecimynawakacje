@@ -1,0 +1,125 @@
+{
+ "id": 272110,
+ "slug": "hyatt-playa-del-carmen",
+ "name": "Hyatt Playa del Carmen",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Riviera Maya",
+  "Playa del Carmen"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hyatt-playa-del-carmen-plaza-teren-hotelu-obiekt-1861136535-570-428.jpg",
+ "city": "Playa del Carmen",
+ "intro": [
+  "Hyatt Vivid Playa del Carmen to pięciogwiazdkowy hotel położony w Meksyku, w regionie Riviera Maya, w dzielnicy Gonzalo Guerrero. Obiekt usytuowany jest bezpośrednio przy plaży i zaledwie kilka kroków od słynnego deptaka Quinta Avenida, co zapewnia bliskość miejskiego życia.",
+  "Ten kompleks w stylu resortowym funkcjonuje w formule tylko dla dorosłych i jest dedykowany parom, nowożeńcom oraz osobom szukającym rozrywki i wypoczynku w komfortowych warunkach."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio przy publicznej, piaszczystej plaży, która miejscami bywa kamienista i narażona na wyrzuty wodorostów. Do dyspozycji gości na plaży są bezpłatne leżaki i ręczniki. Obiekt oddalony jest o około 54 km od międzynarodowego portu lotniczego w Cancún, a do ścisłego centrum i alei Quinta Avenida można dojść w kilka kroków."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie hotelu znajduje się 524 przestronnych suit, w tym warianty Junior Suite, Oceanfront Suite oraz Swim-up Suite. Każdy pokój wyposażony jest w klimatyzację, telewizor, codziennie uzupełniany minibar, sejf, zestaw do parzenia kawy i herbaty oraz balkon lub taras. W pokojach znajdują się także podwójne wanny z hydromasażem oraz system Magic Box do bezkontaktowej dostawy room service."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Goście mogą korzystać z formuły All Inclusive, która obejmuje pełne wyżywienie w 7-8 restauracjach tematycznych i bufetowych bez konieczności wcześniejszych rezerwacji. Na terenie obiektu działa również około 5 barów, w tym bary przy basenie typu swim-up. Formuła zapewnia nielimitowane napoje alkoholowe i bezalkoholowe."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny zewnętrzne, w tym basen główny o wymiarach olimpijskich oraz basen relaksacyjny. W ofercie rekreacyjnej znajduje się luksusowe spa z łaźniami parowymi Temazcal, w pełni wyposażona siłownia, kort tenisowy na dachu oraz zajęcia takie jak joga, fitness czy aquaspin. Hotel oferuje bogaty program animacyjny i codzienne zajęcia kulturalne i sportowe, nie posiada jednak zjeżdżalni ani aquaparku."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy 5. Alei i plaży",
+  "Bardzo urozmaicone wyżywienie w ramach All Inclusive",
+  "Przestronne suity z wannami z hydromasażem",
+  "Bogaty program animacyjny i liczne udogodnienia sportowe"
+ ],
+ "cons": [
+  "Głośniejsza muzyka i hałas z ulicy w pokojach od strony miasta",
+  "Okresowe problemy z wodorostami na plaży",
+  "Kamieniste zejście do morza w niektórych miejscach"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Hotel położony jest bezpośrednio przy plaży (beachfront)."
+  },
+  {
+   "q": "Jak daleko jest z lotniska?",
+   "a": "Międzynarodowy Port Lotniczy w Cancún oddalony jest o około 54 km, co daje około 40-45 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie posiada zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, jest to hotel przeznaczony wyłącznie dla dorosłych (adults-only), nie posiada też strefy dziecięcej ani miniklubu."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Av. Constituyentes 2, 77710 Playa del Carmen, Q.R., Meksyk",
+ "adultsOnly": true,
+ "airportKm": 54,
+ "airportName": "Międzynarodowy Port Lotniczy w Cancún (CUN)",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Kort tenisowy",
+  "Baseny zewnętrzne",
+  "Bary przy basenie",
+  "Room service"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Gonzalo Guerrero",
+ "bars": 5,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta, miejscami kamienista",
+ "centerKm": 0.1,
+ "goodFor": [
+  "pary",
+  "nowożeńcy",
+  "osoby szukające rozrywki i życia miejskiego"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 8,
+ "roomTypes": [
+  "Junior Suite",
+  "Oceanfront Suite",
+  "Swim-up Suite"
+ ],
+ "rooms": 524,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.6963578,
+  "lon": -87.0158652,
+  "src": "osm"
+ },
+ "sources": [
+  "hyatt.com",
+  "trivago.com",
+  "costamar.com",
+  "halalbooking.com",
+  "hyattinclusivecollection.com",
+  "booking.com",
+  "expedia.com"
+ ],
+ "updated": "2026-12-31"
+}

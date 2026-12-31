@@ -1,0 +1,127 @@
+{
+ "id": 24667,
+ "slug": "nyx-cancun",
+ "name": "Nyx Cancun",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Jukatan",
+  "Cancun"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/nyx-cancun-teren-hotelu-budynek-glowny-844584198-570-428.jpg",
+ "city": "Cancun",
+ "intro": [
+  "Nyx Cancun to czterogwiazdkowy hotel położony w Meksyku, w słynnej strefie hotelowej Zona Hotelera nad Morzem Karaibskim. Obiekt usytuowany jest tuż przy szerokiej, piaszczystej plaży oraz w pobliżu laguny Nichupté.",
+  "Hotel oferuje wypoczynek w formule all inclusive i jest chętnie wybierany przez pary oraz dorosłych podróżnych szukających relaksu. Bliskość centrów handlowych i klubów nocnych sprzyja aktywnemu spędzaniu czasu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży przy bulwarze Kukulkán, około 20-25 km od międzynarodowego portu lotniczego w Cancún. Goście mają bezpośredni dostęp do piaszczystej plaży z białym piaskiem i łagodnym wejściem do morza. Na plaży znajduje się wydzielona strefa z leżakami i łóżkami plażowymi."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje pokojami typu Standard, Deluxe, Junior Suite, Sunset Suite z widokiem na lagunę oraz Master Suite. Wszystkie pomieszczenia są klimatyzowane i wyposażone w telewizor, sejf, zestaw do parzenia kawy oraz bezpłatne WiFi. Wybrane pokoje posiadają również prywatny balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działa kilka restauracji serwujących dania kuchni międzynarodowej oraz oferujących pokazowe gotowanie. Do dyspozycji gości są także bary, w tym bar przy basenie oraz w lobby. Formuła all inclusive obejmuje posiłki w formie bufetu, przekąski oraz wybrane napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości oddano jeden główny basen zewnętrzny o charakterze bez krawędzi, zlokalizowany tuż przy plaży. W obiekcie nie ma aquaparku ani zjeżdżalni wodnych. Goście mogą korzystać z centrum spa, siłowni oraz dziennych animacji i muzyki na żywo."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja bezpośrednio przy pięknej plaży",
+  "Bliskość centrum handlowego i atrakcji",
+  "Miła obsługa i bezpłatne WiFi na terenie całego obiektu",
+  "Piękny widok na morze lub lagunę"
+ ],
+ "cons": [
+  "Mniejszy teren i ograniczona liczba leżaków przy basenie",
+  "Głośniejsza atmosfera w szczycie sezonu",
+  "Brak infrastruktury i dedykowanych atrakcji dla dzieci"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel jest usytuowany bezpośrednio przy plaży."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego portu lotniczego w Cancún wynosi około 20-25 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani zjeżdżalni wodnych."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci ani mini klubu, przez co jest polecany głównie dla par i dorosłych."
+  },
+  {
+   "q": "Czy na terenie hotelu działa WiFi?",
+   "a": "Tak, bezpłatne WiFi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Blvd. Kulkulkan, Manzana 52, Km 11.5, Zona Hotelera, Cancún, Meksyk",
+ "adultsOnly": false,
+ "airportKm": 22.5,
+ "airportName": "Międzynarodowy Port Lotniczy w Cancún",
+ "amenities": [
+  "Basen infinity",
+  "Spa i wellness",
+  "Siłownia",
+  "WiFi",
+  "Bary",
+  "Restauracje"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Zona Hotelera",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 11,
+ "goodFor": [
+  "pary",
+  "dorosli",
+  "aktywnie wypoczywający"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 2,
+ "roomTypes": [
+  "Standard",
+  "Deluxe",
+  "Junior Suite",
+  "Sunset Suite",
+  "Master Suite"
+ ],
+ "rooms": 163,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 21.1142721,
+  "lon": -86.7586579,
+  "src": "osm"
+ },
+ "sources": [
+  "nyxhotels.com",
+  "mapcarta.com",
+  "orbitz.com",
+  "allinclusivegal.com",
+  "united.com",
+  "thehaphazardtraveler.com",
+  "trip.com",
+  "youtube.com"
+ ],
+ "updated": "2026-12-31"
+}
