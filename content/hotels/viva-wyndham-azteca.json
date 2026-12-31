@@ -1,0 +1,129 @@
+{
+ "id": "x:meksyk:viva wyndham azteca",
+ "slug": "viva-wyndham-azteca",
+ "name": "Viva Wyndham Azteca",
+ "country": "meksyk",
+ "place": [
+  "meksyk",
+  "Quintana Roo",
+  "Playa del Carmen"
+ ],
+ "stars": 4,
+ "photo": "https://img.exim.pl/hotels/720/mexiko/riviera-maya/playa-del-carmen/viva-wyndham-azteca-pl-playa-del-carmen-3/1bdfee8b28b12c7edde5b.jpg",
+ "city": "Playa del Carmen",
+ "intro": [
+  "Viva Wyndham Azteca to czterogwiazdkowy hotel położony w meksykańskiej miejscowości Playa del Carmen, bezpośrednio przy piaszczystej plaży w kompleksie Playacar. Obiekt wyróżnia się kameralną, tropikalną atmosferą pośród bujnej roślinności oraz niską zabudową w stylu kolonialnym.",
+  "Hotel oferuje wypoczynek w formule All Inclusive i jest przystosowany zarówno dla par, jak i rodzin z dziećmi. Goście mogą korzystać z bogatego zaplecza rekreacyjnego oraz infrastruktury sąsiedniego, partnerskiego hotelu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w dzielnicy Playacar, bezpośrednio przy prywatnej plaży z drobnym piaskiem. Do centrum Playa del Carmen oraz popularnego deptaka Quinta Avenida można dojechać w około pięć minut samochodem lub dojść spacerem w kilkanaście minut. Odległość od międzynarodowego lotniska w Cancúnie wynosi około 60 kilometrów. W regionie okresowo występuje problem z glonami sargassum."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje łącznie około 335 do 339 pokojami mieszczącymi się w niskich, trzykondygnacyjnych budynkach bez wind. W ofercie znajdują się między innymi pokoje typu Superior z widokiem na ogród, basen lub ocean. Każdy pokój wyposażony jest w klimatyzację, balkon lub taras, telewizor, minibar, zestaw do parzenia kawy i herbaty oraz łazienkę z suszarką."
+  },
+  {
+   "title": "Wyżywienie i bary",
+   "text": "Na terenie obiektu działa restauracja główna bufetowa oraz kilka restauracji á la carte serwujących dania kuchni meksykańskiej, śródziemnomorskiej, włoskiej czy azjatyckiej. Do dyspozycji gości są także bary, w tym bar przy basenie oraz bar z przekąskami. Pakiet All Inclusive obejmuje posiłki, całodobowe przekąski oraz lokalne i wybrane międzynarodowe napoje."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest zewnętrzny basen z widokiem na ocean oraz wydzielona strefa dla dzieci. Hotel nie posiada aquaparku ani basenów krytych. Na terenie obiektu znajduje się siłownia, korty tenisowe, boisko do siatkówki plażowej oraz baza sportów wodnych. Pełna strefa Spa zlokalizowana jest w sąsiednim, partnerskim hotelu Viva Maya."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych gości przygotowano brodzik, mini klub oraz mini disco. W ramach programu animacyjnego dzieci mogą brać udział w grach, konkursach i zabawach. Hotel zapewnia również wieczorne pokazy rozrywkowe."
+  }
+ ],
+ "pros": [
+  "Bezpośredni dostęp do pięknej piaszczystej plaży",
+  "Kameralna, tropikalna atmosfera z bogatą roślinnością",
+  "Możliwość korzystania z infrastruktury sąsiedniego hotelu Viva Maya",
+  "Urozmaicony program animacyjny dla dorosłych i dzieci"
+ ],
+ "cons": [
+  "Starsze, miejscami przestarzałe wyposażenie pokoi",
+  "Brak wind w budynkach",
+  "Trudności z rezerwacją stolików w restauracjach á la carte",
+  "Okresowe występowanie glonów sargassum na plaży"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest hotel od plaży?",
+   "a": "Hotel położony jest bezpośrednio przy prywatnej, piaszczystej plaży."
+  },
+  {
+   "q": "Jaka jest odległość z lotniska do hotelu?",
+   "a": "Odległość od międzynarodowego lotniska w Cancúnie wynosi około 60 kilometrów."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, obiekt nie posiada aquaparku ani krytych basenów, oferuje natomiast basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel jest przyjazny rodzinom z dziećmi i oferuje dla nich brodzik, mini klub, mini disco oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, Wi-Fi jest dostępne w wyznaczonych ogólnodostępnych strefach hotelu."
+  }
+ ],
+ "address": "Paseo Ave Xaman-Ha Manzana 8 Lote 1, 77710 Playa del Carmen, Q.R., Meksyk",
+ "adultsOnly": false,
+ "airportKm": 60,
+ "airportName": "Cancún",
+ "amenities": [
+  "Basen zewnętrzny",
+  "Restauracje á la carte",
+  "Bary",
+  "Siłownia",
+  "Korty tenisowe",
+  "Sporty wodne",
+  "Wi-Fi w miejscach publicznych"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Playacar",
+ "bars": 2,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 2.5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1992,
+ "pools": 1,
+ "privateBeach": true,
+ "renovated": 2003,
+ "restaurants": 2,
+ "roomTypes": [
+  "Pokoje typu Superior z widokiem na ogród, basen lub ocean"
+ ],
+ "rooms": 335,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.6102954,
+  "lon": -87.0865725,
+  "src": "osm"
+ },
+ "sources": [
+  "wyndhamhotels.com",
+  "vivaresortsbywyndham.com",
+  "allinclusivegal.com",
+  "amimagazine.global",
+  "vivaaztecaresort.com",
+  "mapcarta.com",
+  "reservationdesk.com",
+  "thepointsguy.com"
+ ],
+ "updated": "2026-12-31"
+}

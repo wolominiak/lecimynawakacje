@@ -1,0 +1,131 @@
+{
+ "id": 270071,
+ "slug": "blue-jacktar",
+ "name": "Blue JackTar",
+ "country": "dominikana",
+ "place": [
+  "Dominikana",
+  "Puerto Plata",
+  "Playa Dorada"
+ ],
+ "stars": 4,
+ "photo": "/no-index/zdjecie/id/20001705884-570-428.jpg",
+ "city": "Puerto Plata",
+ "intro": [
+  "Hotel Blue JackTar położony jest na Dominikanie, w regionie Puerto Plata, na terenie kompleksu Playa Dorada. Obiekt znajduje się bezpośrednio nad Oceanem Atlantyckim, w sąsiedztwie 18-dołkowego pola golfowego.",
+  "Jest to kameralny i spokojny obiekt oferujący niską zabudowę, polecany dla par, rodzin z dziećmi oraz miłośników golfa, którzy szukają wypoczynku z dala od dużych i zatłoczonych resortów."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel leży około 50 metrów od piaszczystej plaży Playa Dorada, do której można dojść w kilka minut. Plaża ma charakter publiczno-hotelowy z wydzieloną strefą dla gości, gdzie dostępne są bezpłatne leżaki, parasole oraz ręczniki. Odległość od międzynarodowego lotniska w Puerto Plata wynosi około 15 km, a do centrum miasta jest około 5 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Obiekt dysponuje około 76-78 pokojami w dwupiętrowych budynkach oraz opcjonalnie wille i apartamenty. W ofercie znajdują się pokoje typu Deluxe oraz Club Room. Każdy pokój wyposażony jest w klimatyzację, telewizor, sejf, minibar, ekspres do kawy, telefon, łazienkę oraz balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie hotelu działają restauracje, w tym restauracja główna oraz lokale a la carte takie jak Green Jack i Blue JackTar Beach & Bar. Dostępne są różne formy wyżywienia, od śniadań po pakiety All Inclusive, zależnie od oferty biura podróży. Opcje kulinarne są jednak bardziej kameralne niż w dużych kompleksach."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości jest jeden zewnętrzny, niepodgrzewany basen. Hotel nie posiada aquaparku ani zjeżdżalni wodnych. Na miejscu znajduje się siłownia oraz sąsiadujące pole golfowe, natomiast miłośnicy relaksu mogą skorzystać z obiektów spa partnerów w pobliżu."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Obiekty przyjazny jest rodzinom z dziećmi. Na najmłodszych czeka plac zabaw oraz strefa zabaw typu mini club w wyznaczonych formach. Hotel oferuje spokojne animacje o charakterze rekreacyjnym."
+  }
+ ],
+ "pros": [
+  "kameralna i spokojna atmosfera",
+  "bliskość piaszczystej plaży",
+  "bezpośrednie sąsiedztwo pola golfowego",
+  "pomocna obsługa i czystość",
+  "darmowe Wi-Fi w pokojach"
+ ],
+ "cons": [
+  "skromniejsza infrastruktura rozrywkowa",
+  "brak własnego spa na terenie hotelu",
+  "ograniczony wybór restauracji w porównaniu do dużych resortów",
+  "brak basenu podgrzewanego i aquaparku"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość hotelu od plaży?",
+   "a": "Hotel oddalony jest od piaszczystej plaży Playa Dorada o około 50 metrów."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Odległość od międzynarodowego lotniska Gregorio Luperón wynosi około 15 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Nie, na terenie obiektu nie ma aquaparku ani zjeżdżalni wodnych, dostępny jest jeden basen zewnętrzny."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje dla nich plac zabaw oraz mini klub."
+  },
+  {
+   "q": "Czy na terenie hotelu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne zarówno w pokojach, jak i w miejscach ogólnodostępnych."
+  }
+ ],
+ "address": "Playa Dorada, Puerto Plata 57000",
+ "adultsOnly": false,
+ "airportKm": 15,
+ "airportName": "Gregorio Luperón",
+ "amenities": [
+  "Wi-Fi",
+  "siłownia",
+  "pole golfowe",
+  "plac zabaw",
+  "restauracje",
+  "bary"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Playa Dorada",
+ "bars": 2,
+ "beachDistanceM": 50,
+ "beachType": "piaszczysta",
+ "centerKm": 5,
+ "goodFor": [
+  "pary",
+  "rodziny z dziećmi",
+  "miłośnicy golfa",
+  "spokojny wypoczynek"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 3,
+ "roomTypes": [
+  "Deluxe - klimatyzacja, telewizor, sejf, minibar, ekspres do kawy, telefon, łazienka z prysznicem, balkon lub taras",
+  "Club Room - klimatyzacja, telewizor, sejf, minibar, ekspres do kawy, telefon, łazienka, balkon lub taras"
+ ],
+ "rooms": 77,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 19.7721563,
+  "lon": -70.6507117,
+  "src": "osm"
+ },
+ "sources": [
+  "bluejacktar.com",
+  "onthebeach.co.uk",
+  "travelweekly.com",
+  "hotels.com",
+  "geoview.info",
+  "travelocity.com",
+  "trip.com",
+  "booking.com"
+ ],
+ "updated": "2026-12-31"
+}
