@@ -1,0 +1,116 @@
+{
+ "id": 270831,
+ "slug": "hyatt-vivid",
+ "name": "Hyatt Vivid",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Riviera Maya",
+  "Playa del Carmen"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hyatt-vivid-basen-teren-hotelu-obiekt-1842414288-570-428.jpg",
+ "city": "Playa del Carmen",
+ "intro": [
+  "Hyatt Vivid to nowoczesny kompleks hotelowy położony w Meksyku, w miejscowości Playa del Carmen w regionie Riviera Maya, dokładnie przy dzielnicy Gonzalo Guerrero. Obiekt znajduje się bezpośrednio przy szerokiej piaszczystej plaży z białym piaskiem nad Morzem Karaibskim oraz tuż obok słynnego deptaka Quinta Avenida.",
+  "Ten 5-gwiazdkowy obiekt został zaprojektowany z myślą o parach, nowożeńcach oraz osobach dorosłych poszukujących rozrywkowego wypoczynku i swobodnej atmosfery blisko miejskiego życia. Hotel ma charakter adults-only (18+) i oferuje w pełni wyposażone suity oraz bogate zaplecze gastronomiczne i rekreacyjne."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się pod adresem Avenida Constituyentes 2, bezpośrednio przy piaszczystej plaży z białym piaskiem i dostępem do Morza Karaibskiego. Do ścisłego centrum miasta i głównego deptaka Quinta Avenida można dojść w kilka kroków, ponieważ obiekt leży tuż obok niego. Międzynarodowe lotnisko w Cancún jest oddalone o około 50-55 kilometrów. Goście mają do dyspozycji leżaki oraz ręczniki plażowe."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Na terenie hotelu znajduje się 524 nowoczesnych suit. Dostępne są między innymi suity typu Junior Suite z widokiem na ogród, basen lub ocean, suity typu swim-up z bezpośrednim wyjściem do basenu oraz suity typu beachfront walk-out. W każdym pokoju znajduje się klimatyzacja, telewizor z płaskim ekranem, codziennie uzupełniany minibar, ekspres do kawy, sejf, łazienka z wanną z hydromasażem lub prysznicem, szlafroki, suszarka oraz umeblowany balkon lub taras."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Obiekt oferuje formułę All-Inclusive, która obejmuje posiłki i napoje bez konieczności dokonywania wcześniejszych rezerwacji w restauracjach. Na gości czeka 7-8 specjalistycznych restauracji serwujących potrawy kuchni meksykańskiej, azjatyckiej, śródziemnomorskiej oraz międzynarodowej. Do dyspozycji jest także 5 barów, w tym bary przy basenie oraz bar z tequilą."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Do dyspozycji gości są dwa baseny zewnętrzne, w tym jeden o wymiarach olimpijskich. Na terenie obiektu działa w pełni wyposażone centrum spa oferujące zabiegi na twarz i masaże, siłownia oraz kort tenisowy na dachu. Hotel zapewnia dzienny program animacji, muzykę na żywo oraz zajęcia społecznościowe."
+  }
+ ],
+ "pros": [
+  "Świetna lokalizacja tuż przy plaży oraz w pobliżu 5. Alei",
+  "Bogata oferta gastronomiczna obejmująca 7-8 restauracji i 5 barów",
+  "Nowoczesne suity, w tym opcje z bezpośrednim wyjściem do basenu",
+  "Formuła All-Inclusive bez konieczności rezerwacji stolików"
+ ],
+ "cons": [
+  "Brak udogodnień i strefy dla dzieci",
+  "Brak zjeżdżalni oraz aquaparku",
+  "Lotnisko w Cancún oddalone o około 50-55 km"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko hotel znajduje się od plaży?",
+   "a": "Hotel jest położony bezpośrednio przy plaży (beachfront)."
+  },
+  {
+   "q": "Jaka jest odległość od najbliższego lotniska?",
+   "a": "Międzynarodowe lotnisko w Cancún (CUN) jest oddalone o około 50-55 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, w hotelu nie ma zjeżdżalni ani aquaparku."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Nie, hotel jest przeznaczony wyłącznie dla osób dorosłych (adults-only, 18+), brak strefy dla dzieci i mini klubu."
+  },
+  {
+   "q": "Czy na terenie obiektu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "Avenida Constituyentes 2, 77710 Playa del Carmen, Meksyk",
+ "adultsOnly": true,
+ "airportKm": 52.5,
+ "airportName": "Międzynarodowe lotnisko w Cancún (CUN)",
+ "amenities": [
+  "Wi-Fi",
+  "spa",
+  "siłownia",
+  "kort tenisowy",
+  "leżaki plażowe",
+  "ręczniki plażowe"
+ ],
+ "animations": true,
+ "aquapark": false,
+ "area": "Gonzalo Guerrero",
+ "bars": 5,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "nowożeńcy",
+  "dorośli"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": null,
+ "renovated": null,
+ "restaurants": 7.5,
+ "roomTypes": [
+  "Junior Suite (z widokiem na ogród, basen lub ocean)",
+  "Suite swim-up (z bezpośrednim wyjściem do basenu)",
+  "Suite beachfront walk-out"
+ ],
+ "rooms": 524,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.6294948,
+  "lon": -87.0678098,
+  "src": "osm"
+ },
+ "sources": [],
+ "updated": "2027-01-01"
+}

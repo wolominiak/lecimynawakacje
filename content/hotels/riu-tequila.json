@@ -1,0 +1,131 @@
+{
+ "id": 7505,
+ "slug": "riu-tequila",
+ "name": "Riu Tequila",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Riviera Maya",
+  "Playa del Carmen"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/riu-tequila-obiekt-basen-645805569-570-428.jpg",
+ "city": "Playa del Carmen",
+ "intro": [
+  "Riu Tequila to czterogwiazdkowy hotel położony w Meksyku, na Riwierze Majów, w ekskluzywnej, strzeżonej dzielnicy Playacar w Playa del Carmen. Obiekt o architekturze nawiązującej do meksykańskiej hacjendy otoczony jest bujnymi ogrodami i oferuje wypoczynek w urozmaiconej atmosferze.",
+  "Kompleks skierowany jest głównie do rodzin z dziećmi, par oraz osób poszukujących urozmaiconych wakacji z pełnym wyżywieniem. Hotel nie leży bezpośrednio przy plaży, lecz zapewnia do niej dogodny dojazd."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w głębi lądu, w dzielnicy Playacar, około 3 kilometry od centrum Playa del Carmen. Odległość do publicznej, piaszczystej plaży z wydzieloną częścią dla gości wynosi od 600 do 800 metrów. Na plażę można dojść spacerem w około 5 do 7 minut lub skorzystać z bezpłatnego transportu organizowanego przez hotel. Leżaki, parasole i ręczniki na plaży są dostępne dla gości bezpłatnie."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks dysponuje 630 pokojami mieszczącymi się w niskich, dwupiętrowych budynkach typu bungalow. W ofercie znajdują się m.in. pokoje dwuosobowe Standard Double oraz suity Junior. Każdy pokój wyposażony jest w klimatyzację, telewizję satelitarną, sejf, łazienkę z prysznicem lub wanną, balkon lub taras oraz minibar i dyspenser do alkoholi."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła All Inclusive obowiązuje całą dobę i obejmuje wyżywienie w restauracji głównej Rosa Roja oraz w kilku restauracjach tematycznych, takich jak azjatycka, włoska, steakhouse czy meksykańska. Do dyspozycji gości pozostaje także kilka barów, w tym bar w lobby, sports bar czynny 24h oraz bary przy basenach. W cenę wliczone są lokalne i wybrane międzynarodowe napoje oraz przekąski."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajduje się 5 odkrytych basenów, w tym basen ze zjeżdżalniami dla dzieci oraz basen z barem wodnym. Goście mogą bezpłatnie korzystać z siłowni, kortów tenisowych oraz centrum wellness Renova Spa oferującego masaže i zabiegi. W ciągu dnia i wieczorem organizowane są programy animacyjne oraz imprezy tematyczne Riu Party."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Z myślą o najmłodszych przygotowano miniklub RiuLand, plac zabaw oraz brodzik ze zjeżdżalniami. Dzieci mogą również brać udział w dedykowanych programach animacyjnych prowadzonych na terenie kompleksu."
+  }
+ ],
+ "pros": [
+  "duży, zielony teren z ogrodami",
+  "bogata oferta całodobowego All Inclusive",
+  "kilka basenów w tym ze zjeżdżalniami",
+  "bezpłatne Wi-Fi na terenie całego hotelu"
+ ],
+ "cons": [
+  "brak bezpośredniego położenia przy plaży",
+  "konieczność spaceru lub dojazdu na plażę",
+  "duży ruch i tłoczno w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Plaża znajduje się w odległości 600-800 metrów od hotelu, co zajmuje około 5-7 minut spacerem lub dojeżdża się tam bezpłatnym minibusem."
+  },
+  {
+   "q": "Jak daleko jest do najbliższego lotniska?",
+   "a": "Najbliższe międzynarodowe lotnisko w Cancún oddalone jest o około 50-55 km, a dojazd zajmuje 45-60 minut."
+  },
+  {
+   "q": "Czy hotel posiada aquapark lub zjeżdżalnie?",
+   "a": "Hotel nie ma pełnego aquaparku, ale dysponuje basenem ze zjeżdżalniami dla dzieci oraz brodzikiem."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest familijny i oferuje miniklub RiuLand, plac zabaw, brodzik ze zjeżdżalniami oraz animacje."
+  },
+  {
+   "q": "Czy na terenie hotelu działa Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "P°. Xaman - Ha Manzana 3 Lote 19, Playacar, 77710 Playa del Carmen, Q.R., Meksyk",
+ "adultsOnly": false,
+ "airportKm": 52.5,
+ "airportName": "Międzynarodowe Lotnisko w Cancún",
+ "amenities": [
+  "baseny odkryte",
+  "zjeżdżalnie dla dzieci",
+  "restauracje tematyczne",
+  "bary",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "miniklub",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Playacar",
+ "bars": 5,
+ "beachDistanceM": 700,
+ "beachType": "piaszczysta",
+ "centerKm": 3,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "ppar",
+  "osoby szukające ożywionej atmosfery"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 1998,
+ "pools": 5,
+ "privateBeach": false,
+ "renovated": 2018,
+ "restaurants": 5,
+ "roomTypes": [
+  "Standard Double",
+  "Junior Suite"
+ ],
+ "rooms": 630,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.6093206,
+  "lon": -87.0928326,
+  "src": "osm"
+ },
+ "sources": [
+  "northstarmeetingsgroup.com",
+  "oyster.com",
+  "playadelcarmen.com",
+  "google.com",
+  "geonames.org",
+  "pleasantholidays.com",
+  "joinup.cz",
+  "riu.com"
+ ],
+ "updated": "2027-01-01"
+}

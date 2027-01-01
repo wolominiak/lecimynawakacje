@@ -1,0 +1,128 @@
+{
+ "id": 66722,
+ "slug": "antera-hotel-residences",
+ "name": "Antera Hotel & Residences",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Riviera Maya",
+  "Playa del Carmen"
+ ],
+ "stars": 4,
+ "photo": "/no-index/hotel/antera-hotel-residences-restauracja-obiekt-1589530332-570-428.jpg",
+ "city": "Playa del Carmen",
+ "intro": [
+  "Antera Hotel & Residences to nowoczesny obiekt położony w samym sercu Playa del Carmen w Meksyku, w dzielnicy Centro, tuż obok słynnego deptaku Quinta Avenida. Hotel oferuje łącznie 69 jednostek mieszkalnych, w tym standardowe pokoje oraz w pełni wyposażone apartamenty.",
+  "Obiekt ma charakter miejski i jest polecany głównie dla par oraz osób poszukujących zakwaterowania blisko centrum życia turystycznego i rozrywkowego. Hotel akceptuje pobyty rodzin z dziećmi, choć nie posiada dedykowanych atrakcji dziecięcych."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się bezpośrednio w centrum Playa del Carmen, przy skrzyżowaniu 10 Alei i 6 Ulicy, tuż obok deptaku Quinta Avenida. Odległość do publicznej, piaszczystej plaży miejskiej wynosi około 300-500 metrów. Plaża nie jest prywatna, a leżaki i parasole są na niej zazwyczaj dodatkowo płatne."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje typu Luxe King, Luxe Double oraz apartamenty z jedną lub dwiema sypialniami. Wyposażenie obejmuje klimatyzację, telewizor, sejf, bezpłatne Wi-Fi, łazienkę oraz balkon lub taras. Wybrane apartamenty posiadają aneksy kuchenne, pralki oraz prywatne jacuzzi na dachu."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie obiektu znajdują się 2 zewnętrzne baseny typu rooftop z panoramicznym widokiem na miasto i morze oraz wanna z hydromasażem. Goście mogą również skorzystać ze strefy spa oferującej zabiegi relaksacyjne i masaże. Hotel nie posiada krytych basenów, zjeżdżalni, animacji ani siłowni."
+  },
+  {
+   "title": "Wyżywienie",
+   "text": "W obiekcie działa restauracja serwująca m.in. kuchnię azjatycką oraz bar przy basenie. Obiekt nie funkcjonuje w formule All Inclusive i standardowo oferuje pobyty ze śniadaniami lub bez wyżywienia. Apartamenty posiadają własne aneksy kuchenne."
+  }
+ ],
+ "pros": [
+  "Rewelacyjna lokalizacja w samym sercu miasta blisko 5 Alei",
+  "Nowoczesne i czyste wnętrza oraz świetne baseny na dachu",
+  "Dostępność apartamentów z aneksami kuchennymi",
+  "Miły personel i bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Hałas w godzinach nocnych z uwagi na centralne położenie",
+  "Brak prywatnej strefy na plaży",
+  "Brak formuły All Inclusive",
+  "Brak siłowni i animacji"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do plaży?",
+   "a": "Odległość do publicznej plaży miejskiej wynosi około 300-500 metrów."
+  },
+  {
+   "q": "Czy hotel posiada własną plażę?",
+   "a": "Nie, plaża jest publiczna, a leżaki i parasole są zazwyczaj dodatkowo płatne."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Nie, obiekt nie dysponuje aquaparkiem ani zjeżdżalniami."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel akceptuje rodziny z dziećmi, jednak nie posiada specjalnych udogodnień, takich jak miniklub czy animacje."
+  },
+  {
+   "q": "Czy na terenie obiektu jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko?",
+   "a": "Najbliższe międzynarodowe lotnisko to Port Lotniczy Cozumel oddalony o ok. 20-35 km, natomiast lotnisko w Cancún znajduje się ok. 55 km dalej."
+  }
+ ],
+ "address": "Av. 10 Centro, 77710 Playa del Carmen, Q.R., Meksyk",
+ "adultsOnly": false,
+ "airportKm": 35,
+ "airportName": "Port Lotniczy Cozumel",
+ "amenities": [
+  "Wi-Fi",
+  "basen rooftop",
+  "jacuzzi",
+  "spa",
+  "restauracja",
+  "bar przy basenie"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro",
+ "bars": 1,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające noclegu w centrum"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 2,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": 1,
+ "roomTypes": [
+  "Luxe King",
+  "Luxe Double z 2 łóżkami Queen",
+  "Apartamenty z 1 lub 2 sypialniami i aneksem kuchennym"
+ ],
+ "rooms": 69,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.6254057,
+  "lon": -87.0748014,
+  "src": "osm"
+ },
+ "sources": [
+  "trip.com",
+  "hotels.com",
+  "agoda.com",
+  "anterahotel.com",
+  "booking.com",
+  "kayak.com",
+  "expedia.com"
+ ],
+ "updated": "2027-01-01"
+}

@@ -1,0 +1,125 @@
+{
+ "id": 77846,
+ "slug": "hilton-tulum",
+ "name": "Hilton Tulum",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Jukatan",
+  "Tulum"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001740443-570-428.jpg",
+ "city": "Tulum",
+ "intro": [
+  "Hotel Hilton Tulum położony jest w regionie Jukatan w Meksyku, w miejscowości Chemuyil, na północ od centrum Tulum. Otwarty w 2021 roku obiekt składa się z trzypiętrowych budynków o charakterze resortowym, które otoczone są bujną dżunglą.",
+  "Kompleks oferuje bezpośredni dostęp do prywatnej, zacisznej zatoki z piaszczystą plażą. Jest to nowoczesny i duży obiekt polecany zarówno dla rodzin z dziećmi, jak i dla par szukających relaksu w otoczeniu przyrody."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się przy prywatnej, zacisznej zatoce z piaszczystą plażą, gdzie dla gości dostępne są bezpłatne leżaki, parasole oraz ręczniki. Odległość do centrum miasteczka Tulum wynosi około 20 km. Międzynarodowe lotnisko w Tulum oddalone jest o około 65 km, a lotnisko w Cancún o około 95 km."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości jest 735 pokoi typu Guest Room oraz Suite, z widokiem na ogród, dżunglę lub ocean. Pokoje wyposażone są w klimatyzację, telewizor satelitarny, balkon lub taras, zestaw do parzenia kawy i herbaty, sejf, minibar, żelazko oraz łazienkę z prysznicem i kosmetykami."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa 13 punktów gastronomicznych, w tym restauracje główne oraz tematyczne serwujące m.in. kuchnię meksykańską, włoską i azjatycką, a także bary. Formuła All Inclusive obejmuje śniadania, obiady, kolacje, przekąski, nielimitowane napoje oraz codziennie uzupełniany minibar."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 9 odkrytych basenów przeznaczonych do relaksu i rekreacji. Dla miłośników aktywnego wypoczynku przygotowano w pełni wyposażoną siłownię, klub fitness oraz zajęcia z jogi. Na terenie całego hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano strefę wodnego placu zabaw ze zjeżdżalniami, miniklub oraz tradycyjny plac zabaw. W ciągu dnia organizowane są codzienne animacje, programy rozrywkowe oraz muzyka na żywo."
+  }
+ ],
+ "pros": [
+  "Nowoczesny design otoczony przyrodą",
+  "Prywatna piaszczysta plaża",
+  "Bogata oferta 13 restauracji i barów",
+  "Duży wybór basenów i atrakcji dla dzieci"
+ ],
+ "cons": [
+  "Duża skala obiektu",
+  "Sporą odległość od głównych atrakcji Tulum",
+  "Wysoka cena związana ze standardem"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest do najbliższej plaży?",
+   "a": "Hotel położony jest bezpośrednio przy prywatnej, piaszczystej zatoce z plażą."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od międzynarodowego lotniska w Tulum wynosi około 65 km, a od lotniska w Cancún około 95 km."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark lub zjeżdżalnie?",
+   "a": "Tak, hotel posiada strefę wodnego placu zabaw ze zjeżdżalniami dla dzieci."
+  },
+  {
+   "q": "Czy obiekt jest odpowiedni dla rodzin z dziećmi?",
+   "a": "Tak, hotel przyjmuje rodziny z dziećmi i oferuje miniklub, plac zabaw oraz animacje."
+  },
+  {
+   "q": "Czy w pokojach jest dostępne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu oraz w pokojach."
+  }
+ ],
+ "address": "Carretera Cancun Tulum 307, Tulkal Chemuyil, 77774 Q.R., Meksyk",
+ "adultsOnly": false,
+ "airportKm": 65,
+ "airportName": "Międzynarodowe lotnisko w Tulum (TQO)",
+ "amenities": [
+  "Baseny odkryte",
+  "Spa",
+  "Siłownia",
+  "Wi-Fi",
+  "Miniklub",
+  "Zjeżdżalnie"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Tulkal / Chemuyil",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 20,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "szukający relaksu"
+ ],
+ "gym": true,
+ "heatedPool": false,
+ "kidsClub": true,
+ "opened": 2021,
+ "pools": 9,
+ "privateBeach": true,
+ "renovated": null,
+ "restaurants": 13,
+ "roomTypes": [
+  "Guest Room (widok na ogród, dżunglę lub ocean)",
+  "Suite (widok na ogród, dżunglę lub ocean)"
+ ],
+ "rooms": 735,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.3532087,
+  "lon": -87.3366009,
+  "src": "osm"
+ },
+ "sources": [
+  "bizbash.com",
+  "hilton.com",
+  "trip.com",
+  "travelweekly.com",
+  "booking.com"
+ ],
+ "updated": "2027-01-01"
+}

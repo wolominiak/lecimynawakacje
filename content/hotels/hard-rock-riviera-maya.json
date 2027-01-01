@@ -1,0 +1,127 @@
+{
+ "id": 25336,
+ "slug": "hard-rock-riviera-maya",
+ "name": "Hard Rock Riviera Maya",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Jukatan",
+  "Cancun"
+ ],
+ "stars": 5,
+ "photo": "/no-index/hotel/hard-rock-riviera-maya-plaza-844579021-570-428.jpg",
+ "city": "Puerto Aventuras",
+ "intro": [
+  "Hard Rock Riviera Maya to rozległy kompleks hotelowy zlokalizowany w meksykańskim regionie Riviera Maya, tuż przy brzegu Morza Karaibskiego. Obiekt oferuje bogate zaplecze wypoczynkowe i rozrywkowe, łącząc udogodnienia dla rodzin z dziećmi ze strefą przeznaczoną wyłącznie dla dorosłych.",
+  "Hotel dysponuje ponad tysiącem pokoi usytuowanych w niskiej, trzypiętrowej zabudowie. Dzięki zróżnicowanej infrastrukturze oraz formule All Inclusive obiekt polecany jest parom, grupom przyjaciół oraz rodzinom szukającym aktywnego wypoczynku."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w miejscowości Puerto Aventuras, około 75 km od międzynarodowego lotniska w Cancun oraz 24 km na południe od centrum Playa del Carmen. Obiekt leży bezpośrednio przy prywatnej plaży, która ma w dużej mierze charakter skalisty z koralowym dnem oraz wydzielonymi piaszczystymi fragmentami i lagunami do snorkelingu. Goście mogą korzystać z bezpłatnego serwisu plażowego obejmującego leżaki i ręczniki."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks posiada 1264 pokoje zlokalizowane w niskich budynkach, podzielone na część rodzinną oraz strefę dla dorosłych. W ofercie znajdują się między innymi pokoje typu Deluxe, suity oraz wille. Standardowe wyposażenie obejmuje podwójną wannę z hydromasażem, klimatyzację, telewizor, sejf, minibar, ekspres do kawy oraz balkon lub francuski balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Formuła All Inclusive zapewnia pełne wyżywienie w restauracjach bufetowych i à la carte serwujących dania kuchni międzynarodowej, azjatyckiej, meksykańskiej oraz steki. Do dyspozycji gości są również liczne bary oraz całodobowy room service. W cenie zawarte są napoje bezalkoholowe oraz alkoholowe wybranych marek."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie resortu znajduje się kilka odkrytych basenów głównych oraz dedykowanych strefie dla dorosłych. Dla najmłodszych przygotowano aquapark Rockaway Bay ze zjeżdżalniami. Hotel oferuje także bogaty program animacyjny, siłownię, korty tenisowe, sporty wodne oraz luksusowe centrum SPA."
+  }
+ ],
+ "pros": [
+  "Bogata oferta All Inclusive z całodobowym serwisem pokojowym",
+  "Rozbudowane zaplecze basenowe i aquapark dla dzieci",
+  "Wydzielona strefa tylko dla dorosłych Heaven",
+  "Urozmaicone restauracje tematyczne"
+ ],
+ "cons": [
+  "Skalista plaża z koralowym podłożem",
+  "Duża skala obiektu, mogąca generować tłumy",
+  "Dalsza odległość od lotniska w Cancun"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższego lotniska?",
+   "a": "Odległość z międzynarodowego lotniska w Cancun wynosi około 75 km, a transfer zajmuje mniej więcej godzinę."
+  },
+  {
+   "q": "Czy plaża przy hotelu jest piaszczysta?",
+   "a": "Plaża jest w dużej mierze skalista, ze skałami koralowymi i wydzielonymi piaszczystymi fragmentami oraz lagunami do snorkelingu."
+  },
+  {
+   "q": "Czy hotel posiada udogodnienia dla dzieci?",
+   "a": "Tak, dla najmłodszych przygotowano strefę rodzinną Hacienda, aquapark Rockaway Bay ze zjeżdżalniami oraz klub dziecięcy."
+  },
+  {
+   "q": "Czy w hotelu działa bezpłatne Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego resortu."
+  },
+  {
+   "q": "Czy obiekt posiada strefę tylko dla dorosłych?",
+   "a": "Tak, w hotelu funkcjonuje wydzielona strefa Heaven przeznaczona wyłącznie dla dorosłych gości."
+  }
+ ],
+ "address": "Km 72, Carretera Cancun-Chetumal, Puerto Aventuras, Q.R., Meksyk 77710",
+ "adultsOnly": false,
+ "airportKm": 75,
+ "airportName": "Cancun",
+ "amenities": [
+  "baseny odkryte",
+  "aquapark",
+  "restauracje tematyczne",
+  "bary",
+  "spa",
+  "siłownia",
+  "korty tenisowe",
+  "sporty wodne",
+  "klub dla dzieci",
+  "Wi-Fi"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Riviera Maya",
+ "bars": null,
+ "beachDistanceM": 0,
+ "beachType": "skalista",
+ "centerKm": 24,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "grupy znajomych"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1999,
+ "pools": null,
+ "privateBeach": true,
+ "renovated": 2023,
+ "restaurants": null,
+ "roomTypes": [
+  "pokoje standardowe Deluxe",
+  "suity",
+  "wille"
+ ],
+ "rooms": 1264,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 20.5116779,
+  "lon": -87.2155797,
+  "src": "osm"
+ },
+ "sources": [
+  "hardrock.com",
+  "travelweekly.com",
+  "wikipedia.org",
+  "clubmahindra.com",
+  "hrs.com",
+  "mitmagazine.co.uk"
+ ],
+ "updated": "2027-01-01"
+}
