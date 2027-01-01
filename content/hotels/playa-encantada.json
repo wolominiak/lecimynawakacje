@@ -1,0 +1,123 @@
+{
+ "id": 69249,
+ "slug": "playa-encantada",
+ "name": "Playa Encantada",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Riviera Maya",
+  "Playa del Carmen"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/playa-encantada-obiekt-teren-hotelu-basen-1614355422-570-428.jpg",
+ "city": "Playa del Carmen",
+ "intro": [
+  "Hotel Playa Encantada mieści się w miejscowości Playa del Carmen w regionie Riviera Maya w Meksyku. Obiekt ma charakter kameralnego aparthotelu oraz nowoczesnego hotelu miejskiego z trzydziestoma pokojami.",
+  "Obiekt jest polecany głównie dla par, osób szukających aktywnego wypoczynku w mieście oraz podróżnych nastawionych na zwiedzanie regionu, którzy cenią bliskość lokalnych atrakcji."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się w ścisłym centrum miasta w dzielnicy Centro, w pobliżu słynnej Piątej Alei i cztery przecznice od plaży Mamitas. Dojście na piaszczystą, publiczną plażę zajmuje kilka minut spacerem. Plaża nie jest prywatna, a dostępność leżaków zależy od lokalnych klubów plażowych."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Do dyspozycji gości są pokoje standardowe oraz suites w wersjach takich jak King Size i Double. Wyposażenie obejmuje klimatyzację, telewizor z płaskim ekranem, sejf oraz prywatną łazienkę z prysznicem i suszarką do włosów. Wybrane opcje posiadają także zestaw do parzenia kawy lub udogodnienia kuchenne."
+  },
+  {
+   "title": "Wyżywienie i rekreacja",
+   "text": "Obiekt oferuje noclegi ze śniadaniem w formie podstawowego poczęstunku na start dnia, takiego jak kawa, herbata i pieczywo. Na terenie obiektu znajduje się odkryty basen do dyspozycji gości. Hotel nie posiada formuły All Inclusive, zjeżdżalni, aquaparku ani bogatego zaplecza resortowego."
+  },
+  {
+   "title": "Udogodnienia i otoczenie",
+   "text": "Goście mogą korzystać z bezpłatnego Wi-Fi na terenie całego obiektu. W hotelu nie ma własnego profesjonalnego centrum SPA ani siłowni. Ze względu na położenie w centrum miasta, w okolicy można usłyszeć hałas typowy dla miejskiej lokalizacji."
+  }
+ ],
+ "pros": [
+  "Swietna lokalizacja blisko plaży i centrum",
+  "Czystość na terenie obiektu",
+  "Pomocny personel",
+  "Bezpłatne Wi-Fi"
+ ],
+ "cons": [
+  "Brak bogatego zaplecza resortowego i All Inclusive",
+  "Brak basenu o dużych gabarytach",
+  "Hałas typowy dla lokalizacji w centrum miasta",
+  "Brak własnego SPA i siłowni"
+ ],
+ "faq": [
+  {
+   "q": "Jaka jest odległość od plaży?",
+   "a": "Hotel znajduje się około 4 przecznice, czyli kilka minut spacerem, od publicznej plaży Mamitas."
+  },
+  {
+   "q": "Jak daleko jest do lotniska?",
+   "a": "Najbliższy port lotniczy w Cancún oddalony jest o około 45-50 minut jazdy samochodem."
+  },
+  {
+   "q": "Czy w hotelu jest aquapark?",
+   "a": "Nie, na terenie obiektu nie ma zjeżdżalni ani aquaparku, dostępny jest jedynie odkryty basen."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Hotel nie posiada dedykowanej strefy dla dzieci, mini klubu ani animacji, ale jest przyjazny rodzinom."
+  },
+  {
+   "q": "Czy dostępne jest darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  }
+ ],
+ "address": "20 Avenida Norte (między Calle 12 Bis a Calle 14 Norte), Col. Centro, 77710 Playa del Carmen, Quintana Roo",
+ "adultsOnly": false,
+ "airportKm": null,
+ "airportName": "Cancún International Airport",
+ "amenities": [
+  "Odkryty basen",
+  "Bezpłatne Wi-Fi",
+  "Klimatyzacja",
+  "Sejf w pokoju"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Centro",
+ "bars": null,
+ "beachDistanceM": 400,
+ "beachType": "piaszczysta",
+ "centerKm": 0,
+ "goodFor": [
+  "pary",
+  "osoby szukające aktywnego wypoczynku",
+  "podróżni nastawieni na zwiedzanie"
+ ],
+ "gym": false,
+ "heatedPool": null,
+ "kidsClub": false,
+ "opened": null,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": null,
+ "restaurants": null,
+ "roomTypes": [
+  "Pokoje standardowe",
+  "Suites (King Size, Double)"
+ ],
+ "rooms": 30,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 20.2588687,
+  "lon": -96.8024529,
+  "src": "osm"
+ },
+ "sources": [
+  "hoteles-playadelcarmen.com",
+  "hotelplayaencantada.com.mx",
+  "guestreservations.com",
+  "mapcarta.com",
+  "booking.com",
+  "hiplayadelcarmen.com",
+  "hotels.com",
+  "expedia.com"
+ ],
+ "updated": "2027-01-01"
+}

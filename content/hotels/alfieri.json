@@ -1,0 +1,124 @@
+{
+ "id": 30200,
+ "slug": "alfieri",
+ "name": "Alfieri",
+ "country": "wlochy",
+ "place": [
+  "Włochy",
+  "Jezioro Garda",
+  "Sirmione"
+ ],
+ "stars": 3,
+ "photo": "/no-index/hotel/alfieri-basen-1692714726-570-428.jpg",
+ "city": "Sirmione",
+ "intro": [
+  "Hotel Alfieri to obiekt o standardzie 3 gwiazdek położony we Włoszech, w malowniczej miejscowości Sirmione nad Jeziorom Garda, a dokładniej w dzielnicy Colombare di Sirmione przy ulicy Via Giuseppe Mazzini 38. Budynek dysponuje 44 pokojami na trzech piętrach i otwarty został w 1994 roku, przechodząc większy remont w 2011 oraz częściowe odnowienia w 2017 roku.",
+  "Obiekt jest przyjazny rodzinom i nie jest przeznaczony wyłącznie dla dorosłych. Ze względu na swoją lokalizację i udogodnienia, polecany jest szczególnie dla par, rowerzystów oraz turystów planujących aktywne zwiedzanie regionu."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel znajduje się niedaleko brzegu Jezioro Garda, w odległości około 100-300 metrów od najbliższej ogólnodostępnej plaży. Plaża w tym rejonie jest publiczna, żwirowo-kamienista, a obiekt nie dysponuje własną, prywatną plażą w bezpośrednim sąsiedztwie. Do historycznego centrum Sirmione jest stąd około 3 km."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Na terenie hotelu znajduje się 1 sezonowy, odkryty basen usytuowany na dachu budynku, który oferuje panoramiczny widok na jezioro. Warto pamiętać, że basen nie jest podgrzewany. Obiekt nie posiada krytego basenu, zjeżdżalni, aquaparku, strefy spa, profesjonalnej siłowni, miniklubu ani animacji."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "W hotelu działa restauracja serwująca codzienne śniadania w formie bufetu oraz potrawy kuchni włoskiej. Do dyspozycji gości oddano również bar przy basenie oraz bar wewnątrz budynku. Standardowe oferty nie obejmują formuły All Inclusive i zazwyczaj bazują na śniadaniach lub śniadaniach z obiadokolacją."
+  },
+  {
+   "title": "Pokoje i wyposażenie",
+   "text": "Budynek główny posiada windę i mieści 44 pokoje w różnych wariantach, takich jak pokoje dwuosobowe typu Double/Twin, trzyosobowe, czteroosobowe oraz apartamenty. W każdym z nich znajduje się klimatyzacja, telewizor satelitarny, sejf, lodówka oraz prywatna łazienka wyposażona w prysznic, suszarkę do włosów i zestaw kosmetyków."
+  }
+ ],
+ "pros": [
+  "Urokliwy basen na dachu z widokiem na jezioro",
+  "Obfite i smaczne śniadania",
+  "Bardzo dobra obsługa",
+  "Bezpłatne Wi-Fi w całym obiekcie"
+ ],
+ "cons": [
+  "Skromniejszy standard typowy dla 3-gwiazdkowego hotelu",
+  "Brak prywatnej plaży hotelowej",
+  "Brak strefy spa, siłowni i basenu krytego"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do plaży?",
+   "a": "Najbliższa publiczna, żwirowo-kamienista plaża znajduje się około 100-300 metrów od hotelu."
+  },
+  {
+   "q": "Jakie jest najbliższe lotnisko i jak daleko ono leży?",
+   "a": "Najbliższym portem lotniczym jest port lotniczy Werona-Villafranca, oddalony o około 25-30 km."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark lub zjeżdżalnie?",
+   "a": "Nie, hotel nie posiada aquaparku ani zjeżdżalni."
+  },
+  {
+   "q": "Czy obiekt oferuje darmowe Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego obiektu."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest przyjazny rodzinom, choć nie oferuje animacji ani miniklubu."
+  }
+ ],
+ "address": "Via Giuseppe Mazzini 38, 25019 Sirmione (BS), Włochy",
+ "adultsOnly": false,
+ "airportKm": 27.5,
+ "airportName": "port lotniczy Werona-Villafranca",
+ "amenities": [
+  "Bezpłatne Wi-Fi",
+  "Winda",
+  "Klimatyzacja"
+ ],
+ "animations": false,
+ "aquapark": false,
+ "area": "Colombare di Sirmione (Santa Maria di Lugana)",
+ "bars": 2,
+ "beachDistanceM": 200,
+ "beachType": "żwirowo-kamienista",
+ "centerKm": 3,
+ "goodFor": [
+  "pary",
+  "turyści zwiedzający region",
+  "rowerzyści",
+  "rodziny z dziećmi"
+ ],
+ "gym": false,
+ "heatedPool": false,
+ "kidsClub": false,
+ "opened": 1994,
+ "pools": 1,
+ "privateBeach": false,
+ "renovated": 2011,
+ "restaurants": 1,
+ "roomTypes": [
+  "Pokoje dwuosobowe (Double/Twin) z klimatyzacją, telewizorem, sejfem, lodówką i łazienką",
+  "Pokoje trzyosobowe z podstawowym wyposażeniem",
+  "Pokoje czteroosobowe z klimatyzacją i łazienką",
+  "Apartamenty z pełnym wyposażeniem"
+ ],
+ "rooms": 44,
+ "spa": false,
+ "wifi": true,
+ "geo": {
+  "lat": 44.0607812,
+  "lon": 12.587715,
+  "src": "osm"
+ },
+ "sources": [
+  "trivago.com",
+  "agoda.com",
+  "google.ie",
+  "booking.com",
+  "in-lombardia.it",
+  "tui.co.uk",
+  "hrs.com",
+  "expedia.com"
+ ],
+ "updated": "2027-01-01"
+}

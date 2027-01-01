@@ -1,0 +1,128 @@
+{
+ "id": 9072,
+ "slug": "paradisus-cancun",
+ "name": "Paradisus Cancun",
+ "country": "meksyk",
+ "place": [
+  "Meksyk",
+  "Jukatan",
+  "Cancun"
+ ],
+ "stars": 5,
+ "photo": "/no-index/zdjecie/id/20001712394-570-428.jpg",
+ "city": "Cancun",
+ "intro": [
+  "Paradisus Cancun leży w Meksyku na Jukatanie, w słynnej Strefie Hotelowej przy Boulevard Kukulcán. Obiekt znajduje się bezpośrednio przy wybrzeżu Morza Karaibskiego i lagunie Nichupté, oferując gościom malownicze widoki.",
+  "Ten pięciogwiazdkowy kompleks ma charakter luksusowy i składa się z pięciu budynków przypominających piramidy Majów. Hotel jest odpowiedni zarówno dla rodzin z dziećmi, jak i dla par."
+ ],
+ "sections": [
+  {
+   "title": "Położenie i plaża",
+   "text": "Hotel usytuowany jest bezpośrednio przy szerokiej, piaszczystej plaży z drobnym, białym piaskiem. Do dyspozycji gości są bezpłatne leżaki, parasole oraz ręczniki plażowe. Odległość od międzynarodowego lotniska w Cancun wynosi około 17 do 19 kilometrów, a dojazd zajmuje od 20 do 30 minut."
+  },
+  {
+   "title": "Pokoje",
+   "text": "Kompleks oferuje około 771 do 774 odnowionych pokoi i suit, w tym suity Deluxe Junior z widokiem na ocean lub lagunę. Każdy pokój wyposażony jest w klimatyzację, nowoczesne umeblowanie, telewizor, ekspres do kawy, codziennie uzupełniany minibar oraz sejf. Goście mają do dyspozycji także łazienkę z prysznicem, zestaw kosmetyków, szlafroki oraz umeblowany balkon."
+  },
+  {
+   "title": "Wyżywienie i restauracje",
+   "text": "Na terenie obiektu działa 9 restauracji serwujących dania kuchni międzynarodowej oraz opcje à la carte, a także 7 barów. Formuła all inclusive obejmuje pełne wyżywienie, przekąski, napoje bezalkoholowe oraz alkoholowe, a także całodobowy room service."
+  },
+  {
+   "title": "Baseny i rekreacja",
+   "text": "Goście mogą korzystać z 4 basenów zewnętrznych, w tym stref wodnych i parku wodnego dla dzieci. Do dyspozycji jest również odnowione YHI Spa o powierzchni około 1500 metrów kwadratowych z hydroterapią, całodobowa siłownia, korty do pickleballa, zajęcia jogi oraz sporty wodne. Na terenie całego hotelu dostępne jest bezpłatne Wi-Fi."
+  },
+  {
+   "title": "Dla dzieci",
+   "text": "Dla najmłodszych przygotowano park wodny, czyli splash park, oraz mini klub Kidsdom przeznaczony dla dzieci w wieku od 4 do 12 lat. Bogaty program animacji i warsztatów kulturalnych zapewnia zajęcia dla najmłodszych w ramach programu Destination Inclusive."
+  }
+ ],
+ "pros": [
+  "Ikoniczna architektura w stylu piramid Majów",
+  "Bezpośredni dostęp do szerokiej, piaszczystej plaży",
+  "Wysoki standard po generalnym remoncie",
+  "Bogata oferta gastronomiczna z 9 restauracjami"
+ ],
+ "cons": [
+  "Wysokie ceny pobytu",
+  "Tłumy w częściach wspólnych w szczycie sezonu"
+ ],
+ "faq": [
+  {
+   "q": "Jak daleko jest z hotelu do najbliższej plaży?",
+   "a": "Hotel położony jest bezpośrednio przy szerokiej, piaszczystej plaży hotelowej."
+  },
+  {
+   "q": "Jaka jest odległość od lotniska?",
+   "a": "Odległość od Międzynarodowego Lotniska w Cancun wynosi około 17-19 km, a czas dojazdu to 20-30 minut."
+  },
+  {
+   "q": "Czy w hotelu znajduje się aquapark?",
+   "a": "Tak, na terenie obiektu dostępny jest park wodny oraz splash park dla dzieci."
+  },
+  {
+   "q": "Czy hotel jest odpowiedni dla dzieci?",
+   "a": "Tak, obiekt jest polecany dla rodzin z dziećmi dzięki mini klubowi Kidsdom, parkowi wodnemu oraz programowi animacji."
+  },
+  {
+   "q": "Czy na terenie hotelu dostępne jest Wi-Fi?",
+   "a": "Tak, bezpłatne Wi-Fi jest dostępne na terenie całego hotelu."
+  }
+ ],
+ "address": "Boulevard Kukulcán km 16.5, Zona Hotelera, Cancún, Meksyk",
+ "adultsOnly": false,
+ "airportKm": 18,
+ "airportName": "Międzynarodowe Lotnisko w Cancún",
+ "amenities": [
+  "Wi-Fi",
+  "Spa",
+  "Siłownia",
+  "Baseny",
+  "Aquapark",
+  "Mini klub",
+  "Room service",
+  "Strefa The Reserve"
+ ],
+ "animations": true,
+ "aquapark": true,
+ "area": "Zona Hotelera",
+ "bars": 7,
+ "beachDistanceM": 0,
+ "beachType": "piaszczysta",
+ "centerKm": 7,
+ "goodFor": [
+  "rodziny z dziećmi",
+  "pary",
+  "szukający luksusu"
+ ],
+ "gym": true,
+ "heatedPool": null,
+ "kidsClub": true,
+ "opened": 1986,
+ "pools": 4,
+ "privateBeach": true,
+ "renovated": 2026,
+ "restaurants": 9,
+ "roomTypes": [
+  "Deluxe Junior Suite z widokiem na ocean lub lagunę"
+ ],
+ "rooms": 772,
+ "spa": true,
+ "wifi": true,
+ "geo": {
+  "lat": 21.0836112,
+  "lon": -86.7720585,
+  "src": "osm"
+ },
+ "sources": [
+  "cancuniairport.com",
+  "afar.com",
+  "van.travel",
+  "torontolife.com",
+  "larevuedeshotels.com",
+  "google.com",
+  "cvent.com",
+  "lisatraveldesign.com"
+ ],
+ "updated": "2027-01-01"
+}
